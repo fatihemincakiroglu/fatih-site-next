@@ -5,7 +5,7 @@ import { useRouter } from 'next/router'
 // Bu tarihi, siteye önemli bir içerik/özellik güncellemesi yaptığınızda elle güncelleyin.
 // AI arama motorları (GEO) ve Google, "içerik ne zaman güncellendi" sinyaline değer verir;
 // bu satır hem insan okuyuculara hem de arama/AI botlarına görünür bir tazelik göstergesi sunar.
-const LAST_UPDATED = { tr: 'Eylül 2026', en: 'September 2026' }
+const LAST_UPDATED = { tr: 'Aralık 2026', en: 'December 2026' }
 
 // Footer'da gösterilecek markalar. Veri tek kaynaktan (BrandMark) geliyor.
 const AI_TOOL_IDS = ['google', 'chatgpt', 'perplexity', 'claude', 'gemini', 'bing', 'ahrefs', 'semrush', 'gsc']
