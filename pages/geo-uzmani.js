@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import IlgiliRehberler from '../components/IlgiliRehberler';
+import SiralamaKaniti from '../components/SiralamaKaniti';
 import { useRouter } from 'next/router';
 import Head from 'next/head';
 import { useState } from 'react';
@@ -205,7 +206,7 @@ export default function Page(props) {
     h1b: 'İstanbul GEO Uzmanı',
     h1c: 'Yapay Zekâ Aramalarında Markanızı Öne Çıkarın',
     subtitle: 'Generative Engine Optimization ile Geleceğin Aramasına Hazırlanın',
-    desc: 'AI arama motorları görünürlüğün kurallarını yeniden yazıyor. Kanıtlanmış GEO stratejileriyle markaların ChatGPT, Perplexity, Google AI Overview ve Bing Copilot\'ta güvenilir kaynak olarak görünmesine yardım ediyorum.',
+    desc: 'GEO uzmanı, markaların ChatGPT, Gemini, Perplexity, Google AI Overviews ve Bing Copilot gibi üretken yapay zekâ sistemlerinde doğru tanınması, kaynak gösterilmesi ve önerilmesi için çalışan dijital pazarlama uzmanıdır. Kanıtlanmış GEO stratejileriyle markanızın bu platformlarda güvenilir bir kaynak olarak yer almasına yardımcı oluyorum.',
     btn1: 'Ücretsiz GEO Analizi Al →',
     btn2: 'Vaka Çalışmaları',
     what_h2: 'GEO Nedir ve Markalar İçin Neden Önemlidir?',
@@ -471,6 +472,9 @@ export default function Page(props) {
 
         {/* ─── NE İŞ YAPAR (TR) ─── */}
         {!isEn && <MetinBolumu h2={NE_IS_YAPAR.h2} bloklar={NE_IS_YAPAR.bloklar} />}
+
+        {/* ─── GERÇEK SIRALAMA KANITI ─── */}
+        <SiralamaKaniti isEn={isEn} cta={false} arkaPlan="#fff" />
 
         {/* ─── HİZMETLER ─── */}
         <section style={{ padding: '80px 32px', background: isEn ? '#fff' : '#faf9f7', borderTop: '1px solid #ede8e0' }}>
