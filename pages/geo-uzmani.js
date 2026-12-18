@@ -248,10 +248,10 @@ export default function Page(props) {
 
   // ── SEO meta + yapılandırılmış veri ─────────────────────────
   const sayfaUrl = isEn ? `${BASE}/en/geo-consulting` : `${BASE}/geo-uzmani`
-  const baslik = isEn ? 'GEO Consulting | AI Search Optimization' : 'İstanbul GEO Uzmanı | Fatih Emin Çakıroğlu'
+  const baslik = isEn ? 'GEO Consulting | AI Search Optimization' : 'GEO Uzmanı | Generative Engine Optimization Hizmeti'
   const aciklama = isEn
     ? 'Generative Engine Optimization to get your brand cited in ChatGPT, Perplexity and Google AI Overviews. Prepare your brand for AI-driven search.'
-    : "Markanızı ChatGPT, Google AI Overviews, Gemini ve Perplexity'de görünür kılın. AI görünürlük analizi, içerik stratejisi ve ölçüm desteği."
+    : "Markanızın ChatGPT, Gemini, Perplexity ve Google AI Overview yanıtlarında kaynak gösterilmesi için GEO danışmanlığı. Ücretsiz keşif görüşmesi."
   // SSS cevaplarındaki **kalın** / [link](/x) işaretlerini şemada düz metne çevir
   const duzMetin = (s) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*([^*]+)\*\*/g, '$1')
 
