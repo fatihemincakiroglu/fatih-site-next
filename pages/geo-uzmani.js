@@ -6,15 +6,15 @@ import Head from 'next/head';
 import { useState } from 'react';
 import {
   GIRIS, NEDIR, NE_IS_YAPAR, FARK_TABLOSU, FARK_GIRIS, FARK_SONRASI, ISTANBUL_NEDEN,
-  SUREC_GIRIS, SUREC_ADIMLARI, PLATFORMLAR, ISLETMELER, SECIM, OLCUM, AJANS, OTORITE,
+  SUREC_GIRIS, SUREC_ADIMLARI, PLATFORMLAR, ISLETMELER, SECIM, OLCUM, OTORITE, HIZMET_KAPSAMI, GUNCELLEME,
   KAPANIS, SSS_TR,
 } from '../lib/geo-uzmani-icerik';
 
 const AI_SISTEMLER = [
-  { isim: 'ChatGPT Search', logo: '🤖', pazar: '%60', renk: '#10a37f' },
-  { isim: 'Perplexity AI', logo: '✦', pazar: '%22', renk: '#6366f1' },
-  { isim: 'Google AI Overview', logo: 'G', pazar: '%12', renk: '#4285f4' },
-  { isim: 'Bing Copilot', logo: '◆', pazar: '%6', renk: '#0078d4' },
+  { isim: 'ChatGPT Search', logo: '🤖', not: 'Web aramalı yanıtlarda kaynak linki verir', not_en: "Cites source links in web-search answers", renk: '#10a37f' },
+  { isim: 'Perplexity AI', logo: '✦', not: 'Her yanıtta numaralı kaynak gösterir', not_en: "Shows numbered sources in every answer", renk: '#6366f1' },
+  { isim: 'Google AI Overview', logo: 'G', not: 'Google indeksindeki sayfalardan özet üretir', not_en: "Summarizes pages from Google's index", renk: '#4285f4' },
+  { isim: 'Bing Copilot', logo: '◆', not: 'Bing indeksine dayanır', not_en: "Relies on the Bing index", renk: '#0078d4' },
 ]
 
 const FARKLAR = {
@@ -86,10 +86,10 @@ const FAQS = {
 }
 
 const ISTATISTIKLER = [
-  { rakam: '%46', tr: 'Google aramalarında AI Overview gösterilme oranı (2025)', en: 'Google searches showing AI Overview (2025)' },
-  { rakam: '3.5x', tr: 'AI kaynak görünürlüğünün sağladığı marka recall artışı', en: 'Brand recall increase from AI source visibility' },
-  { rakam: '%32', tr: 'Zero-click aramaların oranı (AI yanıtlar nedeniyle)', en: 'Zero-click searches (due to AI answers)' },
-  { rakam: '%78', tr: 'İçerik kalitesini AI kaynak seçiminin #1 faktörü sayan LLM araştırması', en: 'LLM research ranking content quality as #1 source factor' },
+  { rakam: '4', tr: 'Platformda ölçüm: ChatGPT, Gemini, Perplexity ve Google AI Overview', en: 'Platforms measured: ChatGPT, Gemini, Perplexity and Google AI Overview' },
+  { rakam: '8+', tr: 'Yıllık SEO deneyimi üzerine kurulu GEO çalışması', en: 'Years of SEO experience behind every GEO project' },
+  { rakam: '30 dk', tr: 'Ücretsiz keşif görüşmesi, online', en: 'Free online discovery call' },
+  { rakam: 'Aylık', tr: 'Aynı soru kümesiyle tekrarlanan AI görünürlük raporu', en: 'AI visibility report on the same prompt set' },
 ]
 
 
@@ -206,7 +206,7 @@ export default function Page(props) {
     h1b: 'İstanbul GEO Uzmanı',
     h1c: 'Yapay Zekâ Aramalarında Markanızı Öne Çıkarın',
     subtitle: 'Generative Engine Optimization ile Geleceğin Aramasına Hazırlanın',
-    desc: 'AI arama motorları görünürlüğün kurallarını yeniden yazıyor. Kanıtlanmış GEO stratejileriyle markaların ChatGPT, Perplexity, Google AI Overview ve Bing Copilot\'ta güvenilir kaynak olarak görünmesine yardım ediyorum.',
+    desc: 'Müşterileriniz artık önerileri ChatGPT, Gemini ve Google AI Overview\'dan da alıyor. Generative Engine Optimization hizmetiyle markanızın bu yanıtlarda nasıl göründüğünü ölçüyor, kaynak gösterilmeniz için içerik, teknik yapı ve marka otoritesi üzerinde çalışıyorum.',
     btn1: 'Ücretsiz GEO Analizi Al →',
     btn2: 'Vaka Çalışmaları',
     what_h2: 'GEO Nedir ve Markalar İçin Neden Önemlidir?',
@@ -215,7 +215,7 @@ export default function Page(props) {
     how_h2: 'AI Arama Motorları Nasıl Çalışır?',
     how_p: 'AI arama motorları RAG (Retrieval-Augmented Generation) adı verilen süreci kullanır: web\'den ilgili belgeler alır, büyük bir dil modelinden geçirir ve sentezlenmiş bir yanıt üretir. İçeriğinizin kaynak seçilmesi için üç filtreyi geçmesi gerekir:',
     how_filters: ['Erişilebilirlik: Googlebot veya AI tarayıcıları sayfanızı bulup indexlemeli', 'Alaka: İçerik sorguya doğrudan ve doğru biçimde yanıt vermeli', 'Güven: E-E-A-T sinyalleri, atıflar ve entity otoritesi güvenilirliği onaylamalı'],
-    hizmetler_h2: 'Sunduğumuz GEO Hizmetleri',
+    hizmetler_h2: 'GEO Hizmeti Kapsamı',
     diff_h2: 'GEO ve SEO Arasındaki Farklar Nelerdir?',
     why_not_h2: 'Markanız AI Yanıtlarında Neden Görünmüyor?',
     why_not_points: [
@@ -226,8 +226,8 @@ export default function Page(props) {
     ],
     surec_h2: 'Profesyonel GEO Danışmanlığı Süreci Nasıl İlerler?',
     ai_h2: 'ChatGPT ve Google AI Overviews İçin GEO Optimizasyonu',
-    faq_h2: 'İstanbul GEO Uzmanı Hakkında Sıkça Sorulan Sorular',
-    cta_h2: 'Ücretsiz GEO Analizi Alın',
+    faq_h2: 'GEO Uzmanı ve GEO Hizmeti Hakkında Sık Sorulan Sorular',
+    cta_h2: 'Ücretsiz Keşif Görüşmesi',
     cta_desc: 'Markanızın AI arama sonuçlarında mevcut durumunu analiz edip kaynak görünürlüğü kazanmak için atmanız gereken adımları net biçimde göstereceğim.',
     cta_btn: 'Ücretsiz GEO Analizi Başlat →',
     breadcrumb: ['Ana Sayfa', 'Hizmetler', 'GEO Uzmanı'],
@@ -272,7 +272,7 @@ export default function Page(props) {
         author: { '@id': PERSON_ID },
         publisher: { '@id': PERSON_ID },
         primaryImageOfPage: { '@type': 'ImageObject', url: `${BASE}/og-image.jpg` },
-        dateModified: '2026-10-17',
+        dateModified: '2026-12-18',
       },
       {
         '@type': 'BreadcrumbList',
@@ -385,10 +385,12 @@ export default function Page(props) {
         {!isEn && (
           <section style={{ padding: '64px 32px 24px', background: '#fff' }}>
             <div style={{ maxWidth: '820px', margin: '0 auto' }}>
+              <p style={{ fontSize: '13px', color: '#999', margin: '0 0 20px' }}>{GUNCELLEME}</p>
               <Bloklar bloklar={GIRIS} />
             </div>
           </section>
         )}
+        {!isEn && <MetinBolumu h2={HIZMET_KAPSAMI.h2} bloklar={HIZMET_KAPSAMI.bloklar} arkaPlan="#faf9f7" />}
 
         {/* ─── GEO NEDİR ─── */}
         <section style={{ padding: isEn ? '80px 32px' : '48px 32px 80px', background: '#fff' }}>
@@ -418,18 +420,15 @@ export default function Page(props) {
               {/* AI sistemi görseli */}
               <div style={{ background: '#0f0c29', borderRadius: '20px', padding: '28px', border: '1px solid rgba(99,102,241,0.2)', position: isEn ? 'static' : 'sticky', top: 'calc(var(--nav-h) + 24px)' }}>
                 <div style={{ fontSize: '12px', color: '#9ca3af', fontWeight: 700, letterSpacing: '1px', marginBottom: '16px', textTransform: 'uppercase' }}>
-                  {isEn ? 'AI SEARCH ECOSYSTEM' : 'AI ARAMA EKOSİSTEMİ'}
+                  {isEn ? 'WHERE WE MEASURE' : 'ÖLÇTÜĞÜM PLATFORMLAR'}
                 </div>
                 {AI_SISTEMLER.map((ai, i) => (
                   <div key={i} style={{ display: 'flex', alignItems: 'center', gap: '12px', padding: '14px', borderRadius: '10px', background: 'rgba(255,255,255,0.04)', border: '1px solid rgba(255,255,255,0.06)', marginBottom: '8px' }}>
                     <div style={{ width: '40px', height: '40px', borderRadius: '10px', background: ai.renk + '22', border: `1px solid ${ai.renk}44`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '18px', fontWeight: 800, color: ai.renk, flexShrink: 0 }}>{ai.logo}</div>
                     <div style={{ flex: 1 }}>
                       <div style={{ fontSize: '14px', fontWeight: 700, color: '#e5e7eb' }}>{ai.isim}</div>
-                      <div style={{ height: '4px', background: '#1f2937', borderRadius: '2px', marginTop: '6px', overflow: 'hidden' }}>
-                        <div style={{ height: '100%', width: ai.pazar, background: ai.renk, borderRadius: '2px' }} />
-                      </div>
+                      <div style={{ fontSize: '12px', color: '#9ca3af', marginTop: '4px', lineHeight: 1.4 }}>{isEn ? ai.not_en : ai.not}</div>
                     </div>
-                    <div style={{ fontSize: '13px', fontWeight: 700, color: ai.renk }}>{ai.pazar}</div>
                   </div>
                 ))}
               </div>
@@ -639,7 +638,6 @@ export default function Page(props) {
           <>
             <MetinBolumu h2={SECIM.h2} bloklar={SECIM.bloklar} />
             <MetinBolumu h2={OLCUM.h2} bloklar={OLCUM.bloklar} arkaPlan="#faf9f7" />
-            <MetinBolumu h2={AJANS.h2} bloklar={AJANS.bloklar} />
             <MetinBolumu h2={OTORITE.h2} bloklar={OTORITE.bloklar} arkaPlan="#faf9f7" />
             <MetinBolumu h2={KAPANIS.h2} bloklar={KAPANIS.bloklar}>
               <div style={{ marginTop: '12px' }}>
