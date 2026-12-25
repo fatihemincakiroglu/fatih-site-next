@@ -17,20 +17,21 @@ import { getAlternates } from '../lib/urls'
 // değişiminden kaynaklanan layout kayması (CLS) ortadan kalkıyor.
 // Değişken isimleri styles/globals.css içindekilerle aynı tutuldu,
 // bu sayede 300+ inline fontFamily kullanımına dokunmaya gerek kalmadı.
+// display 'optional': yazı tipi ilk çizimden sonra değişmez → yazı tipi kaynaklı layout kayması (CLS) olmaz.
+// Font önceden yüklendiği (preload) için çoğu ziyarette ilk çizimde hazır olur; değilse o sayfada
+// sistem fontu kalır, sonraki sayfalarda önbellekten gelir. Inter değişken font: tek dosya, tüm kalınlıklar.
 const inter = Inter({
   subsets: ['latin'],
-  weight: ['400', '500', '600', '700', '800'],
   variable: '--font-body',
-  display: 'swap',
+  display: 'optional',
   fallback: ['system-ui', '-apple-system', 'sans-serif'],
 })
 
 const playfair = Playfair_Display({
   subsets: ['latin'],
-  weight: ['700', '800'],
   style: ['normal', 'italic'],
   variable: '--font-display',
-  display: 'swap',
+  display: 'optional',
   fallback: ['Georgia', 'serif'],
 })
 
@@ -203,7 +204,12 @@ function CookieBanner({ isEn }) {
     if (visible) kok.dataset.cerezBanner = 'acik'
     else delete kok.dataset.cerezBanner
   }, [visible])
-  const karar = (deger) => { try { localStorage.setItem('cookie_accepted', deger) } catch {} setVisible(false) }
+  const karar = (deger) => {
+    try { localStorage.setItem('cookie_accepted', deger) } catch {}
+    setVisible(false)
+    // Analytics yalnızca onaydan sonra yüklenir (bkz. AnalitikYukleyici)
+    if (deger === '1') window.dispatchEvent(new Event('cerez-onay'))
+  }
   const accept = () => karar('1')
   const decline = () => karar('0')
   if (!visible) return null
@@ -326,6 +332,27 @@ function BackToTop() {
 }
 
 // ── APP ───────────────────────────────────────────────────
+// ── Google Analytics 4: yalnızca çerez onayı verilmişse yüklenir ──
+// Daha önce "Kabul Et" demiş ziyaretçide sayfa açılınca, ilk kez onaylayan ziyaretçide
+// onay anında yüklenir. "Reddet" diyen ya da karar vermeyen ziyaretçiye gtag hiç inmez.
+// Başlatma kodu public/ga-init.js'te (inline script yok → CSP 'unsafe-inline' gerektirmiyor).
+function AnalitikYukleyici() {
+  const [izin, setIzin] = useState(false)
+  useEffect(() => {
+    try { if (localStorage.getItem('cookie_accepted') === '1') setIzin(true) } catch {}
+    const onay = () => setIzin(true)
+    window.addEventListener('cerez-onay', onay)
+    return () => window.removeEventListener('cerez-onay', onay)
+  }, [])
+  if (!izin) return null
+  return (
+    <>
+      <Script src="https://www.googletagmanager.com/gtag/js?id=G-WZBHKP34SD" strategy="afterInteractive" />
+      <Script src="/ga-init.js" strategy="afterInteractive" />
+    </>
+  )
+}
+
 export default function App({ Component, pageProps }) {
   const router = useRouter()
   const locale = router.pathname.startsWith('/en/') || router.pathname === '/en' ? 'en' : 'tr'
@@ -390,11 +417,8 @@ export default function App({ Component, pageProps }) {
         <meta name="google-site-verification" content="AN9Hgw1XodseTVx-GX5u_0CXwRxQPaoXmhsnfXX3-QA" />
       </Head>
 
-      {/* Google Analytics 4 - next/script ile, afterInteractive: sayfa etkileşime
-          hazır olduktan sonra yüklenir. Başlatma kodu public/ga-init.js'te
-          (inline script yok → CSP 'unsafe-inline' gerektirmiyor). */}
-      <Script src="https://www.googletagmanager.com/gtag/js?id=G-WZBHKP34SD" strategy="afterInteractive" />
-      <Script src="/ga-init.js" strategy="afterInteractive" />
+      {/* Google Analytics 4 yalnızca çerez onayından sonra yüklenir (KVKK + hız). */}
+      <AnalitikYukleyici />
       {/* next/font değişkenlerini :root'a taşır; sarmalayıcı div gerekmez. */}
       <style jsx global>{`
         :root {

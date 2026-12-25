@@ -6,6 +6,8 @@ import Link from 'next/link';
 import { useRouter } from 'next/router';
 import Head from 'next/head';
 import { useState } from 'react';
+import { POPULER_SIRA } from '../lib/blog-populerlik';
+import { getBlogMeta } from '../lib/blog-meta';
 
 const KATEGORILER = {
   tr: [
@@ -489,6 +491,17 @@ const TUM_YAZILAR = [
 //  lib/content-index.js içindeki YAYINDAKI_BLOG_SLUGS'a eklenmesi yeterli.)
 export const YAZILAR = TUM_YAZILAR.filter(y => YAYINDAKI_BLOG_SLUGS.includes(y.slug))
 
+// Liste sırası: önce en çok tıklananlar, sonra yayın tarihine göre yeniden eskiye
+const _sira = new Map(POPULER_SIRA.map((s, i) => [s, i]))
+const _yayin = (s) => getBlogMeta(s)?.yayin || ''
+const SIRALI_YAZILAR = [...YAZILAR].sort((a, b) => {
+  const pa = _sira.has(a.slug) ? _sira.get(a.slug) : Infinity
+  const pb = _sira.has(b.slug) ? _sira.get(b.slug) : Infinity
+  if (pa !== pb) return pa - pb
+  return _yayin(b.slug).localeCompare(_yayin(a.slug))
+})
+const SAYFA_BOYU = 21
+
 const KAT_MAP = { technical: 'technical', geo: 'geo', content: 'content', backlink: 'backlink', ecommerce: 'ecommerce', analytics: 'analytics', local: 'local', strategy: 'strategy' }
 
 // Kart görseli: kapak varsa 16:9 görsel, yoksa kategori renginde yer tutucu.
@@ -515,15 +528,19 @@ export default function Page(props) {
   const [arama, setArama] = useState('')
   const kategoriler = isEn ? KATEGORILER.en : KATEGORILER.tr
 
-  const filtered = YAZILAR.filter(y => {
+  const [gosterilen, setGosterilen] = useState(SAYFA_BOYU)
+  const filtered = SIRALI_YAZILAR.filter(y => {
     const katMatch = aktifKat === 'all' || y.kategori === aktifKat
     const baslik = isEn ? y.en.baslik : y.tr.baslik
     const aramaMatch = !arama || baslik.toLowerCase().includes(arama.toLowerCase())
     return katMatch && aramaMatch
   })
 
-  const featured = filtered.filter(y => y.featured)
-  const rest = filtered.filter(y => !y.featured)
+  // En çok okunanlar önde (lib/blog-populerlik.js); aramada değil, listede ilk 3'ü öne çıkan kartlar.
+  const featured = arama ? [] : filtered.slice(0, 3)
+  const rest = arama ? filtered : filtered.slice(3)
+  // Hız: ilk açılışta 21 kart (+3 öne çıkan = 24), gerisi "Daha fazla göster" ile
+  const gorunenRest = rest.slice(0, gosterilen)
 
   const getKat = (id) => kategoriler.find(k => k.id === id) || kategoriler[0]
 
@@ -535,7 +552,8 @@ export default function Page(props) {
     placeholder: 'Search articles...',
     minRead: 'min read',
     read: 'Read',
-    featured_label: 'Featured',
+    featured_label: 'Most Read',
+    more: 'Show more articles',
     noResult: 'No articles found.',
     noResult_sub: 'Try a different search term or category.',
     all_in: 'All articles in',
@@ -548,7 +566,8 @@ export default function Page(props) {
     placeholder: 'Yazılarda ara...',
     minRead: 'dk okuma',
     read: 'Oku',
-    featured_label: 'Öne Çıkan',
+    featured_label: 'En Çok Okunanlar',
+    more: 'Daha fazla yazı göster',
     noResult: 'Makale bulunamadı.',
     noResult_sub: 'Farklı bir arama terimi veya kategori deneyin.',
     all_in: 'Tüm makaleler:',
@@ -593,7 +612,7 @@ export default function Page(props) {
                 <div style={{ display: 'flex', alignItems: 'center', gap: '10px', background: 'rgba(255,255,255,0.08)', border: '1px solid rgba(255,255,255,0.12)', borderRadius: '10px', padding: '12px 16px' }}>
                   <span style={{ color: '#6b7280', fontSize: '16px' }}>🔍</span>
                   <input type="text" placeholder={t.placeholder} value={arama}
-                    onChange={e => { setArama(e.target.value); setAktifKat('all') }}
+                    onChange={e => { setArama(e.target.value); setAktifKat('all'); setGosterilen(SAYFA_BOYU) }}
                     style={{ border: 'none', outline: 'none', fontSize: '14px', background: 'transparent', fontFamily: 'var(--font-body)', width: '100%', color: '#fff', '::placeholder': { color: '#6b7280' } }} />
                   {arama && <button onClick={() => setArama('')} style={{ background: 'none', border: 'none', cursor: 'pointer', color: '#6b7280', fontSize: '16px', padding: '0' }}>✕</button>}
                 </div>
@@ -603,7 +622,7 @@ export default function Page(props) {
             {/* Kategori Pills */}
             <div style={{ display: 'flex', gap: '8px', overflowX: 'auto', paddingBottom: '0', scrollbarWidth: 'none', borderTop: '1px solid rgba(255,255,255,0.08)', paddingTop: '16px' }}>
               {kategoriler.map(k => (
-                <button key={k.id} onClick={() => { setAktifKat(k.id); setArama('') }}
+                <button key={k.id} onClick={() => { setAktifKat(k.id); setArama(''); setGosterilen(SAYFA_BOYU) }}
                   style={{ display: 'flex', alignItems: 'center', gap: '6px', padding: '10px 18px', borderRadius: '0', border: 'none', background: 'none', cursor: 'pointer', fontFamily: 'var(--font-body)', fontWeight: aktifKat === k.id ? 700 : 400, fontSize: '14px', color: aktifKat === k.id ? '#fff' : '#6b7280', borderBottom: aktifKat === k.id ? `3px solid ${k.renk === '#111' ? 'var(--orange)' : k.renk}` : '3px solid transparent', transition: 'all 0.15s', whiteSpace: 'nowrap', paddingBottom: '14px' }}>
                   <span>{k.emoji}</span> {k.label}
                   <span style={{ fontSize: '11px', background: aktifKat === k.id ? 'rgba(255,255,255,0.15)' : 'rgba(255,255,255,0.06)', padding: '2px 6px', borderRadius: '10px', marginLeft: '2px' }}>
@@ -699,7 +718,7 @@ export default function Page(props) {
                     </div>
                   )}
                   <div className="blog-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '12px' }}>
-                    {(arama ? filtered : rest).map((y, i) => {
+                    {gorunenRest.map((y, i) => {
                       const kat = getKat(y.kategori)
                       const baslik = isEn ? y.en.baslik : y.tr.baslik
                       const ozet = isEn ? y.en.ozet : y.tr.ozet
@@ -723,6 +742,13 @@ export default function Page(props) {
                       )
                     })}
                   </div>
+                  {rest.length > gorunenRest.length && (
+                    <div style={{ textAlign: 'center', marginTop: '28px' }}>
+                      <button type="button" onClick={() => setGosterilen(g => g + 24)} className="blog-daha-fazla">
+                        {t.more} ({rest.length - gorunenRest.length})
+                      </button>
+                    </div>
+                  )}
                 </div>
               )}
             </>
@@ -731,6 +757,8 @@ export default function Page(props) {
       </div>
       <style dangerouslySetInnerHTML={{ __html: `
         input::placeholder { color: #6b7280; }
+        .blog-daha-fazla { padding: 14px 28px; border-radius: 10px; border: 1px solid #ddd; background: #fff; color: #111; font-weight: 700; font-size: 14px; cursor: pointer; font-family: var(--font-body); }
+        .blog-daha-fazla:hover { border-color: var(--orange); color: var(--orange); }
         ::-webkit-scrollbar { height: 0; }
         @media (max-width: 768px) {
           .blog-featured { grid-template-columns: minmax(0, 1fr) !important; }

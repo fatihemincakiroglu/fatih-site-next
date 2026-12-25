@@ -1306,13 +1306,24 @@ export default function Page(props) {
           border-radius: 10px;
           background: #131313;
           border: 1px solid #202020;
-          transition: border-color 0.2s, background 0.2s, transform 0.2s;
+          position: relative;
+          transition: transform 0.2s;
         }
-        .marka-kutu:hover {
-          background: #171717;
-          border-color: #2e2e2e;
-          transform: translateY(-1px);
+        /* Hover vurgusu ayrı katmanda: yalnızca opacity ve transform canlandırılır
+           (GPU'da birleştirilir, sayfa yeniden çizilmez). */
+        .marka-kutu::after {
+          content: '';
+          position: absolute;
+          inset: -1px;
+          border-radius: inherit;
+          border: 1px solid #2e2e2e;
+          background: rgba(255, 255, 255, 0.016);
+          opacity: 0;
+          transition: opacity 0.2s;
+          pointer-events: none;
         }
+        .marka-kutu:hover { transform: translateY(-1px); }
+        .marka-kutu:hover::after { opacity: 1; }
         .marka-ad {
           font-size: 13px;
           font-weight: 600;
