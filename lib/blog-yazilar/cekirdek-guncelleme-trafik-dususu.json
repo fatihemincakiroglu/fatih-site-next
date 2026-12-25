@@ -137,7 +137,7 @@
    "baslik": "2. Compare the right periods",
    "paragraflar": [
     "Google's advice is clear: wait at least one full week after the rollout completes, then compare that week with the week before the rollout began. Data taken during the rollout is misleading, because rankings can move back and forth.",
-    "Turn on date comparison in the Search Console Performance report and look at the Web, Image, Video and News search types separately. If the drop is limited to one search type, the problem may lie elsewhere. I explain KPI and period comparison in more detail in the [SEO reporting guide](/en/seo-raporlama)."
+    "Turn on date comparison in the Search Console Performance report and look at the Web, Image, Video and News search types separately. If the drop is limited to one search type, the problem may lie elsewhere. I explain KPI and period comparison in more detail in the [SEO reporting guide](/en/seo-reporting-guide)."
    ]
   },
   {
@@ -185,13 +185,13 @@
       ]
      }
     },
-    "If impressions hold while clicks fall, part of it may be behaviour shifting to AI summaries and AI assistants. To track that traffic separately, see [separating ChatGPT and Perplexity traffic in GA4](/en/ga4-yapay-zeka-trafigi). If you see indexing symptoms, [fixing \"Crawled - currently not indexed\"](/en/tarandi-dizine-eklenmemis) will help."
+    "If impressions hold while clicks fall, part of it may be behaviour shifting to AI summaries and AI assistants. To track that traffic separately, see [separating ChatGPT and Perplexity traffic in GA4](/en/ai-traffic-in-ga4). If you see indexing symptoms, [fixing \"Crawled - currently not indexed\"](/en/crawled-currently-not-indexed) will help."
    ]
   },
   {
    "baslik": "4. Which pages and queries lost? Measure the size",
    "paragraflar": [
-    "In the Performance report, sort the pages and queries tabs by the click difference between the two periods. Most of the loss usually sits in a few pages or a single template. Google's documentation draws a line here: for small drops, such as from position 2 to 4, no drastic action is needed and it advises against changing content that already performs well; large drops, such as from position 4 to 29, call for a deeper assessment. To monitor position changes per query on a daily basis, you can use one of the [rank tracking tools](/en/en-iyi-siralama-takip-araclari).",
+    "In the Performance report, sort the pages and queries tabs by the click difference between the two periods. Most of the loss usually sits in a few pages or a single template. Google's documentation draws a line here: for small drops, such as from position 2 to 4, no drastic action is needed and it advises against changing content that already performs well; large drops, such as from position 4 to 29, call for a deeper assessment. To monitor position changes per query on a daily basis, you can use one of the [rank tracking tools](/en/best-rank-tracking-tools).",
     {
      "kontrol": [
       "List the 20 pages and 50 queries that lost the most clicks.",
@@ -207,8 +207,8 @@
    "baslik": "5. Assess your content honestly from the user's point of view",
    "paragraflar": [
     "For a large, lasting drop, Google recommends reviewing the site objectively (if needed, by people unaffiliated with it) and using its self-assessment questions on helpful, reliable, people-first content. The questions I ask in practice are these: Does the page answer the searcher's real question on the first screen? Does it offer original information, data or experience that competitors lack? Is it clear who wrote it and why they are trustworthy? Was it written for the search engine or for the reader?",
-    "Pages mass-produced with AI are where I get stuck most often in this review. I cover Google's official position separately in [AI-generated content and Google's policy](/en/yapay-zeka-icerik-google-politikasi). To map topic clusters and content gaps systematically, use the [content strategy guide](/en/icerik-stratejisi).",
-    "Authority and brand signals belong in the picture too. If competitors are mentioned and cited more often, the methods in the [backlink and digital PR guide](/en/backlink-dijital-pr) pay off over time. I summarise how authority is weighed alongside other signals in [the factors that affect Google rankings](/en/google-siralama-faktorleri)."
+    "Pages mass-produced with AI are where I get stuck most often in this review. I cover Google's official position separately in [AI-generated content and Google's policy](/en/google-ai-generated-content-policy). To map topic clusters and content gaps systematically, use the [content strategy guide](/en/content-strategy-guide).",
+    "Authority and brand signals belong in the picture too. If competitors are mentioned and cited more often, the methods in the [backlink and digital PR guide](/en/backlink-digital-pr-guide) pay off over time. I summarise how authority is weighed alongside other signals in [the factors that affect Google rankings](/en/google-ranking-factors)."
    ]
   },
   {

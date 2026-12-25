@@ -1,3 +1,4 @@
+import { enYol } from '../../lib/en-sluglar'
 import Link from 'next/link';
 import Head from 'next/head';
 import Image from 'next/image';
@@ -65,7 +66,7 @@ export default function Page(props) {
   }, [bolumler, isMobile])
 
   const canonicalUrl = isEn
-    ? `https://fatihemincakiroglu.com/en/${slug}`
+    ? `https://fatihemincakiroglu.com${enYol(slug)}`
     : `https://fatihemincakiroglu.com/${slug}`
   const mdUrl = `${canonicalUrl}.md`
   const meta = getRehberMeta(slug)
@@ -173,7 +174,7 @@ export default function Page(props) {
             {ilgiliRehberler.map(r => {
               const l = isEn ? r.en : r.tr
               return (
-                <Link key={r.slug} href={isEn ? `/en/${r.slug}` : `/${r.slug}`} style={{ display: 'flex', flexDirection: 'column', overflow: 'hidden', borderRadius: '12px', border: '1px solid #eee', background: '#fff', textDecoration: 'none' }}>
+                <Link key={r.slug} href={isEn ? enYol(r.slug) : `/${r.slug}`} style={{ display: 'flex', flexDirection: 'column', overflow: 'hidden', borderRadius: '12px', border: '1px solid #eee', background: '#fff', textDecoration: 'none' }}>
                   <div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', background: '#f3f3f3' }}>
                     <Image src={getRehberKapak(r.slug, isEn)} alt={l.baslik} fill sizes="(max-width: 768px) 100vw, 300px" style={{ objectFit: 'cover' }} />
                   </div>

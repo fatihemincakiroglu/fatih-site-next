@@ -228,7 +228,7 @@
   {
    "baslik": "Where does organic revenue come from? Stores vs leads",
    "paragraflar": [
-    "In e-commerce it is relatively simple: if the purchase event and revenue value are set up correctly in GA4, you can report organic revenue directly. I cover the setup in [tracking organic traffic in GA4](/en/ga4-seo-takibi). If returns are high, confirm net revenue in your ERP or store admin.",
+    "In e-commerce it is relatively simple: if the purchase event and revenue value are set up correctly in GA4, you can report organic revenue directly. I cover the setup in [tracking organic traffic in GA4](/en/ga4-reports-for-seo). If returns are high, confirm net revenue in your ERP or store admin.",
     "On service and B2B sites the sale does not happen on the site; a form or call is a lead. You need to put a value on each lead:",
     {
      "liste": [
@@ -239,7 +239,7 @@
       "Customer lifetime value if customers buy again"
      ]
     },
-    "For [B2B manufacturers](/en/b2b-manufacturer-seo) with months-long sales cycles, the gap between form and contract is large; without a source field in the CRM this calculation is guesswork. For the wider reporting framework, see the [SEO reporting guide](/en/seo-raporlama). For software companies, I explain how to connect this to the CRM in [SEO tactics for SaaS and B2B companies](/en/saas-b2b-seo)."
+    "For [B2B manufacturers](/en/b2b-manufacturer-seo) with months-long sales cycles, the gap between form and contract is large; without a source field in the CRM this calculation is guesswork. For the wider reporting framework, see the [SEO reporting guide](/en/seo-reporting-guide). For software companies, I explain how to connect this to the CRM in [SEO tactics for SaaS and B2B companies](/en/saas-b2b-seo-tactics)."
    ]
   },
   {
@@ -282,7 +282,7 @@
       ]
      }
     },
-    "Market fee models and what drives them are covered in [SEO agency pricing](/en/seo-ajansi-fiyatlari); my own working model is on the [pricing](/en/pricing) page."
+    "Market fee models and what drives them are covered in [SEO agency pricing](/en/seo-agency-pricing-in-turkey); my own working model is on the [pricing](/en/pricing) page."
    ]
   },
   {
@@ -387,14 +387,14 @@
       }
      ]
     },
-    "That is why organic and paid search need to be assessed together; I discuss the budget relationship in [SEO vs Google Ads](/en/seo-mu-google-ads-mi)."
+    "That is why organic and paid search need to be assessed together; I discuss the budget relationship in [SEO vs Google Ads](/en/seo-or-google-ads)."
    ]
   },
   {
    "baslik": "How should you present SEO ROI to management?",
    "paragraflar": [
     "Instead of a single percentage, present a range with pessimistic, expected and optimistic scenarios, and attach the assumptions (margin, close rate, baseline period) in writing. The debate then shifts from the number to the assumptions, which is a far more productive meeting.",
-    "On stores, ROI by category shows which product groups deserve content investment; see the [e-commerce SEO guide](/en/e-ticaret-seo) for the method. To connect measurement with a growth plan, look at my [performance and growth](/en/performance-growth) approach, and to build an ROI model with your own data through [SEO consulting](/en/seo-consulting), [book a call](/en/book-a-call)."
+    "On stores, ROI by category shows which product groups deserve content investment; see the [e-commerce SEO guide](/en/ecommerce-seo-guide) for the method. To connect measurement with a growth plan, look at my [performance and growth](/en/performance-growth) approach, and to build an ROI model with your own data through [SEO consulting](/en/seo-consulting), [book a call](/en/book-a-call)."
    ]
   }
  ],
@@ -439,7 +439,7 @@
   },
   {
    "s": "Does AI assistant traffic count toward SEO ROI?",
-   "c": "In GA4 this traffic appears in a separate AI Assistant channel; booking it as its own GEO line rather than organic search keeps things clean. I explain how to separate it in [AI assistant traffic in GA4](/en/ga4-yapay-zeka-trafigi)."
+   "c": "In GA4 this traffic appears in a separate AI Assistant channel; booking it as its own GEO line rather than organic search keeps things clean. I explain how to separate it in [AI assistant traffic in GA4](/en/ai-traffic-in-ga4)."
   }
  ]
 }

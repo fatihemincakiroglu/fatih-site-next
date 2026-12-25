@@ -266,7 +266,7 @@
       }
      ]
     },
-    "I explain how to turn this data into a strategy step by step in the [keyword research guide](/en/anahtar-kelime-arastirmasi). This article focuses only on the tools. To see which content type a keyword calls for, check the four types in [what is search intent](/en/arama-niyeti-nedir)."
+    "I explain how to turn this data into a strategy step by step in the [keyword research guide](/en/keyword-research-guide). This article focuses only on the tools. To see which content type a keyword calls for, check the four types in [what is search intent](/en/what-is-search-intent)."
    ]
   },
   {
@@ -279,7 +279,7 @@
     {
      "alt": "2. Google Search Console"
     },
-    "Shows, with real data, the queries your site already gets impressions for. Queries with an average position between 8 and 20, high impressions and few clicks are the quickest wins. **Best for:** strengthening existing content. **Limit:** it only shows queries where you already appear. Filtering methods are in the [Search Console guide](/en/search-console-rehberi).",
+    "Shows, with real data, the queries your site already gets impressions for. Queries with an average position between 8 and 20, high impressions and few clicks are the quickest wins. **Best for:** strengthening existing content. **Limit:** it only shows queries where you already appear. Filtering methods are in the [Search Console guide](/en/google-search-console-guide).",
     {
      "alt": "3. Google Trends"
     },
@@ -321,7 +321,7 @@
     {
      "alt": "10. AlsoAsked"
     },
-    "Shows the questions in Google's \"People also ask\" box and how they branch into each other. Its help page says you get 3 free searches a day without an account. **Best for:** building the h2 structure of an article. **Limit:** it only helps on queries that show a PAA box. I cover where these questions sit on the results page in [featured snippets and SERP features](/en/featured-snippet-serp-ozellikleri)."
+    "Shows the questions in Google's \"People also ask\" box and how they branch into each other. Its help page says you get 3 free searches a day without an account. **Best for:** building the h2 structure of an article. **Limit:** it only helps on queries that show a PAA box. I cover where these questions sit on the results page in [featured snippets and SERP features](/en/featured-snippets-and-serp-features)."
    ]
   },
   {
@@ -425,7 +425,7 @@
       ]
      }
     },
-    "On a tight budget, start with the four free tools and add a platform once competitor analysis becomes central. For all the free options see [best free SEO tools](/en/en-iyi-ucretsiz-seo-araclari), and for the competitor side see [SEO competitor analysis](/en/rakip-analizi-seo)."
+    "On a tight budget, start with the four free tools and add a platform once competitor analysis becomes central. For all the free options see [best free SEO tools](/en/best-free-seo-tools), and for the competitor side see [SEO competitor analysis](/en/seo-competitor-analysis)."
    ]
   },
   {
@@ -440,7 +440,7 @@
       "Connect topic clusters with internal links."
      ]
     },
-    "I cover building topic clusters in [topical authority](/en/topical-authority) and long-term planning in the [content strategy guide](/en/icerik-stratejisi). If you want to run the process from keyword research to content together, see the [content strategy service](/en/content-strategy), the scope of [SEO consulting](/en/seo-consulting) or [book an intro call](/en/book-a-call)."
+    "I cover building topic clusters in [topical authority](/en/topical-authority) and long-term planning in the [content strategy guide](/en/content-strategy-guide). If you want to run the process from keyword research to content together, see the [content strategy service](/en/content-strategy), the scope of [SEO consulting](/en/seo-consulting) or [book an intro call](/en/book-a-call)."
    ]
   }
  ],
@@ -481,7 +481,7 @@
   },
   {
    "s": "Do these tools show searches made in AI assistants?",
-   "c": "Their volume data is mainly based on search engine data. The volume of questions asked in assistants like ChatGPT or Gemini cannot be measured the same way. I explain how I approach this in [brand visibility in ChatGPT](/en/chatgpt-marka-gorunurlugu)."
+   "c": "Their volume data is mainly based on search engine data. The volume of questions asked in assistants like ChatGPT or Gemini cannot be measured the same way. I explain how I approach this in [brand visibility in ChatGPT](/en/brand-visibility-in-chatgpt)."
   },
   {
    "s": "How often should I repeat keyword research?",

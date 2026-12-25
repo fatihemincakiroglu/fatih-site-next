@@ -122,6 +122,13 @@ const ARACLAR = [
   ['indekslenebilirlik-kontrolu', 'indexability-checker'],
   ['schema-dogrulayici', 'schema-validator'],
 ]
+// İngilizce içerik adresleri: lib/en-sluglar.js (TR slug → EN slug). Tabloda olmayan slug EN'de aynen kalır.
+const EN_SLUG = Object.fromEntries([...fs.readFileSync(new URL('./lib/en-sluglar.js', import.meta.url), 'utf8')
+  .matchAll(/^ {2}'([a-z0-9-]+)': '([a-z0-9-]+)',$/gm)].map(m => [m[1], m[2]]))
+const enSlug = (s) => EN_SLUG[s] || s
+// EN hedefli eski yönlendirmeler yeni EN adrese doğrudan gitsin (zincir olmasın)
+const enHedef = (h) => h.replace(/^\/en\/([a-z0-9-]+)(#.*)?$/, (_, s, k = '') => `/en/${enSlug(s)}${k}`)
+
 function duzRotalar() {
   const oku = (y) => fs.readFileSync(new URL(y, import.meta.url), 'utf8')
   const [blogKismi, rehberKismi] = oku('./lib/content-index.js').split('export const YAYINDAKI_REHBER_SLUGS')
@@ -130,8 +137,8 @@ function duzRotalar() {
     .filter(f => f.endsWith('.json'))
     .map(f => [f.slice(0, -5), JSON.parse(oku(`./lib/sektorler/${f}`)).slug_en])
   return [
-    ...sluglar(blogKismi).flatMap(s => [[`/${s}`, `/blog/${s}`], [`/en/${s}`, `/en/blog/${s}`]]),
-    ...sluglar(rehberKismi.split(']')[0]).flatMap(s => [[`/${s}`, `/rehber/${s}`], [`/en/${s}`, `/en/guides/${s}`]]),
+    ...sluglar(blogKismi).flatMap(s => [[`/${s}`, `/blog/${s}`], [`/en/${enSlug(s)}`, `/en/blog/${s}`]]),
+    ...sluglar(rehberKismi.split(']')[0]).flatMap(s => [[`/${s}`, `/rehber/${s}`], [`/en/${enSlug(s)}`, `/en/guides/${s}`]]),
     ...sektorler.flatMap(([tr, en]) => [[`/${tr}`, `/sektorler/${tr}`], [`/en/${en}`, `/en/industries/${en}`]]),
     ...ARACLAR.flatMap(([tr, en]) => [[`/${tr}`, `/araclar/${tr}`], [`/en/${en}`, `/en/tools/${en}`]]),
   ]
@@ -235,8 +242,17 @@ const nextConfig = {
       { source: '/istanbul-seo-uzmani', destination: '/seo-uzmani', statusCode: 301 },
       { source: '/istanbul-seo-uzmani/', destination: '/seo-uzmani', statusCode: 301 },
       ...KONUYA_YONLENEN.flatMap(([u, hedef]) => [
-        { source: u, destination: hedef, statusCode: 301 },
-        { source: `${u}/`, destination: hedef, statusCode: 301 },
+        { source: u, destination: enHedef(hedef), statusCode: 301 },
+        { source: `${u}/`, destination: enHedef(hedef), statusCode: 301 },
+      ]),
+      // Aralık 2026: EN içerik adresleri İngilizce slug'a taşındı. Eski TR slug'lı EN adresleri
+      // (/en/x, /en/blog/x, /en/guides/x) tek adımda yeni adrese gider.
+      ...Object.entries(EN_SLUG).flatMap(([tr, en]) => [
+        { source: `/en/${tr}`, destination: `/en/${en}`, statusCode: 301 },
+        { source: `/en/${tr}/`, destination: `/en/${en}`, statusCode: 301 },
+        { source: `/en/${tr}.md`, destination: `/en/${en}.md`, statusCode: 301 },
+        { source: `/en/blog/${tr}`, destination: `/en/${en}`, statusCode: 301, missing: veriIstegiDegil },
+        { source: `/en/guides/${tr}`, destination: `/en/${en}`, statusCode: 301, missing: veriIstegiDegil },
       ]),
       // Kaldırılmış eski adresler → ana sayfa. statusCode: 301 (permanent: true 308 verir).
       // Önek kurallarından ÖNCE gelmeli: /blog/x tek adımda ana sayfaya gitsin, /x'e gidip 404 vermesin.

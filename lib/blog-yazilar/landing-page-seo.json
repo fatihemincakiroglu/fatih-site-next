@@ -267,7 +267,7 @@
       }
      }
     },
-    "If you are weighing how much to invest in each channel, the [SEO or Google Ads](/en/seo-mu-google-ads-mi) comparison helps."
+    "If you are weighing how much to invest in each channel, the [SEO or Google Ads](/en/seo-or-google-ads) comparison helps."
    ]
   },
   {
@@ -276,7 +276,7 @@
     {
      "alt": "1. Focus on one search intent"
     },
-    "A landing page cannot serve a commercial query like “corporate web design price” and an informational one like “what is web design” at once. Search the target term and look at the type of results on page one: service pages, guides or comparisons? Intent analysis is covered in the [keyword research guide](/en/anahtar-kelime-arastirmasi). I explain the four intent types with example queries in [what is search intent](/en/arama-niyeti-nedir).",
+    "A landing page cannot serve a commercial query like “corporate web design price” and an informational one like “what is web design” at once. Search the target term and look at the type of results on page one: service pages, guides or comparisons? Intent analysis is covered in the [keyword research guide](/en/keyword-research-guide). I explain the four intent types with example queries in [what is search intent](/en/what-is-search-intent).",
     {
      "alt": "2. Set one conversion goal"
     },
@@ -284,7 +284,7 @@
     {
      "alt": "3. Make the title tag, H1 and first screen promise the same thing"
     },
-    "If the title clicked in search and the H1 on the page do not match, visitors feel they landed in the wrong place. Google says it can use the title element and headings on the page to build title links, and may rewrite them. Check how the title looks with the [SERP preview tool](/en/serp-preview) and see the [meta title and description rules](/en/meta-baslik-aciklama-kurallari)."
+    "If the title clicked in search and the H1 on the page do not match, visitors feel they landed in the wrong place. Google says it can use the title element and headings on the page to build title links, and may rewrite them. Check how the title looks with the [SERP preview tool](/en/serp-preview) and see the [meta title and description rules](/en/meta-title-and-description-rules)."
    ]
   },
   {
@@ -322,11 +322,11 @@
     {
      "alt": "8. Cut the form to the fields you need"
     },
-    "For a first contact, name, phone or email and a short note are usually enough. Every extra field makes completion harder, especially on mobile. I cover reducing and testing form fields in the [CRO and SEO](/en/cro-ve-seo) post.",
+    "For a first contact, name, phone or email and a short note are usually enough. Every extra field makes completion harder, especially on mobile. I cover reducing and testing form fields in the [CRO and SEO](/en/cro-and-seo) post.",
     {
      "alt": "9. Link the page into your site structure"
     },
-    "An organic landing page needs links from the menu, related blog posts and service pages; a page with no internal links is harder for Google to find and understand. Use the page's main term naturally in anchor text. See the [internal linking guide](/en/ic-linkleme) for the method."
+    "An organic landing page needs links from the menu, related blog posts and service pages; a page with no internal links is harder for Google to find and understand. Use the page's main term naturally in anchor text. See the [internal linking guide](/en/internal-linking-strategy) for the method."
    ]
   },
   {
@@ -339,7 +339,7 @@
     {
      "kod": "<!-- In the <head> of the ad variant -->\n<meta name=\"robots\" content=\"noindex\">\n\n# robots.txt: per Google, AdsBot ignores the global (*) group\nUser-agent: *\nDisallow: /campaign-drafts/"
     },
-    "According to Google's special case crawlers documentation, AdsBot, which checks ad landing page quality, ignores the global (*) user agent in robots.txt. So blocking a page for Googlebot with a wildcard rule does not block AdsBot. The [robots.txt post](/en/robots-txt) explains the logic.",
+    "According to Google's special case crawlers documentation, AdsBot, which checks ad landing page quality, ignores the global (*) user agent in robots.txt. So blocking a page for Googlebot with a wildcard rule does not block AdsBot. The [robots.txt post](/en/robots-txt-configuration) explains the logic.",
     {
      "akis": {
       "baslik": "Noindex decision flow",
@@ -429,12 +429,12 @@
       ]
      }
     },
-    "For a broader infrastructure audit, see the [technical SEO guide](/en/teknik-seo); to plan the content cluster that feeds the page, see the [content strategy guide](/en/icerik-stratejisi).",
+    "For a broader infrastructure audit, see the [technical SEO guide](/en/technical-seo-guide); to plan the content cluster that feeds the page, see the [content strategy guide](/en/content-strategy-guide).",
     {
      "kutu": {
       "tur": "ipucu",
       "baslik": "Use ad data for SEO",
-      "metin": "The headline and offer that convert best in ads are strong candidates for the organic page's H1. Ways to spend the ad budget efficiently are in [Google Ads budget optimization](/en/google-ads-butce-optimizasyonu)."
+      "metin": "The headline and offer that convert best in ads are strong candidates for the organic page's H1. Ways to spend the ad budget efficiently are in [Google Ads budget optimization](/en/google-ads-budget-optimization)."
      }
     }
    ]
@@ -475,15 +475,15 @@
   },
   {
    "s": "How long should a landing page be?",
-   "c": "Google says it does not use a word count criterion. The page should be long enough to satisfy the intent and answer the questions needed for a decision. A simple booking page can be short; a complex B2B service needs process, scope and common questions. For feature, integration and pricing pages at software companies, see [SEO tactics for SaaS and B2B software companies](/en/saas-b2b-seo)."
+   "c": "Google says it does not use a word count criterion. The page should be long enough to satisfy the intent and answer the questions needed for a decision. A simple booking page can be short; a complex B2B service needs process, scope and common questions. For feature, integration and pricing pages at software companies, see [SEO tactics for SaaS and B2B software companies](/en/saas-b2b-seo-tactics)."
   },
   {
    "s": "Should I create a landing page for every city?",
-   "c": "Yes, if you actually serve each city and can add information specific to it. Copies where only the city name changes can resemble the doorway pages described in Google's spam policies. The [local SEO guide](/en/yerel-seo) explains how to build local pages properly."
+   "c": "Yes, if you actually serve each city and can add information specific to it. Copies where only the city name changes can resemble the doorway pages described in Google's spam policies. The [local SEO guide](/en/local-seo-guide) explains how to build local pages properly."
   },
   {
    "s": "How do I run A/B tests without hurting SEO?",
-   "c": "Google recommends using rel=canonical on test variants, using 302 for temporary redirects and not running tests longer than needed. Showing Googlebot different content from users counts as cloaking. Details are in the testing section of the [CRO and SEO](/en/cro-ve-seo) post."
+   "c": "Google recommends using rel=canonical on test variants, using 302 for temporary redirects and not running tests longer than needed. Showing Googlebot different content from users counts as cloaking. Details are in the testing section of the [CRO and SEO](/en/cro-and-seo) post."
   },
   {
    "s": "Do landing pages need schema markup?",

@@ -231,13 +231,13 @@
     "According to Google's documentation, crawl budget mainly matters for very large sites (roughly a million pages or more) or sites with over 10,000 pages whose content changes daily. On smaller sites the real problem is important pages that never get discovered. On large sites, waste usually comes from:",
     {
      "liste": [
-      "URLs multiplied by filter, sort and session parameters (handled in the [e-commerce SEO guide](/en/e-ticaret-seo)).",
+      "URLs multiplied by filter, sort and session parameters (handled in the [e-commerce SEO guide](/en/ecommerce-seo-guide)).",
       "Redirect chains and internal links to 404s.",
       "Empty search and category pages returning soft 404s.",
       "Slow server responses; Google crawls a struggling server more slowly."
      ]
     },
-    "You can watch this in the Crawl stats report in Search Console. Why the often-confused llms.txt file is no substitute for robots.txt is covered in my [llms.txt guide](/en/llms-txt-rehberi)."
+    "You can watch this in the Crawl stats report in Search Console. Why the often-confused llms.txt file is no substitute for robots.txt is covered in my [llms.txt guide](/en/what-is-llms-txt)."
    ]
   },
   {
@@ -279,7 +279,7 @@
     {
      "alt": "The Page indexing report in Search Console"
     },
-    "The report groups non-indexed pages by reason. Pages you set to noindex or redirected are expected there. Focus on \"Crawled - currently not indexed\" (often thin content or overlap with similar pages), \"Discovered - currently not indexed\" (internal linking or server capacity) and cases where Google chose a different canonical than yours (conflicting signals). For a single URL, the URL Inspection tool shows the rendered HTML and the canonical Google selected. Add these reports to the monthly template in the [SEO reporting guide](/en/seo-raporlama)."
+    "The report groups non-indexed pages by reason. Pages you set to noindex or redirected are expected there. Focus on \"Crawled - currently not indexed\" (often thin content or overlap with similar pages), \"Discovered - currently not indexed\" (internal linking or server capacity) and cases where Google chose a different canonical than yours (conflicting signals). For a single URL, the URL Inspection tool shows the rendered HTML and the canonical Google selected. Add these reports to the monthly template in the [SEO reporting guide](/en/seo-reporting-guide)."
    ]
   },
   {
@@ -294,7 +294,7 @@
       "Internal links point to the final URL, not through redirects."
      ]
     },
-    "The content plan decides which topic lives on which page; I cover topic cluster architecture in the [content strategy guide](/en/icerik-stratejisi)."
+    "The content plan decides which topic lives on which page; I cover topic cluster architecture in the [content strategy guide](/en/content-strategy-guide)."
    ]
   },
   {
@@ -339,7 +339,7 @@
    "paragraflar": [
     "Google indexes sites primarily with its smartphone crawler; text, links or structured data missing on mobile do not exist for Google. The Mobile Usability report and the Mobile-Friendly Test were retired at the end of 2023, so I now check with Lighthouse, Chrome DevTools device emulation and the URL Inspection tool.",
     "HTTPS is one of the page experience signals. Every HTTP address should 301 to HTTPS in one hop, with no mixed content (images or scripts loaded over HTTP).",
-    "Use 301 or 308 for permanent moves and 302 or 307 for temporary ones. Chains such as A → B → C slow crawling; every old URL should reach its destination in one hop. For redirect maps during domain or URL changes, see the [site migration SEO guide](/en/site-tasima-seo)."
+    "Use 301 or 308 for permanent moves and 302 or 307 for temporary ones. Chains such as A → B → C slow crawling; every old URL should reach its destination in one hop. For redirect maps during domain or URL changes, see the [site migration SEO guide](/en/site-migration-seo-guide)."
    ]
   },
   {
@@ -408,7 +408,7 @@
       ]
      }
     },
-    "Add affected URL counts, an owner and effort to each finding and the list becomes a plan. I check structured data with the steps in the [schema structured data guide](/en/schema-yapisal-veri). To work through an audit together, see my [SEO consulting](/en/seo-consulting) scope or [book a call](/en/book-a-call)."
+    "Add affected URL counts, an owner and effort to each finding and the list becomes a plan. I check structured data with the steps in the [schema structured data guide](/en/schema-structured-data-guide). To work through an audit together, see my [SEO consulting](/en/seo-consulting) scope or [book a call](/en/book-a-call)."
    ]
   }
  ],
@@ -453,7 +453,7 @@
   },
   {
    "s": "Should I block AI crawlers in robots.txt?",
-   "c": "It is a business decision: blocking an AI crawler can limit how that system uses your content and whether it cites you. Read the company's crawler documentation first; for example, the Google-Extended token does not affect visibility in Google Search. For AI visibility, see the [GEO implementation guide](/en/geo-uygulama)."
+   "c": "It is a business decision: blocking an AI crawler can limit how that system uses your content and whether it cites you. Read the company's crawler documentation first; for example, the Google-Extended token does not affect visibility in Google Search. For AI visibility, see the [GEO implementation guide](/en/geo-implementation-guide)."
   }
  ]
 }

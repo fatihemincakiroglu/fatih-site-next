@@ -211,7 +211,7 @@
    "baslik": null,
    "paragraflar": [
     "The content problem I see most in ecommerce audits is manufacturer copy left unchanged across thousands of products, plus keyword paragraphs stacked under category pages that nobody reads. Both tell shoppers and search engines the same thing: this page offers nothing you cannot find elsewhere.",
-    "This post covers the template I use for product descriptions, what to do with manufacturer text, and where and how long category copy should be. For category structure, filters and technical setup, see the [ecommerce SEO guide](/en/e-ticaret-seo).",
+    "This post covers the template I use for product descriptions, what to do with manufacturer text, and where and how long category copy should be. For category structure, filters and technical setup, see the [ecommerce SEO guide](/en/ecommerce-seo-guide).",
     {
      "alinti": "Short answer: a good product description answers the questions shoppers ask before buying: who it suits, why this product, specs, use and care, shipping and returns. Manufacturer text is only a starting point; enrich it with your own knowledge. Category copy should be a short intro that does not push the product grid down, optionally followed by a buying guide below the grid."
     }
@@ -221,7 +221,7 @@
    "baslik": "Why is copying manufacturer descriptions a problem?",
    "paragraflar": [
     "When dozens of stores selling the same product use the same manufacturer text, Google is left with dozens of near-identical pages. For duplicate content like this, Google usually surfaces one or a few versions; which one often depends on the overall strength of the domain, and smaller stores lose that contest.",
-    "It is not about penalties; it is about distinctiveness. If your page offers nothing the competing page does not, there is no reason for it to rank. Product pages piling up under \"Crawled - currently not indexed\" in Search Console is a common symptom; I cover the diagnosis in [crawled but not indexed pages](/en/tarandi-dizine-eklenmemis).",
+    "It is not about penalties; it is about distinctiveness. If your page offers nothing the competing page does not, there is no reason for it to rank. Product pages piling up under \"Crawled - currently not indexed\" in Search Console is a common symptom; I cover the diagnosis in [crawled but not indexed pages](/en/crawled-currently-not-indexed).",
     {
      "karsilastir": {
       "sol": {
@@ -279,7 +279,7 @@
       ]
      }
     },
-    "A step often skipped is using the words shoppers actually use. You may write \"cotton duvet set\" while shoppers search \"double duvet cover set percale\". Find these terms through [keyword research](/en/anahtar-kelime-arastirmasi) and place them naturally in the copy."
+    "A step often skipped is using the words shoppers actually use. You may write \"cotton duvet set\" while shoppers search \"double duvet cover set percale\". Find these terms through [keyword research](/en/keyword-research-guide) and place them naturally in the copy."
    ]
   },
   {
@@ -317,7 +317,7 @@
       ]
      }
     },
-    "AI tools can speed up drafting, but always check specs and dimensions against real product data. Google's position focuses on whether content helps users rather than how it was produced; details are in [AI content and Google's policy](/en/yapay-zeka-icerik-google-politikasi). I collected [ChatGPT prompts for SEO](/en/chatgpt-seo-promptlari) that speed up the drafting stage in a separate post."
+    "AI tools can speed up drafting, but always check specs and dimensions against real product data. Google's position focuses on whether content helps users rather than how it was produced; details are in [AI content and Google's policy](/en/google-ai-generated-content-policy). I collected [ChatGPT prompts for SEO](/en/best-chatgpt-prompts-for-seo) that speed up the drafting stage in a separate post."
    ]
   },
   {
@@ -348,24 +348,24 @@
       }
      ]
     },
-    "Instead of filler sentences repeating the category name, category copy should resolve the points where shoppers get stuck, such as \"What is drop in running shoes, and which suits you?\". To decide which query the copy should serve, use the intent-matching approach in the [content strategy guide](/en/icerik-stratejisi)."
+    "Instead of filler sentences repeating the category name, category copy should resolve the points where shoppers get stuck, such as \"What is drop in running shoes, and which suits you?\". To decide which query the copy should serve, use the intent-matching approach in the [content strategy guide](/en/content-strategy-guide)."
    ]
   },
   {
    "baslik": "Product page checks before publishing",
    "paragraflar": [
-    "Once the copy is ready, check the rest of the page too. However good the description, missing [structured data markup](/en/schema-markup-nedir) or wrong image text lowers the page's value.",
+    "Once the copy is ready, check the rest of the page too. However good the description, missing [structured data markup](/en/what-is-schema-markup) or wrong image text lowers the page's value.",
     {
      "kontrol": [
       "The title includes the product name shoppers search for, the brand and a distinguishing feature.",
       "The first sentence says who the product is for and why.",
       "Size, material and compatibility are in a verified table.",
-      "[Image alt text](/en/gorsel-seo) describes the image.",
+      "[Image alt text](/en/image-seo) describes the image.",
       "Product structured data (price, stock, rating) matches the page.",
       "The page links to its category and to a guide."
      ]
     },
-    "You can build and test product structured data with the [schema generator](/en/schema-generator). For platform fields see the [Shopify SEO checklist](/en/shopify-seo), and for marketplaces see [Trendyol product page optimisation](/en/trendyol-urun-sirasi). If you want product and category copy written to a scalable plan, see [content strategy services](/en/content-strategy) and [ecommerce SEO consulting](/en/ecommerce-seo-consulting).",
+    "You can build and test product structured data with the [schema generator](/en/schema-generator). For platform fields see the [Shopify SEO checklist](/en/shopify-seo), and for marketplaces see [Trendyol product page optimisation](/en/trendyol-product-ranking). If you want product and category copy written to a scalable plan, see [content strategy services](/en/content-strategy) and [ecommerce SEO consulting](/en/ecommerce-seo-consulting).",
     {
      "kutu": {
       "tur": "ipucu",

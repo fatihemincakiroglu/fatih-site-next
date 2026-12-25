@@ -214,7 +214,7 @@
   {
    "baslik": "Where do AI tools help in SEO?",
    "paragraflar": [
-    "I classify tasks with two questions: can I check the output easily, and what does a mistake cost? I compare options beyond ChatGPT in my roundup of [AI-powered SEO tools](/en/en-iyi-yapay-zeka-seo-araclari).",
+    "I classify tasks with two questions: can I check the output easily, and what does a mistake cost? I compare options beyond ChatGPT in my roundup of [AI-powered SEO tools](/en/best-ai-seo-tools).",
     {
      "tablo": {
       "basliklar": [
@@ -262,7 +262,7 @@
    "baslik": "Keyword clustering and intent analysis",
    "paragraflar": [
     "One of the most productive uses: giving the tool a query list from Search Console or a keyword tool and asking it to group the queries by intent. The key point is that you supply the data. If you ask the tool to generate keywords or volumes, you may get figures that are not real.",
-    "Once the clusters are ready, search a few queries from each one on Google and check whether the results page really serves the same intent. I explain the clustering method in the [keyword research guide](/en/anahtar-kelime-arastirmasi) and turning clusters into a content plan in the [content strategy guide](/en/icerik-stratejisi)."
+    "Once the clusters are ready, search a few queries from each one on Google and check whether the results page really serves the same intent. I explain the clustering method in the [keyword research guide](/en/keyword-research-guide) and turning clusters into a content plan in the [content strategy guide](/en/content-strategy-guide)."
    ]
   },
   {
@@ -293,7 +293,7 @@
       }
      }
     },
-    "If you are thinking of generating many pages from a template, first read the doorway and scaled content limits in the [programmatic SEO article](/en/programatik-seo). I collected examples for the draft and brief stage in [ready-to-use ChatGPT prompts for SEO](/en/chatgpt-seo-promptlari)."
+    "If you are thinking of generating many pages from a template, first read the doorway and scaled content limits in the [programmatic SEO article](/en/programmatic-seo). I collected examples for the draft and brief stage in [ready-to-use ChatGPT prompts for SEO](/en/best-chatgpt-prompts-for-seo)."
    ]
   },
   {
@@ -303,7 +303,7 @@
     {
      "kod": "^(nasıl|neden|hangi|kaç|ne zaman)\\s|\\s(nedir|ne demek|mı|mi|mu|mü)$"
     },
-    "Test the expression on a few real queries before relying on it; Turkish suffixes and spacing can produce unexpected matches. Rule-based tools such as the [schema generator](/en/schema-generator) for markup and the [redirect generator](/en/redirect-generator) for redirect rules reduce the risk of syntax errors. The full set of technical checks is in the [technical SEO guide](/en/teknik-seo)."
+    "Test the expression on a few real queries before relying on it; Turkish suffixes and spacing can produce unexpected matches. Rule-based tools such as the [schema generator](/en/schema-generator) for markup and the [redirect generator](/en/redirect-generator) for redirect rules reduce the risk of syntax errors. The full set of technical checks is in the [technical SEO guide](/en/technical-seo-guide)."
    ]
   },
   {
@@ -346,7 +346,7 @@
    "baslik": "What does Google say about AI-generated content?",
    "paragraflar": [
     "In the guidance Google Search Central published in 2023, the focus is on the quality and usefulness of content, not on how it was produced. At the same time, the scaled content abuse item in the spam policies covers producing many pages without adding value, whatever the method.",
-    "I cover the policy in detail and its effect on publishing workflows in the [AI content and Google policy article](/en/yapay-zeka-icerik-google-politikasi). If you are curious how AI tools describe your brand, the [ChatGPT brand visibility article](/en/chatgpt-marka-gorunurlugu) is a good place to start."
+    "I cover the policy in detail and its effect on publishing workflows in the [AI content and Google policy article](/en/google-ai-generated-content-policy). If you are curious how AI tools describe your brand, the [ChatGPT brand visibility article](/en/brand-visibility-in-chatgpt) is a good place to start."
    ]
   },
   {

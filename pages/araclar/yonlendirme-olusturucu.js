@@ -54,7 +54,7 @@ export default function YonlendirmeOlusturucu(props) {
     baslik: '301 Redirect Generator',
     metaBaslik: '301 Redirect Generator | Free SEO Tool',
     metaDesc: 'Paste old and new URLs to get 301 redirect rules for Apache .htaccess, Nginx, Vercel, Next.js and Netlify. Chains, loops and duplicates are flagged.',
-    giris: 'Paste your old and new URLs, pick your server, and copy ready-to-use 301 rules. The tool flags duplicates, chains and loops before they reach production. For the full process, see the [site migration SEO guide](/en/site-tasima-seo). After go-live, test the live rules with the [redirect chain checker](/en/redirect-checker).',
+    giris: 'Paste your old and new URLs, pick your server, and copy ready-to-use 301 rules. The tool flags duplicates, chains and loops before they reach production. For the full process, see the [site migration SEO guide](/en/site-migration-seo-guide). After go-live, test the live rules with the [redirect chain checker](/en/redirect-checker).',
     adimlar: [
       'Put one redirect per line: old URL first, new URL second. Copying two columns from Excel or Google Sheets works as-is.',
       'Choose your server or platform. If you are unsure, ask your developer or hosting provider.',

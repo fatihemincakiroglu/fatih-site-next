@@ -232,7 +232,7 @@
       }
      ]
     },
-    "The [technical SEO guide](/en/teknik-seo) explains the overall scope of an audit and the order to work in. A tool is only the execution side of that scope."
+    "The [technical SEO guide](/en/technical-seo-guide) explains the overall scope of an audit and the order to work in. A tool is only the execution side of that scope."
    ]
   },
   {
@@ -241,7 +241,7 @@
     "You can run a very good initial audit without a budget. These are the tools I open first on every project:",
     {
      "liste": [
-      "**Google Search Console:** Indexing, performance, sitemaps and URL Inspection. The only source that shows how Google sees your site. I explain the reports in the [Google Search Console guide](/en/search-console-rehberi).",
+      "**Google Search Console:** Indexing, performance, sitemaps and URL Inspection. The only source that shows how Google sees your site. I explain the reports in the [Google Search Console guide](/en/google-search-console-guide).",
       "**PageSpeed Insights:** Shows real-user data (Chrome UX Report) where available alongside a Lighthouse lab test.",
       "**Lighthouse:** Built into Chrome DevTools; runs performance, accessibility and basic SEO checks.",
       "**Rich Results Test:** Shows whether Google can read your structured data and which rich results it is eligible for.",
@@ -272,7 +272,7 @@
    "paragraflar": [
     "Ahrefs and Semrush are cloud platforms that bundle site audits with backlink, keyword and competitor data. They crawl on their own servers, so your computer need not stay on, and you can schedule recurring audits.",
     "According to Ahrefs' official page, Site Audit checks for more than 170 technical and on-page issues. According to Semrush's knowledge base, Site Audit runs more than 140 checks and, as of October 2026, includes a separate category for visibility in AI search. Crawl capacity depends on the plan for both; Semrush's free account is limited to 100 pages a month.",
-    "Their real difference is not the audit but the external data. If you also need backlink analysis and competitor comparison, one subscription can cover both auditing and research. For the content side after an audit, [AI-powered SEO tools](/en/en-iyi-yapay-zeka-seo-araclari) form a separate category."
+    "Their real difference is not the audit but the external data. If you also need backlink analysis and competitor comparison, one subscription can cover both auditing and research. For the content side after an audit, [AI-powered SEO tools](/en/best-ai-seo-tools) form a separate category."
    ]
   },
   {
@@ -324,7 +324,7 @@
       ]
      }
     },
-    "For a small corporate site, Search Console, PageSpeed Insights and the free Screaming Frog are often enough. For an e-commerce site with thousands of products, a licensed crawler plus a cloud platform works better. For special checks like hreflang, see the audit steps in [hreflang and international SEO](/en/hreflang-uluslararasi-seo). If you want to start without a budget, I also put together a list of the [best free SEO tools](/en/en-iyi-ucretsiz-seo-araclari)."
+    "For a small corporate site, Search Console, PageSpeed Insights and the free Screaming Frog are often enough. For an e-commerce site with thousands of products, a licensed crawler plus a cloud platform works better. For special checks like hreflang, see the audit steps in [hreflang and international SEO](/en/hreflang-and-international-seo). If you want to start without a budget, I also put together a list of the [best free SEO tools](/en/best-free-seo-tools)."
    ]
   },
   {
@@ -358,7 +358,7 @@
       ]
      }
     },
-    "To present findings clearly to management, use the framework in the [SEO reporting guide](/en/seo-raporlama). The [schema generator](/en/schema-generator) among the site's [free SEO tools](/en/tools) helps close structured data gaps found in an audit."
+    "To present findings clearly to management, use the framework in the [SEO reporting guide](/en/seo-reporting-guide). The [schema generator](/en/schema-generator) among the site's [free SEO tools](/en/tools) helps close structured data gaps found in an audit."
    ]
   },
   {
@@ -425,7 +425,7 @@
   },
   {
    "s": "Do these tools measure visibility in AI search?",
-   "c": "Some platforms have added modules that track AI bot access and visibility in AI answers, but methods vary by tool. I explain how I approach this in [brand visibility in ChatGPT](/en/chatgpt-marka-gorunurlugu)."
+   "c": "Some platforms have added modules that track AI bot access and visibility in AI answers, but methods vary by tool. I explain how I approach this in [brand visibility in ChatGPT](/en/brand-visibility-in-chatgpt)."
   }
  ]
 }

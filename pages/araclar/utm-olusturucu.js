@@ -46,7 +46,7 @@ export default function UtmOlusturucu(props) {
     baslik: 'UTM Link Builder',
     metaBaslik: 'UTM Builder for GA4 Campaign URLs | Free SEO Tool',
     metaDesc: 'Build consistent UTM-tagged campaign links for GA4 in seconds, with presets for Instagram, email and WhatsApp, text clean-up and bulk URLs.',
-    giris: 'Add UTM parameters to campaign links so Google Analytics 4 shows exactly which post, email or ad brought each visit. The tool keeps naming consistent (lowercase, no spaces, no special characters) and estimates the GA4 channel. For setting up the reports, see the [GA4 SEO tracking article](/en/ga4-seo-takibi).',
+    giris: 'Add UTM parameters to campaign links so Google Analytics 4 shows exactly which post, email or ad brought each visit. The tool keeps naming consistent (lowercase, no spaces, no special characters) and estimates the GA4 channel. For setting up the reports, see the [GA4 SEO tracking article](/en/ga4-reports-for-seo).',
     adimlar: [
       'Paste the page URL. To tag several pages with the same campaign, put one URL per line.',
       'Pick a preset or fill in source and medium (both required) and a campaign name. Use utm_content to tell apart variants in the same campaign, such as two stories or two buttons.',
@@ -57,7 +57,7 @@ export default function UtmOlusturucu(props) {
       { s: 'Why should I not use UTMs on internal links?', c: 'A UTM on an internal link makes GA4 attribute the visit to that campaign instead of the real source, such as organic search. Your SEO and ad numbers then look worse than they are. Use UTMs only on links that bring people to your site from outside.' },
       { s: 'Which parameters are required?', c: 'utm_source and utm_medium tell GA4 where the visit came from and through which channel; utm_campaign is strongly recommended. utm_term and utm_content are optional details.' },
       { s: 'Which medium should I use so GA4 puts the traffic in the right channel?', c: 'GA4\'s default channel group uses the medium and source. For example "email" goes to Email, "social" to Organic Social, and a paid medium such as "cpc" or "paid_social" with a social source to Paid Social. The tool shows an estimate; check the final channel in your GA4 reports.' },
-      { s: 'Do UTMs affect SEO?', c: 'Not directly, because you use them on external links. If a UTM link gets crawled, use a canonical tag on the page so Google indexes the clean URL. The [technical SEO guide](/en/teknik-seo) explains canonicals.' },
+      { s: 'Do UTMs affect SEO?', c: 'Not directly, because you use them on external links. If a UTM link gets crawled, use a canonical tag on the page so Google indexes the clean URL. The [technical SEO guide](/en/technical-seo-guide) explains canonicals.' },
     ],
   } : {
     baslik: 'UTM Link Oluşturucu',

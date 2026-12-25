@@ -212,7 +212,7 @@
    "baslik": null,
    "paragraflar": [
     "Most organic traffic to an online store comes from two kinds of searches: broad commercial queries such as \"men's leather boots\", where people want to compare options, and specific queries containing a model name, size or product code, typed by someone who already knows what they want. Category pages answer the first, product pages the second. The trouble is that on top of these two page types, a store generates thousands of extra URLs from filters, sorting, pagination and variant combinations. When Google spends its time on those addresses, the pages that actually sell get crawled late, refreshed late or never indexed at all.",
-    "This page explains how I work with your store. I have collected the detailed material on structuring category pages, comparing filter-handling methods and product schema fields in the [e-commerce SEO guide](/en/e-ticaret-seo); rather than repeat it here, I focus on how I apply it to your site and what we measure.",
+    "This page explains how I work with your store. I have collected the detailed material on structuring category pages, comparing filter-handling methods and product schema fields in the [e-commerce SEO guide](/en/ecommerce-seo-guide); rather than repeat it here, I focus on how I apply it to your site and what we measure.",
     {
      "alinti": "Short answer: In e-commerce SEO consulting, I first stop the crawl waste created by filters, variants and stock mechanics, then match the category and product pages that drive revenue to the right searches and strengthen them. The work starts with a technical audit, priority fixes are implemented in the first 90 days, and results are tracked by page type in Search Console."
     }
@@ -244,11 +244,11 @@
     {
      "alt": "Technical audit and crawl control"
     },
-    "I analyse how the site is crawled by URL pattern: which parameters get indexed, which pages are consolidated by canonical tags, where robots.txt and noindex conflict. For general platform issues I rely on [technical SEO fundamentals](/en/teknik-seo), and I write store-specific rules one by one.",
+    "I analyse how the site is crawled by URL pattern: which parameters get indexed, which pages are consolidated by canonical tags, where robots.txt and noindex conflict. For general platform issues I rely on [technical SEO fundamentals](/en/technical-seo-guide), and I write store-specific rules one by one.",
     {
      "alt": "Category architecture and keyword mapping"
     },
-    "Using [keyword research and clustering](/en/anahtar-kelime-arastirmasi), I decide which search belongs to a category, which to a filter page and which to a product. Filter combinations with real demand become indexable pages; the rest are kept under control.",
+    "Using [keyword research and clustering](/en/keyword-research-guide), I decide which search belongs to a category, which to a filter page and which to a product. Filter combinations with real demand become indexable pages; the rest are kept under control.",
     {
      "alt": "Product pages and structured data"
     },
@@ -256,7 +256,7 @@
     {
      "alt": "Product lifecycle and migrations"
     },
-    "I write clear rules your team can apply for products that go out of stock, are permanently discontinued or are replaced by a new model. If you are planning a platform change, we build the redirect map alongside the [site migration SEO](/en/site-tasima-seo) steps, and the [redirect generator tool](/en/redirect-generator) helps with bulk rules."
+    "I write clear rules your team can apply for products that go out of stock, are permanently discontinued or are replaced by a new model. If you are planning a platform change, we build the redirect map alongside the [site migration SEO](/en/site-migration-seo-guide) steps, and the [redirect generator tool](/en/redirect-generator) helps with bulk rules."
    ]
   },
   {
@@ -333,7 +333,7 @@
    "baslik": "Large catalogs, filtering and platform constraints",
    "paragraflar": [
     "Most SEO decisions in e-commerce are applied as far as the platform allows, not in theory. So my first step is to map what your platform lets you change: can robots.txt be edited, how are filter URLs generated, can canonical tags be set per page, does structured data come from the theme or from an app or plugin.",
-    "Some settings can be limited on hosted platforms; in that case we look for the most useful solution within those limits. If you have not settled on a platform yet, the [SEO comparison of e-commerce platforms](/en/e-ticaret-altyapisi-seo-karsilastirma) can help you decide. If you are balancing budget between a marketplace and your own site, the analysis in [Trendyol store or your own website](/en/trendyol-magazasi-mi-kendi-site-mi) is also worth reading.",
+    "Some settings can be limited on hosted platforms; in that case we look for the most useful solution within those limits. If you have not settled on a platform yet, the [SEO comparison of e-commerce platforms](/en/ecommerce-platforms-seo-comparison) can help you decide. If you are balancing budget between a marketplace and your own site, the analysis in [Trendyol store or your own website](/en/trendyol-store-or-own-website) is also worth reading.",
     "With catalogs of tens of thousands of products, touching every page by hand is not possible. I therefore write rules at template level and save the manual work for the categories and products that bring in the most revenue."
    ]
   },
@@ -349,7 +349,7 @@
  "sss_en": [
   {
    "s": "How is the fee for e-commerce SEO consulting set?",
-   "c": "It depends on catalog size, whether the scope is a one-off audit or monthly support, and how much your team can implement. You can see the working models on the [pricing page](/en/pricing), and for general market ranges read the post on [SEO agency pricing](/en/seo-ajansi-fiyatlari)."
+   "c": "It depends on catalog size, whether the scope is a one-off audit or monthly support, and how much your team can implement. You can see the working models on the [pricing page](/en/pricing), and for general market ranges read the post on [SEO agency pricing](/en/seo-agency-pricing-in-turkey)."
   },
   {
    "s": "Who implements the changes?",

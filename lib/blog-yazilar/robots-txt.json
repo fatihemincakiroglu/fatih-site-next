@@ -179,7 +179,7 @@
    "baslik": "What is robots.txt and where should it live?",
    "paragraflar": [
     "According to Google's specification, the file must sit at the root of each host, protocol and port: example.com/robots.txt. Subdomains such as blog.example.com need their own file, and a robots.txt placed in a subfolder is ignored.",
-    "The file must be UTF-8 plain text, and Google only reads the first 500 KiB. Google generally caches the file for up to 24 hours, so a change may not take effect immediately. For other pre-launch checks, see [a 10-step SEO checklist for a new website](/en/yeni-site-seo-kontrol-listesi).",
+    "The file must be UTF-8 plain text, and Google only reads the first 500 KiB. Google generally caches the file for up to 24 hours, so a change may not take effect immediately. For other pre-launch checks, see [a 10-step SEO checklist for a new website](/en/new-website-seo-checklist).",
     "What happens when the file cannot be fetched also matters. A 4xx response (except 429) is treated as if no robots.txt exists, so no restrictions apply. On a 5xx response Google stops crawling for the first 12 hours, then uses the last successful version for up to 30 days."
    ]
   },
@@ -191,7 +191,7 @@
      "kod": "User-agent: *\nDisallow: /cart/\nDisallow: /account/\nDisallow: /*?sort=\nAllow: /*?sort=*&page=\n\nUser-agent: GPTBot\nDisallow: /\n\nSitemap: https://www.example.com/sitemap.xml"
     },
     "When rules conflict, the longest, most specific match wins; on a tie the less restrictive rule applies. If there is a group for a bot by name, that bot follows only that group and ignores the * group. So when you open a group for a specific bot, you need to repeat the general rules there too.",
-    "Sitemap lines must be full URLs and are not tied to any user-agent group. I cover which URLs are worth blocking for crawl efficiency, and which are not, in the [crawl budget](/en/crawl-butcesi) article."
+    "Sitemap lines must be full URLs and are not tied to any user-agent group. I cover which URLs are worth blocking for crawl efficiency, and which are not, in the [crawl budget](/en/what-is-crawl-budget) article."
    ]
   },
   {
@@ -222,7 +222,7 @@
       }
      }
     },
-    "The classic mistake is using both: if you add noindex and also block the page in robots.txt, Googlebot never sees the noindex. Wait for the page to drop out with noindex first, then block it if needed. For the broader crawling versus indexing distinction, see the [technical SEO guide](/en/teknik-seo). I collected this and similar issues, with fixes, in [the most common technical SEO mistakes](/en/teknik-seo-hatalari)."
+    "The classic mistake is using both: if you add noindex and also block the page in robots.txt, Googlebot never sees the noindex. Wait for the page to drop out with noindex first, then block it if needed. For the broader crawling versus indexing distinction, see the [technical SEO guide](/en/technical-seo-guide). I collected this and similar issues, with fixes, in [the most common technical SEO mistakes](/en/common-technical-seo-mistakes)."
    ]
   },
   {
@@ -282,14 +282,14 @@
       "metin": "Google's documentation says Google-Extended does not affect inclusion or ranking in Google Search. AI Overviews and AI Mode are part of Search, so Googlebot rules and controls such as nosnippet, max-snippet and noindex apply to them."
      }
     },
-    "My advice is to treat training bots and search bots separately. Blocking training while allowing search bots keeps your chance of being cited by AI assistants. You will find the brand visibility side of this decision in [brand visibility in ChatGPT](/en/chatgpt-marka-gorunurlugu) and the implementation steps in the [GEO implementation guide](/en/geo-uygulama). If the terms are new to you, the [AI glossary](/en/ai-glossary) helps."
+    "My advice is to treat training bots and search bots separately. Blocking training while allowing search bots keeps your chance of being cited by AI assistants. You will find the brand visibility side of this decision in [brand visibility in ChatGPT](/en/brand-visibility-in-chatgpt) and the implementation steps in the [GEO implementation guide](/en/geo-implementation-guide). If the terms are new to you, the [AI glossary](/en/ai-glossary) helps."
    ]
   },
   {
    "baslik": "How robots.txt differs from llms.txt",
    "paragraflar": [
     "llms.txt is a proposed file format for summarising a site's key content for language models; it neither grants nor blocks access. robots.txt is a crawling protocol that bots follow.",
-    "Google states plainly that you do not need to create new machine-readable files or AI text files to appear in AI Overviews or AI Mode. I cover what llms.txt does and when it is worth trying in the [llms.txt guide](/en/llms-txt-rehberi)."
+    "Google states plainly that you do not need to create new machine-readable files or AI text files to appear in AI Overviews or AI Mode. I cover what llms.txt does and when it is worth trying in the [llms.txt guide](/en/what-is-llms-txt)."
    ]
   },
   {

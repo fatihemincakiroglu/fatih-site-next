@@ -242,7 +242,7 @@
       ]
      }
     },
-    "The mistake I see most in practice is a 302 on a permanent URL change. Some CMS plugins create 302s by default, so always test the status code. I review the options with a redirect module in [the best WordPress SEO plugins](/en/en-iyi-wordpress-seo-eklentileri)."
+    "The mistake I see most in practice is a 302 on a permanent URL change. Some CMS plugins create 302s by default, so always test the status code. I review the options with a redirect module in [the best WordPress SEO plugins](/en/best-wordpress-seo-plugins)."
    ]
   },
   {
@@ -347,8 +347,8 @@
       "After going live, did a site crawler check for chains and loops?"
      ]
     },
-    "For bulk rules, the [301 redirect generator](/en/redirect-generator) produces Apache and Nginx rules. For large moves such as a domain or platform change, I cover URL mapping, testing and monitoring in the [site migration SEO guide](/en/site-tasima-seo); [SEO-friendly URL structure](/en/url-yapisi-seo) helps when planning new slugs. If you are launching a new site, the [SEO checklist for a new website](/en/yeni-site-seo-kontrol-listesi) helps too.",
-    "Redirects are one part of the crawling and indexing topics in the broader [technical SEO guide](/en/teknik-seo). To review your migration plan together, see [SEO consulting](/en/seo-consulting) or [book an intro call](/en/book-a-call)."
+    "For bulk rules, the [301 redirect generator](/en/redirect-generator) produces Apache and Nginx rules. For large moves such as a domain or platform change, I cover URL mapping, testing and monitoring in the [site migration SEO guide](/en/site-migration-seo-guide); [SEO-friendly URL structure](/en/seo-friendly-url-structure) helps when planning new slugs. If you are launching a new site, the [SEO checklist for a new website](/en/new-website-seo-checklist) helps too.",
+    "Redirects are one part of the crawling and indexing topics in the broader [technical SEO guide](/en/technical-seo-guide). To review your migration plan together, see [SEO consulting](/en/seo-consulting) or [book an intro call](/en/book-a-call)."
    ]
   }
  ],
@@ -389,15 +389,15 @@
   },
   {
    "s": "Should I use a redirect or a canonical tag?",
-   "c": "Use a redirect if users never need to see the old page. If both pages must stay accessible, such as parameterised filter pages, a canonical fits better. A canonical is a hint; a redirect moves the user as well. I cover correct canonical use in five rules in [what is a canonical tag](/en/canonical-etiket-nedir)."
+   "c": "Use a redirect if users never need to see the old page. If both pages must stay accessible, such as parameterised filter pages, a canonical fits better. A canonical is a hint; a redirect moves the user as well. I cover correct canonical use in five rules in [what is a canonical tag](/en/what-is-a-canonical-tag)."
   },
   {
    "s": "Should a deleted page return 404 or be redirected with 301?",
-   "c": "If another page serves the same need, use a 301. If there is no equivalent, returning 404 or 410 is an honest and correct signal. I walk through this decision for sold vehicle listings in [SEO tactics for car dealerships](/en/oto-galeri-seo)."
+   "c": "If another page serves the same need, use a 301. If there is no equivalent, returning 404 or 410 is an honest and correct signal. I walk through this decision for sold vehicle listings in [SEO tactics for car dealerships](/en/seo-for-car-dealerships)."
   },
   {
    "s": "Is the “Page with redirect” status in Search Console a problem?",
-   "c": "Usually not; it means redirecting URLs are not indexed and the target is processed instead. It is a problem only if you see a URL there that you want indexed. For reading indexing statuses in general, see [crawled but not indexed pages](/en/tarandi-dizine-eklenmemis)."
+   "c": "Usually not; it means redirecting URLs are not indexed and the target is processed instead. It is a problem only if you see a URL there that you want indexed. For reading indexing statuses in general, see [crawled but not indexed pages](/en/crawled-currently-not-indexed)."
   },
   {
    "s": "Should redirects live in a plugin or on the server?",

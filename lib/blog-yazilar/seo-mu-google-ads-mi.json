@@ -255,7 +255,7 @@
       "Fields where advertising is restricted by law or platform rules."
      ]
     },
-    "The last point matters especially in Turkey. Professional rules prohibit lawyers from advertising, the promotion of healthcare services is restricted by law, and Google Ads has its own healthcare-related policies. In these fields informative organic content becomes the main channel; I go into detail in my post on [SEO for law firms](/en/avukatlar-icin-seo). Businesses with long sales cycles may also want to see my [B2B manufacturer SEO](/en/b2b-manufacturer-seo) page. If you decide to grow the organic channel, [15 ways to increase organic traffic](/en/organik-trafigi-artirma-yollari) is a good starting list."
+    "The last point matters especially in Turkey. Professional rules prohibit lawyers from advertising, the promotion of healthcare services is restricted by law, and Google Ads has its own healthcare-related policies. In these fields informative organic content becomes the main channel; I go into detail in my post on [SEO for law firms](/en/seo-for-lawyers). Businesses with long sales cycles may also want to see my [B2B manufacturer SEO](/en/b2b-manufacturer-seo) page. If you decide to grow the organic channel, [15 ways to increase organic traffic](/en/ways-to-increase-organic-traffic) is a good starting list."
    ]
   },
   {
@@ -264,7 +264,7 @@
     {
      "alt": "1. Map the demand"
     },
-    "Group the queries your audience searches for by intent: informational, comparison, transactional and brand. You can do this with the clustering method in my [keyword research guide](/en/anahtar-kelime-arastirmasi).",
+    "Group the queries your audience searches for by intent: informational, comparison, transactional and brand. You can do this with the clustering method in my [keyword research guide](/en/keyword-research-guide).",
     {
      "alt": "2. Mark your current organic strength"
     },
@@ -320,8 +320,8 @@
   {
    "baslik": "Which metrics should drive the budget decision?",
    "paragraflar": [
-    "When comparing channels, look at business outcomes rather than clicks. For both channels, track the cost per key event in GA4, customer acquisition cost and the assisting role along the conversion path. I cover report setup in detail in my [SEO reporting guide](/en/seo-raporlama), and seeing AI assistant visits as a separate channel in my post on [AI traffic in GA4](/en/ga4-yapay-zeka-trafigi).",
-    "When assessing SEO cost, treat it as a compounding investment rather than a monthly expense; my post on [SEO agency pricing](/en/seo-ajansi-fiyatlari) explains market pricing, and the [pricing](/en/pricing) page shows how I work.",
+    "When comparing channels, look at business outcomes rather than clicks. For both channels, track the cost per key event in GA4, customer acquisition cost and the assisting role along the conversion path. I cover report setup in detail in my [SEO reporting guide](/en/seo-reporting-guide), and seeing AI assistant visits as a separate channel in my post on [AI traffic in GA4](/en/ai-traffic-in-ga4).",
+    "When assessing SEO cost, treat it as a compounding investment rather than a monthly expense; my post on [SEO agency pricing](/en/seo-agency-pricing-in-turkey) explains market pricing, and the [pricing](/en/pricing) page shows how I work.",
     "If you want to build a budget split with your own numbers, we can review your Search Console and Ads data together and draw up a roadmap from an [SEO consultant](/en/seo-consulting)'s perspective; just [book an intro call](/en/book-a-call)."
    ]
   }

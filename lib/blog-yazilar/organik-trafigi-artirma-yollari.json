@@ -324,11 +324,11 @@
     {
      "alt": "1. Fix important pages that are not indexed"
     },
-    "If pages that should bring traffic show as “Crawled, currently not indexed” or are excluded in the Search Console Page indexing report, every other effort is wasted. Use the diagnosis table in [crawled but not indexed pages](/en/tarandi-dizine-eklenmemis) to find the cause by URL type.",
+    "If pages that should bring traffic show as “Crawled, currently not indexed” or are excluded in the Search Console Page indexing report, every other effort is wasted. Use the diagnosis table in [crawled but not indexed pages](/en/crawled-currently-not-indexed) to find the cause by URL type.",
     {
      "alt": "2. Rewrite titles on pages with high impressions and low CTR"
     },
-    "Sort pages by impressions in the Performance report and pick the ones whose click-through rate is clearly lower than your other pages at a similar position. Rewriting the title and description around search intent is often the cheapest traffic gain. The rules are in [how to write meta titles and descriptions](/en/meta-baslik-aciklama-kurallari), and you can test the look in the [SERP preview tool](/en/serp-preview).",
+    "Sort pages by impressions in the Performance report and pick the ones whose click-through rate is clearly lower than your other pages at a similar position. Rewriting the title and description around search intent is often the cheapest traffic gain. The rules are in [how to write meta titles and descriptions](/en/meta-title-and-description-rules), and you can test the look in the [SERP preview tool](/en/serp-preview).",
     {
      "alt": "3. Push page-two queries forward"
     },
@@ -336,7 +336,7 @@
     {
      "alt": "4. Distribute internal links by traffic potential"
     },
-    "Linking from strong pages to important but weak ones with descriptive anchor text helps Google discover them and understand their topic. See my [internal linking guide](/en/ic-linkleme) for the method.",
+    "Linking from strong pages to important but weak ones with descriptive anchor text helps Google discover them and understand their topic. See my [internal linking guide](/en/internal-linking-strategy) for the method.",
     {
      "alt": "5. Refresh content that is losing traffic"
     },
@@ -349,7 +349,7 @@
     {
      "alt": "6. Plan new content around search intent"
     },
-    "Plan new content not by the highest volume keyword but by the type of page that ranks on page one for that query. A product page for someone looking for information, or a long guide for someone ready to buy, will not work. I describe the process step by step in the [keyword research guide](/en/anahtar-kelime-arastirmasi).",
+    "Plan new content not by the highest volume keyword but by the type of page that ranks on page one for that query. A product page for someone looking for information, or a long guide for someone ready to buy, will not work. I describe the process step by step in the [keyword research guide](/en/keyword-research-guide).",
     {
      "alt": "7. Build topic clusters instead of single posts"
     },
@@ -357,7 +357,7 @@
     {
      "alt": "8. Target featured snippets and other SERP features"
     },
-    "For question queries, give a clear answer of a few sentences in the first paragraph; for step-based topics use numbered lists, and for comparisons use tables. I collected which format suits which feature in [featured snippets and SERP features](/en/featured-snippet-serp-ozellikleri).",
+    "For question queries, give a clear answer of a few sentences in the first paragraph; for step-based topics use numbered lists, and for comparisons use tables. I collected which format suits which feature in [featured snippets and SERP features](/en/featured-snippets-and-serp-features).",
     {
      "alt": "9. Merge weak and overlapping content"
     },
@@ -374,7 +374,7 @@
     {
      "alt": "11. Make your pages clear with structured data"
     },
-    "Correct markup for types such as products, articles, local businesses and events makes you eligible for rich results where they apply. Remember that FAQ rich results have not been shown since May 2026; details are in the [schema and structured data guide](/en/schema-yapisal-veri)."
+    "Correct markup for types such as products, articles, local businesses and events makes you eligible for rich results where they apply. Remember that FAQ rich results have not been shown since May 2026; details are in the [schema and structured data guide](/en/schema-structured-data-guide)."
    ]
   },
   {
@@ -391,7 +391,7 @@
     {
      "alt": "14. Become a source in AI answers"
     },
-    "Google AI Overviews and AI Mode are available in Turkey, and assistants such as ChatGPT, Gemini and Perplexity can cite web sources. According to Google's official documentation there are no additional requirements or special markup for AI Overviews; clear answers, original information and well structured pages help here too. The practical steps are in the [GEO implementation guide](/en/geo-uygulama)."
+    "Google AI Overviews and AI Mode are available in Turkey, and assistants such as ChatGPT, Gemini and Perplexity can cite web sources. According to Google's official documentation there are no additional requirements or special markup for AI Overviews; clear answers, original information and well structured pages help here too. The practical steps are in the [GEO implementation guide](/en/geo-implementation-guide)."
    ]
   },
   {
@@ -400,7 +400,7 @@
     {
      "alt": "15. Earn natural backlinks with digital PR"
     },
-    "Original data, research, free tools and expert commentary lead industry sites and news outlets to link to you on their own. Buying links violates Google's spam policies and does not last. For planning and measurement, see the [backlink and digital PR guide](/en/backlink-dijital-pr).",
+    "Original data, research, free tools and expert commentary lead industry sites and news outlets to link to you on their own. Buying links violates Google's spam policies and does not last. For planning and measurement, see the [backlink and digital PR guide](/en/backlink-digital-pr-guide).",
     {
      "kutu": {
       "tur": "uyari",

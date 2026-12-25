@@ -172,7 +172,7 @@
    "baslik": null,
    "paragraflar": [
     "When a new site launches, SEO is often left until last: the design is approved, content is uploaded, the domain is connected, and a few weeks later someone asks why the site does not show up on Google. Most of the problems I see in the field come from settings a ten-minute pre-launch check would have caught.",
-    "I split this checklist into three phases: before launch, launch day and the first 30 days. Each step is short, with a link to the article that covers it in detail. The [technical SEO guide](/en/teknik-seo) explains the wider technical foundation.",
+    "I split this checklist into three phases: before launch, launch day and the first 30 days. Each step is short, with a link to the article that covers it in detail. The [technical SEO guide](/en/technical-seo-guide) explains the wider technical foundation.",
     {
      "alinti": "Short answer: Before launching a new site, check the page and URL plan, robots and noindex settings, meta tags, mobile and speed performance, structured data and, if an old site exists, 301 redirects. On launch day, verify Search Console, submit the sitemap and set up analytics. In the first 30 days, monitor indexing and strengthen internal links."
     }
@@ -209,15 +209,15 @@
     {
      "alt": "1. Plan pages and URLs around keywords"
     },
-    "Pick one target page for each important search intent and keep the mapping in a spreadsheet. Choose short, lowercase, hyphenated URLs and decide early how you will handle Turkish characters. The mapping method is in the [keyword research guide](/en/anahtar-kelime-arastirmasi) and URL rules in [SEO-friendly URL structure](/en/url-yapisi-seo).",
+    "Pick one target page for each important search intent and keep the mapping in a spreadsheet. Choose short, lowercase, hyphenated URLs and decide early how you will handle Turkish characters. The mapping method is in the [keyword research guide](/en/keyword-research-guide) and URL rules in [SEO-friendly URL structure](/en/seo-friendly-url-structure).",
     {
      "alt": "2. Remove staging blocks on the live site"
     },
-    "The development environment should be password-protected and the live site crawlable. At launch, check for a \"Disallow: /\" rule in robots.txt, noindex tags in templates and the WordPress setting that discourages search engines from indexing the site. For a correct robots.txt, see the [robots.txt article](/en/robots-txt).",
+    "The development environment should be password-protected and the live site crawlable. At launch, check for a \"Disallow: /\" rule in robots.txt, noindex tags in templates and the WordPress setting that discourages search engines from indexing the site. For a correct robots.txt, see the [robots.txt article](/en/robots-txt-configuration).",
     {
      "alt": "3. Write a title, meta description and h1 for every page"
     },
-    "Every page needs a unique title tag, a descriptive meta description and a single h1. Template defaults like \"Home | Company\" survive on new sites far too often. I collected the rules in the [meta title and description article](/en/meta-baslik-aciklama-kurallari), and you can test how they look with the [SERP preview tool](/en/serp-preview).",
+    "Every page needs a unique title tag, a descriptive meta description and a single h1. Template defaults like \"Home | Company\" survive on new sites far too often. I collected the rules in the [meta title and description article](/en/meta-title-and-description-rules), and you can test how they look with the [SERP preview tool](/en/serp-preview).",
     {
      "alt": "4. Check mobile display and speed"
     },
@@ -225,11 +225,11 @@
     {
      "alt": "5. Add core structured data"
     },
-    "Add Organization or LocalBusiness markup to the homepage, Product to product pages and Article to blog posts, then validate with the Rich Results Test. The [schema and structured data guide](/en/schema-yapisal-veri) explains which type fits which page, and the [schema generator](/en/schema-generator) builds the JSON-LD.",
+    "Add Organization or LocalBusiness markup to the homepage, Product to product pages and Article to blog posts, then validate with the Rich Results Test. The [schema and structured data guide](/en/schema-structured-data-guide) explains which type fits which page, and the [schema generator](/en/schema-generator) builds the JSON-LD.",
     {
      "alt": "6. Build a 301 redirect map if an old site exists"
     },
-    "If the new site replaces an old one, map every old URL to its closest new equivalent with a 301. Skip this and the signals the old pages built up are lost. The Change of Address tool in Search Console is only for domain changes. The process is in the [site migration SEO guide](/en/site-tasima-seo), and the [301 redirect generator](/en/redirect-generator) writes the rules.",
+    "If the new site replaces an old one, map every old URL to its closest new equivalent with a 301. Skip this and the signals the old pages built up are lost. The Change of Address tool in Search Console is only for domain changes. The process is in the [site migration SEO guide](/en/site-migration-seo-guide), and the [301 redirect generator](/en/redirect-generator) writes the rules.",
     {
      "kutu": {
       "tur": "uyari",
@@ -245,11 +245,11 @@
     {
      "alt": "7. Verify Search Console and submit the sitemap"
     },
-    "A Domain property requires DNS verification and covers http, https and all subdomains together. Then submit your sitemap.xml in the Sitemaps report and add a \"Sitemap:\" line to robots.txt. Google treats a sitemap as a hint, not a promise to crawl. How to read the reports is in the [Search Console guide](/en/search-console-rehberi).",
+    "A Domain property requires DNS verification and covers http, https and all subdomains together. Then submit your sitemap.xml in the Sitemaps report and add a \"Sitemap:\" line to robots.txt. Google treats a sitemap as a hint, not a promise to crawl. How to read the reports is in the [Search Console guide](/en/google-search-console-guide).",
     {
      "alt": "8. Set up analytics and conversion tracking"
     },
-    "Create a GA4 property, define key events such as form submissions, phone clicks or purchases, and link it to Search Console. Without clean data from day one you cannot show the impact of SEO later. Setup details are in [tracking SEO with GA4](/en/ga4-seo-takibi)."
+    "Create a GA4 property, define key events such as form submissions, phone clicks or purchases, and link it to Search Console. Without clean data from day one you cannot show the impact of SEO later. Setup details are in [tracking SEO with GA4](/en/ga4-reports-for-seo)."
    ]
   },
   {
@@ -258,11 +258,11 @@
     {
      "alt": "9. Monitor indexing every week"
     },
-    "Check the Page indexing report weekly and inspect important pages with URL Inspection. On new sites it is normal to see \"Discovered\" or \"Crawled, currently not indexed\" rows. If key pages stay there for weeks, follow the diagnosis steps in [crawled, currently not indexed](/en/tarandi-dizine-eklenmemis).",
+    "Check the Page indexing report weekly and inspect important pages with URL Inspection. On new sites it is normal to see \"Discovered\" or \"Crawled, currently not indexed\" rows. If key pages stay there for weeks, follow the diagnosis steps in [crawled, currently not indexed](/en/crawled-currently-not-indexed).",
     {
      "alt": "10. Strengthen internal links and start a content plan"
     },
-    "A new site has few external links, so internal links are how you tell Google which pages matter. Link to service and category pages from the menu, related articles and the homepage with descriptive anchors; the method is in the [internal linking article](/en/ic-linkleme). Plan a few in-depth pieces to publish regularly in the first months."
+    "A new site has few external links, so internal links are how you tell Google which pages matter. Link to service and category pages from the menu, related articles and the homepage with descriptive anchors; the method is in the [internal linking article](/en/internal-linking-strategy). Plan a few in-depth pieces to publish regularly in the first months."
    ]
   },
   {

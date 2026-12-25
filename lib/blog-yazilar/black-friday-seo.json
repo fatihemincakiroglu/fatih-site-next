@@ -261,7 +261,7 @@
       }
      }
     },
-    "If you created yearly URLs in the past, 301 the strongest one to the permanent URL. For redirect types and chain risk, see [301 vs 302 redirects](/en/301-302-yonlendirme). Using the year in the title and copy is fine; it just should not be in the URL."
+    "If you created yearly URLs in the past, 301 the strongest one to the permanent URL. For redirect types and chain risk, see [301 vs 302 redirects](/en/301-vs-302-redirects). Using the year in the title and copy is fine; it just should not be in the URL."
    ]
   },
   {
@@ -309,7 +309,7 @@
       ]
      }
     },
-    "A separate page per term is usually unnecessary; group terms with the same intent on one strong page. If intent differs, for example if 11.11 is a separate campaign for you, consider a separate permanent page. The intent-grouping method in the [content strategy guide](/en/icerik-stratejisi) helps here."
+    "A separate page per term is usually unnecessary; group terms with the same intent on one strong page. If intent differs, for example if 11.11 is a separate campaign for you, consider a separate permanent page. The intent-grouping method in the [content strategy guide](/en/content-strategy-guide) helps here."
    ]
   },
   {
@@ -343,7 +343,7 @@
       ]
      }
     },
-    "If you are reading this in late October, it is not too late: publish the page now and finish internal links this week. If organic visibility will not be ready in time, I explain how to balance with paid ads short term in [SEO or Google Ads](/en/seo-mu-google-ads-mi)."
+    "If you are reading this in late October, it is not too late: publish the page now and finish internal links this week. If organic visibility will not be ready in time, I explain how to balance with paid ads short term in [SEO or Google Ads](/en/seo-or-google-ads)."
    ]
   },
   {
@@ -390,7 +390,7 @@
       "Coupon and UTM parameter URLs getting indexed: canonicalise them to the main URL."
      ]
     },
-    "You can check product structured data with the [schema generator](/en/schema-generator); speed thresholds are in the [Core Web Vitals post](/en/core-web-vitals-2025). General principles for category and product pages are in the [ecommerce SEO guide](/en/e-ticaret-seo)."
+    "You can check product structured data with the [schema generator](/en/schema-generator); speed thresholds are in the [Core Web Vitals post](/en/core-web-vitals-2025). General principles for category and product pages are in the [ecommerce SEO guide](/en/ecommerce-seo-guide)."
    ]
   },
   {
@@ -411,7 +411,7 @@
  "sss_en": [
   {
    "s": "Should I noindex the Black Friday page outside the sale?",
-   "c": "No. Noindex removes the page from the index, and getting it back before the sale can take time. Keeping it live and indexed all year with seasonal updates is safer. The same principle applies to schools and courses with enrolment seasons; see [SEO tactics for schools and education providers](/en/egitim-kurumu-seo)."
+   "c": "No. Noindex removes the page from the index, and getting it back before the sale can take time. Keeping it live and indexed all year with seasonal updates is safer. The same principle applies to schools and courses with enrolment seasons; see [SEO tactics for schools and education providers](/en/seo-for-schools)."
   },
   {
    "s": "Does a sale subdomain (sale.site.com) make sense?",

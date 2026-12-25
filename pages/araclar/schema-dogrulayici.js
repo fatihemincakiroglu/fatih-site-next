@@ -181,7 +181,7 @@ export default function SchemaDogrulayici(props) {
     baslik: 'Schema Validator (JSON-LD)',
     metaBaslik: 'Schema Validator | Free SEO Tool',
     metaDesc: 'Paste your JSON-LD and check syntax errors, missing required fields and Google rich result eligibility instantly, right in your browser.',
-    giris: 'Paste JSON-LD code, one or more script blocks or the full source of a page. The tool finds JSON syntax errors with their line and column, checks @context, @type and @graph, and compares every item with the required and recommended properties Google documents for rich results. It also checks values: full URLs, ISO 8601 dates, numeric prices with a currency and ratings within their scale. To create markup use the [schema generator](/en/schema-generator); for the basics read [what is schema markup](/en/schema-markup-nedir).',
+    giris: 'Paste JSON-LD code, one or more script blocks or the full source of a page. The tool finds JSON syntax errors with their line and column, checks @context, @type and @graph, and compares every item with the required and recommended properties Google documents for rich results. It also checks values: full URLs, ISO 8601 dates, numeric prices with a currency and ratings within their scale. To create markup use the [schema generator](/en/schema-generator); for the basics read [what is schema markup](/en/what-is-schema-markup).',
     adimlar: [
       'Paste the code into the box: raw JSON-LD, <script type="application/ld+json"> blocks or the whole page source (view-source in your browser). The result updates as you type.',
       'If there is a JSON syntax error, fix it first; the tool shows the line, the column and the likely cause.',
@@ -190,11 +190,11 @@ export default function SchemaDogrulayici(props) {
     ],
     sss: [
       { s: 'Does this replace Google\'s Rich Results Test?', c: 'No. This tool checks the markup you paste against the properties Google documents, without sending it anywhere. The Rich Results Test renders your live page the way Googlebot does, including schema added by JavaScript, and shows exactly which rich results Google detects. Use this tool while writing and editing, and the Rich Results Test before and after publishing.' },
-      { s: 'Should I remove FAQ markup now that FAQ rich results are gone?', c: 'There is no need to rush. Since 7 May 2026 Google no longer shows FAQ rich results, but FAQPage markup is not an error and Google can still use it to understand the page. If your CMS adds it automatically you can leave it; just do not expect expandable questions in search results. More context in [what is schema markup](/en/schema-markup-nedir).' },
+      { s: 'Should I remove FAQ markup now that FAQ rich results are gone?', c: 'There is no need to rush. Since 7 May 2026 Google no longer shows FAQ rich results, but FAQPage markup is not an error and Google can still use it to understand the page. If your CMS adds it automatically you can leave it; just do not expect expandable questions in search results. More context in [what is schema markup](/en/what-is-schema-markup).' },
       { s: 'What is the difference between required and recommended properties?', c: 'Without the required properties the item is not eligible for the rich result at all. Recommended properties are optional, but they add information (price, rating, image, date) and can make the result more useful. Red findings are required fields or invalid values; amber ones are recommendations or values worth checking.' },
-      { s: 'JSON-LD, microdata or RDFa?', c: 'Google supports all three but recommends JSON-LD, because it sits in a separate block and is easier to maintain. This tool only checks JSON-LD; if you paste a page that uses microdata, it tells you so. The [schema and structured data guide](/en/schema-yapisal-veri) explains the setup step by step.' },
+      { s: 'JSON-LD, microdata or RDFa?', c: 'Google supports all three but recommends JSON-LD, because it sits in a separate block and is easier to maintain. This tool only checks JSON-LD; if you paste a page that uses microdata, it tells you so. The [schema and structured data guide](/en/schema-structured-data-guide) explains the setup step by step.' },
       { s: 'Is the code I paste sent anywhere?', c: 'No. Validation runs entirely in your browser; nothing is sent to a server or stored. You can safely paste markup from staging or unpublished pages.' },
-      { s: 'There are no errors, so why is there no rich result?', c: 'Valid markup makes a page eligible, but Google does not guarantee a rich result. Content quality, whether the markup matches what is visible on the page, structured data policies and the search query all play a role. Check the enhancement reports and the URL Inspection tool in Search Console, and see the [schema and structured data guide](/en/schema-yapisal-veri).' },
+      { s: 'There are no errors, so why is there no rich result?', c: 'Valid markup makes a page eligible, but Google does not guarantee a rich result. Content quality, whether the markup matches what is visible on the page, structured data policies and the search query all play a role. Check the enhancement reports and the URL Inspection tool in Search Console, and see the [schema and structured data guide](/en/schema-structured-data-guide).' },
     ],
   } : {
     baslik: 'Schema Doğrulayıcı (JSON-LD)',
@@ -225,8 +225,8 @@ export default function SchemaDogrulayici(props) {
   ]
   const ilgili = [
     [t('/schema-olusturucu', '/en/schema-generator'), t('Schema oluşturucu', 'Schema generator')],
-    [t('/schema-markup-nedir', '/en/schema-markup-nedir'), t('Schema markup nedir?', 'What is schema markup?')],
-    [t('/schema-yapisal-veri', '/en/schema-yapisal-veri'), t('Schema ve yapısal veri rehberi', 'Schema and structured data guide')],
+    [t('/schema-markup-nedir', '/en/what-is-schema-markup'), t('Schema markup nedir?', 'What is schema markup?')],
+    [t('/schema-yapisal-veri', '/en/schema-structured-data-guide'), t('Schema ve yapısal veri rehberi', 'Schema and structured data guide')],
     [t('/meta-etiket-olusturucu', '/en/meta-tag-generator'), t('Meta etiket oluşturucu', 'Meta tag generator')],
   ]
 

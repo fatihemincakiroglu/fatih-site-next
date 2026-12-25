@@ -225,7 +225,7 @@
    "baslik": "2. Build use case and industry pages",
    "paragraflar": [
     "Buyers often search for their problem, not the feature. Queries like \"stock tracking software for restaurants\" or \"progress billing software for construction firms\" are answered by use case pages.",
-    "Describe the real workflow of each industry on its page; do not copy the same text and swap the industry name. The [keyword research guide](/en/anahtar-kelime-arastirmasi) is a good starting point for finding which use cases people search for."
+    "Describe the real workflow of each industry on its page; do not copy the same text and swap the industry name. The [keyword research guide](/en/keyword-research-guide) is a good starting point for finding which use cases people search for."
    ]
   },
   {
@@ -263,7 +263,7 @@
       }
      }
     },
-    "These pages are also close to the kind of content AI assistants draw on when recommending software. The post on [brand visibility in ChatGPT](/en/chatgpt-marka-gorunurlugu) complements this."
+    "These pages are also close to the kind of content AI assistants draw on when recommending software. The post on [brand visibility in ChatGPT](/en/brand-visibility-in-chatgpt) complements this."
    ]
   },
   {
@@ -292,7 +292,7 @@
    "baslik": "7. Add SoftwareApplication and Organization markup",
    "paragraflar": [
     "Google's software app (SoftwareApplication) structured data documentation is still live as of November 2026. It lists `name`, `offers.price` and either `aggregateRating` or `review` as required; whether a rich result appears is Google's decision.",
-    "Fill rating fields only from user reviews that actually appear on the page. The basics, together with Organization markup, are in the [schema structured data guide](/en/schema-yapisal-veri), and you can draft the code with the [schema generator](/en/schema-generator)."
+    "Fill rating fields only from user reviews that actually appear on the page. The basics, together with Organization markup, are in the [schema structured data guide](/en/schema-structured-data-guide), and you can draft the code with the [schema generator](/en/schema-generator)."
    ]
   },
   {
@@ -306,7 +306,7 @@
       "metin": "Publish the programmatic template on a small number of pages first and watch in Search Console whether they get indexed and earn traffic. If nothing happens, scaling the template only scales the problem."
      }
     },
-    "I cover when it works and what the risks are in the [programmatic SEO](/en/programatik-seo) post."
+    "I cover when it works and what the risks are in the [programmatic SEO](/en/programmatic-seo) post."
    ]
   },
   {
@@ -355,7 +355,7 @@
       ]
      }
     },
-    "You can learn to tell intents apart in [what is search intent](/en/arama-niyeti-nedir), build clusters with [topical authority](/en/topical-authority) and plan the whole thing with the [content strategy guide](/en/icerik-stratejisi)."
+    "You can learn to tell intents apart in [what is search intent](/en/what-is-search-intent), build clusters with [topical authority](/en/topical-authority) and plan the whole thing with the [content strategy guide](/en/content-strategy-guide)."
    ]
   },
   {
@@ -385,7 +385,7 @@
       ]
      }
     },
-    "Passing the first landing page and source to the CRM through hidden form fields is the most critical link in this chain. For choosing metrics see [measuring SEO ROI](/en/seo-roi-olcumu), and for a quick estimate try the [SEO ROI calculator](/en/seo-roi-calculator)."
+    "Passing the first landing page and source to the CRM through hidden form fields is the most critical link in this chain. For choosing metrics see [measuring SEO ROI](/en/how-to-measure-seo-roi), and for a quick estimate try the [SEO ROI calculator](/en/seo-roi-calculator)."
    ]
   },
   {

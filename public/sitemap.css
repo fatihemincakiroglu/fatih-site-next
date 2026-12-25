@@ -1,0 +1,84 @@
+/* XML site haritalarının tarayıcıda okunaklı görünmesi için.
+   Chrome 158 (Kasım 2026) itibarıyla XSLT'yi desteklemediği için sitemap.xsl yerine
+   CSS kullanılıyor (<?xml-stylesheet type="text/css" href="/sitemap.css"?>).
+   Arama motorları bu dosyayı dikkate almaz; yalnızca insanlar için görünümdür. */
+@namespace xhtml url(http://www.w3.org/1999/xhtml);
+@namespace image url(http://www.google.com/schemas/sitemap-image/1.1);
+
+urlset, sitemapindex {
+  display: block;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px 80px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 14px;
+  color: #222;
+  background: #faf9f7;
+  counter-reset: satir;
+}
+
+urlset::before, sitemapindex::before {
+  display: block;
+  content: "XML Site Haritası · fatihemincakiroglu.com";
+  font-size: 26px;
+  font-weight: 800;
+  color: #111;
+  margin-bottom: 6px;
+}
+
+urlset::after, sitemapindex::after {
+  display: block;
+  content: "Bu dosya arama motorları içindir. Her satırda sayfa adresi, son güncelleme tarihi, güncelleme sıklığı ve öncelik yer alır.";
+  color: #888;
+  margin-top: 24px;
+  font-size: 13px;
+}
+
+url, sitemap {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 190px 80px 44px;
+  gap: 12px;
+  align-items: center;
+  padding: 10px 14px;
+  background: #fff;
+  border: 1px solid #ede8e0;
+  border-top: none;
+  counter-increment: satir;
+}
+
+url:first-of-type, sitemap:first-of-type {
+  margin-top: 20px;
+  border-top: 1px solid #ede8e0;
+  border-radius: 10px 10px 0 0;
+}
+
+url:nth-of-type(even), sitemap:nth-of-type(even) { background: #fdfcfa; }
+
+url::before, sitemap::before {
+  content: counter(satir);
+  color: #bbb;
+  font-size: 12px;
+  text-align: right;
+}
+
+loc {
+  display: block;
+  color: #e8590c;
+  font-weight: 600;
+  word-break: break-all;
+}
+
+lastmod, changefreq, priority {
+  display: block;
+  color: #777;
+  font-size: 12px;
+}
+
+priority { text-align: right; font-weight: 700; color: #555; }
+
+xhtml|link, image|image { display: none; }
+
+@media (max-width: 700px) {
+  url, sitemap { grid-template-columns: 32px minmax(0, 1fr); }
+  lastmod, changefreq, priority { grid-column: 2; text-align: left; }
+}

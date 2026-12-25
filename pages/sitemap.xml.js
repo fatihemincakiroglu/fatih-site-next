@@ -1,3 +1,4 @@
+import { enYol } from '../lib/en-sluglar'
 import { YAYINDAKI_BLOG_SLUGS, YAYINDAKI_REHBER_SLUGS } from '../lib/content-index'
 import { KONUM_SAYFA_SLUGLARI } from '../lib/geo-konum/ilceler'
 import { SEO_KONUM_SLUGLARI } from '../lib/seo-konum'
@@ -187,11 +188,11 @@ function buildSitemapTR() {
   }).join('')
 
   const blogUrls = BLOG_SLUGS.map(slug =>
-    buildUrlEntry(`/${slug}`, '0.6', 'monthly', `/${slug}`, `/en/${slug}`)
+    buildUrlEntry(`/${slug}`, '0.6', 'monthly', `/${slug}`, enYol(slug))
   ).join('')
 
   const rehberUrls = REHBER_SLUGS.map(slug =>
-    buildUrlEntry(`/${slug}`, '0.6', 'monthly', `/${slug}`, `/en/${slug}`)
+    buildUrlEntry(`/${slug}`, '0.6', 'monthly', `/${slug}`, enYol(slug))
   ).join('')
 
   // Yerel GEO ve SEO uzmanı sayfaları (menüye bağlı değil; keşif sitemap üzerinden)
@@ -200,7 +201,7 @@ function buildSitemapTR() {
   ).join('')
 
   return `<?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>
+<?xml-stylesheet type="text/css" href="/sitemap.css"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${urls}
@@ -219,15 +220,15 @@ function buildSitemapEN() {
   }).join('')
 
   const blogUrls = BLOG_SLUGS.map(slug =>
-    buildUrlEntry(`/en/${slug}`, '0.6', 'monthly', `/${slug}`, `/en/${slug}`)
+    buildUrlEntry(enYol(slug), '0.6', 'monthly', `/${slug}`, enYol(slug))
   ).join('')
 
   const rehberUrls = REHBER_SLUGS.map(slug =>
-    buildUrlEntry(`/en/${slug}`, '0.6', 'monthly', `/${slug}`, `/en/${slug}`)
+    buildUrlEntry(enYol(slug), '0.6', 'monthly', `/${slug}`, enYol(slug))
   ).join('')
 
   return `<?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>
+<?xml-stylesheet type="text/css" href="/sitemap.css"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${urls}
@@ -238,7 +239,7 @@ ${rehberUrls}
 
 function buildSitemapIndex() {
   return `<?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>
+<?xml-stylesheet type="text/css" href="/sitemap.css"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap>
     <loc>${BASE}/sitemap-tr.xml</loc>

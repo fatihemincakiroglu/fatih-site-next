@@ -252,7 +252,7 @@
       }
      ]
     },
-    "Some of these answer the user without a click. How to measure visibility in that case is covered in the [zero-click search](/en/zero-click-arama) article."
+    "Some of these answer the user without a click. How to measure visibility in that case is covered in the [zero-click search](/en/zero-click-search) article."
    ]
   },
   {
@@ -260,7 +260,7 @@
    "paragraflar": [
     "According to Google's documentation, Google's systems decide whether a page would make a good featured snippet for a query and, if so, promote it. To the question “How can I mark my page as a featured snippet?”, the documented answer is: you can't.",
     "Google's help page says snippets are chosen based on how well they answer the question and how helpful they are. Snippets are also subject to Google's content policies; if a site has many policy-violating snippets, Google may stop showing featured snippets from it.",
-    "In practice I see three formats: a short paragraph (definitions, “what is” questions), a list (steps, rankings) and a table (comparisons, prices, measurements). The query itself determines which format is natural. To improve the text shown in a standard result, see the [rules for meta titles and descriptions](/en/meta-baslik-aciklama-kurallari)."
+    "In practice I see three formats: a short paragraph (definitions, “what is” questions), a list (steps, rankings) and a table (comparisons, prices, measurements). The query itself determines which format is natural. To improve the text shown in a standard result, see the [rules for meta titles and descriptions](/en/meta-title-and-description-rules)."
    ]
   },
   {
@@ -290,7 +290,7 @@
       }
      }
     },
-    "This structure serves readers too, which is the point. The role of short answer blocks in conversational queries is covered in [voice search SEO](/en/sesli-arama-seo). To plan content this way, see my [content strategy service](/en/content-strategy). For the overall structure of a post, see also the [rules for an SEO-friendly blog post](/en/seo-uyumlu-blog-yazisi)."
+    "This structure serves readers too, which is the point. The role of short answer blocks in conversational queries is covered in [voice search SEO](/en/voice-search-seo). To plan content this way, see my [content strategy service](/en/content-strategy). For the overall structure of a post, see also the [rules for an SEO-friendly blog post](/en/writing-seo-friendly-blog-posts)."
    ]
   },
   {
@@ -338,7 +338,7 @@
       ]
      }
     },
-    "Video details are in the [video SEO](/en/video-seo) article; the basis of the local pack is covered in [Google Business Profile](/en/google-business-profile) and the [local SEO guide](/en/yerel-seo)."
+    "Video details are in the [video SEO](/en/video-seo) article; the basis of the local pack is covered in [Google Business Profile](/en/google-business-profile) and the [local SEO guide](/en/local-seo-guide)."
    ]
   },
   {
@@ -351,7 +351,7 @@
       "metin": "Google has not shown FAQ rich results in Google Search since 7 May 2026; HowTo rich results were removed earlier. FAQPage markup remains valid and may help machines understand content, but it no longer earns a rich result."
      }
     },
-    "Structured data still underpins many result types such as products, reviews, events and videos. See which type fits which result in the [schema and structured data guide](/en/schema-yapisal-veri) and draft JSON-LD with the [schema generator](/en/schema-generator). Featured snippets need no structured data. For a summary of the most used schema types, see [what is schema markup](/en/schema-markup-nedir)."
+    "Structured data still underpins many result types such as products, reviews, events and videos. See which type fits which result in the [schema and structured data guide](/en/schema-structured-data-guide) and draft JSON-LD with the [schema generator](/en/schema-generator). Featured snippets need no structured data. For a summary of the most used schema types, see [what is schema markup](/en/what-is-schema-markup)."
    ]
   },
   {
@@ -359,7 +359,7 @@
    "paragraflar": [
     "Google's AI features documentation says there are no additional requirements or special markup to appear as a supporting link in AI Overviews or AI Mode; the page must be indexed and eligible to show with a snippet. Clear, snippet-friendly content is the same foundation for both.",
     "Snippet controls are shared as well: nosnippet, data-nosnippet and max-snippet limit both classic snippets and what is shown in AI features. To remove a page from featured snippets only, Google suggests trying a lower max-snippet value, though the outcome is not certain.",
-    "Details on being cited in AI summaries are in [appearing as a source in Google AI Overviews](/en/google-ai-overview-optimizasyonu), with the wider framework in the [GEO implementation guide](/en/geo-uygulama). To review your visibility in these results, see [GEO consulting](/en/geo-consulting) or [book an intro call](/en/book-a-call).",
+    "Details on being cited in AI summaries are in [appearing as a source in Google AI Overviews](/en/google-ai-overviews-optimization), with the wider framework in the [GEO implementation guide](/en/geo-implementation-guide). To review your visibility in these results, see [GEO consulting](/en/geo-consulting) or [book an intro call](/en/book-a-call).",
     {
      "kutu": {
       "tur": "ipucu",

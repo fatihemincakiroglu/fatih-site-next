@@ -282,7 +282,7 @@
       ]
      }
     },
-    "Detailed rules are in the [image SEO guide](/en/gorsel-seo). I also showed how large images affect speed in the post on [WordPress site speed](/en/wordpress-site-hizi)."
+    "Detailed rules are in the [image SEO guide](/en/image-seo). I also showed how large images affect speed in the post on [WordPress site speed](/en/speed-up-wordpress)."
    ]
   },
   {
@@ -317,7 +317,7 @@
       ]
      }
     },
-    "The logic of short, clean URLs is explained in the post on [SEO-friendly URL structure](/en/url-yapisi-seo)."
+    "The logic of short, clean URLs is explained in the post on [SEO-friendly URL structure](/en/seo-friendly-url-structure)."
    ]
   },
   {
@@ -352,14 +352,14 @@
       "Archive interviews and talks on your own site too"
      ]
     },
-    "I explain why unlinked mentions still matter in the post on [brand mentions](/en/marka-bahsi-brand-mention), and how to work with publications in the [backlink and digital PR guide](/en/backlink-dijital-pr)."
+    "I explain why unlinked mentions still matter in the post on [brand mentions](/en/what-is-a-brand-mention), and how to work with publications in the [backlink and digital PR guide](/en/backlink-digital-pr-guide)."
    ]
   },
   {
    "baslik": "7. Keep your Google Business Profile complete",
    "paragraflar": [
     "For searches like \"architect near me\" or \"architecture firm Kadıköy\", Maps results stand out. Create a listing with the office's real address, choose the primary category that describes your work most accurately and add project photos regularly.",
-    "Name, address and phone in the listing should match your site exactly. Setup and settings are in the [Google Business Profile guide](/en/google-business-profile), and the logic of local signals is in the [local SEO guide](/en/yerel-seo)."
+    "Name, address and phone in the listing should match your site exactly. Setup and settings are in the [Google Business Profile guide](/en/google-business-profile), and the logic of local signals is in the [local SEO guide](/en/local-seo-guide)."
    ]
   },
   {
@@ -373,7 +373,7 @@
    "baslik": "9. Add Organization and image metadata markup",
    "paragraflar": [
     "At firm level, `Organization` or `LocalBusiness` markup describes your name, address, logo and social profiles for machines. For project images, Google's image metadata documentation defines fields such as `creator`, `creditText`, `copyrightNotice` and `license`.",
-    "These fields can help Google Images show who an image belongs to and its copyright details; whether they are shown is Google's decision. The basics are in the [schema structured data guide](/en/schema-yapisal-veri), and starter code for firm markup is in the [schema generator](/en/schema-generator)."
+    "These fields can help Google Images show who an image belongs to and its copyright details; whether they are shown is Google's decision. The basics are in the [schema structured data guide](/en/schema-structured-data-guide), and starter code for firm markup is in the [schema generator](/en/schema-generator)."
    ]
   },
   {

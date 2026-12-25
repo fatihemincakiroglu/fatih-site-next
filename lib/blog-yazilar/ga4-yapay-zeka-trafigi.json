@@ -128,7 +128,7 @@
    "baslik": null,
    "paragraflar": [
     "The most concrete GEO question my clients ask is this: “Are ChatGPT and Perplexity actually sending us visitors, and if so, what do those visitors do?” Google Analytics 4 (GA4) can partly answer that, as long as you understand how the traffic lands in GA4 and which part of it never shows up at all.",
-    "This post focuses only on separating AI assistant traffic. General topics such as choosing KPIs, the difference between Search Console and GA4, and a monthly report template are covered in my [SEO reporting guide](/en/seo-raporlama), so I will not repeat them here. Because the GA4 interface changes often, I describe menu locations as concepts rather than exact click paths.",
+    "This post focuses only on separating AI assistant traffic. General topics such as choosing KPIs, the difference between Search Console and GA4, and a monthly report template are covered in my [SEO reporting guide](/en/seo-reporting-guide), so I will not repeat them here. Because the GA4 interface changes often, I describe menu locations as concepts rather than exact click paths.",
     {
      "alinti": "Short answer: since May 2026, GA4 assigns visits from the AI assistants it recognizes to an “AI Assistant” channel in the default channel group. To see ChatGPT and Perplexity separately, look at the session source dimension or create a custom channel group with a separate channel for each assistant. Clicks without a referrer appear as direct traffic, so treat the numbers as a lower bound."
     }
@@ -224,14 +224,14 @@
       "Answers in which an assistant mentions your brand without a click never appear in GA4."
      ]
     },
-    "So read assistant traffic as a lower bound, not a precise total. I cover the impact of Google's own AI features separately in my post on [Google AI Mode in Turkey](/en/google-ai-mode-turkiye)."
+    "So read assistant traffic as a lower bound, not a precise total. I cover the impact of Google's own AI features separately in my post on [Google AI Mode in Turkey](/en/google-ai-mode-in-turkey)."
    ]
   },
   {
    "baslik": "Turning AI traffic data into GEO decisions",
    "paragraflar": [
     "Separated data earns its real value when it reveals which content assistants cite. Look at what the top pages in your landing page list have in common: clear definitions, comparison tables, original data? Bring those qualities to your other important pages. To read AI traffic alongside other metrics, see the [SEO KPIs worth tracking](/en/seo-kpi).",
-    "If Perplexity traffic is weak, the steps in my post on [getting cited in Perplexity](/en/perplexity-kaynak-gosterilme) help; to measure clickless mentions in ChatGPT, use the question-set method from [brand visibility in ChatGPT](/en/chatgpt-marka-gorunurlugu). For linking measurement to strategy, my [GEO implementation guide](/en/geo-uygulama) offers a solid framework.",
+    "If Perplexity traffic is weak, the steps in my post on [getting cited in Perplexity](/en/getting-cited-in-perplexity) help; to measure clickless mentions in ChatGPT, use the question-set method from [brand visibility in ChatGPT](/en/brand-visibility-in-chatgpt). For linking measurement to strategy, my [GEO implementation guide](/en/geo-implementation-guide) offers a solid framework.",
     "If you would like the channel group set up in your property or your current setup audited by an [SEO consultant](/en/seo-consulting), you can reach me through the [contact page](/en/contact)."
    ]
   }

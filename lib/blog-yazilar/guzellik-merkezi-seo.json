@@ -383,11 +383,11 @@
       }
      }
     },
-    "I explain how to build trust in health content in the [healthcare SEO guide](/en/saglik-seo). Aesthetic clinics staffed by physicians follow different rules; my approach for them is on the [healthcare SEO](/en/healthcare-seo) page.",
+    "I explain how to build trust in health content in the [healthcare SEO guide](/en/healthcare-seo-guide). Aesthetic clinics staffed by physicians follow different rules; my approach for them is on the [healthcare SEO](/en/healthcare-seo) page.",
     {
      "alt": "5. Make expertise and trust signals visible"
     },
-    "Show practitioners' names, training, certificates and years of experience on a team page and link to it from service pages. This information relates directly to how Google assesses experience, expertise and trust; see [content for E-E-A-T](/en/eeat-icin-icerik) for details."
+    "Show practitioners' names, training, certificates and years of experience on a team page and link to it from service pages. This information relates directly to how Google assesses experience, expertise and trust; see [content for E-E-A-T](/en/what-is-eeat) for details."
    ]
   },
   {
@@ -404,7 +404,7 @@
       "metin": "A filtered or edited before and after photo puts both client trust and your compliance with advertising rules at risk. Real, consistent shots bring more bookings over time, even if they look less dramatic."
      }
     },
-    "Use descriptive file names and alt text such as “brow-lamination-before-after.jpg”. Details are in the [image SEO](/en/gorsel-seo) post."
+    "Use descriptive file names and alt text such as “brow-lamination-before-after.jpg”. Details are in the [image SEO](/en/image-seo) post."
    ]
   },
   {
@@ -417,7 +417,7 @@
     {
      "alt": "8. Shorten and measure the booking path"
     },
-    "Each service page should have a visible booking button, a tappable phone number and a WhatsApp link. Business Profile can show a booking link depending on category and country; ask your booking software provider whether it integrates with Google. I show how to track these clicks as GA4 events in [SEO tracking with GA4](/en/ga4-seo-takibi)."
+    "Each service page should have a visible booking button, a tappable phone number and a WhatsApp link. Business Profile can show a booking link depending on category and country; ask your booking software provider whether it integrates with Google. I show how to track these clicks as GA4 events in [SEO tracking with GA4](/en/ga4-reports-for-seo)."
    ]
   },
   {
@@ -426,7 +426,7 @@
     {
      "alt": "9. Ask for reviews and keep replies free of personal details"
     },
-    "Send a short message with your review link after the appointment. When replying, do not mention which treatment the client had, their skin condition or session history, even if the client shared it. I cover negative reviews with examples in [how to respond to Google reviews](/en/google-yorumlarina-cevap).",
+    "Send a short message with your review link after the appointment. When replying, do not mention which treatment the client had, their skin condition or session history, even if the client shared it. I cover negative reviews with examples in [how to respond to Google reviews](/en/how-to-respond-to-google-reviews).",
     {
      "alt": "10. Connect Instagram content with your website"
     },
@@ -467,7 +467,7 @@
       ]
      }
     },
-    "For the wider local visibility framework, read the [local SEO guide](/en/yerel-seo), and for a simpler starter list, [local SEO for small businesses](/en/kucuk-isletme-yerel-seo)."
+    "For the wider local visibility framework, read the [local SEO guide](/en/local-seo-guide), and for a simpler starter list, [local SEO for small businesses](/en/local-seo-for-small-businesses)."
    ]
   },
   {

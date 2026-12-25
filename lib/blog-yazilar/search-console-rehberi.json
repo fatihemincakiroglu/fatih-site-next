@@ -231,8 +231,8 @@
       }
      ]
     },
-    "The most useful habit is comparing two periods and drilling into pages and queries. If traffic dropped, first find which page group lost it, then match dates against the [Google updates log](/en/google-updates). I explain how to diagnose sudden drops in [traffic loss after a core update](/en/cekirdek-guncelleme-trafik-dususu).",
-    "To separate brand queries, Google's branded queries filter is available in the Performance report for eligible properties. It is reporting-only and does not affect rankings; Google also notes some queries may be misclassified. If you want to monitor average position for specific queries daily, [rank tracking tools](/en/en-iyi-siralama-takip-araclari) complement this data."
+    "The most useful habit is comparing two periods and drilling into pages and queries. If traffic dropped, first find which page group lost it, then match dates against the [Google updates log](/en/google-updates). I explain how to diagnose sudden drops in [traffic loss after a core update](/en/traffic-drop-after-core-update).",
+    "To separate brand queries, Google's branded queries filter is available in the Performance report for eligible properties. It is reporting-only and does not affect rankings; Google also notes some queries may be misclassified. If you want to monitor average position for specific queries daily, [rank tracking tools](/en/best-rank-tracking-tools) complement this data."
    ]
   },
   {
@@ -244,7 +244,7 @@
      "kutu": {
       "tur": "not",
       "baslik": "The most asked-about status",
-      "metin": "“Crawled - currently not indexed” is not a technical block but a quality and priority decision. I cover diagnosis and fixes in [crawled but not indexed pages](/en/tarandi-dizine-eklenmemis)."
+      "metin": "“Crawled - currently not indexed” is not a technical block but a quality and priority decision. I cover diagnosis and fixes in [crawled but not indexed pages](/en/crawled-currently-not-indexed)."
      }
     },
     "The sitemap filter is very handy: choosing “All submitted pages” shows only the URLs you have declared you want indexed."
@@ -277,14 +277,14 @@
       ]
      }
     },
-    "On JavaScript-built pages, checking the rendered HTML is the fastest way to see whether content and links reach Google. For crawling basics, see the [technical SEO guide](/en/teknik-seo)."
+    "On JavaScript-built pages, checking the rendered HTML is the fastest way to see whether content and links reach Google. For crawling basics, see the [technical SEO guide](/en/technical-seo-guide)."
    ]
   },
   {
    "baslik": "Sitemaps and Experience reports",
    "paragraflar": [
     "The Sitemaps report shows whether your XML sitemaps were read and how many URLs were discovered. A sitemap should only list canonical URLs that return 200 and that you want indexed; redirected or noindex pages pollute it.",
-    "The Experience section holds the Core Web Vitals and HTTPS reports. The Page experience report that summarised them was removed; the data remains in these two reports. Core Web Vitals uses real-user data, with thresholds of LCP ≤ 2.5 s, INP ≤ 200 ms and CLS ≤ 0.1. See the [Core Web Vitals article](/en/core-web-vitals-2025). I collected other options that complement Search Console data in the [best free SEO tools](/en/en-iyi-ucretsiz-seo-araclari) roundup.",
+    "The Experience section holds the Core Web Vitals and HTTPS reports. The Page experience report that summarised them was removed; the data remains in these two reports. Core Web Vitals uses real-user data, with thresholds of LCP ≤ 2.5 s, INP ≤ 200 ms and CLS ≤ 0.1. See the [Core Web Vitals article](/en/core-web-vitals-2025). I collected other options that complement Search Console data in the [best free SEO tools](/en/best-free-seo-tools) roundup.",
     {
      "kontrol": [
       "Is the sitemap status “Success” and the discovered URL count as expected?",
@@ -299,7 +299,7 @@
    "baslik": "How do AI features show up in Search Console?",
    "paragraflar": [
     "Impressions and clicks from AI Overviews and AI Mode are counted within overall Web search data. In June 2026 Google announced separate generative AI performance reports for AI Overviews and AI Mode, and on 31 August 2026 said they were available to all sites. If your property does not show the report yet, give it a few days; the data still appears in the overall Web totals.",
-    "Visits from AI assistants show up in GA4, not Search Console; I cover that channel in [AI traffic in GA4](/en/ga4-yapay-zeka-trafigi). For AI Mode in Turkey, see [Google AI Mode in Turkey](/en/google-ai-mode-turkiye)."
+    "Visits from AI assistants show up in GA4, not Search Console; I cover that channel in [AI traffic in GA4](/en/ai-traffic-in-ga4). For AI Mode in Turkey, see [Google AI Mode in Turkey](/en/google-ai-mode-in-turkey)."
    ]
   },
   {
@@ -314,7 +314,7 @@
       "Email alerts: make sure Search Console notifications reach the right people."
      ]
     },
-    "To turn this data into a monthly management report, use the framework in the [SEO reporting guide](/en/seo-raporlama). The site's [free SEO tools](/en/tools) help with structured data and redirects. To interpret your Search Console data together, see [SEO consulting](/en/seo-consulting) or [book an intro call](/en/book-a-call)."
+    "To turn this data into a monthly management report, use the framework in the [SEO reporting guide](/en/seo-reporting-guide). The site's [free SEO tools](/en/tools) help with structured data and redirects. To interpret your Search Console data together, see [SEO consulting](/en/seo-consulting) or [book an intro call](/en/book-a-call)."
    ]
   }
  ],

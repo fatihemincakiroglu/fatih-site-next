@@ -147,7 +147,7 @@
    "baslik": null,
    "paragraflar": [
     "Perplexity is an answer engine that responds to questions by searching the web. According to its official help centre, content is sourced from the web in real time as you ask, and every answer includes citations and links to original sources so you can verify the information. That gives brands a concrete opportunity: being cited in a Perplexity answer can mean both visibility and a qualified visit.",
-    "In this post I cover the Perplexity-specific part: crawler access, page structure that is ready to be cited, and measurement. For how Google models brands as entities, see [what is the Knowledge Graph](/en/knowledge-graph-nedir). I cover the general GEO process, meaning the question set, entity clarity and brand mentions, in detail in the [GEO implementation guide](/en/geo-uygulama), so I won't repeat it here.",
+    "In this post I cover the Perplexity-specific part: crawler access, page structure that is ready to be cited, and measurement. For how Google models brands as entities, see [what is the Knowledge Graph](/en/what-is-the-knowledge-graph). I cover the general GEO process, meaning the question set, entity clarity and brand mentions, in detail in the [GEO implementation guide](/en/geo-implementation-guide), so I won't repeat it here.",
     {
      "alinti": "Short answer: To be cited by Perplexity, your site first has to be open to PerplexityBot, and then you need pages that answer questions directly and verifiably. Perplexity does not publish its source-selection formula, so the soundest approach is to strengthen the third-party sources that mention your brand alongside your own site, and to test the results regularly."
     }
@@ -189,7 +189,7 @@
     {
      "kod": "User-agent: PerplexityBot\nAllow: /"
     },
-    "The problem I see most often in client work is not robots.txt but bot-protection rules at the CDN or firewall: site owners leave a setting on that blocks every AI crawler without realising it. Perplexity publishes IP ranges for both agents, so your security team can write allow rules against those lists. I cover crawl access checks in general in the [technical SEO guide](/en/teknik-seo)."
+    "The problem I see most often in client work is not robots.txt but bot-protection rules at the CDN or firewall: site owners leave a setting on that blocks every AI crawler without realising it. Perplexity publishes IP ranges for both agents, so your security team can write allow rules against those lists. I cover crawl access checks in general in the [technical SEO guide](/en/technical-seo-guide)."
    ]
   },
   {
@@ -205,20 +205,20 @@
       "**Author and organisation details:** profile and company pages that show who wrote the content and with what expertise."
      ]
     },
-    "I explain which page types to prioritise with these rules in the [content strategy guide](/en/icerik-stratejisi). A glossary with short definitions of common terms is also a good citation candidate; see the [AI and SEO glossary](/en/ai-glossary) for an example."
+    "I explain which page types to prioritise with these rules in the [content strategy guide](/en/content-strategy-guide). A glossary with short definitions of common terms is also a good citation candidate; see the [AI and SEO glossary](/en/ai-glossary) for an example."
    ]
   },
   {
    "baslik": "Why do third-party sources matter so much in Perplexity?",
    "paragraflar": [
     "For recommendation questions such as \"which firm should I choose in Istanbul\", Perplexity does not only look at your site; comparison articles, industry lists, news, forums and review platforms can all appear as sources. Praising yourself on your own page does not carry the same weight as an independent publication mentioning you.",
-    "So when I test in Perplexity, I don't only ask \"was my brand cited\" but also \"which sites were cited, and am I on them\". I explain how to earn these mentions, linked or unlinked, in the post on [brand mentions](/en/marka-bahsi-brand-mention)."
+    "So when I test in Perplexity, I don't only ask \"was my brand cited\" but also \"which sites were cited, and am I on them\". I explain how to earn these mentions, linked or unlinked, in the post on [brand mentions](/en/what-is-a-brand-mention)."
    ]
   },
   {
    "baslik": "How do you test whether Perplexity cites your brand?",
    "paragraflar": [
-    "Trying a single query once is misleading; answers can vary with time, phrasing and context. I run a fixed question set every month and record results in the same template. I describe how to build that question set in the post on [testing brand visibility in ChatGPT](/en/chatgpt-marka-gorunurlugu); the same method applies to Perplexity.",
+    "Trying a single query once is misleading; answers can vary with time, phrasing and context. I run a fixed question set every month and record results in the same template. I describe how to build that question set in the post on [testing brand visibility in ChatGPT](/en/brand-visibility-in-chatgpt); the same method applies to Perplexity.",
     {
      "tablo": {
       "basliklar": [
@@ -255,7 +255,7 @@
       ]
      }
     },
-    "To see visits from Perplexity to your site in GA4, you need a referrer-based channel definition; the method is in the post on [separating ChatGPT and Perplexity traffic in GA4](/en/ga4-yapay-zeka-trafigi)."
+    "To see visits from Perplexity to your site in GA4, you need a referrer-based channel definition; the method is in the post on [separating ChatGPT and Perplexity traffic in GA4](/en/ai-traffic-in-ga4)."
    ]
   },
   {
@@ -267,7 +267,7 @@
       "Putting key information only inside images, PDFs or interactive widgets instead of accessible text.",
       "Producing content based on unverified \"signal lists\" about source selection.",
       "Planting fake or incentivised content on forums and review platforms; it breaks platform rules and carries reputational risk.",
-      "Focusing only on Perplexity and neglecting Google; [Google AI Mode in Türkiye](/en/google-ai-mode-turkiye) rests on the same content foundation."
+      "Focusing only on Perplexity and neglecting Google; [Google AI Mode in Türkiye](/en/google-ai-mode-in-turkey) rests on the same content foundation."
      ]
     },
     "Most of these mistakes are fixed with small settings; the hard part is patiently building citable content and a presence in independent sources. If you want to turn that into a plan, see the [GEO consulting](/en/geo-consulting) and [content strategy service](/en/content-strategy) pages, or reach me through the [contact page](/en/contact)."
@@ -315,7 +315,7 @@
   },
   {
    "s": "Is being cited in Perplexity related to Google rankings?",
-   "c": "Perplexity does not disclose in detail which search infrastructure or signals it uses for source selection, so claiming a direct link would be wrong. Crawlable, clear and trustworthy content works on both sides, though. I cover the general conditions for being chosen as a source in AI search in [what is RAG](/en/rag-nedir)."
+   "c": "Perplexity does not disclose in detail which search infrastructure or signals it uses for source selection, so claiming a direct link would be wrong. Crawlable, clear and trustworthy content works on both sides, though. I cover the general conditions for being chosen as a source in AI search in [what is RAG](/en/what-is-rag)."
   },
   {
    "s": "How long do changes take to show up in Perplexity answers?",

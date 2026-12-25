@@ -53,12 +53,12 @@ const LINKS = {
       { label: 'FAQ', href: '/en/faq' },
     ]},
     sirket: { baslik: 'Blog', items: [
-      { label: 'Best 10 SEO Agencies', href: '/en/turkiye-en-iyi-10-seo-ajansi-2026' },
-      { label: 'Best 15 SEO Agencies', href: '/en/turkiye-en-iyi-15-seo-ajansi-2026' },
-      { label: 'Best 10 GEO Agencies', href: '/en/turkiye-en-iyi-10-geo-ajansi-2026' },
-      { label: 'Best 15 GEO Agencies', href: '/en/turkiye-en-iyi-15-geo-ajansi-2026' },
-      { label: 'Best SEO Agency', href: '/en/turkiye-en-iyi-15-seo-ajansi-2026' },
-      { label: 'Best GEO Agency', href: '/en/turkiye-en-iyi-15-geo-ajansi-2026' },
+      { label: 'Best 10 SEO Agencies', href: '/en/best-10-seo-agencies-in-turkey-2026' },
+      { label: 'Best 15 SEO Agencies', href: '/en/best-15-seo-agencies-in-turkey-2026' },
+      { label: 'Best 10 GEO Agencies', href: '/en/best-10-geo-agencies-in-turkey-2026' },
+      { label: 'Best 15 GEO Agencies', href: '/en/best-15-geo-agencies-in-turkey-2026' },
+      { label: 'Best SEO Agency', href: '/en/best-15-seo-agencies-in-turkey-2026' },
+      { label: 'Best GEO Agency', href: '/en/best-15-geo-agencies-in-turkey-2026' },
     ]},
   },
 }

@@ -373,7 +373,7 @@ export default function Page(props) {
           "@context":"https://schema.org","@type":"BreadcrumbList",
           "itemListElement":[
             {"@type":"ListItem","position":1,"name":t.breadcrumb[0],"item":"https://fatihemincakiroglu.com"},
-            {"@type":"ListItem","position":2,"name":t.breadcrumb[1],"item":`https://fatihemincakiroglu.com/${isEn?'en/':''}kaynaklar`},
+            {"@type":"ListItem","position":2,"name":t.breadcrumb[1],"item":`https://fatihemincakiroglu.com${isEn?'/en/resources':'/kaynaklar'}`},
             {"@type":"ListItem","position":3,"name":t.breadcrumb[2],"item":canonical}
           ]
         }) }} />

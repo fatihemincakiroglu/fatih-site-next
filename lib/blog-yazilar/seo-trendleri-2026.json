@@ -170,7 +170,7 @@
    "baslik": "1. AI Overviews and AI Mode launched in Türkiye",
    "paragraflar": [
     "Google Türkiye's blog post of 18 February 2026 announced that AI Mode and AI Overviews were rolling out gradually in Türkiye, built on the Gemini 3 model family. AI summaries and conversational search are now part of everyday Turkish search.",
-    "One measurement detail matters: AI Mode and AI Overviews data counts toward the Search Console Performance report totals; in addition, Google announced separate generative AI performance reports for these surfaces in June 2026 and said on 31 August 2026 that they were available to all sites. I cover the local impact in [Google AI Mode in Türkiye](/en/google-ai-mode-turkiye) and how to become a cited source in the [GEO implementation guide](/en/geo-uygulama)."
+    "One measurement detail matters: AI Mode and AI Overviews data counts toward the Search Console Performance report totals; in addition, Google announced separate generative AI performance reports for these surfaces in June 2026 and said on 31 August 2026 that they were available to all sites. I cover the local impact in [Google AI Mode in Türkiye](/en/google-ai-mode-in-turkey) and how to become a cited source in the [GEO implementation guide](/en/geo-implementation-guide)."
    ]
   },
   {
@@ -202,7 +202,7 @@
       }
      ]
     },
-    "In practice I have moved schema work away from chasing rich results and toward types that describe the entity, such as Organization, Product and Article; details are in the [schema and structured data guide](/en/schema-yapisal-veri)."
+    "In practice I have moved schema work away from chasing rich results and toward types that describe the entity, such as Organization, Product and Article; details are in the [schema and structured data guide](/en/schema-structured-data-guide)."
    ]
   },
   {
@@ -245,7 +245,7 @@
       ]
      }
     },
-    "In December 2025, Google added to its core updates documentation that it continually updates its algorithms, including smaller core updates, without waiting for the next major one. Fluctuations on unannounced dates are therefore normal. To diagnose a drop, I use the [core update traffic drop](/en/cekirdek-guncelleme-trafik-dususu) checklist. To understand the signals behind such fluctuations, see also the [Google ranking factors](/en/google-siralama-faktorleri) article."
+    "In December 2025, Google added to its core updates documentation that it continually updates its algorithms, including smaller core updates, without waiting for the next major one. Fluctuations on unannounced dates are therefore normal. To diagnose a drop, I use the [core update traffic drop](/en/traffic-drop-after-core-update) checklist. To understand the signals behind such fluctuations, see also the [Google ranking factors](/en/google-ranking-factors) article."
    ]
   },
   {
@@ -266,7 +266,7 @@
   {
    "baslik": "5. A generative AI guide arrived and llms.txt was clarified",
    "paragraflar": [
-    "On 15 May 2026 Google published a new guide on appearing in generative AI features in Search and, the same day, clarified that spam policies apply to those responses too. I also compiled the [AI-powered SEO tools](/en/en-iyi-yapay-zeka-seo-araclari) that can fit into your workflow during this shift.",
+    "On 15 May 2026 Google published a new guide on appearing in generative AI features in Search and, the same day, clarified that spam policies apply to those responses too. I also compiled the [AI-powered SEO tools](/en/best-ai-seo-tools) that can fit into your workflow during this shift.",
     {
      "kutu": {
       "tur": "not",
@@ -274,7 +274,7 @@
       "metin": "A note added to the guide on 15 June 2026 says Google Search does not use llms.txt files; they neither help nor hurt visibility or ranking. Keeping them for other services is fine."
      }
     },
-    "So I treat llms.txt not as a ranking lever for Google but as an optional file for other AI systems; the [llms.txt guide](/en/llms-txt-rehberi) explains what it does and does not do."
+    "So I treat llms.txt not as a ranking lever for Google but as an optional file for other AI systems; the [llms.txt guide](/en/what-is-llms-txt) explains what it does and does not do."
    ]
   },
   {
@@ -288,7 +288,7 @@
    "baslik": "7. GA4 reports AI assistant traffic as its own channel",
    "paragraflar": [
     "Since May 2026, GA4's default channel group includes a separate channel for traffic from AI assistants. Visits that used to disappear into Referral can now be reported on their own.",
-    "The channel shows clicks from assistants such as ChatGPT or Perplexity, but not the visibility you get when an answer mentions you without a click. Setup and interpretation are covered in [AI traffic in GA4](/en/ga4-yapay-zeka-trafigi)."
+    "The channel shows clicks from assistants such as ChatGPT or Perplexity, but not the visibility you get when an answer mentions you without a click. Setup and interpretation are covered in [AI traffic in GA4](/en/ai-traffic-in-ga4)."
    ]
   },
   {

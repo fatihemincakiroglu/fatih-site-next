@@ -267,7 +267,7 @@
       }
      ]
     },
-    "To decide which of these searches to prioritise, use the intent analysis in the [keyword research guide](/en/anahtar-kelime-arastirmasi). Even when the official provider type has a different name, check your Search Console queries to see whether parents still search with habitual words such as “dershane”."
+    "To decide which of these searches to prioritise, use the intent analysis in the [keyword research guide](/en/keyword-research-guide). Even when the official provider type has a different name, check your Search Console queries to see whether parents still search with habitual words such as “dershane”."
    ]
   },
   {
@@ -276,7 +276,7 @@
     {
      "alt": "1. Create a separate page for each programme and level"
     },
-    "Preschool, primary and middle school; LGS and YKS preparation; English levels from A1 to C1 or IELTS preparation each match a different search. Grouping them all on one “Our programmes” page leaves you strong in none of them. For readable, permanent addresses, see [SEO friendly URL structure](/en/url-yapisi-seo).",
+    "Preschool, primary and middle school; LGS and YKS preparation; English levels from A1 to C1 or IELTS preparation each match a different search. Grouping them all on one “Our programmes” page leaves you strong in none of them. For readable, permanent addresses, see [SEO friendly URL structure](/en/seo-friendly-url-structure).",
     {
      "alt": "2. Answer parents' and students' real questions"
     },
@@ -384,7 +384,7 @@
     {
      "alt": "8. Collect parent and alumni reviews consistently"
     },
-    "Share your review link at the end of term, after parent meetings or when course certificates are handed out. In replies, never mention a student's name, class or grades; children's data is especially sensitive and needs care under Turkey's data protection law (KVKK). I cover negative reviews with examples in [how to respond to Google reviews](/en/google-yorumlarina-cevap)."
+    "Share your review link at the end of term, after parent meetings or when course certificates are handed out. In replies, never mention a student's name, class or grades; children's data is especially sensitive and needs care under Turkey's data protection law (KVKK). I cover negative reviews with examples in [how to respond to Google reviews](/en/how-to-respond-to-google-reviews)."
    ]
   },
   {
@@ -394,7 +394,7 @@
      "alt": "9. Use EducationalOrganization and Course markup with the right expectations"
     },
     "For the provider you can use **EducationalOrganization** in Schema.org or a more specific subtype such as School. Courses have the **Course** type; however, as of November 2026 Google's documentation says the course list rich result is available only in English and requires at least three marked up courses. The single course info rich result was retired in June 2025.",
-    "On Turkish pages, then, the main benefit of markup is that machines clearly understand the provider and its programmes. Choose types using the [Schema structured data guide](/en/schema-yapisal-veri) and generate the code with the [Schema generator](/en/schema-generator)."
+    "On Turkish pages, then, the main benefit of markup is that machines clearly understand the provider and its programmes. Choose types using the [Schema structured data guide](/en/schema-structured-data-guide) and generate the code with the [Schema generator](/en/schema-generator)."
    ]
   },
   {
@@ -403,8 +403,8 @@
     {
      "alt": "10. Track pre-registration and enquiry forms as conversions"
     },
-    "For education providers the sale is completed in a meeting, not on the site. Define steps such as pre-registration forms, phone clicks, WhatsApp and open day sign-ups as key events in GA4. I explain the setup in [SEO tracking with GA4](/en/ga4-seo-takibi); the [SEO ROI calculator](/en/seo-roi-calculator) can help you estimate the enrolment value of organic traffic.",
-    "For every dimension of local visibility, see the [local SEO guide](/en/yerel-seo), and for a shorter starter list, [local SEO for small businesses](/en/kucuk-isletme-yerel-seo)."
+    "For education providers the sale is completed in a meeting, not on the site. Define steps such as pre-registration forms, phone clicks, WhatsApp and open day sign-ups as key events in GA4. I explain the setup in [SEO tracking with GA4](/en/ga4-reports-for-seo); the [SEO ROI calculator](/en/seo-roi-calculator) can help you estimate the enrolment value of organic traffic.",
+    "For every dimension of local visibility, see the [local SEO guide](/en/local-seo-guide), and for a shorter starter list, [local SEO for small businesses](/en/local-seo-for-small-businesses)."
    ]
   },
   {
@@ -443,7 +443,7 @@
   },
   {
    "s": "Do blog posts bring enrolments?",
-   "c": "Not directly, but they reach parents early in the decision. Posts on choosing a school, exam calendars or placement tests feed the enrolment journey by linking to programme pages; see the [content strategy guide](/en/icerik-stratejisi) for planning."
+   "c": "Not directly, but they reach parents early in the decision. Posts on choosing a school, exam calendars or placement tests feed the enrolment journey by linking to programme pages; see the [content strategy guide](/en/content-strategy-guide) for planning."
   }
  ]
 }

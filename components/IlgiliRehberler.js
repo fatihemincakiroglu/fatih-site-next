@@ -1,3 +1,4 @@
+import { enYol } from '../lib/en-sluglar'
 import Link from 'next/link'
 import Image from 'next/image'
 import { getRehberKapak } from '../lib/ilgili-icerik'
@@ -19,7 +20,7 @@ export default function IlgiliRehberler({ sluglar = [], isEn = false, baslik, ko
         {liste.map(r => {
           const l = isEn ? r.en : r.tr
           return (
-            <Link key={r.slug} href={isEn ? `/en/${r.slug}` : `/${r.slug}`}
+            <Link key={r.slug} href={isEn ? enYol(r.slug) : `/${r.slug}`}
               style={{ display: 'flex', flexDirection: 'column', overflow: 'hidden', borderRadius: '12px', border: koyu ? '1px solid #2a2a2a' : '1px solid #eee', background: koyu ? '#161616' : '#fff', textDecoration: 'none' }}>
               <div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', background: koyu ? '#222' : '#f3f3f3' }}>
                 <Image src={getRehberKapak(r.slug, isEn)} alt={l.baslik} fill sizes="(max-width: 768px) 100vw, 320px" style={{ objectFit: 'cover' }} />

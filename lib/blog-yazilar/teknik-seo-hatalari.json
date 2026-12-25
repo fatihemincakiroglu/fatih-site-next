@@ -185,7 +185,7 @@
    "baslik": null,
    "paragraflar": [
     "Most technical SEO mistakes come from a single line: a Disallow left over from staging, a forgotten noindex, a mistyped canonical. These lines work silently and nobody notices until traffic drops.",
-    "Below are the 15 mistakes I find most often in audits. For each one I give the symptom, how to detect it and the fix, with a link to the article that covers it in depth. For the overall framework, start with the [technical SEO guide](/en/teknik-seo).",
+    "Below are the 15 mistakes I find most often in audits. For each one I give the symptom, how to detect it and the fix, with a link to the article that covers it in depth. For the overall framework, start with the [technical SEO guide](/en/technical-seo-guide).",
     {
      "alinti": "Short answer: The most common technical SEO mistakes are blocking key sections in robots.txt, a forgotten noindex on the live site, wrong canonicals, redirect chains, soft 404s, uncontrolled parameter URLs, content that only loads with JavaScript and broken hreflang. Most can be found with the Page indexing report and URL Inspection in Search Console plus a site crawl."
     }
@@ -197,7 +197,7 @@
     {
      "alt": "1. Blocking important sections in robots.txt"
     },
-    "**Symptom:** \"Blocked by robots.txt\" grows in Search Console. **Detect:** robots.txt report and URL Inspection. **Fix:** Remove leftover staging rules such as \"Disallow: /\" and block only paths that should not be crawled. Syntax is in the [robots.txt article](/en/robots-txt); test with the [robots.txt tester](/en/robots-txt-tester).",
+    "**Symptom:** \"Blocked by robots.txt\" grows in Search Console. **Detect:** robots.txt report and URL Inspection. **Fix:** Remove leftover staging rules such as \"Disallow: /\" and block only paths that should not be crawled. Syntax is in the [robots.txt article](/en/robots-txt-configuration); test with the [robots.txt tester](/en/robots-txt-tester).",
     {
      "alt": "2. Expecting noindex to work on a page blocked by robots.txt"
     },
@@ -209,11 +209,11 @@
     {
      "alt": "4. Wrong or conflicting canonicals"
     },
-    "**Symptom:** \"Duplicate, Google chose different canonical than user\". **Detect:** Compare the user-declared and Google-selected canonical in URL Inspection. **Fix:** Point each page's canonical at its own preferred version, not the homepage, and make internal links and the sitemap use the same URL. See [crawled, currently not indexed](/en/tarandi-dizine-eklenmemis) for indexing issues. I collect five rules for canonical tags in [what is a canonical tag](/en/canonical-etiket-nedir).",
+    "**Symptom:** \"Duplicate, Google chose different canonical than user\". **Detect:** Compare the user-declared and Google-selected canonical in URL Inspection. **Fix:** Point each page's canonical at its own preferred version, not the homepage, and make internal links and the sitemap use the same URL. See [crawled, currently not indexed](/en/crawled-currently-not-indexed) for indexing issues. I collect five rules for canonical tags in [what is a canonical tag](/en/what-is-a-canonical-tag).",
     {
      "alt": "5. Bad URLs in the sitemap"
     },
-    "**Symptom:** A big gap between submitted and indexed URLs in the Sitemaps report. **Detect:** Crawl the sitemap in list mode and check status codes. **Fix:** Keep only canonical, indexable URLs that return 200. Google treats a sitemap as a hint, ignores priority and changefreq, and uses lastmod only when it is accurate. I cover the rules for building a clean sitemap in [what is an XML sitemap](/en/xml-site-haritasi-nedir)."
+    "**Symptom:** A big gap between submitted and indexed URLs in the Sitemaps report. **Detect:** Crawl the sitemap in list mode and check status codes. **Fix:** Keep only canonical, indexable URLs that return 200. Google treats a sitemap as a hint, ignores priority and changefreq, and uses lastmod only when it is accurate. I cover the rules for building a clean sitemap in [what is an XML sitemap](/en/what-is-an-xml-sitemap)."
    ]
   },
   {
@@ -222,7 +222,7 @@
     {
      "alt": "6. Temporary redirects for permanent moves"
     },
-    "**Symptom:** Old URLs linger in the index. **Detect:** Filter 302 and 307 responses in a crawl. **Fix:** Use 301 or 308 for permanent moves; details in [301 vs 302 redirects](/en/301-302-yonlendirme).",
+    "**Symptom:** Old URLs linger in the index. **Detect:** Filter 302 and 307 responses in a crawl. **Fix:** Use 301 or 308 for permanent moves; details in [301 vs 302 redirects](/en/301-vs-302-redirects).",
     {
      "alt": "7. Redirect chains and loops"
     },
@@ -234,11 +234,11 @@
     {
      "alt": "9. Uncontrolled parameter and filter URLs"
     },
-    "**Symptom:** Parameter URLs dominate crawl activity. **Detect:** Server logs and the Crawl stats report. **Fix:** Stop linking to worthless combinations and limit crawling in robots.txt where needed; strategy is in the [crawl budget](/en/crawl-butcesi) article.",
+    "**Symptom:** Parameter URLs dominate crawl activity. **Detect:** Server logs and the Crawl stats report. **Fix:** Stop linking to worthless combinations and limit crawling in robots.txt where needed; strategy is in the [crawl budget](/en/what-is-crawl-budget) article.",
     {
      "alt": "10. Inconsistent URL formats"
     },
-    "**Symptom:** The same page opens at several addresses differing by case, trailing slash or Turkish characters. **Detect:** Duplicate titles in a crawl. **Fix:** Google treats URLs as case-sensitive, so choose one format and 301 the rest. Rules are in [SEO-friendly URL structure](/en/url-yapisi-seo)."
+    "**Symptom:** The same page opens at several addresses differing by case, trailing slash or Turkish characters. **Detect:** Duplicate titles in a crawl. **Fix:** Google treats URLs as case-sensitive, so choose one format and 301 the rest. Rules are in [SEO-friendly URL structure](/en/seo-friendly-url-structure)."
    ]
   },
   {
@@ -255,7 +255,7 @@
     {
      "alt": "13. Missing content on the mobile version"
     },
-    "**Symptom:** Information that ranks on desktop is missing on mobile. **Detect:** The HTML seen by the smartphone crawler in URL Inspection. **Fix:** Google indexes the mobile version, so content, structured data and meta tags must be equivalent on both. See [mobile SEO](/en/mobil-seo)."
+    "**Symptom:** Information that ranks on desktop is missing on mobile. **Detect:** The HTML seen by the smartphone crawler in URL Inspection. **Fix:** Google indexes the mobile version, so content, structured data and meta tags must be equivalent on both. See [mobile SEO](/en/mobile-seo)."
    ]
   },
   {
@@ -264,11 +264,11 @@
     {
      "alt": "14. Broken hreflang"
     },
-    "**Symptom:** The wrong country or language version ranks. **Detect:** List hreflang tags with missing return links or invalid codes in a crawl. **Fix:** Every version must point to all others and to itself, using valid codes such as tr-TR or en-GB. The [hreflang and international SEO](/en/hreflang-uluslararasi-seo) article and the [hreflang generator](/en/hreflang-generator) help.",
+    "**Symptom:** The wrong country or language version ranks. **Detect:** List hreflang tags with missing return links or invalid codes in a crawl. **Fix:** Every version must point to all others and to itself, using valid codes such as tr-TR or en-GB. The [hreflang and international SEO](/en/hreflang-and-international-seo) article and the [hreflang generator](/en/hreflang-generator) help.",
     {
      "alt": "15. Structured data that does not match the page"
     },
-    "**Symptom:** Errors in Search Console enhancement reports, or a manual action. **Detect:** The Rich Results Test and Schema Markup Validator. **Fix:** Markup must describe only content visible on the page. FAQPage markup remains valid, but Google has not shown FAQ rich results since May 2026. For the right types, see the [schema and structured data guide](/en/schema-yapisal-veri)."
+    "**Symptom:** Errors in Search Console enhancement reports, or a manual action. **Detect:** The Rich Results Test and Schema Markup Validator. **Fix:** Markup must describe only content visible on the page. FAQPage markup remains valid, but Google has not shown FAQ rich results since May 2026. For the right types, see the [schema and structured data guide](/en/schema-structured-data-guide)."
    ]
   },
   {
@@ -346,7 +346,7 @@
       "metin": "Most mistakes come from templates. A problem on one product page is almost certainly on every product page, so fix it in the template."
      }
     },
-    "I explain how to read the reports in the [Search Console guide](/en/search-console-rehberi). If you do not have time to work through this list, I can run a full technical audit as part of [SEO consulting](/en/seo-consulting); start with an [intro call](/en/book-a-call)."
+    "I explain how to read the reports in the [Search Console guide](/en/google-search-console-guide). If you do not have time to work through this list, I can run a full technical audit as part of [SEO consulting](/en/seo-consulting); start with an [intro call](/en/book-a-call)."
    ]
   }
  ],

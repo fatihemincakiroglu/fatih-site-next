@@ -229,7 +229,7 @@
       ]
      }
     },
-    "Read them together: Search Console shows where traffic comes from, GA4 shows what that traffic achieves. For the crawling and indexing reports in Search Console, the [technical SEO fundamentals guide](/en/teknik-seo) is a good starting point."
+    "Read them together: Search Console shows where traffic comes from, GA4 shows what that traffic achieves. For the crawling and indexing reports in Search Console, the [technical SEO fundamentals guide](/en/technical-seo-guide) is a good starting point."
    ]
   },
   {
@@ -246,7 +246,7 @@
       "Sessions from AI assistants and how they convert."
      ]
     },
-    "A single keyword's ranking, or total traffic alone, is a weak basis for decisions. To decide which query groups to track, use the clustering approach in the [keyword research guide](/en/anahtar-kelime-arastirmasi) as the backbone of your report.",
+    "A single keyword's ranking, or total traffic alone, is a weak basis for decisions. To decide which query groups to track, use the clustering approach in the [keyword research guide](/en/keyword-research-guide) as the backbone of your report.",
     {
      "alt": "Separating brand and non-brand queries"
     },
@@ -257,7 +257,7 @@
    "baslik": "Reading Search Console data correctly",
    "paragraflar": [
     "Average position is the average of your page's topmost position across the searches where it appeared; when you start getting impressions for new queries, average position can fall while traffic rises. Read position together with impressions and clicks, never on its own.",
-    "Account for seasonality: month-over-month comparisons can mislead, and the same period last year is usually a sounder reference. Annotate events such as a site migration, URL changes or a major Google update; the [site migration SEO guide](/en/site-tasima-seo) covers which data to watch during a move.",
+    "Account for seasonality: month-over-month comparisons can mislead, and the same period last year is usually a sounder reference. Annotate events such as a site migration, URL changes or a major Google update; the [site migration SEO guide](/en/site-migration-seo-guide) covers which data to watch during a move.",
     "Google has stated that appearances in AI Overviews and AI Mode are included in the overall Search Console Performance data. Whether you can see them as a separate breakdown depends on interface updates, so stating this limit in your report prevents misreadings."
    ]
   },
@@ -273,10 +273,10 @@
    "baslik": "How do you separate AI-referred traffic in GA4?",
    "paragraflar": [
     "When assistants such as ChatGPT, Perplexity, Gemini, Copilot or Claude link to sources and a user clicks, the visit usually lands in GA4 as referral traffic. The practical way to isolate these visits is to filter by session source.",
-    "In May 2026 Google added a built-in **AI Assistant** channel to GA4's default channel group; visits from AI assistants that GA4 recognises now land in that channel. It is enough to see the total, but you still need the source-based method below to track ChatGPT and Perplexity separately or to catch assistants GA4 does not yet recognise. I cover the details in [separating ChatGPT and Perplexity traffic in GA4](/en/ga4-yapay-zeka-trafigi).",
+    "In May 2026 Google added a built-in **AI Assistant** channel to GA4's default channel group; visits from AI assistants that GA4 recognises now land in that channel. It is enough to see the total, but you still need the source-based method below to track ChatGPT and Perplexity separately or to catch assistants GA4 does not yet recognise. I cover the details in [separating ChatGPT and Perplexity traffic in GA4](/en/ai-traffic-in-ga4).",
     "In an exploration or segment you can use a regular expression on session source along these lines: chatgpt\\.com|chat\\.openai\\.com|perplexity\\.ai|gemini\\.google\\.com|copilot\\.microsoft\\.com|claude\\.ai. For a lasting setup, create a custom channel group and place an “AI assistants” channel above Referral; channel rules are evaluated in order, so placement matters.",
     "State the limits of this method in your report: some clicks from mobile apps carry no referrer and show up as direct traffic; some assistants may add a utm_source parameter to links; and clicks from Google AI Overviews and AI Mode come from Google, so they stay within organic search. Review your source list periodically.",
-    "Traffic is only part of AI visibility; an assistant mentioning your brand without a click also has value. For ways to measure those mentions, see the post on [brand visibility in ChatGPT](/en/chatgpt-marka-gorunurlugu) and the question-set approach in the [GEO implementation guide](/en/geo-uygulama). The [AI glossary](/en/ai-glossary) helps with unfamiliar terms."
+    "Traffic is only part of AI visibility; an assistant mentioning your brand without a click also has value. For ways to measure those mentions, see the post on [brand visibility in ChatGPT](/en/brand-visibility-in-chatgpt) and the question-set approach in the [GEO implementation guide](/en/geo-implementation-guide). The [AI glossary](/en/ai-glossary) helps with unfamiliar terms."
    ]
   },
   {
@@ -344,7 +344,7 @@
       "Presenting AI-referred traffic as an exact figure without stating its measurement limits."
      ]
     },
-    "A report's real value is in setting next month's content and technical priorities, which works best alongside the [content strategy guide](/en/icerik-stratejisi). If you want your measurement setup reviewed through [SEO consulting](/en/seo-consulting), or support with AI visibility through [GEO consulting](/en/geo-consulting), you can reach me via the [contact page](/en/contact)."
+    "A report's real value is in setting next month's content and technical priorities, which works best alongside the [content strategy guide](/en/content-strategy-guide). If you want your measurement setup reviewed through [SEO consulting](/en/seo-consulting), or support with AI visibility through [GEO consulting](/en/geo-consulting), you can reach me via the [contact page](/en/contact)."
    ]
   }
  ],

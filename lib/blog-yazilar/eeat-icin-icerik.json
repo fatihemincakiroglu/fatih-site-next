@@ -243,7 +243,7 @@
   {
    "baslik": "Is E-E-A-T a ranking factor?",
    "paragraflar": [
-    "Google's helpful content documentation answers this directly: E-E-A-T itself is not a specific ranking factor, but using a mix of factors that can identify content with good E-E-A-T is useful. The same document says search raters have no control over how pages rank and rater data is not used directly in ranking algorithms; it helps Google check whether its systems work well. I discuss which signals really matter in the [Google ranking factors](/en/google-siralama-faktorleri) article.",
+    "Google's helpful content documentation answers this directly: E-E-A-T itself is not a specific ranking factor, but using a mix of factors that can identify content with good E-E-A-T is useful. The same document says search raters have no control over how pages rank and rater data is not used directly in ranking algorithms; it helps Google check whether its systems work well. I discuss which signals really matter in the [Google ranking factors](/en/google-ranking-factors) article.",
     {
      "karsilastir": {
       "sol": {
@@ -274,7 +274,7 @@
    "baslik": "Why does E-E-A-T matter more for YMYL topics?",
    "paragraflar": [
     "Google calls topics that could significantly affect people's health, financial stability, safety or the welfare of society “Your Money or Your Life” (YMYL). According to its documentation, content aligned with strong E-E-A-T is given more weight on these topics.",
-    "Health, legal and finance sites therefore face the highest bar. For doctor profiles and medical review workflows, see the [healthcare SEO guide](/en/saglik-seo) and how I apply it on the [healthcare SEO](/en/healthcare-seo) page. For legal content that respects professional rules, see [SEO for lawyers](/en/avukatlar-icin-seo) and [law firm SEO](/en/law-firm-seo)."
+    "Health, legal and finance sites therefore face the highest bar. For doctor profiles and medical review workflows, see the [healthcare SEO guide](/en/healthcare-seo-guide) and how I apply it on the [healthcare SEO](/en/healthcare-seo) page. For legal content that respects professional rules, see [SEO for lawyers](/en/seo-for-lawyers) and [law firm SEO](/en/law-firm-seo)."
    ]
   },
   {
@@ -290,7 +290,7 @@
       "Local context: real steps on government portals, local regulations, actual use of local platforms."
      ]
     },
-    "These signals also set content apart from look-alikes. They are what AI-drafted content most often lacks; I cover Google's stance in [AI-generated content and Google's policy](/en/yapay-zeka-icerik-google-politikasi). To build these signals into your writing process, see the [rules for an SEO-friendly blog post](/en/seo-uyumlu-blog-yazisi)."
+    "These signals also set content apart from look-alikes. They are what AI-drafted content most often lacks; I cover Google's stance in [AI-generated content and Google's policy](/en/google-ai-generated-content-policy). To build these signals into your writing process, see the [rules for an SEO-friendly blog post](/en/writing-seo-friendly-blog-posts)."
    ]
   },
   {
@@ -333,7 +333,7 @@
       ]
      }
     },
-    "Person and Article markup are covered in the [schema and structured data guide](/en/schema-yapisal-veri), and you can draft JSON-LD with the [schema generator](/en/schema-generator). Markup does not replace visible information; the author details must be real first."
+    "Person and Article markup are covered in the [schema and structured data guide](/en/schema-structured-data-guide), and you can draft JSON-LD with the [schema generator](/en/schema-generator). Markup does not replace visible information; the author details must be real first."
    ]
   },
   {
@@ -349,13 +349,13 @@
       "Use of automation or AI is disclosed where readers would expect it"
      ]
     },
-    "The “how” question in Google's documentation is about this: explaining how content was produced, especially the role of automation, where readers would expect it. For E-E-A-T's place in overall content planning, see the [content strategy guide](/en/icerik-stratejisi)."
+    "The “how” question in Google's documentation is about this: explaining how content was produced, especially the role of automation, where readers would expect it. For E-E-A-T's place in overall content planning, see the [content strategy guide](/en/content-strategy-guide)."
    ]
   },
   {
    "baslik": "How is authority built outside your site?",
    "paragraflar": [
-    "Authority comes from what others say about you, not what your site says about itself. The guidelines ask raters to research the reputation of the website and content creator using outside sources. Coverage in industry publications, professional registrations and independent reviews are valuable for that reason; see the [backlink and digital PR guide](/en/backlink-dijital-pr).",
+    "Authority comes from what others say about you, not what your site says about itself. The guidelines ask raters to research the reputation of the website and content creator using outside sources. Coverage in industry publications, professional registrations and independent reviews are valuable for that reason; see the [backlink and digital PR guide](/en/backlink-digital-pr-guide).",
     "On your own site, covering a subject in depth supports authority; see [topical authority and the pillar-cluster model](/en/topical-authority). To review your content through this lens, we can work together through my [content strategy service](/en/content-strategy), or you can [book an intro call](/en/book-a-call)."
    ]
   }
@@ -375,7 +375,7 @@
   },
   {
    "s": "Does a core update drop mean my E-E-A-T is lacking?",
-   "c": "Possibly, but it is not the only explanation. Core updates refresh overall assessments; the cause needs to be examined by page and query. I explain the method in [traffic drops after a core update](/en/cekirdek-guncelleme-trafik-dususu)."
+   "c": "Possibly, but it is not the only explanation. Core updates refresh overall assessments; the cause needs to be examined by page and query. I explain the method in [traffic drops after a core update](/en/traffic-drop-after-core-update)."
   },
   {
    "s": "Is expert review required for health content?",

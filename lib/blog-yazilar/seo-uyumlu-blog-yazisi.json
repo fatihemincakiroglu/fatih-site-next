@@ -238,7 +238,7 @@
    "baslik": null,
    "paragraflar": [
     "An SEO-friendly blog post is not one that repeats a keyword a certain number of times. Google's helpful content documentation asks whether content is created primarily to help people; technical rules are built on top of that purpose.",
-    "In this article I collected the 12 rules I apply in my own posts and on client sites, in order from writing to publishing and updating. Deciding which topics to write about is a separate job, which I cover in the [content strategy guide](/en/icerik-stratejisi).",
+    "In this article I collected the 12 rules I apply in my own posts and on client sites, in order from writing to publishing and updating. Deciding which topics to write about is a separate job, which I cover in the [content strategy guide](/en/content-strategy-guide).",
     {
      "alinti": "Short answer: An SEO-friendly blog post answers one search intent, gives a clear answer in the intro, builds a scannable structure with h2 and h3 headings and links to related pages with descriptive anchor text. Author information, honest dates and regular updates support its credibility."
     }
@@ -250,11 +250,11 @@
     {
      "alt": "1. Identify the search intent"
     },
-    "Search for the target query on Google and look at what type of content ranks on page one: a guide, a list, a comparison or a product page? A post written without understanding whether the user wants information or is trying to make a decision answers the wrong question, however good it is. I explain the intent types with examples in [what is search intent](/en/arama-niyeti-nedir).",
+    "Search for the target query on Google and look at what type of content ranks on page one: a guide, a list, a comparison or a product page? A post written without understanding whether the user wants information or is trying to make a decision answers the wrong question, however good it is. I explain the intent types with examples in [what is search intent](/en/what-is-search-intent).",
     {
      "alt": "2. Give each post one main topic"
     },
-    "A post should target one main query and its close variations. Two posts answering the same question compete with each other. Group main and secondary queries with the method in the [keyword research guide](/en/anahtar-kelime-arastirmasi) and assign each group to a single URL."
+    "A post should target one main query and its close variations. Two posts answering the same question compete with each other. Group main and secondary queries with the method in the [keyword research guide](/en/keyword-research-guide) and assign each group to a single URL."
    ]
   },
   {
@@ -263,7 +263,7 @@
     {
      "alt": "3. Make the title state the main topic clearly"
     },
-    "The title tag and the h1 on the page should tell at a glance what the post answers. Put the main phrase near the start, do not repeat the keyword, and write in the same language and script as the page. Detailed rules are in [rules for meta titles and descriptions](/en/meta-baslik-aciklama-kurallari).",
+    "The title tag and the h1 on the page should tell at a glance what the post answers. Put the main phrase near the start, do not repeat the keyword, and write in the same language and script as the page. Detailed rules are in [rules for meta titles and descriptions](/en/meta-title-and-description-rules).",
     {
      "alt": "4. Give the answer in the intro"
     },
@@ -302,7 +302,7 @@
     {
      "alt": "6. Add first-hand experience and original information"
     },
-    "Content that adds nothing beyond a summary of other articles gives no reason to rank. Add your own tests, client questions, screenshots and decision criteria. I explain how I make this visible in [content for E-E-A-T](/en/eeat-icin-icerik). If you use AI while writing, it is worth knowing [Google's policy on AI content](/en/yapay-zeka-icerik-google-politikasi).",
+    "Content that adds nothing beyond a summary of other articles gives no reason to rank. Add your own tests, client questions, screenshots and decision criteria. I explain how I make this visible in [content for E-E-A-T](/en/what-is-eeat). If you use AI while writing, it is worth knowing [Google's policy on AI content](/en/google-ai-generated-content-policy).",
     {
      "kutu": {
       "tur": "not",
@@ -318,11 +318,11 @@
     {
      "alt": "7. Add internal links with descriptive anchor text"
     },
-    "Link the post to the main page on the same topic and to related articles, and link to the post from the main page too. The anchor text should describe the target page; avoid phrases like “click here”. I cover the structure in [internal linking](/en/ic-linkleme) and [topical authority](/en/topical-authority).",
+    "Link the post to the main page on the same topic and to related articles, and link to the post from the main page too. The anchor text should describe the target page; avoid phrases like “click here”. I cover the structure in [internal linking](/en/internal-linking-strategy) and [topical authority](/en/topical-authority).",
     {
      "alt": "8. Use images where they add meaning, with the right settings"
     },
-    "A screenshot, diagram or original photo carries more information than a stock image. Use alt text that describes the image, a descriptive file name and compressed modern formats. Technical details are in [image SEO](/en/gorsel-seo).",
+    "A screenshot, diagram or original photo carries more information than a stock image. Use alt text that describes the image, a descriptive file name and compressed modern formats. Technical details are in [image SEO](/en/image-seo).",
     {
      "alt": "9. Write a meta description that summarises the page"
     },
@@ -343,7 +343,7 @@
     {
      "alt": "12. Use a short URL and Article structured data"
     },
-    "Choose a short URL that describes the topic, without dates; on Turkish sites transliterating characters such as ş to s is usually more practical; the principles are in [URL structure](/en/url-yapisi-seo). Add headline, author, datePublished and dateModified to your Article or BlogPosting markup. You can build the markup with the [schema generator](/en/schema-generator) and find the rules in the [schema and structured data guide](/en/schema-yapisal-veri)."
+    "Choose a short URL that describes the topic, without dates; on Turkish sites transliterating characters such as ş to s is usually more practical; the principles are in [URL structure](/en/seo-friendly-url-structure). Add headline, author, datePublished and dateModified to your Article or BlogPosting markup. You can build the markup with the [schema generator](/en/schema-generator) and find the rules in the [schema and structured data guide](/en/schema-structured-data-guide)."
    ]
   },
   {

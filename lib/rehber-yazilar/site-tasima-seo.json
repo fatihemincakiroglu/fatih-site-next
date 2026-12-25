@@ -239,7 +239,7 @@
       ]
      }
     },
-    "Even when URLs stay put, a new template can break title tags, internal links, structured data or speed, so I recommend a pre-launch [technical SEO audit](/en/teknik-seo) for every migration."
+    "Even when URLs stay put, a new template can break title tags, internal links, structured data or speed, so I recommend a pre-launch [technical SEO audit](/en/technical-seo-guide) for every migration."
    ]
   },
   {
@@ -255,7 +255,7 @@
       "Record current positions for key queries, clicks per page and Core Web Vitals values."
      ]
     },
-    "Without this benchmark you cannot answer “did we drop, and by how much?” after launch. The [SEO reporting guide](/en/seo-raporlama) explains which metrics to keep, and the [Core Web Vitals thresholds](/en/core-web-vitals-2025) give you a reference point for speed.",
+    "Without this benchmark you cannot answer “did we drop, and by how much?” after launch. The [SEO reporting guide](/en/seo-reporting-guide) explains which metrics to keep, and the [Core Web Vitals thresholds](/en/core-web-vitals-2025) give you a reference point for speed.",
     "Keep staging behind a password or noindex, and confirm those blocks are removed at go-live; a forgotten noindex or robots.txt block is one of the costliest migration mistakes."
    ]
   },
@@ -277,7 +277,7 @@
     {
      "kod": "RewriteEngine On\nRewriteCond %{HTTP_HOST} ^(www\\.)?oldbrand\\.com$ [NC]\nRewriteRule ^(.*)$ https://www.newbrand.com/$1 [R=301,L]"
     },
-    "If the URL structure changes too, you need to define the map's rows individually at server or platform level. Category, product and filter URLs need separate handling, as covered in the [e-commerce SEO guide](/en/e-ticaret-seo)."
+    "If the URL structure changes too, you need to define the map's rows individually at server or platform level. Category, product and filter URLs need separate handling, as covered in the [e-commerce SEO guide](/en/ecommerce-seo-guide)."
    ]
   },
   {
@@ -308,7 +308,7 @@
      "alt": "Sitemaps and internal links"
     },
     "The new XML sitemap should list only new, canonical URLs returning a 200 status code, submitted to the new Search Console property. Temporarily keeping a sitemap of the old URLs can help Google discover the redirects faster. Update internal links to point straight at the new URLs rather than through redirects.",
-    "The url and @id fields in structured data are easy to miss; the [schema structured data guide](/en/schema-yapisal-veri) explains how to set them up. Also update the website address in Google Business Profile, your social profiles and ad destination URLs; for local businesses this step belongs alongside the [local SEO guide](/en/yerel-seo)."
+    "The url and @id fields in structured data are easy to miss; the [schema structured data guide](/en/schema-structured-data-guide) explains how to set them up. Also update the website address in Google Business Profile, your social profiles and ad destination URLs; for local businesses this step belongs alongside the [local SEO guide](/en/local-seo-guide)."
    ]
   },
   {

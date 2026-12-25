@@ -1,3 +1,4 @@
+import { enYol, trSlug } from '../lib/en-sluglar'
 import { useState, useRef, useEffect } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -53,7 +54,8 @@ function resolveAltPath(asPath, isEn) {
 
   // Blog yazısı / rehber: aynı slug, yalnızca /en öneki değişir
   const m = cleanPath.match(/^(\/en)?\/([a-z0-9-]+)$/)
-  if (m && ICERIK_SLUGLARI.has(m[2])) return isEn ? `/${m[2]}` : `/en/${m[2]}`
+  const s = m && (m[1] ? trSlug(m[2]) : m[2])
+  if (m && ICERIK_SLUGLARI.has(s)) return isEn ? `/${s}` : enYol(s)
 
   // Static routes: use the pathname-based map
   if (isEn) return EN_TO_TR[cleanPath] || '/'

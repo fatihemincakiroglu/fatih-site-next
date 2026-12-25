@@ -123,7 +123,7 @@
    "baslik": null,
    "paragraflar": [
     "Seeing \"Crawled - currently not indexed\" in the Page indexing report of Google Search Console worries site owners more than almost any other status. Googlebot visited the page, read it, and decided it was not worth showing in search results. There is no technical block here; there is a decision.",
-    "This article explains what the status means, how it differs from \"Discovered - currently not indexed\", what to check for each type of URL, and how long to wait after fixing it. For the broader crawling and indexing logic, the [technical SEO guide](/en/teknik-seo) is a good starting point.",
+    "This article explains what the status means, how it differs from \"Discovered - currently not indexed\", what to check for each type of URL, and how long to wait after fixing it. For the broader crawling and indexing logic, the [technical SEO guide](/en/technical-seo-guide) is a good starting point.",
     {
      "alinti": "Short answer: \"Crawled - currently not indexed\" means Google crawled the page but chose not to index it. The fix is usually not a technical setting; it is giving the page unique value, consolidating duplicate and thin pages, and strengthening important pages with internal links. Requesting indexing again and again after a fix does not speed anything up."
     }
@@ -189,7 +189,7 @@
       "A new site or section: Google may keep indexing limited until it builds confidence in the site."
      ]
     },
-    "The pattern I meet most is templated pages at scale. If you launched hundreds of similar pages at once, also read [where programmatic SEO turns into doorway pages](/en/programatik-seo). I cover other common issues that affect indexing in [technical SEO mistakes](/en/teknik-seo-hatalari)."
+    "The pattern I meet most is templated pages at scale. If you launched hundreds of similar pages at once, also read [where programmatic SEO turns into doorway pages](/en/programmatic-seo). I cover other common issues that affect indexing in [technical SEO mistakes](/en/common-technical-seo-mistakes)."
    ]
   },
   {
@@ -205,14 +205,14 @@
       "Read the page as a searcher would: what does it offer that the competing results do not?"
      ]
     },
-    "On ecommerce sites this bucket usually swells with filter combinations and variant URLs; the [ecommerce SEO guide](/en/e-ticaret-seo) explains how to structure them."
+    "On ecommerce sites this bucket usually swells with filter combinations and variant URLs; the [ecommerce SEO guide](/en/ecommerce-seo-guide) explains how to structure them."
    ]
   },
   {
    "baslik": "Fixing it: consolidate, strengthen or deliberately exclude",
    "paragraflar": [
     "Make one of three decisions for every URL. The first is to consolidate: merge similar pages that serve the same intent into one strong page and 301-redirect the old ones. If you need to write many rules, the [301 redirect generator](/en/redirect-generator) saves time.",
-    "The second is to strengthen: add value the competition lacks to the page you want to rank, such as original information, examples, tables or frequently asked questions, and link to it with descriptive anchors from related categories, guides and articles. The intent-matching approach in the [content strategy guide](/en/icerik-stratejisi) helps you decide what to add.",
+    "The second is to strengthen: add value the competition lacks to the page you want to rank, such as original information, examples, tables or frequently asked questions, and link to it with descriptive anchors from related categories, guides and articles. The intent-matching approach in the [content strategy guide](/en/content-strategy-guide) helps you decide what to add.",
     "The third is to exclude deliberately: mark pages you do not expect search traffic for (internal search results, sort parameters, thin tag archives) with noindex or stop generating them, and remove them from the sitemap. Only canonical URLs you want indexed should stay in the sitemap.",
     "After the changes, you can request indexing for a few critical URLs in URL Inspection. Google's documentation notes that there is a quota for individual URL submissions, that requesting the same URL repeatedly will not get it crawled faster, and that crawling can take from a few days to a few weeks."
    ]
@@ -220,8 +220,8 @@
   {
    "baslik": "When to worry and when to wait",
    "paragraflar": [
-    "The number on its own means little; what matters is which pages are listed and which way the trend is going. If your product or service pages and revenue-driving categories sit in this list for good, the problem is serious. If it holds tag archives and parameter URLs, the system is often working as intended. On newly launched sites, the [new website SEO checklist](/en/yeni-site-seo-kontrol-listesi) helps prevent this picture.",
-    "A clear jump in the total around a core update may relate to the overall quality assessment of the site; in that case, work through the [core update traffic drop diagnosis checklist](/en/cekirdek-guncelleme-trafik-dususu) as well. Do not expect page speed alone to fix indexing, though a [Core Web Vitals review](/en/core-web-vitals-2025) still helps on heavy templates.",
+    "The number on its own means little; what matters is which pages are listed and which way the trend is going. If your product or service pages and revenue-driving categories sit in this list for good, the problem is serious. If it holds tag archives and parameter URLs, the system is often working as intended. On newly launched sites, the [new website SEO checklist](/en/new-website-seo-checklist) helps prevent this picture.",
+    "A clear jump in the total around a core update may relate to the overall quality assessment of the site; in that case, work through the [core update traffic drop diagnosis checklist](/en/traffic-drop-after-core-update) as well. Do not expect page speed alone to fix indexing, though a [Core Web Vitals review](/en/core-web-vitals-2025) still helps on heavy templates.",
     "For large stores where this bucket reaches thousands of URLs, I build a template-level clean-up plan as part of [ecommerce SEO consulting](/en/ecommerce-seo-consulting). If you are unsure where to start on your own site, we can look at it together through [SEO consulting](/en/seo-consulting); just [book a short intro call](/en/book-a-call)."
    ]
   }

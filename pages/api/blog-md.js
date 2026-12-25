@@ -1,3 +1,4 @@
+import { enYol, trSlug } from '../../lib/en-sluglar'
 // Markdown sürümleri. next.config.mjs içindeki rewrite'lar buraya getirir:
 //   /slug.md, /en/slug.md → slug bir blog yazısıysa blog, rehberse rehber Markdown'ı
 import { ICERIKLER } from '../../lib/blog-icerikler'
@@ -8,8 +9,9 @@ import { blogMarkdown, rehberMarkdown } from '../../lib/blog-markdown'
 const SITE = 'https://fatihemincakiroglu.com'
 
 export default function handler(req, res) {
-  const slug = String(req.query.slug || '')
   const isEn = req.query.lang === 'en'
+  // EN adreste İngilizce slug gelir (/en/<en-slug>.md); içerik TR slug ile saklanıyor
+  const slug = isEn ? trSlug(String(req.query.slug || '')) : String(req.query.slug || '')
   // Adresler düz olduğu için tür slug'dan bulunur (blog ve rehber slug'ları çakışmaz)
   const rehber = req.query.tur === 'rehber' || (!YAYINDAKI_BLOG_SLUGS.includes(slug) && YAYINDAKI_REHBER_SLUGS.includes(slug))
 
@@ -20,7 +22,7 @@ export default function handler(req, res) {
     return res.send('Not found')
   }
 
-  const yol = isEn ? `en/${slug}` : slug
+  const yol = isEn ? enYol(slug).slice(1) : slug
   res.setHeader('Content-Type', 'text/markdown; charset=utf-8')
   // Google bu dosyayı HTML sayfanın kopyası saymasın: canonical HTML sayfayı gösterir.
   res.setHeader('Link', `<${SITE}/${yol}>; rel="canonical"`)

@@ -215,7 +215,7 @@
       ]
      }
     },
-    "If the results show a map pack, the intent is local and the work shifts to [local SEO](/en/yerel-seo); if product listings dominate, you need a commercial category page."
+    "If the results show a map pack, the intent is local and the work shifts to [local SEO](/en/local-seo-guide); if product listings dominate, you need a commercial category page."
    ]
   },
   {
@@ -288,7 +288,7 @@
    "paragraflar": [
     "Clustering groups keywords that share an intent into the target of a single page. My practical test: search both keywords; if much of the first page overlaps, Google treats them as the same need and one page can serve both. If the results are completely different, you need separate pages.",
     "Each cluster has a primary keyword (setting the title and H1) and supporting keywords, which usually become subheadings and FAQ entries. Splitting one cluster across two pages makes them weaken each other, known as cannibalisation.",
-    "In online stores, clusters shape the category tree and decide which filter combinations deserve their own page; see the [e-commerce SEO guide](/en/e-ticaret-seo)."
+    "In online stores, clusters shape the category tree and decide which filter combinations deserve their own page; see the [e-commerce SEO guide](/en/ecommerce-seo-guide)."
    ]
   },
   {
@@ -312,20 +312,20 @@
    "baslik": "How do you turn a keyword list into a content plan?",
    "paragraflar": [
     "I put the clusters in a sheet with a URL, page type, primary and supporting keywords, priority and status (update existing / write new) for each. If an existing page already serves a cluster, I update it instead of creating another.",
-    "Informational clusters go to guides and blog posts; commercial and transactional ones go to service and category pages, and keyword-rich internal links from guides to service pages connect the two. The [content strategy guide](/en/icerik-stratejisi) explains topic clusters and publishing calendars; for hands-on help, see the [content strategy service](/en/content-strategy)."
+    "Informational clusters go to guides and blog posts; commercial and transactional ones go to service and category pages, and keyword-rich internal links from guides to service pages connect the two. The [content strategy guide](/en/content-strategy-guide) explains topic clusters and publishing calendars; for hands-on help, see the [content strategy service](/en/content-strategy)."
    ]
   },
   {
    "baslik": "Does keyword research change for AI search?",
    "paragraflar": [
     "In Google AI Overviews, AI Mode and assistants such as ChatGPT, Gemini and Perplexity, people ask longer, more conversational questions. There is no reliable volume data for these prompts comparable to Keyword Planner, so here I work with a question set rather than numbers.",
-    "I build the question set from customer questions, “People also ask” patterns and your clusters' supporting keywords, then ask these questions in assistants regularly to track whether your brand appears; the method is in the [GEO implementation guide](/en/geo-uygulama), and brand visibility is covered in the [ChatGPT brand visibility article](/en/chatgpt-marka-gorunurlugu). If the terminology is new to you, the [AI and GEO glossary](/en/ai-glossary) is a good place to start."
+    "I build the question set from customer questions, “People also ask” patterns and your clusters' supporting keywords, then ask these questions in assistants regularly to track whether your brand appears; the method is in the [GEO implementation guide](/en/geo-implementation-guide), and brand visibility is covered in the [ChatGPT brand visibility article](/en/brand-visibility-in-chatgpt). If the terminology is new to you, the [AI and GEO glossary](/en/ai-glossary) is a good place to start."
    ]
   },
   {
    "baslik": "How do you track keyword performance?",
    "paragraflar": [
-    "After a page goes live, I use the page filter in Search Console to see which queries it earns impressions for. Queries you did not target but appear for signal sections to add or a new cluster to plan. To judge rankings together with clicks and conversions rather than on their own, use the KPI structure in the [SEO reporting guide](/en/seo-raporlama).",
+    "After a page goes live, I use the page filter in Search Console to see which queries it earns impressions for. Queries you did not target but appear for signal sections to add or a new cluster to plan. To judge rankings together with clicks and conversions rather than on their own, use the KPI structure in the [SEO reporting guide](/en/seo-reporting-guide).",
     "If you want an intent analysis, clusters and a priority table for your own market, I do this as the first step of [SEO consulting](/en/seo-consulting); you can reach me through the [contact page](/en/contact)."
    ]
   }

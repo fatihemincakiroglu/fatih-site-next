@@ -310,7 +310,7 @@
       }
      }
     },
-    "Neither replaces the other. I cover which metrics belong in a report in [SEO KPIs](/en/seo-kpi) and reading them with GA4 in [GA4 for SEO tracking](/en/ga4-seo-takibi)."
+    "Neither replaces the other. I cover which metrics belong in a report in [SEO KPIs](/en/seo-kpi) and reading them with GA4 in [GA4 for SEO tracking](/en/ga4-reports-for-seo)."
    ]
   },
   {
@@ -443,7 +443,7 @@
     {
      "liste": [
       "Tracking only brand keywords. Non-brand, commercial terms give the real picture.",
-      "Leaving location at country level. For a clinic or law firm doing [local SEO](/en/yerel-seo), choose a city or district.",
+      "Leaving location at country level. For a clinic or law firm doing [local SEO](/en/local-seo-guide), choose a city or district.",
       "Skipping mobile. In many sectors a large share of searches come from mobile.",
       "Not tagging keywords. Without category, intent and page tags the report is unreadable.",
       "Reacting to one day's fluctuation. Decide on weekly trends."
@@ -453,7 +453,7 @@
      "kutu": {
       "tur": "ipucu",
       "baslik": "Separate keywords with AI Overviews",
-      "metin": "If clicks fall while your position holds, check whether the query shows an AI Overview. I cover this in [AI Overviews optimisation](/en/google-ai-overview-optimizasyonu) and [zero-click search](/en/zero-click-arama)."
+      "metin": "If clicks fall while your position holds, check whether the query shows an AI Overview. I cover this in [AI Overviews optimisation](/en/google-ai-overviews-optimization) and [zero-click search](/en/zero-click-search)."
      }
     }
    ]
@@ -461,7 +461,7 @@
   {
    "baslik": "Turning ranking data into a report",
    "paragraflar": [
-    "Position is not a goal on its own but a leading indicator of traffic and conversions. In reports, put position next to Search Console clicks and GA4 conversions. I explain the framework in the [SEO reporting guide](/en/seo-raporlama); for free starting options see [best free SEO tools](/en/en-iyi-ucretsiz-seo-araclari).",
+    "Position is not a goal on its own but a leading indicator of traffic and conversions. In reports, put position next to Search Console clicks and GA4 conversions. I explain the framework in the [SEO reporting guide](/en/seo-reporting-guide); for free starting options see [best free SEO tools](/en/best-free-seo-tools).",
     "If you want to set up tracking and reporting together, see the [performance and growth service](/en/performance-growth), the scope of [SEO consulting](/en/seo-consulting) or [book an intro call](/en/book-a-call)."
    ]
   }
@@ -503,7 +503,7 @@
   },
   {
    "s": "How much do rankings fluctuate after Google updates?",
-   "c": "During core updates you may see fluctuation for a few weeks. Rather than making hasty changes, wait for the update to finish. Details in [core updates and traffic drops](/en/cekirdek-guncelleme-trafik-dususu)."
+   "c": "During core updates you may see fluctuation for a few weeks. Rather than making hasty changes, wait for the update to finish. Details in [core updates and traffic drops](/en/traffic-drop-after-core-update)."
   },
   {
    "s": "Does a classic rank tracker measure visibility in ChatGPT?",

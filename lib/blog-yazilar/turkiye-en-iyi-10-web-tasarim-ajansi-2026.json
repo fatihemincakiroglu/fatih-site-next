@@ -494,7 +494,7 @@
   {
    "baslik": "What to Check for SEO-Friendly Web Design",
    "paragraflar": [
-    "A visually attractive site does not automatically mean a site that is visible in search. Ask about each criterion below at the proposal stage; to see the pre-launch checks step by step, share the [new website SEO checklist](/en/yeni-site-seo-kontrol-listesi) with the agency.",
+    "A visually attractive site does not automatically mean a site that is visible in search. Ask about each criterion below at the proposal stage; to see the pre-launch checks step by step, share the [new website SEO checklist](/en/new-website-seo-checklist) with the agency.",
     {
      "tablo": {
       "basliklar": [
@@ -511,7 +511,7 @@
        [
         "URL structure",
         "Short, meaningful, stable addresses reduce the need for later migrations",
-        "A sitemap plan and a [URL structure](/en/url-yapisi-seo) proposal"
+        "A sitemap plan and a [URL structure](/en/seo-friendly-url-structure) proposal"
        ],
        [
         "Redirect plan",
@@ -536,7 +536,7 @@
       ]
      }
     },
-    "If WordPress is the choice, the [WordPress site speed](/en/wordpress-site-hizi) article covers how themes and plugins affect speed."
+    "If WordPress is the choice, the [WordPress site speed](/en/speed-up-wordpress) article covers how themes and plugins affect speed."
    ]
   },
   {
@@ -554,7 +554,7 @@
       "In whose name will the domain, hosting and source code be registered?"
      ]
     },
-    "In migrations the redirect plan is the most often skipped item; check it against the [site migration SEO guide](/en/site-tasima-seo) and build rules with the [redirect generator](/en/redirect-generator).",
+    "In migrations the redirect plan is the most often skipped item; check it against the [site migration SEO guide](/en/site-migration-seo-guide) and build rules with the [redirect generator](/en/redirect-generator).",
     {
      "kutu": {
       "tur": "uyari",
@@ -578,7 +578,7 @@
       {
        "ikon": "🛒",
        "baslik": "E-commerce and integrations",
-       "metin": "Payment, shipping, ERP or marketplace integrations add work compared with a corporate site. The [e-commerce SEO guide](/en/e-ticaret-seo) can help with platform choice."
+       "metin": "Payment, shipping, ERP or marketplace integrations add work compared with a corporate site. The [e-commerce SEO guide](/en/ecommerce-seo-guide) can help with platform choice."
       },
       {
        "ikon": "🧩",
@@ -628,7 +628,7 @@
       }
      }
     },
-    "Either way, an independent technical SEO check before launch reduces risk; the [technical SEO guide](/en/teknik-seo) summarises it. See also [how to choose an SEO agency](/en/seo-ajansi-nasil-secilir) and [Turkey's best 10 digital marketing agencies](/en/turkiye-en-iyi-10-dijital-pazarlama-ajansi-2026).",
+    "Either way, an independent technical SEO check before launch reduces risk; the [technical SEO guide](/en/technical-seo-guide) summarises it. See also [how to choose an SEO agency](/en/how-to-choose-an-seo-agency) and [Turkey's best 10 digital marketing agencies](/en/best-10-digital-marketing-agencies-in-turkey-2026).",
     "If you want to plan the SEO side of your new site or redesign together with your agency, see my [SEO consulting](/en/seo-consulting) service or [book a free intro call](/en/book-a-call).",
     "The information in this list is not advice or a commitment. Verify proposals, references, service scope and contract terms directly with the agency concerned."
    ]

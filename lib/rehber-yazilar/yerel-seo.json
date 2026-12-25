@@ -193,7 +193,7 @@
    "baslik": "Google Business Profile: the foundation of local SEO, not the whole of it",
    "paragraflar": [
     "Setup, verification, category choice, photos and suspension risks are a separate topic, and I will not repeat them here. The key point for local SEO is that the profile does not work in isolation. Google compares what your profile says with your website and other sources, and contradictions reduce trust.",
-    "Because the profile's Q&A feature has been removed, the answers to questions customers ask now need to live in profile attributes, service descriptions and FAQ content on your website. That content feeds Google's AI features as well as assistants such as ChatGPT, Gemini or Perplexity that can cite web sources. To see how assistants currently describe your business, run the [ChatGPT brand visibility](/en/chatgpt-marka-gorunurlugu) test."
+    "Because the profile's Q&A feature has been removed, the answers to questions customers ask now need to live in profile attributes, service descriptions and FAQ content on your website. That content feeds Google's AI features as well as assistants such as ChatGPT, Gemini or Perplexity that can cite web sources. To see how assistants currently describe your business, run the [ChatGPT brand visibility](/en/brand-visibility-in-chatgpt) test."
    ]
   },
   {
@@ -213,7 +213,7 @@
      ]
     },
     "If you create pages for areas where you have no physical address, add concrete evidence that you genuinely serve them, such as completed jobs or local conditions that affect the service.",
-    "The pages also need to be crawlable, fast and well linked internally; I cover that in the [technical SEO fundamentals](/en/teknik-seo) guide. When deciding which area and service combinations deserve a page, use [keyword research](/en/anahtar-kelime-arastirmasi) to pick the ones with real search demand."
+    "The pages also need to be crawlable, fast and well linked internally; I cover that in the [technical SEO fundamentals](/en/technical-seo-guide) guide. When deciding which area and service combinations deserve a page, use [keyword research](/en/keyword-research-guide) to pick the ones with real search demand."
    ]
   },
   {
@@ -234,7 +234,7 @@
      ]
     },
     "Rather than opening listings on hundreds of low-quality directories, choose the platforms your customers actually use and that you can keep up to date. Set one address format and use it everywhere.",
-    "Marking up business details on your site with schema.org LocalBusiness, or a more specific subtype, makes NAP machine-readable. The relevant properties and how to connect entities with @id are covered in the [schema structured data guide](/en/schema-yapisal-veri)."
+    "Marking up business details on your site with schema.org LocalBusiness, or a more specific subtype, makes NAP machine-readable. The relevant properties and how to connect entities with @id are covered in the [schema structured data guide](/en/schema-structured-data-guide)."
    ]
   },
   {
@@ -263,7 +263,7 @@
       "A genuinely useful local guide or resource page"
      ]
     },
-    "Buying links or collecting them in bulk from irrelevant sites is risky. I explain which links carry value and how to earn them through digital PR in the [backlink and digital PR guide](/en/backlink-dijital-pr). Even without a link, being named in trusted sources helps AI assistants recognise your business, which the [GEO implementation guide](/en/geo-uygulama) covers."
+    "Buying links or collecting them in bulk from irrelevant sites is risky. I explain which links carry value and how to earn them through digital PR in the [backlink and digital PR guide](/en/backlink-digital-pr-guide). Even without a link, being named in trusted sources helps AI assistants recognise your business, which the [GEO implementation guide](/en/geo-implementation-guide) covers."
    ]
   },
   {
@@ -277,7 +277,7 @@
       "**Visibility by location:** local rank tracking tools that plot rankings across points in your service area on a map, compared with competitors."
      ]
     },
-    "Finally, tie it to the business metric that matters: booked calls, form submissions, store visits. The [SEO reporting guide](/en/seo-raporlama) shows how to build that report.",
+    "Finally, tie it to the business metric that matters: booked calls, form submissions, store visits. The [SEO reporting guide](/en/seo-reporting-guide) shows how to build that report.",
     "If you would like a second pair of eyes on your local visibility, see the scope on my [SEO consulting](/en/seo-consulting) page or [book a free intro call](/en/book-a-call)."
    ]
   }

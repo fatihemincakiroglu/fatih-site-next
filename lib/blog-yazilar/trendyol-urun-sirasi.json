@@ -232,7 +232,7 @@
       "metin": "The technical limits in this post come from Trendyol's integration documentation as of October 2026. Marketplace rules are the platform's own decision and can change; treat the current rules in your seller panel and Trendyol Academy as the reference."
      }
     },
-    "Whether to sell on Trendyol or grow your own site is a separate decision, covered in [Trendyol store or your own site](/en/trendyol-magazasi-mi-kendi-site-mi). The focus here is the product page inside Trendyol."
+    "Whether to sell on Trendyol or grow your own site is a separate decision, covered in [Trendyol store or your own site](/en/trendyol-store-or-own-website). The focus here is the product page inside Trendyol."
    ]
   },
   {
@@ -261,7 +261,7 @@
       }
      }
     },
-    "To find which phrases are used, look at Trendyol search suggestions, competitor titles and your own customer questions. The general method is in the [keyword research guide](/en/anahtar-kelime-arastirmasi)."
+    "To find which phrases are used, look at Trendyol search suggestions, competitor titles and your own customer questions. The general method is in the [keyword research guide](/en/keyword-research-guide)."
    ]
   },
   {
@@ -332,7 +332,7 @@
    "baslik": "Product descriptions: what to write on a marketplace",
    "paragraflar": [
     "According to the docs, descriptions can be HTML and fairly long. But the question answered matters more than length. Include size and fit, material, use and care instructions, package contents and compatibility.",
-    "Copying manufacturer text unchanged does not set you apart from other sellers of the same product. Move recurring customer questions into the description. For a template and examples see [how to write product descriptions and category copy](/en/e-ticaret-urun-aciklamasi); the [content strategy guide](/en/icerik-stratejisi) helps decide which question the copy should answer."
+    "Copying manufacturer text unchanged does not set you apart from other sellers of the same product. Move recurring customer questions into the description. For a template and examples see [how to write product descriptions and category copy](/en/writing-product-descriptions); the [content strategy guide](/en/content-strategy-guide) helps decide which question the copy should answer."
    ]
   },
   {
@@ -380,7 +380,7 @@
       "No pending customer questions."
      ]
     },
-    "If you are preparing for November sales, see the [Black Friday SEO strategy](/en/black-friday-seo) for your own site's sale page. To grow the marketplace and your own site together, the [ecommerce SEO guide](/en/e-ticaret-seo) and [ecommerce SEO consulting](/en/ecommerce-seo-consulting) are good starting points; for product copy, see [content strategy services](/en/content-strategy) or [book an intro call](/en/book-a-call)."
+    "If you are preparing for November sales, see the [Black Friday SEO strategy](/en/black-friday-seo) for your own site's sale page. To grow the marketplace and your own site together, the [ecommerce SEO guide](/en/ecommerce-seo-guide) and [ecommerce SEO consulting](/en/ecommerce-seo-consulting) are good starting points; for product copy, see [content strategy services](/en/content-strategy) or [book an intro call](/en/book-a-call)."
    ]
   }
  ],
@@ -403,7 +403,7 @@
   },
   {
    "s": "Can I use the same content for Hepsiburada?",
-   "c": "Core product information can be the same, but each marketplace has different fields and rules. See the [Hepsiburada product page](/en/hepsiburada-urun-sayfasi) post for details."
+   "c": "Core product information can be the same, but each marketplace has different fields and rules. See the [Hepsiburada product page](/en/hepsiburada-product-page-optimization) post for details."
   },
   {
    "s": "Is it risky to change titles on existing products?",

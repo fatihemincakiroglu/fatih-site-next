@@ -237,7 +237,7 @@
       ]
      }
     },
-    "The last row is not a separate item in the documentation, but it is one of the costliest mistakes in audits: category links dropped from the mobile menu also weaken Google's path to those pages. To find what is missing on mobile, apply the crawl method in the [technical SEO guide](/en/teknik-seo) with a smartphone user agent."
+    "The last row is not a separate item in the documentation, but it is one of the costliest mistakes in audits: category links dropped from the mobile menu also weaken Google's path to those pages. To find what is missing on mobile, apply the crawl method in the [technical SEO guide](/en/technical-seo-guide) with a smartphone user agent."
    ]
   },
   {
@@ -311,15 +311,15 @@
   {
    "baslik": "How do Core Web Vitals affect mobile SEO?",
    "paragraflar": [
-    "Core Web Vitals thresholds are the same on mobile and desktop: LCP of 2.5 seconds, INP of 200 milliseconds and CLS of 0.1 or less count as \"good\". But because mobile devices and networks are slower, the same page often scores worse on mobile. If your site runs on WordPress, the steps I use for [WordPress site speed](/en/wordpress-site-hizi) also improve mobile scores.",
-    "On mobile, LCP is most often hurt by large hero images and slow server response, INP by heavy third-party scripts, and CLS by images without dimensions and late-loading banners. For measurement and fixes, see [Core Web Vitals 2025](/en/core-web-vitals-2025); speeding up heavy templates is part of my [performance and growth service](/en/performance-growth). To lighten hero images, see also the [image SEO optimization techniques](/en/gorsel-seo)."
+    "Core Web Vitals thresholds are the same on mobile and desktop: LCP of 2.5 seconds, INP of 200 milliseconds and CLS of 0.1 or less count as \"good\". But because mobile devices and networks are slower, the same page often scores worse on mobile. If your site runs on WordPress, the steps I use for [WordPress site speed](/en/speed-up-wordpress) also improve mobile scores.",
+    "On mobile, LCP is most often hurt by large hero images and slow server response, INP by heavy third-party scripts, and CLS by images without dimensions and late-loading banners. For measurement and fixes, see [Core Web Vitals 2025](/en/core-web-vitals-2025); speeding up heavy templates is part of my [performance and growth service](/en/performance-growth). To lighten hero images, see also the [image SEO optimization techniques](/en/image-seo)."
    ]
   },
   {
    "baslik": "Notes for sites with a separate mobile site (m.)",
    "paragraflar": [
     "If you still run a separate-URL mobile site such as m.example.com, the rules are stricter. Google says the desktop URL is always the canonical and the mobile URL its alternate; hreflang should point mobile to mobile and desktop to desktop, and error status codes should match on both versions.",
-    "Because maintenance cost and error risk are high, I usually recommend moving a separate mobile site to responsive design; since that is a URL change, it should follow the redirect plan in the [site migration SEO guide](/en/site-tasima-seo).",
+    "Because maintenance cost and error risk are high, I usually recommend moving a separate mobile site to responsive design; since that is a URL change, it should follow the redirect plan in the [site migration SEO guide](/en/site-migration-seo-guide).",
     "A large share of mobile searches carries local intent; for businesses such as clinics, law firms or shops, keeping the mobile page consistent with your [Google Business Profile](/en/google-business-profile) also matters. For clinics I run this work within [healthcare SEO](/en/healthcare-seo). If you want to see what is missing from your mobile version, I can take a look through [SEO consulting](/en/seo-consulting); let's set up a [short call](/en/book-a-call)."
    ]
   }

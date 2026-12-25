@@ -77,7 +77,7 @@ export default function SerpOnizleme(props) {
     baslik: 'SERP Preview & Title Length Checker',
     metaBaslik: 'SERP Preview and Title Length Checker | Free SEO Tool',
     metaDesc: 'See how your title and meta description may look in Google on desktop and mobile. Measure pixel width and see where your text gets cut off.',
-    giris: 'Type a title, meta description and URL, or fetch them from a live page, to see a Google-style result on desktop and mobile. Width is measured in pixels, the way truncation actually works, not just in characters. For the bigger picture of search result features, see the [featured snippets and SERP features article](/en/featured-snippet-serp-ozellikleri).',
+    giris: 'Type a title, meta description and URL, or fetch them from a live page, to see a Google-style result on desktop and mobile. Width is measured in pixels, the way truncation actually works, not just in characters. For the bigger picture of search result features, see the [featured snippets and SERP features article](/en/featured-snippets-and-serp-features).',
     adimlar: [
       'Enter your title, meta description and page URL, or paste a live URL and press **Fetch** to load them.',
       'Switch between desktop and mobile. The bars show pixel width against an approximate limit; red means the text will likely be cut off with "...".',

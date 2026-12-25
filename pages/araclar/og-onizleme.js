@@ -143,7 +143,7 @@ export default function OgOnizleme(props) {
     baslik: 'Open Graph Preview and Checker',
     metaBaslik: 'Open Graph Preview | Free SEO Tool',
     metaDesc: 'Preview how your page looks when shared on WhatsApp, LinkedIn, X, Facebook and Google. Find missing og tags and image problems.',
-    giris: 'See how a page may look when it is shared on WhatsApp, LinkedIn, X, Facebook and in Google. The tool reads the Open Graph and Twitter tags, lists missing or broken ones and suggests values. For pixel width of titles in Google use the [SERP preview tool](/en/serp-preview); for writing rules see [meta title and description guidelines](/en/meta-baslik-aciklama-kurallari).',
+    giris: 'See how a page may look when it is shared on WhatsApp, LinkedIn, X, Facebook and in Google. The tool reads the Open Graph and Twitter tags, lists missing or broken ones and suggests values. For pixel width of titles in Google use the [SERP preview tool](/en/serp-preview); for writing rules see [meta title and description guidelines](/en/meta-title-and-description-rules).',
     adimlar: [
       'Enter the page address and press **Fetch**. For a page that is not live yet, switch to **Paste HTML** and paste the source code.',
       'Check the previews: each platform crops the image and cuts the title differently. Cut-off points are approximate.',

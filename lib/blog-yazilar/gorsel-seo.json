@@ -179,7 +179,7 @@
    "baslik": null,
    "paragraflar": [
     "Images can bring traffic from Google Images, and they are also among the elements that affect page speed most. Google's own documentation says images are often the largest contributor to overall page size. Image SEO is therefore about both visibility and performance.",
-    "This article covers 10 techniques based on Google's image SEO best practices documentation. The speed side is covered in detail in the [Core Web Vitals article](/en/core-web-vitals-2025), and the wider technical foundation in the [technical SEO guide](/en/teknik-seo).",
+    "This article covers 10 techniques based on Google's image SEO best practices documentation. The speed side is covered in detail in the [Core Web Vitals article](/en/core-web-vitals-2025), and the wider technical foundation in the [technical SEO guide](/en/technical-seo-guide).",
     {
      "alinti": "Short answer: Add images with the HTML img element, give them descriptive alt text and meaningful file names, and serve the right size in efficient formats such as WebP or AVIF with srcset. Lazy-load images below the fold but never the LCP image. Image sitemaps and structured data help Google find images and display them correctly."
     }
@@ -209,7 +209,7 @@
     {
      "alt": "2. Write descriptive alt text"
     },
-    "Google calls alt text the most important metadata for an image; it helps Google understand the subject and is essential for screen reader users. Describe the image briefly and in context, and do not stuff keywords. I show the role of alt text for portfolio driven businesses in [SEO tactics for architecture firms](/en/mimarlik-ofisi-seo).",
+    "Google calls alt text the most important metadata for an image; it helps Google understand the subject and is essential for screen reader users. Describe the image briefly and in context, and do not stuff keywords. I show the role of alt text for portfolio driven businesses in [SEO tactics for architecture firms](/en/seo-for-architecture-firms).",
     {
      "karsilastir": {
       "sol": {
@@ -300,18 +300,18 @@
     {
      "alt": "7. Use lazy loading, except for the LCP image"
     },
-    "For images below the fold, the browser's built-in loading=\"lazy\" attribute is enough, and because the src is in the HTML Google still sees the image. The large image in the first screen is often the LCP element, and lazy-loading it delays LCP. Load it normally and prioritise it with fetchpriority=\"high\". On mobile, do not hide primary content behind lazy loading that waits for user interaction either; see [mobile SEO](/en/mobil-seo).",
+    "For images below the fold, the browser's built-in loading=\"lazy\" attribute is enough, and because the src is in the HTML Google still sees the image. The large image in the first screen is often the LCP element, and lazy-loading it delays LCP. Load it normally and prioritise it with fetchpriority=\"high\". On mobile, do not hide primary content behind lazy loading that waits for user interaction either; see [mobile SEO](/en/mobile-seo).",
     {
      "kutu": {
       "tur": "uyari",
       "baslik": "Check WordPress and off-the-shelf themes",
-      "metin": "Some themes and plugins add lazy loading to every image on the page, including the hero image. Check in PageSpeed Insights whether the LCP element is lazy-loaded. For other speed steps, see [speeding up WordPress](/en/wordpress-site-hizi)."
+      "metin": "Some themes and plugins add lazy loading to every image on the page, including the hero image. Check in PageSpeed Insights whether the LCP element is lazy-loaded. For other speed steps, see [speeding up WordPress](/en/speed-up-wordpress)."
      }
     },
     {
      "alt": "8. Place images next to relevant text"
     },
-    "Google recommends using images on pages about the same topic and near related text, and the page title and description may be used in image results. That is why supporting product images with a proper product description matters; see [writing ecommerce product descriptions](/en/e-ticaret-urun-aciklamasi). Reusing the same image URL across pages also makes caching easier for Google. I explain how original photos and descriptions set listing pages apart in [SEO tactics for real estate websites](/en/emlak-seo)."
+    "Google recommends using images on pages about the same topic and near related text, and the page title and description may be used in image results. That is why supporting product images with a proper product description matters; see [writing ecommerce product descriptions](/en/writing-product-descriptions). Reusing the same image URL across pages also makes caching easier for Google. I explain how original photos and descriptions set listing pages apart in [SEO tactics for real estate websites](/en/real-estate-seo)."
    ]
   },
   {
@@ -327,13 +327,13 @@
     {
      "alt": "10. Add structured data and image metadata"
     },
-    "In markup such as Product, Article or Recipe, the image property is required for rich result eligibility. If you license images, ImageObject lets you provide license, acquireLicensePage, creator, creditText and copyrightNotice; Google says markup that includes license can make an image eligible for the Licensable badge, though display is not assured. See the [schema and structured data guide](/en/schema-yapisal-veri) for types and the [schema generator](/en/schema-generator) for code."
+    "In markup such as Product, Article or Recipe, the image property is required for rich result eligibility. If you license images, ImageObject lets you provide license, acquireLicensePage, creator, creditText and copyrightNotice; Google says markup that includes license can make an image eligible for the Licensable badge, though display is not assured. See the [schema and structured data guide](/en/schema-structured-data-guide) for types and the [schema generator](/en/schema-generator) for code."
    ]
   },
   {
    "baslik": "Which sites should prioritise image SEO?",
    "paragraflar": [
-    "Traffic from image search is not equally valuable in every sector. Ecommerce, furniture, fashion, travel and recipe sites, where appearance drives the decision, benefit most. On these sites, plan image optimisation together with the catalogue structure in the [ecommerce SEO guide](/en/e-ticaret-seo); if you also use video, the [video SEO](/en/video-seo) article complements this one.",
+    "Traffic from image search is not equally valuable in every sector. Ecommerce, furniture, fashion, travel and recipe sites, where appearance drives the decision, benefit most. On these sites, plan image optimisation together with the catalogue structure in the [ecommerce SEO guide](/en/ecommerce-seo-guide); if you also use video, the [video SEO](/en/video-seo) article complements this one.",
     "For stores with thousands of product images I handle this at template level; see [ecommerce SEO consulting](/en/ecommerce-seo-consulting) and, for the speed side, [performance and growth](/en/performance-growth), or simply [book an intro call](/en/book-a-call)."
    ]
   }

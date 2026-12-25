@@ -1,3 +1,4 @@
+import { enYol } from '../../lib/en-sluglar'
 import Link from 'next/link';
 import { useRouter } from 'next/router';
 import Head from 'next/head';
@@ -81,7 +82,7 @@ export default function BlogPost(props) {
   const sss = (veri ? (isEn ? veri.sss_en : veri.sss_tr) : null) || []
   const sssBaslik = isEn ? 'Frequently Asked Questions' : 'Sıkça Sorulan Sorular'
   const sure = veri?.sure || '10'
-  const canonicalUrl = `https://fatihemincakiroglu.com/${isEn ? 'en/' : ''}${slug}`
+  const canonicalUrl = `https://fatihemincakiroglu.com${isEn ? enYol(slug) : `/${slug}`}`
   // Meta başlık biçimi: "Konu | Kategori" (en fazla 54 karakter, iki nokta yok).
   // Konu: meta_baslik_tr/en; kategori: yazının blog kategorisi (pages/blog.js).
   const kategoriAdi = KATEGORI_ADI[isEn ? 'en' : 'tr'][YAZILAR.find(y => y.slug === slug)?.kategori] || 'Blog'
@@ -90,7 +91,7 @@ export default function BlogPost(props) {
   // Yayın ve güncelleme tarihleri: lib/blog-meta.js
   const meta = getBlogMeta(slug)
   const guncelleme = meta ? ayYil(meta.guncelleme || meta.yayin, isEn) : (isEn ? 'July 2026' : 'Temmuz 2026')
-  const mdUrl = `https://fatihemincakiroglu.com/${isEn ? 'en/' : ''}${slug}.md`
+  const mdUrl = `https://fatihemincakiroglu.com${isEn ? enYol(slug) : `/${slug}`}.md`
   // Kapak görseli (opsiyonel): lib/blog-kapaklar.js. Yoksa site geneli og-image kullanılır.
   const kapak = getBlogKapak(slug, isEn)
   const kapakUrl = kapak ? `https://fatihemincakiroglu.com${kapak}` : null
@@ -484,7 +485,7 @@ export default function BlogPost(props) {
                 {ilgiliYazilar.map((y) => {
                   const yKapak = getBlogKapak(y.slug, isEn)
                   return (
-                  <Link key={y.slug} href={isEn ? `/en/${y.slug}` : `/${y.slug}`} style={{ textDecoration: 'none', background: '#fff', borderRadius: '12px', border: '1px solid #eee', display: 'flex', flexDirection: 'column', overflow: 'hidden', transition: 'transform 0.2s, box-shadow 0.2s' }}
+                  <Link key={y.slug} href={isEn ? enYol(y.slug) : `/${y.slug}`} style={{ textDecoration: 'none', background: '#fff', borderRadius: '12px', border: '1px solid #eee', display: 'flex', flexDirection: 'column', overflow: 'hidden', transition: 'transform 0.2s, box-shadow 0.2s' }}
                     onMouseEnter={e => { e.currentTarget.style.transform = 'translateY(-2px)'; e.currentTarget.style.boxShadow = '0 8px 20px rgba(0,0,0,0.06)' }}
                     onMouseLeave={e => { e.currentTarget.style.transform = 'none'; e.currentTarget.style.boxShadow = 'none' }}>
                     {yKapak && (

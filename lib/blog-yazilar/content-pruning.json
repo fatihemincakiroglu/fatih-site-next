@@ -223,7 +223,7 @@
   {
    "baslik": "What is content pruning and which sites need it?",
    "paragraflar": [
-    "Pruning usually comes up when hundreds of old posts have piled up, when several pages on one topic split each other's rankings, or after a [traffic drop following a core update](/en/cekirdek-guncelleme-trafik-dususu) that calls for a quality review.",
+    "Pruning usually comes up when hundreds of old posts have piled up, when several pages on one topic split each other's rankings, or after a [traffic drop following a core update](/en/traffic-drop-after-core-update) that calls for a quality review.",
     "The goal is not fewer pages but every page earning its place. Google's helpful content documentation states that removing lots of older content to make a site seem fresh will not help rankings. Pruning is for users and quality, not a freshness trick."
    ]
   },
@@ -267,7 +267,7 @@
       ]
      }
     },
-    "To collect this in one inventory with period comparisons, use the structure in the [SEO reporting guide](/en/seo-raporlama). Non-indexed pages are a good starting point too; [crawled but not indexed](/en/tarandi-dizine-eklenmemis) pages are often pruning candidates."
+    "To collect this in one inventory with period comparisons, use the structure in the [SEO reporting guide](/en/seo-reporting-guide). Non-indexed pages are a good starting point too; [crawled but not indexed](/en/crawled-currently-not-indexed) pages are often pruning candidates."
    ]
   },
   {
@@ -317,7 +317,7 @@
       "Remove the old URL from the sitemap."
      ]
     },
-    "The difference between redirect types is explained in [301 vs 302 redirects](/en/301-302-yonlendirme), and you can draft bulk rules with the [redirect generator](/en/redirect-generator). For large restructures where hundreds of URLs change, the mapping method in the [site migration SEO guide](/en/site-tasima-seo) is safer.",
+    "The difference between redirect types is explained in [301 vs 302 redirects](/en/301-vs-302-redirects), and you can draft bulk rules with the [redirect generator](/en/redirect-generator). For large restructures where hundreds of URLs change, the mapping method in the [site migration SEO guide](/en/site-migration-seo-guide) is safer.",
     "A mistake I often see is redirecting dozens of removed pages to the homepage. Users do not find what they wanted, and I regularly see such URLs reported as soft 404s in Search Console."
    ]
   },
@@ -362,7 +362,7 @@
      }
     },
     "A real update means fixing outdated facts, answering new questions, refreshing examples and screenshots, and checking sources. When that work is done, showing an updated date informs the reader. Changing one sentence and moving the date to today misleads them.",
-    "How to fit publishing and update cycles into a content calendar is covered in the [content strategy guide](/en/icerik-stratejisi). When restructuring updated posts, the [SEO-friendly blog post](/en/seo-uyumlu-blog-yazisi) checklist makes the job easier."
+    "How to fit publishing and update cycles into a content calendar is covered in the [content strategy guide](/en/content-strategy-guide). When restructuring updated posts, the [SEO-friendly blog post](/en/writing-seo-friendly-blog-posts) checklist makes the job easier."
    ]
   },
   {
@@ -377,7 +377,7 @@
       "Every change is logged with its date"
      ]
     },
-    "Effects are not immediate; Google needs time to recrawl and reassess pages. A change log is the only way to see what worked a few months later. For other steps that work alongside pruning, see [effective ways to increase organic traffic](/en/organik-trafigi-artirma-yollari).",
+    "Effects are not immediate; Google needs time to recrawl and reassess pages. A change log is the only way to see what worked a few months later. For other steps that work alongside pruning, see [effective ways to increase organic traffic](/en/ways-to-increase-organic-traffic).",
     "If you want to review a large content inventory together, we can build a pruning and update plan through my [content strategy service](/en/content-strategy). To assess the overall state of your site, [book an intro call](/en/book-a-call)."
    ]
   }

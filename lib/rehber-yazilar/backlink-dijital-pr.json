@@ -219,7 +219,7 @@
       ]
      }
     },
-    "Links should point to pages that are technically sound and useful, so a [technical SEO audit](/en/teknik-seo) and a clear [content strategy](/en/icerik-stratejisi) should come before link work."
+    "Links should point to pages that are technically sound and useful, so a [technical SEO audit](/en/technical-seo-guide) and a clear [content strategy](/en/content-strategy-guide) should come before link work."
    ]
   },
   {
@@ -227,7 +227,7 @@
    "paragraflar": [
     "Digital PR means getting your brand onto the agenda of journalists, editors and trade publications with a newsworthy story, data or expert opinion. The goal is not \"getting a link\" as such but offering something worth publishing; the link usually follows as a natural result.",
     "In traditional link building, the link itself is negotiated; in digital PR, the content is, and an editor cites you because it serves their readers. That difference matters for Google's policies and for reputation. Some outlets mention your brand without linking, which still builds awareness and trust and can help with GEO.",
-    "Whether in Turkey or elsewhere, look beyond national news sites to industry portals, professional associations, universities and local press. For local businesses, local news sites pair well with a [local SEO strategy](/en/yerel-seo)."
+    "Whether in Turkey or elsewhere, look beyond national news sites to industry portals, professional associations, universities and local press. For local businesses, local news sites pair well with a [local SEO strategy](/en/local-seo-guide)."
    ]
   },
   {
@@ -244,7 +244,7 @@
       "Partnerships and events: talks, sponsorships, joint projects; mark paid sponsorship links rel=\"sponsored\"."
      ]
     },
-    "Keeping links to old URLs is critical during a [site migration SEO](/en/site-tasima-seo) project, and [keyword research](/en/anahtar-kelime-arastirmasi) helps you decide which reference asset to build."
+    "Keeping links to old URLs is critical during a [site migration SEO](/en/site-migration-seo-guide) project, and [keyword research](/en/keyword-research-guide) helps you decide which reference asset to build."
    ]
   },
   {
@@ -308,7 +308,7 @@
    "baslik": "Brand mentions and GEO: how do backlinks affect AI answers?",
    "paragraflar": [
     "Assistants such as Google AI Overviews, ChatGPT, Gemini, Perplexity and Copilot can cite web sources when they generate answers. How they choose sources has no public formula, so claiming \"this many mentions, this much visibility\" would be wrong.",
-    "The reasoning still holds, though: if a brand is mentioned consistently alongside a topic in trustworthy, independent sources, a system answering a question on that topic may be more likely to recognize and mention it. That is why I also value the unlinked brand mentions digital PR produces. I cover this approach in more detail in the [GEO implementation guide](/en/geo-uygulama) and the article on [brand visibility in ChatGPT](/en/chatgpt-marka-gorunurlugu); if the terms are new to you, the [AI glossary](/en/ai-glossary) is a good starting point."
+    "The reasoning still holds, though: if a brand is mentioned consistently alongside a topic in trustworthy, independent sources, a system answering a question on that topic may be more likely to recognize and mention it. That is why I also value the unlinked brand mentions digital PR produces. I cover this approach in more detail in the [GEO implementation guide](/en/geo-implementation-guide) and the article on [brand visibility in ChatGPT](/en/brand-visibility-in-chatgpt); if the terms are new to you, the [AI glossary](/en/ai-glossary) is a good starting point."
    ]
   },
   {
@@ -324,7 +324,7 @@
       "Are branded searches and brand mentions in AI answers changing over time?"
      ]
     },
-    "The [SEO reporting guide](/en/seo-raporlama) shows how to report on this regularly. For a link profile review and a policy-compliant digital PR plan, see the [backlink and digital PR consulting](/en/backlink-digital-pr) page or [book a free intro call](/en/book-a-call)."
+    "The [SEO reporting guide](/en/seo-reporting-guide) shows how to report on this regularly. For a link profile review and a policy-compliant digital PR plan, see the [backlink and digital PR consulting](/en/backlink-digital-pr) page or [book a free intro call](/en/book-a-call)."
    ]
   }
  ],

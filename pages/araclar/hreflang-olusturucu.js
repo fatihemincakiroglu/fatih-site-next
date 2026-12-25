@@ -70,7 +70,7 @@ export default function HreflangOlusturucu(props) {
     baslik: 'hreflang Generator',
     metaBaslik: 'hreflang Tag Generator | Free SEO Tool',
     metaDesc: 'Generate valid hreflang tags for multilingual sites as HTML link tags, an XML sitemap or HTTP headers. Language, region and x-default are checked.',
-    giris: 'List your language codes and the URL of each page in every language. The tool checks the codes against ISO standards, makes every version list all the others (reciprocity), and outputs the format you need. Background: the [international SEO and hreflang article](/en/hreflang-uluslararasi-seo).',
+    giris: 'List your language codes and the URL of each page in every language. The tool checks the codes against ISO standards, makes every version list all the others (reciprocity), and outputs the format you need. Background: the [international SEO and hreflang article](/en/hreflang-and-international-seo).',
     adimlar: [
       'In the first box, write the language codes in column order, e.g. "tr, en, de-DE, x-default". Use a language code (ISO 639-1) with an optional country code (ISO 3166-1), never a country on its own.',
       'In the second box, put one page per row and its language versions in the same column order. Copying columns from Excel or Google Sheets works as-is (tab-separated). Leave a cell empty if a page has no version in that language.',
@@ -81,7 +81,7 @@ export default function HreflangOlusturucu(props) {
       { s: 'Which method should I use: HTML, sitemap or HTTP header?', c: 'Google treats all three as equivalent. HTML tags are easiest on small sites; a sitemap is easier to manage on large sites because it keeps the markup out of page templates. HTTP headers are for non-HTML files such as PDFs. Use one method consistently.' },
       { s: 'What is x-default for?', c: 'x-default marks the page to show users whose language or region does not match any of your versions, typically a language selector or your main international page. It is optional but recommended.' },
       { s: 'Why do I get "en-UK is not valid"?', c: 'The ISO code for the United Kingdom is GB, so the correct value is en-GB. Similarly, EU is not a country code, and JP, CN and KR are country codes, not language codes (ja, zh and ko are).' },
-      { s: 'Does hreflang need canonical tags too?', c: 'Yes, each language version should have a self-referencing canonical pointing to itself, not to another language. Pointing all versions to one canonical tells Google they are duplicates. The [technical SEO guide](/en/teknik-seo) covers canonicals.' },
+      { s: 'Does hreflang need canonical tags too?', c: 'Yes, each language version should have a self-referencing canonical pointing to itself, not to another language. Pointing all versions to one canonical tells Google they are duplicates. The [technical SEO guide](/en/technical-seo-guide) covers canonicals.' },
     ],
   } : {
     baslik: 'hreflang Oluşturucu',

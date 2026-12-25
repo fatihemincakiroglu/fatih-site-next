@@ -265,7 +265,7 @@
     {
      "alt": "1. Include only canonical URLs you want indexed"
     },
-    "A sitemap is your \"I want these pages in search\" list. Redirected (301), 404, noindexed, robots.txt blocked URLs and URLs that point to another page as canonical do not belong in it. Google generally shows canonical URLs in search results, so list the canonical version. I explain canonical logic in the [what is a canonical tag article](/en/canonical-etiket-nedir).",
+    "A sitemap is your \"I want these pages in search\" list. Redirected (301), 404, noindexed, robots.txt blocked URLs and URLs that point to another page as canonical do not belong in it. Google generally shows canonical URLs in search results, so list the canonical version. I explain canonical logic in the [what is a canonical tag article](/en/what-is-a-canonical-tag).",
     {
      "alt": "2. Use full, absolute URLs and save the file as UTF-8"
     },
@@ -373,12 +373,12 @@
       ]
      }
     },
-    "Google announced in 2023 that it was deprecating the sitemaps ping endpoint; the options now are Search Console, the Search Console API or robots.txt. Check your robots.txt line with the [robots.txt tester](/en/robots-txt-tester), and see the [Search Console guide](/en/search-console-rehberi) for reading the report.",
+    "Google announced in 2023 that it was deprecating the sitemaps ping endpoint; the options now are Search Console, the Search Console API or robots.txt. Check your robots.txt line with the [robots.txt tester](/en/robots-txt-tester), and see the [Search Console guide](/en/google-search-console-guide) for reading the report.",
     {
      "alt": "7. Build image, video and hreflang sitemaps correctly"
     },
-    "In an image sitemap, `image:image` and `image:loc` are required for each image; up to 1,000 images can be listed per URL, and tags such as `image:caption` and `image:title` have been removed from Google's documentation. A video sitemap requires a title, description, thumbnail and at least one of `video:content_loc` or `video:player_loc`. See the [image SEO](/en/gorsel-seo) and [video SEO](/en/video-seo) articles for details.",
-    "In an hreflang sitemap, each `url` element must list every language version, including itself, with `xhtml:link`, and the versions must point to each other; otherwise the annotations are ignored. Generate the code with the [hreflang generator](/en/hreflang-generator) and review the international setup in the [hreflang and international SEO article](/en/hreflang-uluslararasi-seo)."
+    "In an image sitemap, `image:image` and `image:loc` are required for each image; up to 1,000 images can be listed per URL, and tags such as `image:caption` and `image:title` have been removed from Google's documentation. A video sitemap requires a title, description, thumbnail and at least one of `video:content_loc` or `video:player_loc`. See the [image SEO](/en/image-seo) and [video SEO](/en/video-seo) articles for details.",
+    "In an hreflang sitemap, each `url` element must list every language version, including itself, with `xhtml:link`, and the versions must point to each other; otherwise the annotations are ignored. Generate the code with the [hreflang generator](/en/hreflang-generator) and review the international setup in the [hreflang and international SEO article](/en/hreflang-and-international-seo)."
    ]
   },
   {
@@ -394,13 +394,13 @@
       "robots.txt has a Sitemap line and the file is submitted in Search Console"
      ]
     },
-    "I cover how sitemaps affect crawl priority on large sites in the [crawl budget article](/en/crawl-butcesi). How to handle old and new sitemaps during a migration is explained in the [site migration SEO guide](/en/site-tasima-seo)."
+    "I cover how sitemaps affect crawl priority on large sites in the [crawl budget article](/en/what-is-crawl-budget). How to handle old and new sitemaps during a migration is explained in the [site migration SEO guide](/en/site-migration-seo-guide)."
    ]
   },
   {
    "baslik": "Sitemap and technical SEO support",
    "paragraflar": [
-    "A sitemap is only one part of the technical foundation. To handle crawling, indexing and canonical issues together, read the [technical SEO guide](/en/teknik-seo) or let us review your site as part of [SEO consulting](/en/seo-consulting). [Book a free intro call](/en/book-a-call) to get started."
+    "A sitemap is only one part of the technical foundation. To handle crawling, indexing and canonical issues together, read the [technical SEO guide](/en/technical-seo-guide) or let us review your site as part of [SEO consulting](/en/seo-consulting). [Book a free intro call](/en/book-a-call) to get started."
    ]
   }
  ],

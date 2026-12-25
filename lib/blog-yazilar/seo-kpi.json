@@ -256,7 +256,7 @@
    "baslik": null,
    "paragraflar": [
     "The most common problem I see in SEO reports is not missing data but too much of it. A table with dozens of metrics does not answer management's question: “Is SEO working?” A good KPI set tells the story from visibility to business results in a few numbers.",
-    "This article covers 10 SEO KPIs worth tracking, which tool and report each comes from and how to read it. For a report template and presentation layout, see the [SEO reporting guide](/en/seo-raporlama); for return on investment, see [measuring SEO ROI](/en/seo-roi-olcumu).",
+    "This article covers 10 SEO KPIs worth tracking, which tool and report each comes from and how to read it. For a report template and presentation layout, see the [SEO reporting guide](/en/seo-reporting-guide); for return on investment, see [measuring SEO ROI](/en/how-to-measure-seo-roi).",
     {
      "alinti": "Short answer: The core SEO KPIs are organic clicks, impressions, CTR, average position and indexed pages from Search Console, plus organic conversions, revenue and AI assistant traffic from GA4. Add the split between branded and non-branded traffic and Core Web Vitals. Read each KPI in relation to the one before it, not on its own."
     }
@@ -301,7 +301,7 @@
     {
      "alt": "3. Click-through rate (CTR)"
     },
-    "CTR is clicks divided by impressions, and it varies with position, query type and features on the results page. Read it per page and query, compared with pages at a similar position, rather than as a site-wide figure. For low CTR pages, [rules for meta titles and descriptions](/en/meta-baslik-aciklama-kurallari) are a good start.",
+    "CTR is clicks divided by impressions, and it varies with position, query type and features on the results page. Read it per page and query, compared with pages at a similar position, rather than as a site-wide figure. For low CTR pages, [rules for meta titles and descriptions](/en/meta-title-and-description-rules) are a good start.",
     {
      "alt": "4. Average position"
     },
@@ -313,7 +313,7 @@
       "metin": "When a site starts appearing for new, distant queries, impressions rise and average position looks worse. Always interpret average position filtered to specific query or page groups."
      }
     },
-    "I explain the filters and comparison settings of these reports in the [Search Console guide](/en/search-console-rehberi)."
+    "I explain the filters and comparison settings of these reports in the [Search Console guide](/en/google-search-console-guide)."
    ]
   },
   {
@@ -322,7 +322,7 @@
     {
      "alt": "5. Indexed important pages"
     },
-    "The total in the Page indexing report means little on its own; the real question is whether the pages that should bring traffic are indexed. Submitting a separate sitemap of your important pages and filtering the report by it is a practical way to track this. To diagnose non-indexed pages, see [crawled but not indexed](/en/tarandi-dizine-eklenmemis).",
+    "The total in the Page indexing report means little on its own; the real question is whether the pages that should bring traffic are indexed. Submitting a separate sitemap of your important pages and filtering the report by it is a practical way to track this. To diagnose non-indexed pages, see [crawled but not indexed](/en/crawled-currently-not-indexed).",
     {
      "alt": "6. Core Web Vitals"
     },
@@ -335,7 +335,7 @@
     {
      "alt": "7. Organic conversions"
     },
-    "In GA4, important actions (form submissions, phone clicks, purchases) are marked as key events. The number and rate of key events filtered to the Organic Search channel is the clearest indicator of SEO's business contribution. I explain the setup step by step in [tracking SEO with GA4](/en/ga4-seo-takibi).",
+    "In GA4, important actions (form submissions, phone clicks, purchases) are marked as key events. The number and rate of key events filtered to the Organic Search channel is the clearest indicator of SEO's business contribution. I explain the setup step by step in [tracking SEO with GA4](/en/ga4-reports-for-seo).",
     {
      "alt": "8. Organic revenue"
     },
@@ -347,7 +347,7 @@
     {
      "alt": "10. AI assistant traffic"
     },
-    "Visits from assistants such as ChatGPT, Gemini and Perplexity are still small but worth tracking. Since May 2026, GA4 shows traffic from the assistants it recognises in a separate channel in the default channel group. For separating assistants and the limits of clicks without a referrer, see [AI traffic in GA4](/en/ga4-yapay-zeka-trafigi); for growing visibility, see the [GEO implementation guide](/en/geo-uygulama)."
+    "Visits from assistants such as ChatGPT, Gemini and Perplexity are still small but worth tracking. Since May 2026, GA4 shows traffic from the assistants it recognises in a separate channel in the default channel group. For separating assistants and the limits of clicks without a referrer, see [AI traffic in GA4](/en/ai-traffic-in-ga4); for growing visibility, see the [GEO implementation guide](/en/geo-implementation-guide)."
    ]
   },
   {

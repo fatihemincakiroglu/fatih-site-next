@@ -240,7 +240,7 @@
    "baslik": null,
    "paragraflar": [
     "Search for \"Google ranking factors\" and you get lists with hundreds of items, most of them assumptions Google never made, dressed up with neat percentages. In my consulting work, effort built on those assumptions is what wastes the most time.",
-    "This article covers only the 12 factors Google names in its Search Central documentation, its \"How Search Works\" pages and its ranking systems guide. I give them no weights, because Google says weights vary by query. For implementation, see the [technical SEO guide](/en/teknik-seo).",
+    "This article covers only the 12 factors Google names in its Search Central documentation, its \"How Search Works\" pages and its ranking systems guide. I give them no weights, because Google says weights vary by query. For implementation, see the [technical SEO guide](/en/technical-seo-guide).",
     {
      "alinti": "Short answer: Google ranks results by query meaning, content relevance, quality and usability, and the searcher's context. Documented signals include helpful and original content, links (PageRank), freshness, spam policy compliance, Core Web Vitals, HTTPS, mobile friendliness, location and language. Weights vary by query and are not published."
     }
@@ -288,7 +288,7 @@
     {
      "alt": "1. Query meaning and search intent"
     },
-    "Google's ranking systems guide says AI systems such as BERT, RankBrain and neural matching help it understand how query words relate to concepts. Someone typing \"dentist in Kadikoy\" wants a service, not an explainer. Matching intent matters more than keyword frequency; the [keyword research guide](/en/anahtar-kelime-arastirmasi) shows how to identify it.",
+    "Google's ranking systems guide says AI systems such as BERT, RankBrain and neural matching help it understand how query words relate to concepts. Someone typing \"dentist in Kadikoy\" wants a service, not an explainer. Matching intent matters more than keyword frequency; the [keyword research guide](/en/keyword-research-guide) shows how to identify it.",
     {
      "alt": "2. Content relevance and keywords"
     },
@@ -296,7 +296,7 @@
     {
      "alt": "3. Helpful, people-first content"
     },
-    "The helpful content system became part of Google's core ranking systems in March 2024. Google's documentation asks whether content is made primarily to help people or to attract search visits. Reviews are also assessed by the reviews system, which rewards reviewers with real experience. The [content strategy guide](/en/icerik-stratejisi) turns this into a plan.",
+    "The helpful content system became part of Google's core ranking systems in March 2024. Google's documentation asks whether content is made primarily to help people or to attract search visits. Reviews are also assessed by the reviews system, which rewards reviewers with real experience. The [content strategy guide](/en/content-strategy-guide) turns this into a plan.",
     {
      "alt": "4. Original content"
     },
@@ -313,15 +313,15 @@
     {
      "alt": "6. Links and PageRank"
     },
-    "Google's guide says PageRank is still part of its core ranking systems, and \"How Search Works\" counts links from prominent websites as a quality signal. Internal links matter here too; earning links naturally is covered in the [backlink and digital PR guide](/en/backlink-dijital-pr). Third party authority scores should not be confused with this signal; see [what is domain authority](/en/domain-authority-nedir).",
+    "Google's guide says PageRank is still part of its core ranking systems, and \"How Search Works\" counts links from prominent websites as a quality signal. Internal links matter here too; earning links naturally is covered in the [backlink and digital PR guide](/en/backlink-digital-pr-guide). Third party authority scores should not be confused with this signal; see [what is domain authority](/en/what-is-domain-authority).",
     {
      "alt": "7. E-E-A-T and reliable information"
     },
-    "Google writes that E-E-A-T is not a specific ranking factor, but its systems use a mix of signals that identify content with good E-E-A-T. Trust matters most, and these signals weigh more on YMYL topics such as health and finance. For practical steps, see [writing content for E-E-A-T](/en/eeat-icin-icerik).",
+    "Google writes that E-E-A-T is not a specific ranking factor, but its systems use a mix of signals that identify content with good E-E-A-T. Trust matters most, and these signals weigh more on YMYL topics such as health and finance. For practical steps, see [writing content for E-E-A-T](/en/what-is-eeat).",
     {
      "alt": "8. Compliance with spam policies"
     },
-    "Spam detection systems, including SpamBrain, target violations such as link buying, keyword stuffing, scaled low-value content and cloaking. Using AI content to manipulate rankings also violates policy; see [AI content and Google's policy](/en/yapay-zeka-icerik-google-politikasi). For a suspicious link profile, read about [toxic backlinks and disavow decisions](/en/toksik-backlink-disavow)."
+    "Spam detection systems, including SpamBrain, target violations such as link buying, keyword stuffing, scaled low-value content and cloaking. Using AI content to manipulate rankings also violates policy; see [AI content and Google's policy](/en/google-ai-generated-content-policy). For a suspicious link profile, read about [toxic backlinks and disavow decisions](/en/toxic-backlinks-and-disavow)."
    ]
   },
   {
@@ -342,7 +342,7 @@
     {
      "alt": "12. Location, language and search settings"
     },
-    "Location, language and search settings shape results, and the query language largely sets the results language. For \"pharmacy near me\", location is decisive; see the [local SEO guide](/en/yerel-seo)."
+    "Location, language and search settings shape results, and the query language largely sets the results language. For \"pharmacy near me\", location is decisive; see the [local SEO guide](/en/local-seo-guide)."
    ]
   },
   {
@@ -422,7 +422,7 @@
       "**A single \"E-E-A-T score\":** Google says there is no such score; E-E-A-T is reflected through a mix of signals."
      ]
     },
-    "When traffic drops, check official announcements on the [Google algorithm updates](/en/google-updates) page, and use the [core update traffic drop checklist](/en/cekirdek-guncelleme-trafik-dususu)."
+    "When traffic drops, check official announcements on the [Google algorithm updates](/en/google-updates) page, and use the [core update traffic drop checklist](/en/traffic-drop-after-core-update)."
    ]
   },
   {

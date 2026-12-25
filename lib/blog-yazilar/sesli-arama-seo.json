@@ -239,7 +239,7 @@
       ]
      }
     },
-    "The best sources for these question patterns are long queries in Search Console and real questions reaching your customer service. I explain the method in the [keyword research guide](/en/anahtar-kelime-arastirmasi)."
+    "The best sources for these question patterns are long queries in Search Console and real questions reaching your customer service. I explain the method in the [keyword research guide](/en/keyword-research-guide)."
    ]
   },
   {
@@ -253,7 +253,7 @@
       "metin": "Whatever the assistant, when answers are built from the web, pages that are crawlable, indexed and answer the question clearly are more likely to be used. That is why voice search work largely overlaps with well-executed SEO."
      }
     },
-    "I cover how answer boxes and AI Overviews choose sources on Google's side in the [Google AI Overviews optimisation article](/en/google-ai-overview-optimizasyonu)."
+    "I cover how answer boxes and AI Overviews choose sources on Google's side in the [Google AI Overviews optimisation article](/en/google-ai-overviews-optimization)."
    ]
   },
   {
@@ -279,7 +279,7 @@
       }
      ]
     },
-    "Since the Q&A feature was removed from Business Profile, answering common questions on your own site matters even more. You will find profile management in the [Google Business Profile article](/en/google-business-profile) and local page structure in the [local SEO guide](/en/yerel-seo); for a concrete clinic example, see [local SEO for dental clinics](/en/dis-klinikleri-yerel-seo). For a practical list for single-location businesses, see [local SEO for small businesses](/en/kucuk-isletme-yerel-seo)."
+    "Since the Q&A feature was removed from Business Profile, answering common questions on your own site matters even more. You will find profile management in the [Google Business Profile article](/en/google-business-profile) and local page structure in the [local SEO guide](/en/local-seo-guide); for a concrete clinic example, see [local SEO for dental clinics](/en/local-seo-for-dental-clinics). For a practical list for single-location businesses, see [local SEO for small businesses](/en/local-seo-for-small-businesses)."
    ]
   },
   {
@@ -312,7 +312,7 @@
       ]
      }
     },
-    "This structure also suits featured snippets; details are in the [featured snippets and SERP features article](/en/featured-snippet-serp-ozellikleri)."
+    "This structure also suits featured snippets; details are in the [featured snippets and SERP features article](/en/featured-snippets-and-serp-features)."
    ]
   },
   {
@@ -357,7 +357,7 @@
       "**LocalBusiness and Organization**: Make address, hours and contact details machine-readable; they must match the visible information on the site exactly."
      ]
     },
-    "You can set up this markup following the rules in the [schema structured data guide](/en/schema-yapisal-veri) and prepare the code with the [schema generator](/en/schema-generator)."
+    "You can set up this markup following the rules in the [schema structured data guide](/en/schema-structured-data-guide) and prepare the code with the [schema generator](/en/schema-generator)."
    ]
   },
   {

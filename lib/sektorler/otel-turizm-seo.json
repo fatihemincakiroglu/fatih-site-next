@@ -255,11 +255,11 @@
     {
      "alt": "Multilingual structure"
     },
-    "A separate URL for each market, correct hreflang, content checked by a native speaker and page structure that follows search habits in that country. I cover the infrastructure side in [technical SEO fundamentals](/en/teknik-seo).",
+    "A separate URL for each market, correct hreflang, content checked by a native speaker and page structure that follows search habits in that country. I cover the infrastructure side in [technical SEO fundamentals](/en/technical-seo-guide).",
     {
      "alt": "Local and experience content"
     },
-    "We produce content that only someone who knows the area could write: transport, places within walking distance, seasonal tips. This content improves the chance of being a source in long-tail searches and AI answers; I discuss that shift in [Google AI Mode in Turkey](/en/google-ai-mode-turkiye). For the map listing, reviews and NAP consistency we follow the [local SEO guide](/en/yerel-seo).",
+    "We produce content that only someone who knows the area could write: transport, places within walking distance, seasonal tips. This content improves the chance of being a source in long-tail searches and AI answers; I discuss that shift in [Google AI Mode in Turkey](/en/google-ai-mode-in-turkey). For the map listing, reviews and NAP consistency we follow the [local SEO guide](/en/local-seo-guide).",
     {
      "alt": "Technical performance and structured data"
     },
@@ -310,7 +310,7 @@
       ]
      }
     },
-    "Occupancy depends on too many factors to be tied to SEO alone: price, season, OTA promotions, economic conditions. So we track bookings and enquiries that start from organic search separately; the setup is explained in the [SEO reporting guide](/en/seo-raporlama)."
+    "Occupancy depends on too many factors to be tied to SEO alone: price, season, OTA promotions, economic conditions. So we track bookings and enquiries that start from organic search separately; the setup is explained in the [SEO reporting guide](/en/seo-reporting-guide)."
    ]
   },
   {
@@ -347,7 +347,7 @@
     {
      "alt": "Prices, promotions and reviews"
     },
-    "Discount announcements, reviews displayed on the site and social media partnerships fall under consumer protection rules; in 2026 Turkey's Regulation on Commercial Advertising and Unfair Commercial Practices was amended on how discounts, consumer reviews and social media promotions are presented. I recommend reviewing these pages with your legal adviser. I show how to reply to guest reviews in [how to respond to Google reviews](/en/google-yorumlarina-cevap)."
+    "Discount announcements, reviews displayed on the site and social media partnerships fall under consumer protection rules; in 2026 Turkey's Regulation on Commercial Advertising and Unfair Commercial Practices was amended on how discounts, consumer reviews and social media promotions are presented. I recommend reviewing these pages with your legal adviser. I show how to reply to guest reviews in [how to respond to Google reviews](/en/how-to-respond-to-google-reviews)."
    ]
   },
   {
@@ -370,7 +370,7 @@
  "sss_en": [
   {
    "s": "How is the fee for hotel SEO set?",
-   "c": "It depends on the number of languages, the site's technical condition, the number of properties and content needs, so I do not quote a figure here. You can see my working models on the [pricing](/en/pricing) page and what drives market rates in [SEO agency pricing](/en/seo-ajansi-fiyatlari)."
+   "c": "It depends on the number of languages, the site's technical condition, the number of properties and content needs, so I do not quote a figure here. You can see my working models on the [pricing](/en/pricing) page and what drives market rates in [SEO agency pricing](/en/seo-agency-pricing-in-turkey)."
   },
   {
    "s": "Should we drop the OTAs altogether?",
@@ -386,7 +386,7 @@
   },
   {
    "s": "What do AI assistants look at when recommending hotels?",
-   "c": "There is no exact formula for how each assistant picks its sources. In practice, clear and consistent information on the official site, brand mentions on trusted sources and recent reviews help assistants describe the hotel correctly. I explain the method in the [GEO implementation guide](/en/geo-uygulama)."
+   "c": "There is no exact formula for how each assistant picks its sources. In practice, clear and consistent information on the official site, brand mentions on trusted sources and recent reviews help assistants describe the hotel correctly. I explain the method in the [GEO implementation guide](/en/geo-implementation-guide)."
   },
   {
    "s": "Do you work with tour and experience businesses?",

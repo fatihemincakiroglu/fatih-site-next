@@ -227,7 +227,7 @@
    "baslik": "Should URLs use Turkish characters?",
    "paragraflar": [
     "Google's documentation recommends percent-encoding characters outside the ASCII range, so \"ayakkabı\" (shoe) becomes \"ayakkab%C4%B1\" in the address. The same documentation also recommends using your audience's language, with transliteration where applicable. In short, both approaches work for Google.",
-    "In practice I recommend transliteration for most Turkish sites. Encoded addresses look long and unreadable in messaging apps, email and some analytics tools, and CMSs and plugins handling characters differently can spread one page across two addresses. If you use WordPress, also check the [WordPress SEO plugins](/en/en-iyi-wordpress-seo-eklentileri) that manage slug settings.",
+    "In practice I recommend transliteration for most Turkish sites. Encoded addresses look long and unreadable in messaging apps, email and some analytics tools, and CMSs and plugins handling characters differently can spread one page across two addresses. If you use WordPress, also check the [WordPress SEO plugins](/en/best-wordpress-seo-plugins) that manage slug settings.",
     {
      "tablo": {
       "basliklar": [
@@ -344,13 +344,13 @@
       ]
      }
     },
-    "In this example, products sit under /product/, independent of the category path. If a product appears in several categories, this prevents the same product multiplying across paths, while breadcrumbs show the category hierarchy. Avoid deep folders: beyond four or five levels the address gets long and fragile. For category and product structure on stores, see the [ecommerce SEO guide](/en/e-ticaret-seo). How to set up a language folder such as /en/ on a multilingual site is covered in [hreflang and international SEO](/en/hreflang-uluslararasi-seo)."
+    "In this example, products sit under /product/, independent of the category path. If a product appears in several categories, this prevents the same product multiplying across paths, while breadcrumbs show the category hierarchy. Avoid deep folders: beyond four or five levels the address gets long and fragile. For category and product structure on stores, see the [ecommerce SEO guide](/en/ecommerce-seo-guide). How to set up a language folder such as /en/ on a multilingual site is covered in [hreflang and international SEO](/en/hreflang-and-international-seo)."
    ]
   },
   {
    "baslik": "How do URL parameters affect SEO?",
    "paragraflar": [
-    "Using parameters for filters, sorting, pagination and campaign tracking is normal. The problem is countless parameter combinations with the same content becoming crawlable. Google recommends trimming parameters that do not change the content and keeping session IDs in cookies rather than URLs. For parameter URLs that do not change the content, see the [rules for using canonical tags](/en/canonical-etiket-nedir).",
+    "Using parameters for filters, sorting, pagination and campaign tracking is normal. The problem is countless parameter combinations with the same content becoming crawlable. Google recommends trimming parameters that do not change the content and keeping session IDs in cookies rather than URLs. For parameter URLs that do not change the content, see the [rules for using canonical tags](/en/what-is-a-canonical-tag).",
     {
      "liste": [
       "**Campaign parameters (utm_):** never use them in internal links; the canonical should always point to the clean address.",
@@ -360,7 +360,7 @@
       "**Fragments (#):** do not use them to change content; Google generally does not support them, so prefer the History API."
      ]
     },
-    "I cover the crawling cost of parameter sprawl in the [crawl budget](/en/crawl-butcesi) article. For multiple parameters Google recommends = and &, and a comma for several values of one key. I show how to keep filter URLs under control on a dealership site in [SEO tactics for car dealerships](/en/oto-galeri-seo)."
+    "I cover the crawling cost of parameter sprawl in the [crawl budget](/en/what-is-crawl-budget) article. For multiple parameters Google recommends = and &, and a comma for several values of one key. I show how to keep filter URLs under control on a dealership site in [SEO tactics for car dealerships](/en/seo-for-car-dealerships)."
    ]
   },
   {
@@ -394,7 +394,7 @@
       ]
      }
     },
-    "If you need hundreds of rules, the [redirect generator](/en/redirect-generator) drafts them for Apache and Nginx. The difference between 301 and 302 is covered in [301 vs 302 redirects](/en/301-302-yonlendirme), and full domain or platform changes in the [site migration SEO guide](/en/site-tasima-seo)."
+    "If you need hundreds of rules, the [redirect generator](/en/redirect-generator) drafts them for Apache and Nginx. The difference between 301 and 302 is covered in [301 vs 302 redirects](/en/301-vs-302-redirects), and full domain or platform changes in the [site migration SEO guide](/en/site-migration-seo-guide)."
    ]
   },
   {
@@ -410,7 +410,7 @@
       "Do permanent pages carry a year, campaign or stock code in the address?"
      ]
     },
-    "The [technical SEO guide](/en/teknik-seo) is a good starting point for a broader audit. If you are rebuilding URL structure on a large store, we can run it together from mapping table to monitoring within [ecommerce SEO consulting](/en/ecommerce-seo-consulting); see how I work on the [SEO consulting](/en/seo-consulting) page or [book a call](/en/book-a-call). On sites built from scratch, handle URL decisions together with the [new website SEO checklist](/en/yeni-site-seo-kontrol-listesi)."
+    "The [technical SEO guide](/en/technical-seo-guide) is a good starting point for a broader audit. If you are rebuilding URL structure on a large store, we can run it together from mapping table to monitoring within [ecommerce SEO consulting](/en/ecommerce-seo-consulting); see how I work on the [SEO consulting](/en/seo-consulting) page or [book a call](/en/book-a-call). On sites built from scratch, handle URL decisions together with the [new website SEO checklist](/en/new-website-seo-checklist)."
    ]
   }
  ],

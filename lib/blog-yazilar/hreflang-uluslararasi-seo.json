@@ -239,7 +239,7 @@
    "baslik": null,
    "paragraflar": [
     "An exporting Turkish manufacturer, a hotel hosting Russian and German guests or a SaaS startup adding English all face one question: which URL structure should each language and country get, and how do you tell Google which page to show to whom?",
-    "This article covers the URL structure decision, hreflang syntax, x-default and the hreflang mistakes I see most often in audits. For crawling and indexing fundamentals, the [technical SEO guide](/en/teknik-seo) is a good starting point.",
+    "This article covers the URL structure decision, hreflang syntax, x-default and the hreflang mistakes I see most often in audits. For crawling and indexing fundamentals, the [technical SEO guide](/en/technical-seo-guide) is a good starting point.",
     {
      "alinti": "Short answer: In international SEO you first choose a URL structure (ccTLD, subfolder or subdomain), then connect every language version with hreflang. Hreflang must be reciprocal, each page must also list itself, and codes must use ISO 639-1 for language with an optional ISO 3166-1 Alpha-2 region."
     }
@@ -285,7 +285,7 @@
       ]
      }
     },
-    "The structure I recommend most often is the subfolder: authority accumulates on one domain and maintenance stays simple. A ccTLD makes sense when you have separate legal entities or country teams. Changing an existing structure is a migration project; the [site migration SEO guide](/en/site-tasima-seo) covers the steps. For folder and slug decisions, see [SEO-friendly URL structure](/en/url-yapisi-seo)."
+    "The structure I recommend most often is the subfolder: authority accumulates on one domain and maintenance stays simple. A ccTLD makes sense when you have separate legal entities or country teams. Changing an existing structure is a migration project; the [site migration SEO guide](/en/site-migration-seo-guide) covers the steps. For folder and slug decisions, see [SEO-friendly URL structure](/en/seo-friendly-url-structure)."
    ]
   },
   {
@@ -322,7 +322,7 @@
   {
    "baslik": "Hreflang syntax: code example and rules",
    "paragraflar": [
-    "Google treats three methods as equivalent: link elements in the HTML head, the HTTP Link header (for non-HTML files such as PDFs) and the XML sitemap. Pick one; using all three adds maintenance with no benefit in Search. I cover the general rules for building a sitemap in [what is an XML sitemap](/en/xml-site-haritasi-nedir).",
+    "Google treats three methods as equivalent: link elements in the HTML head, the HTTP Link header (for non-HTML files such as PDFs) and the XML sitemap. Pick one; using all three adds maintenance with no benefit in Search. I cover the general rules for building a sitemap in [what is an XML sitemap](/en/what-is-an-xml-sitemap).",
     {
      "kod": "<link rel=\"alternate\" hreflang=\"tr\" href=\"https://example.com/urunler/celik-raf/\" />\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://example.com/en/products/steel-shelf/\" />\n<link rel=\"alternate\" hreflang=\"de-DE\" href=\"https://example.com/de/produkte/stahlregal/\" />\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://example.com/en/products/steel-shelf/\" />"
     },
@@ -414,7 +414,7 @@
       }
      }
     },
-    "The costliest mistake is pointing the canonical of every language version to the main language: Google may then treat the other versions as duplicates and drop them from the index. Old, redirected URLs left in hreflang after a migration are also common; I explain redirect logic in [301 vs 302 redirects](/en/301-302-yonlendirme)."
+    "The costliest mistake is pointing the canonical of every language version to the main language: Google may then treat the other versions as duplicates and drop them from the index. Old, redirected URLs left in hreflang after a migration are also common; I explain redirect logic in [301 vs 302 redirects](/en/301-vs-302-redirects)."
    ]
   },
   {
@@ -447,7 +447,7 @@
       ]
      }
     },
-    "I compare crawlers for this job in [SEO audit tools compared](/en/seo-audit-araclari). For setting up or auditing a multilingual site, see [SEO consulting](/en/seo-consulting) or [book a free intro call](/en/book-a-call).",
+    "I compare crawlers for this job in [SEO audit tools compared](/en/seo-audit-tools). For setting up or auditing a multilingual site, see [SEO consulting](/en/seo-consulting) or [book a free intro call](/en/book-a-call).",
     {
      "kutu": {
       "tur": "ipucu",
@@ -503,7 +503,7 @@
   },
   {
    "s": "Do hreflang errors lower rankings?",
-   "c": "Faulty annotations usually lead to being ignored rather than a penalty. But wrong canonicals or one-way tags can cause the wrong language version to show or some versions not to be indexed. For correct canonical use, see the [rules for using canonical tags](/en/canonical-etiket-nedir)."
+   "c": "Faulty annotations usually lead to being ignored rather than a penalty. But wrong canonicals or one-way tags can cause the wrong language version to show or some versions not to be indexed. For correct canonical use, see the [rules for using canonical tags](/en/what-is-a-canonical-tag)."
   },
   {
    "s": "Should I redirect users by IP address to a language version?",

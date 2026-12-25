@@ -271,7 +271,7 @@
       ]
      }
     },
-    "I cover intent-based content planning in the [content strategy guide](/en/icerik-stratejisi). In trust-driven sectors such as healthcare, this table is also the starting point of [healthcare SEO](/en/healthcare-seo) work. For page structure that matches intent, see also the [landing page SEO rules](/en/landing-page-seo)."
+    "I cover intent-based content planning in the [content strategy guide](/en/content-strategy-guide). In trust-driven sectors such as healthcare, this table is also the starting point of [healthcare SEO](/en/healthcare-seo) work. For page structure that matches intent, see also the [landing page SEO rules](/en/landing-page-seo)."
    ]
   },
   {
@@ -356,7 +356,7 @@
    "baslik": "How do speed and page experience affect conversion?",
    "paragraflar": [
     "Even the best CTA fails on a page that loads slowly or shifts while loading. Google's Core Web Vitals thresholds are 2.5 seconds for LCP, 200 milliseconds for INP and 0.1 for CLS; I cover measurement and fixes in the [Core Web Vitals guide](/en/core-web-vitals-2025).",
-    "Pop-ups are another frequent source of friction. Interstitials that cover content as soon as the page opens annoy users and are cited as a negative example in Google's page experience documentation. Showing your offer within the content flow, or after the user has scrolled, is more balanced. For the wider technical frame, see the [technical SEO guide](/en/teknik-seo)."
+    "Pop-ups are another frequent source of friction. Interstitials that cover content as soon as the page opens annoy users and are cited as a negative example in Google's page experience documentation. Showing your offer within the content flow, or after the user has scrolled, is more balanced. For the wider technical frame, see the [technical SEO guide](/en/technical-seo-guide)."
    ]
   },
   {
@@ -393,14 +393,14 @@
       "metin": "According to Google's documentation, experiments that run unnecessarily long, especially those serving one variant to a large share of users, may be seen as an attempt to deceive search engines."
      }
     },
-    "For the difference between redirect types, see [301 vs 302 redirects](/en/301-302-yonlendirme)."
+    "For the difference between redirect types, see [301 vs 302 redirects](/en/301-vs-302-redirects)."
    ]
   },
   {
    "baslik": "Which metrics matter in CRO work?",
    "paragraflar": [
-    "In organic CRO, a single rate can mislead. Track organic sessions, key event rate and revenue or form count per landing page together; if a change lifts conversion rate but cuts organic clicks, the net effect may be negative. I cover GA4 setup in [organic traffic tracking in GA4](/en/ga4-seo-takibi) and the reporting frame in the [SEO reporting guide](/en/seo-raporlama).",
-    "If ad traffic shares the same pages, think about both audiences separately, as I explain in [Meta Ads and SEO](/en/meta-ads-ve-seo). I help businesses handle organic growth and conversion together through [performance and growth](/en/performance-growth) and [SEO consulting](/en/seo-consulting); to review your pages together, [book a call](/en/book-a-call)."
+    "In organic CRO, a single rate can mislead. Track organic sessions, key event rate and revenue or form count per landing page together; if a change lifts conversion rate but cuts organic clicks, the net effect may be negative. I cover GA4 setup in [organic traffic tracking in GA4](/en/ga4-reports-for-seo) and the reporting frame in the [SEO reporting guide](/en/seo-reporting-guide).",
+    "If ad traffic shares the same pages, think about both audiences separately, as I explain in [Meta Ads and SEO](/en/meta-ads-and-seo). I help businesses handle organic growth and conversion together through [performance and growth](/en/performance-growth) and [SEO consulting](/en/seo-consulting); to review your pages together, [book a call](/en/book-a-call)."
    ]
   }
  ],

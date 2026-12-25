@@ -190,7 +190,7 @@
    "baslik": null,
    "paragraflar": [
     "Brands selling on Hepsiburada usually ask me first: \"How do we get our product to the top?\" Hepsiburada does not publish the details of its ranking logic, so any promise about a specific setting is a guess. What a seller does control is the quality and completeness of the product page.",
-    "This post covers Hepsiburada's shared product page structure, title and image setup, category attributes, description copy and Q&A management. I covered similar work for Trendyol in [Trendyol product page optimisation](/en/trendyol-urun-sirasi); the examples here are deliberately different.",
+    "This post covers Hepsiburada's shared product page structure, title and image setup, category attributes, description copy and Q&A management. I covered similar work for Trendyol in [Trendyol product page optimisation](/en/trendyol-product-ranking); the examples here are deliberately different.",
     {
      "alinti": "Short answer: On Hepsiburada, the part of visibility a seller controls is the product page itself: the right category, a title that states brand and model clearly, compliant images, fully completed category attributes and quickly answered questions. There is no official detail on the ranking algorithm, so treat the current rules in your seller panel as the reference."
     }
@@ -255,13 +255,13 @@
       ]
      }
     },
-    "Rather than guessing what shoppers type, collect the data. On-site search suggestions and the methods in the [keyword research guide](/en/anahtar-kelime-arastirmasi) help settle questions like \"su ısıtıcı\" versus \"kettle\" for Turkish shoppers."
+    "Rather than guessing what shoppers type, collect the data. On-site search suggestions and the methods in the [keyword research guide](/en/keyword-research-guide) help settle questions like \"su ısıtıcı\" versus \"kettle\" for Turkish shoppers."
    ]
   },
   {
    "baslik": "Images and video: which rules apply?",
    "paragraflar": [
-    "The common marketplace expectation is a clean main image, preferably on a white background, with no logo, watermark or promotional text, plus separate images showing the product from different angles. Hepsiburada's size and format rules vary by category and can change over time. Product images on your own site deserve separate [image SEO optimization](/en/gorsel-seo).",
+    "The common marketplace expectation is a clean main image, preferably on a white background, with no logo, watermark or promotional text, plus separate images showing the product from different angles. Hepsiburada's size and format rules vary by category and can change over time. Product images on your own site deserve separate [image SEO optimization](/en/image-seo).",
     {
      "kutu": {
       "tur": "uyari",
@@ -292,7 +292,7 @@
    "baslik": "Product description: separate copy for marketplace and site",
    "paragraflar": [
     "Use the description for use cases, box contents and common questions rather than repeating specs. Unverifiable claims can clash with platform rules.",
-    "Because Hepsiburada product pages can also rank on Google, using identical copy on your own site may leave two pages competing for the same query. I recommend a deeper, brand-specific text on your own site; the method is in [how to write product and category descriptions](/en/e-ticaret-urun-aciklamasi). For the technical side, the [e-commerce SEO guide](/en/e-ticaret-seo) is a good starting point."
+    "Because Hepsiburada product pages can also rank on Google, using identical copy on your own site may leave two pages competing for the same query. I recommend a deeper, brand-specific text on your own site; the method is in [how to write product and category descriptions](/en/writing-product-descriptions). For the technical side, the [e-commerce SEO guide](/en/ecommerce-seo-guide) is a good starting point."
    ]
   },
   {
@@ -328,7 +328,7 @@
   {
    "baslik": "Hepsiburada or your own site: the channel decision",
    "paragraflar": [
-    "A marketplace offers fast demand and ready traffic; your own site gives you customer data, branded search and long-term organic presence. For most brands the real question is not \"which one\" but \"which product in which channel\". I cover that balance in [Trendyol store or your own site](/en/trendyol-magazasi-mi-kendi-site-mi), and platform choice in the [SEO comparison of e-commerce platforms](/en/e-ticaret-altyapisi-seo-karsilastirma).",
+    "A marketplace offers fast demand and ready traffic; your own site gives you customer data, branded search and long-term organic presence. For most brands the real question is not \"which one\" but \"which product in which channel\". I cover that balance in [Trendyol store or your own site](/en/trendyol-store-or-own-website), and platform choice in the [SEO comparison of e-commerce platforms](/en/ecommerce-platforms-seo-comparison).",
     "For brands growing a marketplace presence and their own site together, I plan product content and category structure as part of [e-commerce SEO consulting](/en/ecommerce-seo-consulting), with [content strategy work](/en/content-strategy) where copy production is needed. To talk through your situation, [book a short call](/en/book-a-call)."
    ]
   }

@@ -271,7 +271,7 @@
       "metin": "WooCommerce's docs note that changing the permalink structure changes existing product URLs; without redirects, old links and indexed URLs return 404s. If a change is unavoidable, map old to new URLs first and prepare rules with the [redirect generator](/en/redirect-generator)."
      }
     },
-    "General principles on special characters and URL length are in the post on [SEO-friendly URL structure](/en/url-yapisi-seo)."
+    "General principles on special characters and URL length are in the post on [SEO-friendly URL structure](/en/seo-friendly-url-structure)."
    ]
   },
   {
@@ -300,7 +300,7 @@
       }
      }
     },
-    "Either skip tags or use them only for filtering and set their archives to noindex. According to WooCommerce's docs, attribute archives only exist if you enable archives for that attribute; leave them off unless a combination is genuinely searched. How to build category architecture is covered in the [ecommerce SEO guide](/en/e-ticaret-seo)."
+    "Either skip tags or use them only for filtering and set their archives to noindex. According to WooCommerce's docs, attribute archives only exist if you enable archives for that attribute; leave them off unless a combination is genuinely searched. How to build category architecture is covered in the [ecommerce SEO guide](/en/ecommerce-seo-guide)."
    ]
   },
   {
@@ -345,7 +345,7 @@
       "Check that parameter URLs canonicalise to the clean category URL."
      ]
     },
-    "Which method fits which case (robots.txt, noindex, canonical) is compared in the [technical SEO guide](/en/teknik-seo)."
+    "Which method fits which case (robots.txt, noindex, canonical) is compared in the [technical SEO guide](/en/technical-seo-guide)."
    ]
   },
   {
@@ -376,14 +376,14 @@
       }
      ]
     },
-    "A simple rule for plugin audits: every plugin needs an owner and a reason. Otherwise, disable it on staging and measure. I gathered the steps beyond plugin load in [ways to speed up your WordPress site](/en/wordpress-site-hizi)."
+    "A simple rule for plugin audits: every plugin needs an owner and a reason. Otherwise, disable it on staging and measure. I gathered the steps beyond plugin load in [ways to speed up your WordPress site](/en/speed-up-wordpress)."
    ]
   },
   {
    "baslik": "Choosing an SEO plugin and structured data",
    "paragraflar": [
-    "On its own, WooCommerce is limited for title templates, sitemap detail and category meta descriptions, so most stores use an SEO plugin. I compare when each fits in [Yoast or Rank Math](/en/yoast-mu-rank-math-mi). One rule: only one SEO plugin at a time.",
-    "WooCommerce adds basic product structured data to product pages, and SEO plugins can extend it. Use the Rich Results Test to confirm the source does not contain more than one Product block. See the [structured data guide](/en/schema-yapisal-veri) for details. You can find the right option for your store in my comparison of [WordPress SEO plugins](/en/en-iyi-wordpress-seo-eklentileri).",
+    "On its own, WooCommerce is limited for title templates, sitemap detail and category meta descriptions, so most stores use an SEO plugin. I compare when each fits in [Yoast or Rank Math](/en/yoast-or-rank-math). One rule: only one SEO plugin at a time.",
+    "WooCommerce adds basic product structured data to product pages, and SEO plugins can extend it. Use the Rich Results Test to confirm the source does not contain more than one Product block. See the [structured data guide](/en/schema-structured-data-guide) for details. You can find the right option for your store in my comparison of [WordPress SEO plugins](/en/best-wordpress-seo-plugins).",
     {
      "kontrol": [
       "Permalink bases are short, localised and distinct.",
@@ -401,7 +401,7 @@
  "sss_en": [
   {
    "s": "Is WooCommerce or Shopify better for SEO?",
-   "c": "Stores rank well on both. WooCommerce offers more control, Shopify less maintenance. I cover the decision criteria in the [ecommerce platform SEO comparison](/en/e-ticaret-altyapisi-seo-karsilastirma)."
+   "c": "Stores rank well on both. WooCommerce offers more control, Shopify less maintenance. I cover the decision criteria in the [ecommerce platform SEO comparison](/en/ecommerce-platforms-seo-comparison)."
   },
   {
    "s": "Should the shop page (/shop/) be indexed?",
@@ -413,7 +413,7 @@
   },
   {
    "s": "What should I watch when migrating to WooCommerce from another platform?",
-   "c": "Do not go live before mapping every old and new product, category and content URL with 301 redirects. Carry over meta titles, descriptions and structured data. The process is laid out in the [site migration SEO guide](/en/site-tasima-seo)."
+   "c": "Do not go live before mapping every old and new product, category and content URL with 301 redirects. Carry over meta titles, descriptions and structured data. The process is laid out in the [site migration SEO guide](/en/site-migration-seo-guide)."
   },
   {
    "s": "Should I hide out-of-stock WooCommerce products?",

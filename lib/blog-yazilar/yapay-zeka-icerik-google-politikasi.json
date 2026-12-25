@@ -197,7 +197,7 @@
       "Creating many pages that contain search keywords but make little or no sense to a reader."
      ]
     },
-    "The most common risk I see is hundreds of template pages with swapped city or service names; see my post on [programmatic SEO and the doorway page line](/en/programatik-seo). Google can act on spam policy violations through automated systems and through manual actions; manual actions are shown in the corresponding Search Console report."
+    "The most common risk I see is hundreds of template pages with swapped city or service names; see my post on [programmatic SEO and the doorway page line](/en/programmatic-seo). Google can act on spam policy violations through automated systems and through manual actions; manual actions are shown in the corresponding Search Console report."
    ]
   },
   {
@@ -207,15 +207,15 @@
     {
      "alt": "Accuracy and hallucination checks"
     },
-    "Generative models do not pull facts from a database; they predict likely word sequences, so their output can contain errors. Google recommends manually fact-checking all AI-generated content for accuracy and trustworthiness before publishing. The review is not limited to body copy: title elements, meta descriptions, structured data and image alt text that can appear in search results are in scope too. For tools that fit this process, see the list of [the best AI-powered SEO tools](/en/en-iyi-yapay-zeka-seo-araclari).",
+    "Generative models do not pull facts from a database; they predict likely word sequences, so their output can contain errors. Google recommends manually fact-checking all AI-generated content for accuracy and trustworthiness before publishing. The review is not limited to body copy: title elements, meta descriptions, structured data and image alt text that can appear in search results are in scope too. For tools that fit this process, see the list of [the best AI-powered SEO tools](/en/best-ai-seo-tools).",
     {
      "alt": "Structured data and context for users"
     },
-    "If you add structured data, you are expected to follow the general guidelines and the rules of the specific search feature, and to validate your markup; the basics are covered in my [structured data (schema) guide](/en/schema-yapisal-veri). The documentation also suggests telling readers how the content was created, especially when it was generated automatically, and adding image metadata where relevant.",
+    "If you add structured data, you are expected to follow the general guidelines and the rules of the specific search feature, and to validate your markup; the basics are covered in my [structured data (schema) guide](/en/schema-structured-data-guide). The documentation also suggests telling readers how the content was created, especially when it was generated automatically, and adding image metadata where relevant.",
     {
      "alt": "Extra rules for ecommerce sites"
     },
-    "For sites using Google Merchant Center the rules are stricter: AI-generated images must carry the TrainedAlgorithmicMedia value in the IPTC DigitalSourceType metadata, and AI-generated product titles and descriptions must be specified separately and labelled as AI-generated. For product page optimization in general, my [ecommerce SEO guide](/en/e-ticaret-seo) is a good starting point."
+    "For sites using Google Merchant Center the rules are stricter: AI-generated images must carry the TrainedAlgorithmicMedia value in the IPTC DigitalSourceType metadata, and AI-generated product titles and descriptions must be specified separately and labelled as AI-generated. For product page optimization in general, my [ecommerce SEO guide](/en/ecommerce-seo-guide) is a good starting point."
    ]
   },
   {
@@ -229,7 +229,7 @@
    "baslik": "Does Google detect and penalize AI content?",
    "paragraflar": [
     "In Google's policy texts the criterion is the value and purpose of the content, not the production method. There is no separate “AI penalty” policy. There is also no official statement that Google uses scores from third-party AI detectors, and I do not treat those scores as a reliable basis for publishing decisions.",
-    "In practice, the real impact shows up in core updates. In March 2024 Google made the helpful content system part of its core ranking systems, so low-effort, near-duplicate pages are affected by overall quality assessment rather than by a dedicated “AI filter.” If you saw a drop after an update, use my [core update traffic drop diagnosis checklist](/en/cekirdek-guncelleme-trafik-dususu) and compare dates in the [Google updates log](/en/google-updates)."
+    "In practice, the real impact shows up in core updates. In March 2024 Google made the helpful content system part of its core ranking systems, so low-effort, near-duplicate pages are affected by overall quality assessment rather than by a dedicated “AI filter.” If you saw a drop after an update, use my [core update traffic drop diagnosis checklist](/en/traffic-drop-after-core-update) and compare dates in the [Google updates log](/en/google-updates)."
    ]
   },
   {
@@ -247,14 +247,14 @@
       "Published content is updated periodically; pages that add no value are merged or removed."
      ]
     },
-    "I explain how this workflow fits into a content plan in my [content strategy guide](/en/icerik-stratejisi). If your team cannot balance publishing volume with review capacity, we can set up the brief and editing process together as part of [content strategy consulting](/en/content-strategy). For the drafting step, you can adapt the examples in [ChatGPT prompts for SEO](/en/chatgpt-seo-promptlari)."
+    "I explain how this workflow fits into a content plan in my [content strategy guide](/en/content-strategy-guide). If your team cannot balance publishing volume with review capacity, we can set up the brief and editing process together as part of [content strategy consulting](/en/content-strategy). For the drafting step, you can adapt the examples in [ChatGPT prompts for SEO](/en/best-chatgpt-prompts-for-seo)."
    ]
   },
   {
    "baslik": "AI content and GEO: what do assistants cite?",
    "paragraflar": [
     "There is also the AI assistant side of the story. Assistants such as ChatGPT, Gemini or Perplexity can cite sources in their answers, and a generic text that repackages what is already online has nothing original worth citing. Clear definitions, original data and expert opinion are what earn citations.",
-    "To measure how your brand appears in assistant answers, see my post on [brand visibility in ChatGPT](/en/chatgpt-marka-gorunurlugu). If you would like your current content inventory reviewed for policy risk and quality by an [SEO consultant](/en/seo-consulting), you can [book a free intro call](/en/book-a-call)."
+    "To measure how your brand appears in assistant answers, see my post on [brand visibility in ChatGPT](/en/brand-visibility-in-chatgpt). If you would like your current content inventory reviewed for policy risk and quality by an [SEO consultant](/en/seo-consulting), you can [book a free intro call](/en/book-a-call)."
    ]
   }
  ],

@@ -137,7 +137,7 @@
    "baslik": null,
    "paragraflar": [
     "On 18 February 2026, Google announced on its Türkiye blog that it had started gradually rolling out AI Mode and AI Overviews to users in Türkiye. According to the announcement, both features run on the Gemini 3 model family and are available in the Google app on Android and iOS and on the search results page. Because the rollout is gradual, not every user sees the features at the same time.",
-    "In this post I explain what AI Mode is, what it changes for businesses and what Google's official documentation says you actually need in order to appear. I cover the step-by-step work of getting a brand into AI answers in the [GEO implementation guide](/en/geo-uygulama); here I focus only on this new Google surface.",
+    "In this post I explain what AI Mode is, what it changes for businesses and what Google's official documentation says you actually need in order to appear. I cover the step-by-step work of getting a brand into AI answers in the [GEO implementation guide](/en/geo-implementation-guide); here I focus only on this new Google surface.",
     {
      "alinti": "Short answer: Google AI Mode has been rolling out gradually in Türkiye since February 2026. According to Google, there are no additional technical requirements for AI Mode; a page needs to be indexed and eligible to appear in Search with a snippet. The real change for businesses is that users ask longer, multi-step questions and clicks are spread across fewer sources."
     }
@@ -196,7 +196,7 @@
   {
    "baslik": "How does AI Mode change search behaviour for businesses?",
    "paragraflar": [
-    "The clearest change I see in client work is the shape of queries. In AI Mode people ask questions that include comparisons, conditions and context, and Google can split them into multiple sub-searches and combine different sources. I explain how such systems retrieve sources and turn them into answers in [what is RAG](/en/rag-nedir). That has three consequences for businesses:",
+    "The clearest change I see in client work is the shape of queries. In AI Mode people ask questions that include comparisons, conditions and context, and Google can split them into multiple sub-searches and combine different sources. I explain how such systems retrieve sources and turn them into answers in [what is RAG](/en/what-is-rag). That has three consequences for businesses:",
     {
      "liste": [
       "**Topic coverage matters more than a single page:** price factors, process, suitable cases and common questions for a service should all be answered clearly.",
@@ -210,7 +210,7 @@
   {
    "baslik": "What does it take to appear in AI Mode?",
    "paragraflar": [
-    "Google Search Central's documentation on AI features is clear: to be shown as a link in AI Overviews or AI Mode, a page must be indexed and eligible to be shown in Google Search with a snippet, and there are no additional technical requirements. It also states that you don't need new machine-readable files, AI text files or special markup. That matches the conclusion I reached when looking at the [real impact of llms.txt](/en/llms-txt-rehberi).",
+    "Google Search Central's documentation on AI features is clear: to be shown as a link in AI Overviews or AI Mode, a page must be indexed and eligible to be shown in Google Search with a snippet, and there are no additional technical requirements. It also states that you don't need new machine-readable files, AI text files or special markup. That matches the conclusion I reached when looking at the [real impact of llms.txt](/en/what-is-llms-txt).",
     "The best practices Google lists are classic SEO:",
     {
      "kontrol": [
@@ -221,21 +221,21 @@
       "Google Business Profile and, where relevant, Merchant Center details are up to date"
      ]
     },
-    "For setting up structured data correctly, see the [schema and structured data guide](/en/schema-yapisal-veri). Even so, in Google's own words, meeting every requirement does not mean indexing or serving is assured."
+    "For setting up structured data correctly, see the [schema and structured data guide](/en/schema-structured-data-guide). Even so, in Google's own words, meeting every requirement does not mean indexing or serving is assured."
    ]
   },
   {
    "baslik": "How do you measure AI Mode traffic in Search Console and GA4?",
    "paragraflar": [
     "According to Google's documentation, impressions and clicks from AI features are reported in the Search Console Performance report under the \"Web\" search type. At the time of writing, the official documentation does not describe a separate AI Mode filter, so I read its impact indirectly: rising impressions on long, question-style queries, pages whose impressions grow while clicks stay flat, and changes in conversion rate.",
-    "Visits from within Google appear as organic search in GA4; separating traffic from platforms such as ChatGPT and Perplexity is a different task. I explain the method in [separating AI traffic in GA4](/en/ga4-yapay-zeka-trafigi), and how to fold it into a monthly report in the [SEO reporting guide](/en/seo-raporlama)."
+    "Visits from within Google appear as organic search in GA4; separating traffic from platforms such as ChatGPT and Perplexity is a different task. I explain the method in [separating AI traffic in GA4](/en/ai-traffic-in-ga4), and how to fold it into a monthly report in the [SEO reporting guide](/en/seo-reporting-guide)."
    ]
   },
   {
    "baslik": "Can you control how your content is used in AI Mode?",
    "paragraflar": [
     "Yes, but the tools are the same as for classic search. Google says nosnippet, data-nosnippet, max-snippet and noindex limit what Search shows from your pages, and these apply to AI features too. Google-Extended, according to the official documentation, is not for AI features in Search; it limits training and grounding use in some other Google systems.",
-    "Weigh the trade-off carefully: restricting snippets means your page is represented with less information in both classic results and AI answers. For most businesses the right approach is not to restrict but to offer accurate content worth citing. Other assistants choose sources differently, so the post on [getting cited by Perplexity](/en/perplexity-kaynak-gosterilme) is worth a read too."
+    "Weigh the trade-off carefully: restricting snippets means your page is represented with less information in both classic results and AI answers. For most businesses the right approach is not to restrict but to offer accurate content worth citing. Other assistants choose sources differently, so the post on [getting cited by Perplexity](/en/getting-cited-in-perplexity) is worth a read too."
    ]
   },
   {

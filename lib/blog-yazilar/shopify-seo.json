@@ -231,7 +231,7 @@
    "baslik": null,
    "paragraflar": [
     "Shopify handles the SEO basics out of the box: an automatic sitemap and title and meta description fields everywhere. But some platform rules are fixed, and a setup that ignores them leaves problems that are hard to undo later.",
-    "This post covers what is specific to Shopify: the URL structure you cannot change, product URLs opened from inside collections, the robots.txt.liquid file, app bloat and the content fields. If you are still choosing a platform, start with the [ecommerce platform SEO comparison](/en/e-ticaret-altyapisi-seo-karsilastirma).",
+    "This post covers what is specific to Shopify: the URL structure you cannot change, product URLs opened from inside collections, the robots.txt.liquid file, app bloat and the content fields. If you are still choosing a platform, start with the [ecommerce platform SEO comparison](/en/ecommerce-platforms-seo-comparison).",
     {
      "alinti": "Short answer: Shopify SEO means accepting the platform's fixed URL structure and building order inside it. A theme that links collection products to the canonical /products/ URL, controlled crawl rules via robots.txt.liquid when needed, removing unnecessary apps, and original product and collection copy are the four jobs that make the most difference."
     }
@@ -303,7 +303,7 @@
       }
      }
     },
-    "To check your theme, inspect the product card link on any collection page. If you see the in-collection URL, ask your theme developer to change the product card template to use the canonical URL. The general logic of canonicalization is covered in the [technical SEO guide](/en/teknik-seo)."
+    "To check your theme, inspect the product card link on any collection page. If you see the in-collection URL, ask your theme developer to change the product card template to use the canonical URL. The general logic of canonicalization is covered in the [technical SEO guide](/en/technical-seo-guide)."
    ]
   },
   {
@@ -394,7 +394,7 @@
       ]
      }
     },
-    "The most common content mistake is copying manufacturer descriptions; I cover how to write original copy in [how to write product descriptions and category copy](/en/e-ticaret-urun-aciklamasi). Check whether your theme outputs product structured data; if not, the [schema generator](/en/schema-generator) is a starting point."
+    "The most common content mistake is copying manufacturer descriptions; I cover how to write original copy in [how to write product descriptions and category copy](/en/writing-product-descriptions). Check whether your theme outputs product structured data; if not, the [schema generator](/en/schema-generator) is a starting point."
    ]
   },
   {
@@ -412,7 +412,7 @@
       "Main collections have original descriptions; products have original copy and alt text."
      ]
     },
-    "Platform-independent topics such as category architecture, filters and product structured data are covered in the [ecommerce SEO guide](/en/e-ticaret-seo) and the [structured data guide](/en/schema-yapisal-veri). If you want to work through this list for your store together, see [ecommerce SEO consulting](/en/ecommerce-seo-consulting) or [book an intro call](/en/book-a-call)."
+    "Platform-independent topics such as category architecture, filters and product structured data are covered in the [ecommerce SEO guide](/en/ecommerce-seo-guide) and the [structured data guide](/en/schema-structured-data-guide). If you want to work through this list for your store together, see [ecommerce SEO consulting](/en/ecommerce-seo-consulting) or [book an intro call](/en/book-a-call)."
    ]
   }
  ],
@@ -427,7 +427,7 @@
   },
   {
    "s": "Do I need to add hreflang manually on a multilingual Shopify store?",
-   "c": "For stores using international domains and language settings, Shopify adds language versions to the sitemap itself. Still, check in the source code that the hreflang tags show the right language-region pairs. For the setup logic, see [hreflang and international SEO](/en/hreflang-uluslararasi-seo)."
+   "c": "For stores using international domains and language settings, Shopify adds language versions to the sitemap itself. Still, check in the source code that the hreflang tags show the right language-region pairs. For the setup logic, see [hreflang and international SEO](/en/hreflang-and-international-seo)."
   },
   {
    "s": "Should I delete out-of-stock product pages?",

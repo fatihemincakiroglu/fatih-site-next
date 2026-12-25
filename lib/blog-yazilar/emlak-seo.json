@@ -259,7 +259,7 @@
    "baslik": null,
    "paragraflar": [
     "In Turkish real estate search, the first page of Google largely belongs to portals such as Sahibinden, Hepsiemlak and Emlakjet. Yet there are searches the portals do not win: neighbourhood information, agency names, “estate agent near me” and searches for a specific housing project.",
-    "In this post I cover 10 tactics specific to real estate websites. For general local SEO steps, see [local SEO tactics for small businesses](/en/kucuk-isletme-yerel-seo); here I focus only on listings, areas and the relationship with portals.",
+    "In this post I cover 10 tactics specific to real estate websites. For general local SEO steps, see [local SEO tactics for small businesses](/en/local-seo-for-small-businesses); here I focus only on listings, areas and the relationship with portals.",
     {
      "alinti": "Short answer: SEO for a real estate site is not about competing with portals on listing volume. It is about being visible for neighbourhood, project and agency searches that portals do not cover in depth. That requires managing the listing lifecycle, controlling filter URLs, writing area pages with real information and setting up Business Profile correctly."
     }
@@ -293,7 +293,7 @@
       }
      ]
     },
-    "I explain how to read search intent in the [keyword research guide](/en/anahtar-kelime-arastirmasi). The practical rule in real estate: competing with portals on listing queries is hard, but on area and process queries your own site can pull ahead."
+    "I explain how to read search intent in the [keyword research guide](/en/keyword-research-guide). The practical rule in real estate: competing with portals on listing queries is hard, but on area and process queries your own site can pull ahead."
    ]
   },
   {
@@ -336,7 +336,7 @@
     {
      "alt": "2. Give every listing a unique, permanent URL"
     },
-    "A readable structure such as “/satilik/kadikoy/moda/3-1-daire-12345” tells both users and Google what the page is. For URL design details, see [SEO friendly URL structure](/en/url-yapisi-seo).",
+    "A readable structure such as “/satilik/kadikoy/moda/3-1-daire-12345” tells both users and Google what the page is. For URL design details, see [SEO friendly URL structure](/en/seo-friendly-url-structure).",
     {
      "alt": "3. Plan how you handle sold and expired listings"
     },
@@ -379,7 +379,7 @@
     {
      "alt": "5. Keep filter URLs under control"
     },
-    "If every combination of rooms, price range, size and floor creates its own URL, Googlebot ends up crawling thousands of near identical pages. Keep only the few combinations with real search demand (for example “Kadıköy 2+1 for sale”) as static, indexable pages and keep the remaining filters out of the index. I cover the technical side in the [crawl budget](/en/crawl-butcesi) post.",
+    "If every combination of rooms, price range, size and floor creates its own URL, Googlebot ends up crawling thousands of near identical pages. Keep only the few combinations with real search demand (for example “Kadıköy 2+1 for sale”) as static, indexable pages and keep the remaining filters out of the index. I cover the technical side in the [crawl budget](/en/what-is-crawl-budget) post.",
     {
      "kutu": {
       "tur": "uyari",
@@ -395,7 +395,7 @@
     {
      "alt": "6. Write neighbourhood pages with real information"
     },
-    "An area page is not a template with the district name swapped. Transport options, proximity to schools and health facilities, building stock (new projects or older buildings), urban renewal status and your own local observations make the page valuable. I explain the risks of cloning one pattern across hundreds of neighbourhoods in the [programmatic SEO](/en/programatik-seo) post.",
+    "An area page is not a template with the district name swapped. Transport options, proximity to schools and health facilities, building stock (new projects or older buildings), urban renewal status and your own local observations make the page valuable. I explain the risks of cloning one pattern across hundreds of neighbourhoods in the [programmatic SEO](/en/programmatic-seo) post.",
     {
      "alt": "7. Build the site as a province, district and neighbourhood hierarchy"
     },
@@ -441,7 +441,7 @@
     {
      "alt": "9. Ask for reviews consistently after each completed deal"
     },
-    "When a title transfer or rental contract is completed, send the client a short message with your review link. A review that mentions the agent's name and the neighbourhood is a natural trust signal; but do not tell clients what to write and do not offer a discount in return. I show how to handle negative reviews in [how to respond to Google reviews](/en/google-yorumlarina-cevap)."
+    "When a title transfer or rental contract is completed, send the client a short message with your review link. A review that mentions the agent's name and the neighbourhood is a natural trust signal; but do not tell clients what to write and do not offer a discount in return. I show how to handle negative reviews in [how to respond to Google reviews](/en/how-to-respond-to-google-reviews)."
    ]
   },
   {
@@ -451,7 +451,7 @@
      "alt": "10. Use RealEstateAgent and listing markup with the right expectations"
     },
     "For the agency page you can use **RealEstateAgent**, a LocalBusiness subtype in Schema.org, and for listing pages the **RealEstateListing** type. However, as of November 2026 Google's structured data gallery has no rich result specific to property listings. The markup describes the page to machines but promises no visual change in results.",
-    "You can find the right types and properties in the [Schema structured data guide](/en/schema-yapisal-veri) and generate the JSON-LD with the [Schema generator](/en/schema-generator). Make sure the name, address and phone number match your Business Profile exactly."
+    "You can find the right types and properties in the [Schema structured data guide](/en/schema-structured-data-guide) and generate the JSON-LD with the [Schema generator](/en/schema-generator). Make sure the name, address and phone number match your Business Profile exactly."
    ]
   },
   {

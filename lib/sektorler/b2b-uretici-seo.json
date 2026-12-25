@@ -239,15 +239,15 @@
     {
      "alt": "Mapping technical search demand"
     },
-    "I use [keyword research](/en/anahtar-kelime-arastirmasi) to identify the terms, material and standard names and product codes buyers actually use. In B2B, tools often show volumes close to zero, so we also treat the questions your sales team hears in the field and incoming quote requests as data sources.",
+    "I use [keyword research](/en/keyword-research-guide) to identify the terms, material and standard names and product codes buyers actually use. In B2B, tools often show volumes close to zero, so we also treat the questions your sales team hears in the field and incoming quote requests as data sources.",
     {
      "alt": "Technical content and application pages"
     },
-    "Product pages gain technical tables as text, application examples and common technical questions. We plan which content serves which stage of the buying process within a [content strategy](/en/icerik-stratejisi) framework, and if you need writing support, the [content strategy service](/en/content-strategy) comes in.",
+    "Product pages gain technical tables as text, application examples and common technical questions. We plan which content serves which stage of the buying process within a [content strategy](/en/content-strategy-guide) framework, and if you need writing support, the [content strategy service](/en/content-strategy) comes in.",
     {
      "alt": "Structured data and entity clarity"
     },
-    "Organization and Product markup help machines understand clearly who the company is, what it makes and where it is located. The [schema and structured data guide](/en/schema-yapisal-veri) is the starting point for implementation details."
+    "Organization and Product markup help machines understand clearly who the company is, what it makes and where it is located. The [schema and structured data guide](/en/schema-structured-data-guide) is the starting point for implementation details."
    ]
   },
   {
@@ -319,14 +319,14 @@
    "paragraflar": [
     "Industrial buyers rarely decide in a single visit. On the first search they look for a solution, on later visits they check datasheets, certificates and reference industries, and finally they ask for a quote. Your site therefore needs an answer for each stage: an application page that defines the problem, a technical table that makes comparison easy, and company information that supports trust.",
     "Sign-off from your engineering team is essential when writing technical content. A wrong tolerance value or an incorrect standard number does more harm than having no content at all. My role is to put this information into a searchable, readable structure; your team owns the technical accuracy.",
-    "In export markets, each market has its own search language. The term a German-speaking buyer uses may not be a translation of the English one. We research terms separately in each target language and, where possible, have them checked by a native-speaking translator or your distributor. AI assistants have also started to play a part in supplier research; we can track how your company is described in their answers using the methods in the post on [brand visibility in ChatGPT](/en/chatgpt-marka-gorunurlugu), and plan broader work through [GEO consulting](/en/geo-consulting)."
+    "In export markets, each market has its own search language. The term a German-speaking buyer uses may not be a translation of the English one. We research terms separately in each target language and, where possible, have them checked by a native-speaking translator or your distributor. AI assistants have also started to play a part in supplier research; we can track how your company is described in their answers using the methods in the post on [brand visibility in ChatGPT](/en/brand-visibility-in-chatgpt), and plan broader work through [GEO consulting](/en/geo-consulting)."
    ]
   },
   {
    "baslik": "Who this is for, and who it is not for",
    "paragraflar": [
     "As an independent consultant, I run the audit, the conversations with your sales and engineering teams and the reporting myself. In a technical industry this matters: questions and answers should not get lost along the way.",
-    "This work suits manufacturers that can define what they make, are ready to share technical information and want to reach new buyers at home or abroad. If your sales run entirely on personal relationships with a few large customers and you are not looking for new buyers, SEO may not be a priority. If you need fast demand in the short term, you can assess whether ads are a better fit using the framework in [SEO or Google Ads](/en/seo-mu-google-ads-mi).",
+    "This work suits manufacturers that can define what they make, are ready to share technical information and want to reach new buyers at home or abroad. If your sales run entirely on personal relationships with a few large customers and you are not looking for new buyers, SEO may not be a priority. If you need fast demand in the short term, you can assess whether ads are a better fit using the framework in [SEO or Google Ads](/en/seo-or-google-ads).",
     "You can find the working models on the [SEO consulting](/en/seo-consulting) page. If you want to discuss what matters most for your product groups and target markets, [book an intro call](/en/book-a-call)."
    ]
   }
@@ -334,7 +334,7 @@
  "sss_en": [
   {
    "s": "How much does B2B SEO consulting cost?",
-   "c": "The fee depends on the number of product groups, the language versions and whether content writing is in scope. You can find the working models on the [pricing page](/en/pricing) and general market ranges in the post on [SEO agency pricing](/en/seo-ajansi-fiyatlari)."
+   "c": "The fee depends on the number of product groups, the language versions and whether content writing is in scope. You can find the working models on the [pricing page](/en/pricing) and general market ranges in the post on [SEO agency pricing](/en/seo-agency-pricing-in-turkey)."
   },
   {
    "s": "Is SEO worth it for terms with very low search volume?",

@@ -155,7 +155,7 @@
    "baslik": null,
    "paragraflar": [
     "People looking for a lawyer usually get a recommendation, then type that name into Google. If what they find is outdated or wrong, the recommendation dies there. For law firms, visibility is about correct information in the right place, not a ranking race.",
-    "Lawyers in Turkey also work under an advertising ban, and it is not limited to signs or newspaper ads. Through recent amendments, the Union of Turkish Bar Associations' rules explicitly cover websites, social media and search engines. In this article I explain, as an SEO consultant, what I consider reasonable and what I consider risky within that framework. This is not legal advice; at every step, rely on your bar's current rules and a proper legal review. For other professions with advertising rules, see [SEO for accounting firms](/en/muhasebe-burosu-seo) and [SEO for architecture firms](/en/mimarlik-ofisi-seo).",
+    "Lawyers in Turkey also work under an advertising ban, and it is not limited to signs or newspaper ads. Through recent amendments, the Union of Turkish Bar Associations' rules explicitly cover websites, social media and search engines. In this article I explain, as an SEO consultant, what I consider reasonable and what I consider risky within that framework. This is not legal advice; at every step, rely on your bar's current rules and a proper legal review. For other professions with advertising rules, see [SEO for accounting firms](/en/seo-for-accounting-firms) and [SEO for architecture firms](/en/seo-for-architecture-firms).",
     {
      "alinti": "Short answer: Because of the advertising ban, SEO for lawyers in Turkey is not about using keywords to climb the rankings. It is about making sure a correct, current and technically sound website and consistent identity details appear when people search for the firm by name. Superiority claims, promised outcomes, client reference lists and paid online ads can cause problems; your bar's current rules set the boundary."
     }
@@ -239,20 +239,20 @@
       "Forms collecting personal data have a privacy notice and secure transmission"
      ]
     },
-    "For the infrastructure side, see the [technical SEO fundamentals guide](/en/teknik-seo). To describe the firm's identity clearly to machines, marking up name, address and phone with schema.org's LegalService type is enough; you can draft the markup with the [schema generator tool](/en/schema-generator) and test it using the checks in the [structured data guide](/en/schema-yapisal-veri)."
+    "For the infrastructure side, see the [technical SEO fundamentals guide](/en/technical-seo-guide). To describe the firm's identity clearly to machines, marking up name, address and phone with schema.org's LegalService type is enough; you can draft the markup with the [schema generator tool](/en/schema-generator) and test it using the checks in the [structured data guide](/en/schema-structured-data-guide)."
    ]
   },
   {
    "baslik": "Appearing correctly in name searches and AI answers",
    "paragraflar": [
     "For lawyers, the most valuable search is usually for the firm's or lawyer's name. That search needs to show your site first, no old address or dissolved partnership, and the right phone number. This does not require keyword targeting; it requires consistency.",
-    "The same applies to Google's AI features and assistants such as ChatGPT. When a user asks “Where is X Law Firm and what areas does it work in?”, the assistant combines what it finds online. If the information conflicts, so does the answer. To see how your brand is described in these answers, use the testing method in the [GEO implementation guide](/en/geo-uygulama), and for the role of unlinked mentions read the [brand mention article](/en/marka-bahsi-brand-mention). For lawyers, those mentions should come from natural records such as academic publications, bar and university pages, not promotional content."
+    "The same applies to Google's AI features and assistants such as ChatGPT. When a user asks “Where is X Law Firm and what areas does it work in?”, the assistant combines what it finds online. If the information conflicts, so does the answer. To see how your brand is described in these answers, use the testing method in the [GEO implementation guide](/en/geo-implementation-guide), and for the role of unlinked mentions read the [brand mention article](/en/what-is-a-brand-mention). For lawyers, those mentions should come from natural records such as academic publications, bar and university pages, not promotional content."
    ]
   },
   {
    "baslik": "Are Google Business Profiles and reviews suitable for lawyers?",
    "paragraflar": [
-    "Under Google's rules, lawyers can have a Business Profile. In a firm with several lawyers, the firm can have its own profile and client-facing lawyers can have separate ones; support staff should not. I cover setup, categories and verification in detail in the [Google Business Profile optimization](/en/google-business-profile) article. For steps beyond the profile, see [10 local SEO tactics for small businesses](/en/kucuk-isletme-yerel-seo).",
+    "Under Google's rules, lawyers can have a Business Profile. In a firm with several lawyers, the firm can have its own profile and client-facing lawyers can have separate ones; support staff should not. I cover setup, categories and verification in detail in the [Google Business Profile optimization](/en/google-business-profile) article. For steps beyond the profile, see [10 local SEO tactics for small businesses](/en/local-seo-for-small-businesses).",
     "From the advertising ban's perspective, some parts of the profile need care:",
     {
      "liste": [
@@ -262,7 +262,7 @@
       "**Replying to reviews:** A reply must never confirm that the person is a client or include any case details."
      ]
     },
-    "I cover how to keep replies measured while protecting confidentiality, with examples, in [how to respond to Google reviews](/en/google-yorumlarina-cevap). The [local SEO guide](/en/yerel-seo) gives the broader picture of the profile's role in local search, but check with your bar before applying its review and local link advice to a law firm."
+    "I cover how to keep replies measured while protecting confidentiality, with examples, in [how to respond to Google reviews](/en/how-to-respond-to-google-reviews). The [local SEO guide](/en/local-seo-guide) gives the broader picture of the profile's role in local search, but check with your bar before applying its review and local link advice to a law firm."
    ]
   },
   {

@@ -76,7 +76,7 @@ export default function SchemaOlusturucu(props) {
       baslik: 'Schema Generator (JSON-LD)',
       metaBaslik: 'JSON-LD Schema Generator | Free SEO Tool',
       metaDesc: 'Generate free JSON-LD schema for LocalBusiness, Organization, FAQPage and Article. Fill in the fields and copy the code. Data stays in your browser.',
-      giris: 'Choose your schema type and fill in the details; the tool instantly produces JSON-LD you can add to your site. I explain what each type does in the [schema and structured data guide](/en/schema-yapisal-veri).',
+      giris: 'Choose your schema type and fill in the details; the tool instantly produces JSON-LD you can add to your site. I explain what each type does in the [schema and structured data guide](/en/schema-structured-data-guide).',
       adimlar: [
         'Pick a schema type at the top. **Local Business** suits businesses with a physical address; **Organization** suits a brand or company.',
         'Enter your details exactly as they appear on your website and Google Business Profile.',
@@ -85,9 +85,9 @@ export default function SchemaOlusturucu(props) {
       ],
       sss: [
         { s: 'Is the information I enter stored anywhere?', c: 'No. The tool runs entirely in your browser; nothing you type is sent to a server or saved.' },
-        { s: 'Will adding schema improve my rankings?', c: 'Structured data is not a ranking guarantee on its own. It helps search engines and AI systems understand your content, and some types can be eligible for rich results. See the [technical SEO guide](/en/teknik-seo) for context.' },
+        { s: 'Will adding schema improve my rankings?', c: 'Structured data is not a ranking guarantee on its own. It helps search engines and AI systems understand your content, and some types can be eligible for rich results. See the [technical SEO guide](/en/technical-seo-guide) for context.' },
         { s: 'Where should I put the code?', c: 'JSON-LD can go in the page <head> or <body>. Local business and organization markup usually goes on the home or contact page; article markup goes on the article itself.' },
-        { s: 'I use WordPress. Do I still need this?', c: 'SEO plugins generate basic schema automatically; you can use this tool to fill gaps such as opening hours or sameAs links. For choosing a plugin, see [Yoast vs Rank Math](/en/yoast-mu-rank-math-mi).' },
+        { s: 'I use WordPress. Do I still need this?', c: 'SEO plugins generate basic schema automatically; you can use this tool to fill gaps such as opening hours or sameAs links. For choosing a plugin, see [Yoast vs Rank Math](/en/yoast-or-rank-math).' },
       ],
     },
   }[isEn ? 'en' : 'tr']

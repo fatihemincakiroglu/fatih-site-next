@@ -1,3 +1,4 @@
+import { enYol } from '../lib/en-sluglar'
 import Head from 'next/head'
 import Link from 'next/link'
 import BrandMark, { BRANDS } from '../components/BrandMark'
@@ -1162,7 +1163,7 @@ export default function Page(props) {
                 ))}
               </div>
               {BLOG_YAZILARI.map((y, i) => (
-                <Link key={i} href={isEn ? `/en/${y.slug}` : `/${y.slug}`} style={{ display: 'grid', gridTemplateColumns: '60px 1fr 200px 80px', padding: '16px 24px', borderBottom: i < BLOG_YAZILARI.length - 1 ? '1px solid #f5f5f5' : 'none', alignItems: 'center', textDecoration: 'none', transition: 'background 0.15s' }}
+                <Link key={i} href={isEn ? enYol(y.slug) : `/${y.slug}`} style={{ display: 'grid', gridTemplateColumns: '60px 1fr 200px 80px', padding: '16px 24px', borderBottom: i < BLOG_YAZILARI.length - 1 ? '1px solid #f5f5f5' : 'none', alignItems: 'center', textDecoration: 'none', transition: 'background 0.15s' }}
                   onMouseEnter={e => e.currentTarget.style.background = '#faf9f7'}
                   onMouseLeave={e => e.currentTarget.style.background = 'transparent'}
                 >

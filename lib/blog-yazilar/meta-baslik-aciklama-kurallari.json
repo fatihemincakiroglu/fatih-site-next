@@ -262,7 +262,7 @@
       }
      ]
     },
-    "Other sources listed in the documentation are the og:title tag and WebSite structured data. For snippets, Google primarily uses page content and shows the meta description when it thinks it describes the page more accurately. I explain how snippets relate to other search features in [featured snippets and SERP features](/en/featured-snippet-serp-ozellikleri)."
+    "Other sources listed in the documentation are the og:title tag and WebSite structured data. For snippets, Google primarily uses page content and shows the meta description when it thinks it describes the page more accurately. I explain how snippets relate to other search features in [featured snippets and SERP features](/en/featured-snippets-and-serp-features)."
    ]
   },
   {
@@ -326,7 +326,7 @@
     {
      "alt": "8. Give concrete information that summarises the whole page"
     },
-    "The description should summarise the main content, not a single anecdote from the page. Google says details such as the author and publication date for an article, or the manufacturer and product details for a product page, can be brought together in the description. For the on-page side of product copy, see [e-commerce product descriptions](/en/e-ticaret-urun-aciklamasi).",
+    "The description should summarise the main content, not a single anecdote from the page. Google says details such as the author and publication date for an article, or the manufacturer and product details for a product page, can be brought together in the description. For the on-page side of product copy, see [e-commerce product descriptions](/en/writing-product-descriptions).",
     {
      "alt": "9. Write natural sentences, not keyword lists"
     },
@@ -385,7 +385,7 @@
       ]
      }
     },
-    "Changes can take from a few days to a few weeks to show as Google recrawls the page. Track the click-through rate per page in Search Console after the change; I explain how to read it in the [Search Console guide](/en/search-console-rehberi).",
+    "Changes can take from a few days to a few weeks to show as Google recrawls the page. Track the click-through rate per page in Search Console after the change; I explain how to read it in the [Search Console guide](/en/google-search-console-guide).",
     {
      "kutu": {
       "tur": "ipucu",
@@ -409,7 +409,7 @@
       "The description contains no keyword lists"
      ]
     },
-    "You can run this check in bulk with a crawler as part of the on-page audit in the [technical SEO guide](/en/teknik-seo). I cover how the title fits the rest of a blog post in [rules for an SEO-friendly blog post](/en/seo-uyumlu-blog-yazisi), and template titles for large catalogues in the [e-commerce SEO guide](/en/e-ticaret-seo).",
+    "You can run this check in bulk with a crawler as part of the on-page audit in the [technical SEO guide](/en/technical-seo-guide). I cover how the title fits the rest of a blog post in [rules for an SEO-friendly blog post](/en/writing-seo-friendly-blog-posts), and template titles for large catalogues in the [e-commerce SEO guide](/en/ecommerce-seo-guide).",
     "If you need to prioritise titles and descriptions across hundreds of pages or design templates for them, see [content strategy services](/en/content-strategy) and [SEO consulting](/en/seo-consulting), or [book an intro call](/en/book-a-call)."
    ]
   }
@@ -429,7 +429,7 @@
   },
   {
    "s": "Do AI answers use the meta description?",
-   "c": "Features such as AI Overviews build answers from page content and may link to your page as a source. Google states that these features need no additional markup. So a clear answer on the page matters more than the meta description; I cover the effect of searches without clicks in [zero-click search](/en/zero-click-arama)."
+   "c": "Features such as AI Overviews build answers from page content and may link to your page as a source. Google states that these features need no additional markup. So a clear answer on the page matters more than the meta description; I cover the effect of searches without clicks in [zero-click search](/en/zero-click-search)."
   },
   {
    "s": "How long should I wait after changing a title?",

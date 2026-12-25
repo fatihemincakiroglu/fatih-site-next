@@ -190,7 +190,7 @@
    "baslik": "How does GA4 define organic search traffic?",
    "paragraflar": [
     "According to Google's help page on traffic-source dimensions, a session goes to the **Organic Search** channel when its source matches a site on GA4's list of search sites or its medium is exactly “organic”. The same page includes non-ad clicks from Google's AI Overviews and AI Mode in this channel.",
-    "Visits from assistants such as ChatGPT, Gemini or Copilot are, as of October 2026, grouped in a separate **AI Assistant** channel. I explain that channel and how to separate individual assistants in [separating AI assistant traffic in GA4](/en/ga4-yapay-zeka-trafigi); here I focus on classic organic search.",
+    "Visits from assistants such as ChatGPT, Gemini or Copilot are, as of October 2026, grouped in a separate **AI Assistant** channel. I explain that channel and how to separate individual assistants in [separating AI assistant traffic in GA4](/en/ai-traffic-in-ga4); here I focus on classic organic search.",
     {
      "kutu": {
       "tur": "uyari",
@@ -227,14 +227,14 @@
       ]
      }
     },
-    "Two limits matter. Search Console metrics combine only with landing page, device and country in GA4, so there are no conversions per query, and data goes back at most 16 months. For reading the Search Console reports themselves, see the [Search Console guide](/en/search-console-rehberi). To track positions for your target queries separately, see my list of [the best rank tracking tools](/en/en-iyi-siralama-takip-araclari)."
+    "Two limits matter. Search Console metrics combine only with landing page, device and country in GA4, so there are no conversions per query, and data goes back at most 16 months. For reading the Search Console reports themselves, see the [Search Console guide](/en/google-search-console-guide). To track positions for your target queries separately, see my list of [the best rank tracking tools](/en/best-rank-tracking-tools)."
    ]
   },
   {
    "baslik": "Why is the landing page report the most useful for SEO?",
    "paragraflar": [
     "Organic visitors rarely enter through the homepage; they land on a blog post, a category or a service page. Open the landing page report filtered to session default channel group = Organic Search and you see, in one table, which pages receive organic traffic and how many of those sessions become key events.",
-    "The pattern I see most: informational blog posts take most of the traffic while a few service pages produce most conversions. Without internal links between the two, traffic does not reach conversion. The site architecture section of the [technical SEO guide](/en/teknik-seo) helps here."
+    "The pattern I see most: informational blog posts take most of the traffic while a few service pages produce most conversions. Without internal links between the two, traffic does not reach conversion. The site architecture section of the [technical SEO guide](/en/technical-seo-guide) helps here."
    ]
   },
   {
@@ -256,7 +256,7 @@
   {
    "baslik": "Five reports to keep permanently for SEO",
    "paragraflar": [
-    "Instead of rebuilding filters every month, save the views below or add them to the Library as custom reports. Which KPIs belong in the monthly report is covered in the [SEO reporting guide](/en/seo-raporlama). I list which metrics belong in these reports in [10 SEO KPIs worth tracking](/en/seo-kpi).",
+    "Instead of rebuilding filters every month, save the views below or add them to the Library as custom reports. Which KPIs belong in the monthly report is covered in the [SEO reporting guide](/en/seo-reporting-guide). I list which metrics belong in these reports in [10 SEO KPIs worth tracking](/en/seo-kpi).",
     {
      "tablo": {
       "basliklar": [
@@ -329,7 +329,7 @@
       }
      }
     },
-    "Once this setup is in place you can express the value of organic traffic in money; I walk through the calculation in [measuring SEO ROI](/en/seo-roi-olcumu). If you want your property's measurement audited, we can review it together as part of [SEO consulting](/en/seo-consulting); you can see how organic data feeds growth decisions on the [performance and growth](/en/performance-growth) page and [book a call](/en/book-a-call) at a time that suits you.",
+    "Once this setup is in place you can express the value of organic traffic in money; I walk through the calculation in [measuring SEO ROI](/en/how-to-measure-seo-roi). If you want your property's measurement audited, we can review it together as part of [SEO consulting](/en/seo-consulting); you can see how organic data feeds growth decisions on the [performance and growth](/en/performance-growth) page and [book a call](/en/book-a-call) at a time that suits you.",
     {
      "kutu": {
       "tur": "ipucu",

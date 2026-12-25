@@ -238,7 +238,7 @@
       ]
      }
     },
-    "In the Next.js App Router, components render on the server by default; trouble usually starts when critical content lives in \"use client\" components and data fetched in the browser. I cover general crawling and indexing logic in the [technical SEO guide](/en/teknik-seo)."
+    "In the Next.js App Router, components render on the server by default; trouble usually starts when critical content lives in \"use client\" components and data fetched in the browser. I cover general crawling and indexing logic in the [technical SEO guide](/en/technical-seo-guide)."
    ]
   },
   {
@@ -313,7 +313,7 @@
       }
      ]
     },
-    "Most of these show up in Search Console as \"Crawled - currently not indexed\" or soft 404s; for diagnosis, use the grouping method in [fixing crawled but not indexed pages](/en/tarandi-dizine-eklenmemis). On the resource-blocking side, the [robots.txt configuration](/en/robots-txt) article will help. For common issues beyond rendering, see [the 15 most common technical SEO mistakes](/en/teknik-seo-hatalari)."
+    "Most of these show up in Search Console as \"Crawled - currently not indexed\" or soft 404s; for diagnosis, use the grouping method in [fixing crawled but not indexed pages](/en/crawled-currently-not-indexed). On the resource-blocking side, the [robots.txt configuration](/en/robots-txt-configuration) article will help. For common issues beyond rendering, see [the 15 most common technical SEO mistakes](/en/common-technical-seo-mistakes)."
    ]
   },
   {
@@ -359,7 +359,7 @@
       "User-specific screens: CSR; they usually sit behind a login, so noindex is rarely needed."
      ]
     },
-    "On large stores this decision should be made per template; the [ecommerce SEO guide](/en/e-ticaret-seo) offers a good framework for filters and variants. Trimming heavy bundles and setting a performance budget is part of my [performance and growth service](/en/performance-growth).",
+    "On large stores this decision should be made per template; the [ecommerce SEO guide](/en/ecommerce-seo-guide) offers a good framework for filters and variants. Trimming heavy bundles and setting a performance budget is part of my [performance and growth service](/en/performance-growth).",
     "If you want to know which templates on your Next.js or SPA project carry risk, I can run a rendering audit as part of [SEO consulting](/en/seo-consulting); a [short call](/en/book-a-call) is a good place to start."
    ]
   }

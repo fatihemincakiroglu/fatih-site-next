@@ -236,7 +236,7 @@
    "baslik": null,
    "paragraflar": [
     "Schema markup (structured data) is code that labels the information on a page with the schema.org vocabulary, telling search engines plainly \"this is a product, this is its price, this is the business address\". Visitors do not see it; Google and other systems read it to understand the page more accurately.",
-    "In this article I explain how schema markup works, the 8 most used types, and which of them still produce rich results in Google as of November 2026. For implementation detail there is a full [schema and structured data guide](/en/schema-yapisal-veri); here I focus on the basics and on choosing types.",
+    "In this article I explain how schema markup works, the 8 most used types, and which of them still produce rich results in Google as of November 2026. For implementation detail there is a full [schema and structured data guide](/en/schema-structured-data-guide); here I focus on the basics and on choosing types.",
     {
      "alinti": "Short answer: Schema markup is structured data that labels page content with the schema.org vocabulary, and the format Google recommends is JSON-LD. Correct markup makes some types eligible for rich results but does not ensure them; some types, such as FAQPage, no longer show rich results in Google."
     }
@@ -257,7 +257,7 @@
    "baslik": "Does schema markup get you rich results?",
    "paragraflar": [
     "It can, but it is not certain. Google says structured data \"can enable\" rich results; eligibility requires all required properties for that type, and the final decision is still Google's. Marked-up information must be visible on the page; marking up reviews or ratings users cannot see breaks the guidelines.",
-    "Schema markup is also not written only for rich results. It helps clarify your entity (brand, person, business) so you are recognized correctly in knowledge panels and AI-powered search surfaces. I cover that side in [entity SEO](/en/entity-seo) and [what is the Knowledge Graph](/en/knowledge-graph-nedir).",
+    "Schema markup is also not written only for rich results. It helps clarify your entity (brand, person, business) so you are recognized correctly in knowledge panels and AI-powered search surfaces. I cover that side in [entity SEO](/en/entity-seo) and [what is the Knowledge Graph](/en/what-is-the-knowledge-graph).",
     {
      "kutu": {
       "tur": "uyari",
@@ -277,11 +277,11 @@
     {
      "alt": "2. LocalBusiness"
     },
-    "Opening hours, address, phone and location for businesses with a physical address. It has subtypes such as `Restaurant` and `Dentist`. The details should match your [Google Business Profile](/en/google-business-profile) exactly; the full local picture is in the [local SEO guide](/en/yerel-seo).",
+    "Opening hours, address, phone and location for businesses with a physical address. It has subtypes such as `Restaurant` and `Dentist`. The details should match your [Google Business Profile](/en/google-business-profile) exactly; the full local picture is in the [local SEO guide](/en/local-seo-guide).",
     {
      "alt": "3. Product"
     },
-    "Product name, price, availability, rating and reviews. On online stores it makes product results eligible to show details such as price and stock. With variants and sale prices, the markup must match the price on the page; details are in the [e-commerce SEO guide](/en/e-ticaret-seo).",
+    "Product name, price, availability, rating and reviews. On online stores it makes product results eligible to show details such as price and stock. With variants and sale prices, the markup must match the price on the page; details are in the [e-commerce SEO guide](/en/ecommerce-seo-guide).",
     {
      "alt": "4. Article"
     },
@@ -301,7 +301,7 @@
     {
      "alt": "8. FAQPage"
     },
-    "Frequently asked questions and answers. As noted in the warning above, it no longer produces rich results in Google Search. The question and answer structure is still valuable as content: clear answers can help in AI summaries and [featured snippets](/en/featured-snippet-serp-ozellikleri)."
+    "Frequently asked questions and answers. As noted in the warning above, it no longer produces rich results in Google Search. The question and answer structure is still valuable as content: clear answers can help in AI summaries and [featured snippets](/en/featured-snippets-and-serp-features)."
    ]
   },
   {
@@ -426,7 +426,7 @@
       "No critical errors in the Rich Results Test"
      ]
     },
-    "If you want structured data handled as part of a broader [technical SEO audit](/en/teknik-seo), we can work together through [SEO consulting](/en/seo-consulting); pick a slot for a [free intro call](/en/book-a-call). For short definitions of the terms, see the [SEO and AI glossary](/en/ai-glossary)."
+    "If you want structured data handled as part of a broader [technical SEO audit](/en/technical-seo-guide), we can work together through [SEO consulting](/en/seo-consulting); pick a slot for a [free intro call](/en/book-a-call). For short definitions of the terms, see the [SEO and AI glossary](/en/ai-glossary)."
    ]
   }
  ],

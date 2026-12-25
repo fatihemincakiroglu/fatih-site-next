@@ -226,7 +226,7 @@
    "baslik": null,
    "paragraflar": [
     "For a restaurant or cafe, a search often turns into a decision within minutes. Someone searching “breakfast near me”, “cafe to work from in Moda” or “fish restaurant Beşiktaş” looks at the map results, checks photos and the menu, then taps directions or call. Most of that decision happens on Google Maps, not on your website.",
-    "For general local SEO foundations, I recommend [local SEO tactics for small businesses](/en/kucuk-isletme-yerel-seo). This post covers only the 10 tactics specific to food and drink businesses: menu, photos, bookings, branches and structured data.",
+    "For general local SEO foundations, I recommend [local SEO tactics for small businesses](/en/local-seo-for-small-businesses). This post covers only the 10 tactics specific to food and drink businesses: menu, photos, bookings, branches and structured data.",
     {
      "alinti": "Short answer: Google Business Profile sits at the centre of local SEO for restaurants and cafes. The right category, a current menu, regularly refreshed photos and reviews drive map visibility; on the website, an HTML menu instead of a PDF, an easy booking path and Restaurant structured data support it."
     }
@@ -276,7 +276,7 @@
     {
      "alt": "3. Refresh photos regularly"
     },
-    "Customer photos are outside your control, but your own uploads are not. Add separate photos of the exterior and entrance (to help people find you), the interior, best selling dishes and the seasonal menu. For how images work on your website, see [image SEO](/en/gorsel-seo).",
+    "Customer photos are outside your control, but your own uploads are not. Add separate photos of the exterior and entrance (to help people find you), the interior, best selling dishes and the seasonal menu. For how images work on your website, see [image SEO](/en/image-seo).",
     {
      "alt": "4. Keep attributes and special hours current"
     },
@@ -296,7 +296,7 @@
     {
      "alt": "5. Publish the menu as an HTML page, not a PDF"
     },
-    "QR menus and PDFs are practical at the table but weak in search. An HTML menu loads fast on mobile, can be found by dish names and can be updated in minutes when prices change. For mobile experience details, see [mobile SEO](/en/mobil-seo).",
+    "QR menus and PDFs are practical at the table but weak in search. An HTML menu loads fast on mobile, can be found by dish names and can be updated in minutes when prices change. For mobile experience details, see [mobile SEO](/en/mobile-seo).",
     {
      "karsilastir": {
       "sol": {
@@ -337,7 +337,7 @@
     {
      "alt": "8. Ask for reviews within the rules"
     },
-    "Sharing a review link through a QR code on the bill or the table is legitimate. Incentives like “free dessert for a review”, however, break Google's policies and can lead to reviews being removed. I show how to answer reviews, especially service and waiting time complaints, in [how to respond to Google reviews](/en/google-yorumlarina-cevap).",
+    "Sharing a review link through a QR code on the bill or the table is legitimate. Incentives like “free dessert for a review”, however, break Google's policies and can lead to reviews being removed. I show how to answer reviews, especially service and waiting time complaints, in [how to respond to Google reviews](/en/how-to-respond-to-google-reviews).",
     {
      "alt": "9. Keep information consistent across delivery apps and maps"
     },
@@ -354,7 +354,7 @@
     {
      "kod": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Restaurant\",\n  \"name\": \"Örnek Kahvaltı Evi\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"Moda Caddesi No 10\",\n    \"addressLocality\": \"Kadıköy\",\n    \"addressRegion\": \"İstanbul\",\n    \"addressCountry\": \"TR\"\n  },\n  \"telephone\": \"+90 216 000 00 00\",\n  \"servesCuisine\": \"Turkish\",\n  \"priceRange\": \"₺₺\",\n  \"menu\": \"https://www.ornekkahvalti.com/menu\"\n}"
     },
-    "Rather than writing the code by hand, use the [Schema generator](/en/schema-generator) and check type and property choices in the [Schema structured data guide](/en/schema-yapisal-veri)."
+    "Rather than writing the code by hand, use the [Schema generator](/en/schema-generator) and check type and property choices in the [Schema structured data guide](/en/schema-structured-data-guide)."
    ]
   },
   {
@@ -406,7 +406,7 @@
       "Are hours and phone current on delivery platforms?"
      ]
     },
-    "If you run a multi branch chain or a venue in a tourist area, my [hotel and tourism SEO](/en/hotel-tourism-seo) approach may suit you too. To review your profile and website together, read the [local SEO guide](/en/yerel-seo) or [book a free intro call](/en/book-a-call)."
+    "If you run a multi branch chain or a venue in a tourist area, my [hotel and tourism SEO](/en/hotel-tourism-seo) approach may suit you too. To review your profile and website together, read the [local SEO guide](/en/local-seo-guide) or [book a free intro call](/en/book-a-call)."
    ]
   }
  ],
@@ -429,7 +429,7 @@
   },
   {
    "s": "What do voice assistants look at when recommending restaurants?",
-   "c": "Assistants work in different ways, but all of them need accurate, consistent business information. Current hours, a clear category and good reviews help here too. See [voice search SEO](/en/sesli-arama-seo) for details."
+   "c": "Assistants work in different ways, but all of them need accurate, consistent business information. Current hours, a clear category and good reviews help here too. See [voice search SEO](/en/voice-search-seo) for details."
   }
  ]
 }

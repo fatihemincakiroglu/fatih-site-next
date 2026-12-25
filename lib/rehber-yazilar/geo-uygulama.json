@@ -242,7 +242,7 @@
    "baslik": null,
    "paragraflar": [
     "GEO (Generative Engine Optimization) is the work of getting your brand mentioned accurately and cited as a source in AI answers such as ChatGPT, Gemini, Perplexity, Copilot and Google AI Overviews / AI Mode. I covered the concept in the [GEO guide](/en/geo-guide); this page covers implementation: what I do on a project, and in what order.",
-    "Two related articles cover ground I won't repeat: [testing how your brand appears in ChatGPT](/en/chatgpt-marka-gorunurlugu) explains measurement and OpenAI crawler settings, and [what llms.txt really does](/en/llms-txt-rehberi) explains why that file is not a priority. This guide turns the test findings into a working plan.",
+    "Two related articles cover ground I won't repeat: [testing how your brand appears in ChatGPT](/en/brand-visibility-in-chatgpt) explains measurement and OpenAI crawler settings, and [what llms.txt really does](/en/what-is-llms-txt) explains why that file is not a priority. This guide turns the test findings into a working plan.",
     {
      "alinti": "Short answer: GEO implementation has five steps: identify the questions customers ask AI assistants, describe your brand clearly and consistently everywhere, publish citable content that answers those questions, get mentioned in third-party sources, and measure regularly. There is no technical trick; it builds on a solid SEO foundation."
     }
@@ -251,7 +251,7 @@
   {
    "baslik": "How is GEO different from SEO, and what do they share?",
    "paragraflar": [
-    "GEO does not replace SEO; it builds on it. Google states that appearing in AI Overviews and AI Mode has no extra technical requirements and that standard SEO practices apply, and other assistants also draw on web sources. A page that cannot be crawled or indexed cannot be cited, so I always start with [technical SEO fundamentals](/en/teknik-seo).",
+    "GEO does not replace SEO; it builds on it. Google states that appearing in AI Overviews and AI Mode has no extra technical requirements and that standard SEO practices apply, and other assistants also draw on web sources. A page that cannot be crawled or indexed cannot be cited, so I always start with [technical SEO fundamentals](/en/technical-seo-guide).",
     {
      "tablo": {
       "basliklar": [
@@ -302,7 +302,7 @@
       "**Mapping:** each question cluster points to one target page; if two pages answer the same question, I strengthen one and trim the other."
      ]
     },
-    "This mapping is the conversational version of the clustering we do in [keyword research](/en/anahtar-kelime-arastirmasi). The questions are just longer and carry context such as “in Istanbul”, “for a small business” or “on a tight budget”, which the page should address."
+    "This mapping is the conversational version of the clustering we do in [keyword research](/en/keyword-research-guide). The questions are just longer and carry context such as “in Istanbul”, “for a small business” or “on a tight budget”, which the page should address."
    ]
   },
   {
@@ -319,7 +319,7 @@
       "Changes such as a former brand name, a merger or a relocation are explained clearly on the site"
      ]
     },
-    "I explain how to set up the markup, including an @id graph, in the [schema and structured data guide](/en/schema-yapisal-veri). For businesses with a physical location, [local SEO](/en/yerel-seo) and entity clarity are two sides of the same task."
+    "I explain how to set up the markup, including an @id graph, in the [schema and structured data guide](/en/schema-structured-data-guide). For businesses with a physical location, [local SEO](/en/local-seo-guide) and entity clarity are two sides of the same task."
    ]
   },
   {
@@ -339,7 +339,7 @@
       "**Original information:** your own process, field observations and data; information that exists nowhere else is the strongest reason to be cited."
      ]
     },
-    "How these rules fit into an editorial calendar is covered in the [content strategy guide](/en/icerik-stratejisi). Glossary pages with short definitions of common terms are also useful; see the [AI and SEO glossary](/en/ai-glossary) as an example."
+    "How these rules fit into an editorial calendar is covered in the [content strategy guide](/en/content-strategy-guide). Glossary pages with short definitions of common terms are also useful; see the [AI and SEO glossary](/en/ai-glossary) as an example."
    ]
   },
   {
@@ -382,7 +382,7 @@
       ]
      }
     },
-    "This work is very close to classic link earning; the only difference is that an unlinked brand mention also counts. I go through the methods and the risky tactics to avoid in the [backlink and digital PR guide](/en/backlink-dijital-pr)."
+    "This work is very close to classic link earning; the only difference is that an unlinked brand mention also counts. I go through the methods and the risky tactics to avoid in the [backlink and digital PR guide](/en/backlink-digital-pr-guide)."
    ]
   },
   {
@@ -397,7 +397,7 @@
       "**Indirect signals:** changes in branded searches and how new customers answer “where did you hear about us”."
      ]
     },
-    "I explain how to combine these with your overall reporting in the [SEO reporting guide](/en/seo-raporlama). Some AI-referred visits show up as direct traffic, so read the GA4 numbers as a lower bound of the real impact."
+    "I explain how to combine these with your overall reporting in the [SEO reporting guide](/en/seo-reporting-guide). Some AI-referred visits show up as direct traffic, so read the GA4 numbers as a lower bound of the real impact."
    ]
   },
   {

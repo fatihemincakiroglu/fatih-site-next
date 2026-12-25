@@ -172,7 +172,7 @@
    "baslik": null,
    "paragraflar": [
     "Anchor text is the visible, clickable text of a link, and it tells both users and Google what the target page is about. That is exactly why “put the money keyword in the anchor” was overused for years.",
-    "This article covers anchor types, why over-optimization is risky, what Google's link spam policy says, and how external and internal links differ. I cover link acquisition as a whole in the [backlink and digital PR guide](/en/backlink-dijital-pr).",
+    "This article covers anchor types, why over-optimization is risky, what Google's link spam policy says, and how external and internal links differ. I cover link acquisition as a whole in the [backlink and digital PR guide](/en/backlink-digital-pr-guide).",
     {
      "alinti": "Short answer: In a natural link profile, most anchors are brand names, URLs and descriptive phrases that fit the context, and the linking sites choose them, not you. Google's spam policies list links with optimized anchor text in articles, guest posts or press releases distributed on other sites as link spam. For internal links, descriptive anchors are good practice."
     }
@@ -244,7 +244,7 @@
       "metin": "Buying a sponsored article and inserting an anchor like “best hair transplant istanbul” breaks both the paid link and the optimized anchor rules. Paid or sponsored links should carry rel=\"sponsored\" or rel=\"nofollow\"."
      }
     },
-    "If such a scheme was built in the past and the Manual actions report shows a warning, see [toxic backlinks and disavow](/en/toksik-backlink-disavow) for the clean-up. If there is no warning, the first step is to stop building these links."
+    "If such a scheme was built in the past and the Manual actions report shows a warning, see [toxic backlinks and disavow](/en/toxic-backlinks-and-disavow) for the clean-up. If there is no warning, the first step is to stop building these links."
    ]
   },
   {
@@ -275,14 +275,14 @@
       }
      }
     },
-    "A natural profile forms most easily from work people mention on their own. I explain how to plan that in the [brand mention](/en/marka-bahsi-brand-mention) article. You can use one of the [backlink analysis tools](/en/en-iyi-backlink-analiz-araclari) to see your anchor distribution."
+    "A natural profile forms most easily from work people mention on their own. I explain how to plan that in the [brand mention](/en/what-is-a-brand-mention) article. You can use one of the [backlink analysis tools](/en/best-backlink-analysis-tools) to see your anchor distribution."
    ]
   },
   {
    "baslik": "External vs internal link anchors",
    "paragraflar": [
     "With external links, the linking site chooses the anchor; at most you can suggest one. With internal links you are fully in control, and descriptive, keyword-bearing anchors are what Google itself recommends.",
-    "So the “same commercial phrase everywhere” pattern you should avoid externally is not a problem internally, although varying descriptive phrases by context reads better for users. I cover orphan pages, depth and menu links in the [internal linking strategy](/en/ic-linkleme) article. To decide which page targets which phrase, start from the [keyword research guide](/en/anahtar-kelime-arastirmasi)."
+    "So the “same commercial phrase everywhere” pattern you should avoid externally is not a problem internally, although varying descriptive phrases by context reads better for users. I cover orphan pages, depth and menu links in the [internal linking strategy](/en/internal-linking-strategy) article. To decide which page targets which phrase, start from the [keyword research guide](/en/keyword-research-guide)."
    ]
   },
   {
@@ -314,7 +314,7 @@
     "What follows an audit is usually about content, not links:",
     {
      "liste": [
-      "Create guides, tools and data pages worth linking to; the [content strategy guide](/en/icerik-stratejisi) offers a good framework.",
+      "Create guides, tools and data pages worth linking to; the [content strategy guide](/en/content-strategy-guide) offers a good framework.",
       "Do not dictate anchors in PR and partnerships; asking for a brand or URL link is enough.",
       "Write rel=\"sponsored\" into contracts for sponsored content.",
       "Review the anchor mix quarterly and investigate any sudden jump in exact-match anchors."
@@ -365,7 +365,7 @@
   },
   {
    "s": "Does the anchor of a nofollow link matter?",
-   "c": "Google's documentation says links marked nofollow, sponsored or ugc will generally not be followed. They can still bring traffic and awareness, so natural anchors matter for users here too. I explain link attributes and types of backlinks in [what is a backlink](/en/backlink-nedir)."
+   "c": "Google's documentation says links marked nofollow, sponsored or ugc will generally not be followed. They can still bring traffic and awareness, so natural anchors matter for users here too. I explain link attributes and types of backlinks in [what is a backlink](/en/what-is-a-backlink)."
   },
   {
    "s": "Competitors rank with exact-match anchors; should I copy them?",

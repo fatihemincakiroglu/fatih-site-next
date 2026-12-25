@@ -229,9 +229,9 @@
     "Google's link best practices documentation is clear: Google uses links as a signal when determining the relevance of pages and to find new pages to crawl. The same document says every page you care about should have a link from at least one other page on your site.",
     "The technical requirement is simple too: Google can generally only crawl a link reliably if it is an a element with an href attribute. Buttons wired to a JavaScript click event, or elements without an href, may not count as links.",
     {
-     "kod": "<!-- Crawlable -->\n<a href=\"/en/teknik-seo\">technical SEO guide</a>\n\n<!-- Not reliably crawlable -->\n<span onclick=\"go('/en/teknik-seo')\">Read more</span>\n<a onclick=\"go('/en/teknik-seo')\">Read more</a>"
+     "kod": "<!-- Crawlable -->\n<a href=\"/en/technical-seo-guide\">technical SEO guide</a>\n\n<!-- Not reliably crawlable -->\n<span onclick=\"go('/en/technical-seo-guide')\">Read more</span>\n<a onclick=\"go('/en/technical-seo-guide')\">Read more</a>"
     },
-    "Rendering and crawlability are covered in the [technical SEO guide](/en/teknik-seo)."
+    "Rendering and crawlability are covered in the [technical SEO guide](/en/technical-seo-guide)."
    ]
   },
   {
@@ -303,7 +303,7 @@
       ]
      }
     },
-    "In e-commerce, the balance between category, filter and product links matters even more; see the [e-commerce SEO guide](/en/e-ticaret-seo)."
+    "In e-commerce, the balance between category, filter and product links matters even more; see the [e-commerce SEO guide](/en/ecommerce-seo-guide)."
    ]
   },
   {
@@ -334,14 +334,14 @@
       }
      ]
     },
-    "Some pages in the “Crawled - currently not indexed” list are simply pages with weak internal links, as explained in the article on [crawled but not indexed pages](/en/tarandi-dizine-eklenmemis). On large sites, depth and parameter waste also tie directly into [crawl budget](/en/crawl-butcesi)."
+    "Some pages in the “Crawled - currently not indexed” list are simply pages with weak internal links, as explained in the article on [crawled but not indexed pages](/en/crawled-currently-not-indexed). On large sites, depth and parameter waste also tie directly into [crawl budget](/en/what-is-crawl-budget)."
    ]
   },
   {
    "baslik": "How do you send authority to your important pages?",
    "paragraflar": [
     "On most sites, external links land mainly on the homepage and a few popular blog posts. Adding contextual links from those pages to the service or category pages that convert is the most practical way to move strength where it is needed.",
-    "The Links report in Search Console shows which pages earn the most external links. Then find paragraphs on those pages where a link to the related service fits naturally. How pillar and cluster pages should link is covered in [topical authority and the pillar-cluster model](/en/topical-authority); the wider content planning framework is in the [content strategy guide](/en/icerik-stratejisi)."
+    "The Links report in Search Console shows which pages earn the most external links. Then find paragraphs on those pages where a link to the related service fits naturally. How pillar and cluster pages should link is covered in [topical authority and the pillar-cluster model](/en/topical-authority); the wider content planning framework is in the [content strategy guide](/en/content-strategy-guide)."
    ]
   },
   {

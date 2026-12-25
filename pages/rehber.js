@@ -1,3 +1,4 @@
+import { enYol } from '../lib/en-sluglar'
 import Link from 'next/link';
 import { useRouter } from 'next/router';
 import Head from 'next/head';
@@ -119,7 +120,7 @@ export default function Page(props) {
                 ? (Object.keys(KAT_EN_TO_TR).find(k => KAT_EN_TO_TR[k] === r.kategori) || r.kategori)
                 : r.kategori
               return (
-                <Link key={i} href={isEn ? `/en/${r.slug}` : `/${r.slug}`} style={{ textDecoration: 'none' }}>
+                <Link key={i} href={isEn ? enYol(r.slug) : `/${r.slug}`} style={{ textDecoration: 'none' }}>
                   <div style={{
                     background: '#fff', borderRadius: '14px', padding: '24px',
                     border: '1px solid #eee', transition: 'transform 0.2s, box-shadow 0.2s',

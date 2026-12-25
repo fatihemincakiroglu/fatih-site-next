@@ -247,7 +247,7 @@
    "baslik": null,
    "paragraflar": [
     "People looking for a lawyer usually get a recommendation, then type the name into Google or an AI assistant. An old address or a wrong phone number ends it there. For law firms, the real issue is accurate, consistent information when someone searches by name.",
-    "Lawyers in Turkey work under an advertising ban. The 9 August 2024 amendment to the Union of Turkish Bar Associations' Advertising Ban Regulation explicitly brings keywords, redirecting code and similar methods aimed at ranking high in search engines, as well as online advertising, within the ban. So I do not offer SEO aimed at keyword rankings, outranking competitors or winning clients; I offer consulting that keeps the firm's online identity accurate, sound and compliant. The framework is covered in [SEO for lawyers and the advertising ban](/en/avukatlar-icin-seo).",
+    "Lawyers in Turkey work under an advertising ban. The 9 August 2024 amendment to the Union of Turkish Bar Associations' Advertising Ban Regulation explicitly brings keywords, redirecting code and similar methods aimed at ranking high in search engines, as well as online advertising, within the ban. So I do not offer SEO aimed at keyword rankings, outranking competitors or winning clients; I offer consulting that keeps the firm's online identity accurate, sound and compliant. The framework is covered in [SEO for lawyers and the advertising ban](/en/seo-for-lawyers).",
     {
      "alinti": "Short answer: My consulting for law firms covers accurate details in name searches, an accurate Google Business Profile, technical site health, well-structured informational content, compliant review handling and correct firm details in AI assistants. I promise no rankings, clients or online ads; every step is checked against your bar's current rules and legal advice."
     }
@@ -275,7 +275,7 @@
     {
      "alt": "Accurate, consistent details in name searches (NAP)"
     },
-    "Firm and lawyer names, titles, address, phone and bar registration should match across the site, map listings, directories and bar records. We fix that, then add Organization, LegalService and Person markup, as described in the [schema and structured data guide](/en/schema-yapisal-veri). The aim is describing identity details correctly, not a ranking trick.",
+    "Firm and lawyer names, titles, address, phone and bar registration should match across the site, map listings, directories and bar records. We fix that, then add Organization, LegalService and Person markup, as described in the [schema and structured data guide](/en/schema-structured-data-guide). The aim is describing identity details correctly, not a ranking trick.",
     {
      "alt": "Google Business Profile accuracy"
     },
@@ -283,7 +283,7 @@
     {
      "alt": "Technical site health"
     },
-    "We check speed, mobile usability, accessibility and security (HTTPS, secure forms, updated software); good Core Web Vitals thresholds are LCP ≤ 2.5 s, INP ≤ 200 ms and CLS ≤ 0.1. That is basic quality, not promotion. See [technical SEO fundamentals](/en/teknik-seo).",
+    "We check speed, mobile usability, accessibility and security (HTTPS, secure forms, updated software); good Core Web Vitals thresholds are LCP ≤ 2.5 s, INP ≤ 200 ms and CLS ≤ 0.1. That is basic quality, not promotion. See [technical SEO fundamentals](/en/technical-seo-guide).",
     {
      "alt": "Properly structured informational content"
     },
@@ -291,11 +291,11 @@
     {
      "alt": "Compliant handling of reviews and reputation"
     },
-    "I do not recommend review campaigns. We write reply guidelines so reviews are not used promotionally and no reply confirms someone is a client; see [how to respond to Google reviews](/en/google-yorumlarina-cevap).",
+    "I do not recommend review campaigns. We write reply guidelines so reviews are not used promotionally and no reply confirms someone is a client; see [how to respond to Google reviews](/en/how-to-respond-to-google-reviews).",
     {
      "alt": "Correct firm details in AI assistants"
     },
-    "We test questions such as “Where is X Law Firm?” regularly and fix the source of wrong answers, using the [GEO implementation guide](/en/geo-uygulama) method.",
+    "We test questions such as “Where is X Law Firm?” regularly and fix the source of wrong answers, using the [GEO implementation guide](/en/geo-implementation-guide) method.",
     {
      "alt": "A compliance check at every step"
     },
@@ -412,7 +412,7 @@
  "sss_en": [
   {
    "s": "How is the fee for law firm compliance consulting set?",
-   "c": "It depends on the firm's size, the site's technical condition and the breadth of scope, so I do not quote a figure here. You can see my working models on the [pricing](/en/pricing) page and what drives market rates in [SEO agency pricing](/en/seo-ajansi-fiyatlari)."
+   "c": "It depends on the firm's size, the site's technical condition and the breadth of scope, so I do not quote a figure here. You can see my working models on the [pricing](/en/pricing) page and what drives market rates in [SEO agency pricing](/en/seo-agency-pricing-in-turkey)."
   },
   {
    "s": "Can you do keyword work for a law firm?",
@@ -432,7 +432,7 @@
   },
   {
    "s": "Can a law firm publish articles or a blog on its site?",
-   "c": "The rules restrict general, abstract content shared to obtain work; get a written opinion from your bar first. I cover this in detail under [lawyers publishing content](/en/avukatlar-icin-seo)."
+   "c": "The rules restrict general, abstract content shared to obtain work; get a written opinion from your bar first. I cover this in detail under [lawyers publishing content](/en/seo-for-lawyers)."
   },
   {
    "s": "Does working with a consultant on this scope breach the advertising ban?",

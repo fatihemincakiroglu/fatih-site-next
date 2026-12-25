@@ -146,7 +146,7 @@
    "baslik": "Why healthcare sites fall under YMYL and what E-E-A-T means",
    "paragraflar": [
     "Google's Search Quality Rater Guidelines use YMYL (Your Money or Your Life) for topics that can affect a person's health, finances or safety, and health sits at the centre of that category. The same guidelines describe E-E-A-T: Experience, Expertise, Authoritativeness and Trust, with trust defined as the most important of the four.",
-    "Rater scores do not change rankings directly; Google uses the guidelines to describe the quality its systems aim for. In practice, unattributed, unsourced and outdated medical content struggles against competitors' physician-signed, referenced pages. The general method for building a content plan around this is in the [content strategy guide](/en/icerik-stratejisi)."
+    "Rater scores do not change rankings directly; Google uses the guidelines to describe the quality its systems aim for. In practice, unattributed, unsourced and outdated medical content struggles against competitors' physician-signed, referenced pages. The general method for building a content plan around this is in the [content strategy guide](/en/content-strategy-guide)."
    ]
   },
   {
@@ -202,13 +202,13 @@
       ]
      }
     },
-    "Stating risks plainly on treatment pages, and that a procedure is not right for everyone, is the ethical choice and builds trust. Avoid promising definite outcomes, exaggerated success claims and fear-driven language. Use [keyword research](/en/anahtar-kelime-arastirmasi) to find the phrases patients actually search; the medical term and the everyday phrase often differ."
+    "Stating risks plainly on treatment pages, and that a procedure is not right for everyone, is the ethical choice and builds trust. Avoid promising definite outcomes, exaggerated success claims and fear-driven language. Use [keyword research](/en/keyword-research-guide) to find the phrases patients actually search; the medical term and the everyday phrase often differ."
    ]
   },
   {
    "baslik": "Local SEO for clinics: maps, branches and patient reviews",
    "paragraflar": [
-    "Many patients choose a clinic by proximity, so local visibility is a core part of healthcare SEO. For profile setup and categories, see the [Google Business Profile optimization](/en/google-business-profile) article; for branch pages and NAP consistency, follow the [local SEO guide](/en/yerel-seo). Google's guidelines also allow separate profiles for individual practitioners under certain conditions, so check them before deciding.",
+    "Many patients choose a clinic by proximity, so local visibility is a core part of healthcare SEO. For profile setup and categories, see the [Google Business Profile optimization](/en/google-business-profile) article; for branch pages and NAP consistency, follow the [local SEO guide](/en/local-seo-guide). Google's guidelines also allow separate profiles for individual practitioners under certain conditions, so check them before deciding.",
     "The most important rule when replying to patient reviews is confidentiality. A reply should never confirm that someone is a patient or mention any diagnosis or treatment detail. For negative reviews, a general, respectful reply that moves the conversation to a private channel such as phone or email is the safest approach.",
     "Clinics with branches in several districts should give each branch its own page and profile."
    ]
@@ -225,7 +225,7 @@
       "**FAQPage**: only where the page genuinely has a Q&A section"
      ]
     },
-    "Set expectations on FAQ correctly: Google limited FAQ rich results to authoritative government and health sites in 2023 and has not shown them at all since May 7, 2026. So do not expect a rich result; use FAQPage markup to help machines understand the content, not to win a rich result. Connecting entities with @id is covered in the [schema structured data guide](/en/schema-yapisal-veri)."
+    "Set expectations on FAQ correctly: Google limited FAQ rich results to authoritative government and health sites in 2023 and has not shown them at all since May 7, 2026. So do not expect a rich result; use FAQPage markup to help machines understand the content, not to win a rich result. Connecting entities with @id is covered in the [schema structured data guide](/en/schema-structured-data-guide)."
    ]
   },
   {
@@ -241,7 +241,7 @@
       "Test that the design works properly for right-to-left languages."
      ]
     },
-    "For infrastructure topics such as hreflang, crawlability and speed, see the [technical SEO fundamentals](/en/teknik-seo) guide."
+    "For infrastructure topics such as hreflang, crawlability and speed, see the [technical SEO fundamentals](/en/technical-seo-guide) guide."
    ]
   },
   {
@@ -249,7 +249,7 @@
    "paragraflar": [
     "In Turkey, the promotion and advertising of healthcare services is restricted by regulation, and the rules can differ by type of healthcare provider. Using patient testimonials for promotion, before-and-after images, price and campaign announcements, and superiority claims are areas that need separate review. This is only a general outline; get legal advice from a healthcare law specialist for your site content and marketing plan.",
     "Health data is treated as a special category of personal data under Turkish data protection law. Review what your appointment forms, WhatsApp links and analytics tools collect, and do not ask for more health information on forms than you need.",
-    "Patients increasingly put their questions to Google AI Overviews and assistants such as ChatGPT or Gemini as well. Being a cited source there requires physician-signed, clear and quotable content; the [GEO implementation guide](/en/geo-uygulama) and my [GEO consulting](/en/geo-consulting) page explain the approach. To track appointment requests alongside organic traffic, use the [SEO reporting guide](/en/seo-raporlama).",
+    "Patients increasingly put their questions to Google AI Overviews and assistants such as ChatGPT or Gemini as well. Being a cited source there requires physician-signed, clear and quotable content; the [GEO implementation guide](/en/geo-implementation-guide) and my [GEO consulting](/en/geo-consulting) page explain the approach. To track appointment requests alongside organic traffic, use the [SEO reporting guide](/en/seo-reporting-guide).",
     "If you would like your clinic's site assessed against this framework, see the scope of my [SEO consulting](/en/seo-consulting) service or [book an intro call](/en/book-a-call)."
    ]
   }

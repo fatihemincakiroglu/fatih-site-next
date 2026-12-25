@@ -203,8 +203,8 @@
    "baslik": "How does AI Overviews choose its supporting links?",
    "paragraflar": [
     "AI Overviews shows a short AI-generated summary above classic results, along with links that support it. According to Google's documentation, it does not appear for every query; it is triggered only when the systems decide it adds something to classic Search.",
-    "One concept in the documentation stands out: **query fan-out**. When building a response, AI Overviews and AI Mode may issue multiple related searches across subtopics and data sources. That is why supporting links can come from a wider, more varied set than the classic top ten; a page that is not on page one for the main query but answers a sub-question well can still be cited. I explain the retrieve and summarise approach behind this, known as RAG, in [what is RAG](/en/rag-nedir).",
-    "For how AI Mode works in Turkey and how it differs from AI Overviews, see the [Google AI Mode in Turkey article](/en/google-ai-mode-turkiye)."
+    "One concept in the documentation stands out: **query fan-out**. When building a response, AI Overviews and AI Mode may issue multiple related searches across subtopics and data sources. That is why supporting links can come from a wider, more varied set than the classic top ten; a page that is not on page one for the main query but answers a sub-question well can still be cited. I explain the retrieve and summarise approach behind this, known as RAG, in [what is RAG](/en/what-is-rag).",
+    "For how AI Mode works in Turkey and how it differs from AI Overviews, see the [Google AI Mode in Turkey article](/en/google-ai-mode-in-turkey)."
    ]
   },
   {
@@ -247,7 +247,7 @@
       ]
      }
     },
-    "If indexing is the problem, fix that first; the [technical SEO guide](/en/teknik-seo) covers these baseline checks in order. If you use structured data, the rules are in the [schema structured data guide](/en/schema-yapisal-veri)."
+    "If indexing is the problem, fix that first; the [technical SEO guide](/en/technical-seo-guide) covers these baseline checks in order. If you use structured data, the rules are in the [schema structured data guide](/en/schema-structured-data-guide)."
    ]
   },
   {
@@ -316,7 +316,7 @@
       }
      }
     },
-    "I explain how this approach feeds into a content plan in the [GEO implementation guide](/en/geo-uygulama)."
+    "I explain how this approach feeds into a content plan in the [GEO implementation guide](/en/geo-implementation-guide)."
    ]
   },
   {
@@ -362,7 +362,7 @@
       ]
      }
     },
-    "To track referrals from AI assistants separately in GA4, see the [GA4 AI traffic article](/en/ga4-yapay-zeka-trafigi). If you want to review your site's position in AI Overviews together, take a look at [GEO consulting](/en/geo-consulting) or [book a call](/en/book-a-call) directly."
+    "To track referrals from AI assistants separately in GA4, see the [GA4 AI traffic article](/en/ai-traffic-in-ga4). If you want to review your site's position in AI Overviews together, take a look at [GEO consulting](/en/geo-consulting) or [book a call](/en/book-a-call) directly."
    ]
   }
  ],
@@ -399,7 +399,7 @@
   },
   {
    "s": "Does an llms.txt file help with AI Overviews?",
-   "c": "According to Google's documentation, no new machine-readable files or AI text files are needed for AI features. I cover what the file means for other platforms in the [llms.txt guide](/en/llms-txt-rehberi)."
+   "c": "According to Google's documentation, no new machine-readable files or AI text files are needed for AI features. I cover what the file means for other platforms in the [llms.txt guide](/en/what-is-llms-txt)."
   },
   {
    "s": "Does FAQPage markup give an advantage in AI Overviews?",

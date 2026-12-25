@@ -222,7 +222,7 @@
    "baslik": "1. Give every car in stock its own crawlable page",
    "paragraflar": [
     "The most common mistake I see is a stock list shown through a portal widget or an iframe loaded only with JavaScript. Google then sees no cars on your site; the cars get indexed as the portal's pages.",
-    "Create a server-rendered page for each car with its own title and description. Make, model, year and a listing number are enough for the URL, for example `/used/toyota-corolla-2021-hybrid-1452`. The details of short, readable addresses are in the post on [SEO-friendly URL structure](/en/url-yapisi-seo)."
+    "Create a server-rendered page for each car with its own title and description. Make, model, year and a listing number are enough for the URL, for example `/used/toyota-corolla-2021-hybrid-1452`. The details of short, readable addresses are in the post on [SEO-friendly URL structure](/en/seo-friendly-url-structure)."
    ]
   },
   {
@@ -260,7 +260,7 @@
       ]
      }
     },
-    "I explain the difference between redirect types in the [301 vs 302 redirect guide](/en/301-302-yonlendirme). When you write rules in bulk, the [301 redirect generator](/en/redirect-generator) speeds things up."
+    "I explain the difference between redirect types in the [301 vs 302 redirect guide](/en/301-vs-302-redirects). When you write rules in bulk, the [301 redirect generator](/en/redirect-generator) speeds things up."
    ]
   },
   {
@@ -295,7 +295,7 @@
       ]
      }
     },
-    "Links from listing to model page and from model page to listings guide both users and crawlers. You can find this linking logic in detail in the post on [internal linking strategy](/en/ic-linkleme)."
+    "Links from listing to model page and from model page to listings guide both users and crawlers. You can find this linking logic in detail in the post on [internal linking strategy](/en/internal-linking-strategy)."
    ]
   },
   {
@@ -355,7 +355,7 @@
    "baslik": "7. Use photos and video without hurting speed",
    "paragraflar": [
     "A car listing with 20 to 40 photos is normal, and those images are usually what slows the page down the most. Convert them to WebP or AVIF and lazy load everything except the first image.",
-    "Rename `IMG_4521.jpg` to `toyota-corolla-2021-hybrid-front.jpg` and describe what the photo shows in the alt text (for example \"Corolla 2021 hybrid centre console\"). More in the [image SEO guide](/en/gorsel-seo), and tips for walkaround videos in the [video SEO](/en/video-seo) post."
+    "Rename `IMG_4521.jpg` to `toyota-corolla-2021-hybrid-front.jpg` and describe what the photo shows in the alt text (for example \"Corolla 2021 hybrid centre console\"). More in the [image SEO guide](/en/image-seo), and tips for walkaround videos in the [video SEO](/en/video-seo) post."
    ]
   },
   {
@@ -369,21 +369,21 @@
       "metin": "In June 2025 Google announced it would phase out the vehicle listing rich result. Car markup remains a valid schema.org type and can help machines understand the content, but do not expect a special appearance in search results."
      }
     },
-    "The basics of business-level markup are covered in the [schema structured data guide](/en/schema-yapisal-veri). Rather than writing AutoDealer code from scratch, start with the [schema generator](/en/schema-generator)."
+    "The basics of business-level markup are covered in the [schema structured data guide](/en/schema-structured-data-guide). Rather than writing AutoDealer code from scratch, start with the [schema generator](/en/schema-generator)."
    ]
   },
   {
    "baslik": "9. Set up Google Business Profile for a dealership",
    "paragraflar": [
     "For searches like \"car dealer near me\" or \"Ataşehir car dealer\", Maps results decide a lot. Choose the primary category that describes your business most accurately (a used car dealer and a franchised dealer are different categories) and keep opening hours and weekend status current.",
-    "Photograph the storefront, the showroom and handovers (with customer consent) regularly. Reply calmly and specifically to reviews, especially negative ones; see the post with [examples of replies to Google reviews](/en/google-yorumlarina-cevap). Every setting is in the [Google Business Profile guide](/en/google-business-profile)."
+    "Photograph the storefront, the showroom and handovers (with customer consent) regularly. Reply calmly and specifically to reviews, especially negative ones; see the post with [examples of replies to Google reviews](/en/how-to-respond-to-google-reviews). Every setting is in the [Google Business Profile guide](/en/google-business-profile)."
    ]
   },
   {
    "baslik": "10. Track phone, WhatsApp and form conversions",
    "paragraflar": [
     "On a dealer website the sale closes on the phone and at the lot, not on the site. So what you really need to track is phone clicks, WhatsApp clicks, test drive forms and direction clicks.",
-    "Set these up as key events in GA4 and match them with the model pages that bring search traffic in Search Console. Setup steps are in the [local SEO guide](/en/yerel-seo)."
+    "Set these up as key events in GA4 and match them with the model pages that bring search traffic in Search Console. Setup steps are in the [local SEO guide](/en/local-seo-guide)."
    ]
   },
   {

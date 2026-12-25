@@ -276,7 +276,7 @@
       ]
      }
     },
-    "The thresholds: LCP at most 2.5 seconds, INP at most 200 milliseconds, CLS at most 0.1. I cover measurement differences and each metric in [Core Web Vitals](/en/core-web-vitals-2025). Mobile scores are usually worse than desktop; [mobile SEO](/en/mobil-seo) covers mobile-specific checks."
+    "The thresholds: LCP at most 2.5 seconds, INP at most 200 milliseconds, CLS at most 0.1. I cover measurement differences and each metric in [Core Web Vitals](/en/core-web-vitals-2025). Mobile scores are usually worse than desktop; [mobile SEO](/en/mobile-seo) covers mobile-specific checks."
    ]
   },
   {
@@ -313,7 +313,7 @@
     {
      "alt": "5. Serve images at the right size and format"
     },
-    "Uploading a 4000-pixel file for an image shown at 400 pixels on a phone is the most common mistake. Resize and compress images before uploading. Since WordPress 6.5 you can upload AVIF if your server's image library supports it, and for WebP conversion you can use the Performance Lab team's Modern Image Formats plugin or WP-Optimize. File names and alt text are covered in [image SEO](/en/gorsel-seo).",
+    "Uploading a 4000-pixel file for an image shown at 400 pixels on a phone is the most common mistake. Resize and compress images before uploading. Since WordPress 6.5 you can upload AVIF if your server's image library supports it, and for WebP conversion you can use the Performance Lab team's Modern Image Formats plugin or WP-Optimize. File names and alt text are covered in [image SEO](/en/image-seo).",
     {
      "alt": "6. Exclude the LCP image from lazy loading"
     },
@@ -326,7 +326,7 @@
     {
      "alt": "7. Audit plugin load"
     },
-    "The problem is not the number of plugins but how much code and how many queries they run on each page. The Query Monitor plugin shows slow and duplicate database queries, HTTP API calls and which plugin they come from. Delete unused plugins and remove one of any two that do the same job. For choosing an SEO plugin, see the [WordPress SEO plugins](/en/en-iyi-wordpress-seo-eklentileri) comparison.",
+    "The problem is not the number of plugins but how much code and how many queries they run on each page. The Query Monitor plugin shows slow and duplicate database queries, HTTP API calls and which plugin they come from. Delete unused plugins and remove one of any two that do the same job. For choosing an SEO plugin, see the [WordPress SEO plugins](/en/best-wordpress-seo-plugins) comparison.",
     {
      "alt": "8. Choose a lightweight theme"
     },
@@ -431,7 +431,7 @@
   {
    "baslik": "Speed for WooCommerce stores",
    "paragraflar": [
-    "Cart, checkout and account pages are personal, so they must be excluded from page caching; that makes server and object caching more important for stores. Filtered category pages and many product variations increase database load. Store-specific technical settings are in [WooCommerce SEO](/en/woocommerce-seo), and the general framework is in the [ecommerce SEO guide](/en/e-ticaret-seo).",
+    "Cart, checkout and account pages are personal, so they must be excluded from page caching; that makes server and object caching more important for stores. Filtered category pages and many product variations increase database load. Store-specific technical settings are in [WooCommerce SEO](/en/woocommerce-seo), and the general framework is in the [ecommerce SEO guide](/en/ecommerce-seo-guide).",
     {
      "kutu": {
       "tur": "uyari",
@@ -454,7 +454,7 @@
       "Does the cache exclude cart and checkout pages?"
      ]
     },
-    "For a full checklist of related technical issues, see the [technical SEO guide](/en/teknik-seo). To tackle speed and conversion together, see [performance and growth](/en/performance-growth), [ecommerce SEO consulting](/en/ecommerce-seo-consulting) for stores, or [SEO consulting](/en/seo-consulting) for a technical audit, or [book an intro call](/en/book-a-call)."
+    "For a full checklist of related technical issues, see the [technical SEO guide](/en/technical-seo-guide). To tackle speed and conversion together, see [performance and growth](/en/performance-growth), [ecommerce SEO consulting](/en/ecommerce-seo-consulting) for stores, or [SEO consulting](/en/seo-consulting) for a technical audit, or [book an intro call](/en/book-a-call)."
    ]
   }
  ],

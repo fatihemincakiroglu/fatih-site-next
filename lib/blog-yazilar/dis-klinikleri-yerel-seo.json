@@ -191,7 +191,7 @@
       ]
      }
     },
-    "The patient most often lost in emergency searches comes from a profile with wrong opening hours. Entering special hours for holidays is a small task with a direct effect. I gathered basics such as hours, categories and reviews in [local SEO tactics for small businesses](/en/kucuk-isletme-yerel-seo)."
+    "The patient most often lost in emergency searches comes from a profile with wrong opening hours. Entering special hours for holidays is a small task with a direct effect. I gathered basics such as hours, categories and reviews in [local SEO tactics for small businesses](/en/local-seo-for-small-businesses)."
    ]
   },
   {
@@ -213,14 +213,14 @@
       "**Dentist pages:** education, specialty (in line with the main and sub-specialty on the diploma), languages and articles they wrote."
      ]
     },
-    "A common mistake is producing treatment pages for every district with only the district name changed. Pages multiplied for districts where you have no physical branch come close to the doorway page definition in Google's spam policies; I explain how to tell the difference in the [programmatic SEO and doorway pages](/en/programatik-seo) article. Each regional page has to stand apart with information specific to that area."
+    "A common mistake is producing treatment pages for every district with only the district name changed. Pages multiplied for districts where you have no physical branch come close to the doorway page definition in Google's spam policies; I explain how to tell the difference in the [programmatic SEO and doorway pages](/en/programmatic-seo) article. Each regional page has to stand apart with information specific to that area."
    ]
   },
   {
    "baslik": "Patient reviews: Google's rules and confidentiality",
    "paragraflar": [
     "Reviews are among the first things patients check when choosing a dentist, and they also affect map visibility. On Google's side the rules are clear: offering discounts, gifts or free check-ups for reviews, asking only satisfied patients for reviews and having staff write reviews all violate Google's policies.",
-    "Healthcare adds another layer. When replying, never write anything that confirms the person is your patient or includes diagnosis or treatment details. Instead of “During your treatment…”, use general language such as “Thank you for sharing your experience; please call the clinic so we can discuss it.” I cover how to reply to negative reviews, with examples, in [how to respond to Google reviews](/en/google-yorumlarina-cevap).",
+    "Healthcare adds another layer. When replying, never write anything that confirms the person is your patient or includes diagnosis or treatment details. Instead of “During your treatment…”, use general language such as “Thank you for sharing your experience; please call the clinic so we can discuss it.” I cover how to reply to negative reviews, with examples, in [how to respond to Google reviews](/en/how-to-respond-to-google-reviews).",
     "One more caution: Turkish health regulations separately restrict using patient thanks and satisfaction statements for promotion. Get legal advice before moving Google reviews onto your website or social media posts."
    ]
   },
@@ -237,14 +237,14 @@
       "Specialty titles are limited to diploma-based main and sub-specialties."
      ]
     },
-    "So writing “the best implant centre” in the profile description, announcing campaigns in posts or adding prices to service names is risky from both Google's and the regulator's perspective. I summarise the wider framework in the [healthcare SEO guide](/en/saglik-seo); for practices specific to your clinic, get advice from a health law specialist. Similar limits on health claims apply to services such as laser hair removal and skin care, which I cover in [SEO tactics for beauty salons and centres](/en/guzellik-merkezi-seo)."
+    "So writing “the best implant centre” in the profile description, announcing campaigns in posts or adding prices to service names is risky from both Google's and the regulator's perspective. I summarise the wider framework in the [healthcare SEO guide](/en/healthcare-seo-guide); for practices specific to your clinic, get advice from a health law specialist. Similar limits on health claims apply to services such as laser hair removal and skin care, which I cover in [SEO tactics for beauty salons and centres](/en/seo-for-beauty-salons)."
    ]
   },
   {
    "baslik": "Address consistency, structured data and measurement",
    "paragraflar": [
-    "The clinic's name, address and phone should be written identically on the profile, the website, social accounts and directory platforms. Old details left online after a move or phone change cause confusion both on the map and in AI answers. I cover which platforms to list on and how to keep details consistent in the [local SEO guide](/en/yerel-seo).",
-    "Marking up the clinic with schema.org's Dentist type and dentists with the Person type presents the information in a machine-readable way. I explain how schema types work in [what is schema markup](/en/schema-markup-nedir), and you can draft it with the [schema generator tool](/en/schema-generator). For measurement, these are what I review each month:",
+    "The clinic's name, address and phone should be written identically on the profile, the website, social accounts and directory platforms. Old details left online after a move or phone change cause confusion both on the map and in AI answers. I cover which platforms to list on and how to keep details consistent in the [local SEO guide](/en/local-seo-guide).",
+    "Marking up the clinic with schema.org's Dentist type and dentists with the Person type presents the information in a machine-readable way. I explain how schema types work in [what is schema markup](/en/what-is-schema-markup), and you can draft it with the [schema generator tool](/en/schema-generator). For measurement, these are what I review each month:",
     {
      "kontrol": [
       "Calls and direction requests from the profile",
@@ -254,7 +254,7 @@
       "New review count and unanswered reviews"
      ]
     },
-    "To combine these into one monthly report, use the template in the [SEO reporting guide](/en/seo-raporlama). If you would like to review your clinic's local visibility together, see how I work on the [healthcare SEO consulting](/en/healthcare-seo) page or [book an intro call](/en/book-a-call)."
+    "To combine these into one monthly report, use the template in the [SEO reporting guide](/en/seo-reporting-guide). If you would like to review your clinic's local visibility together, see how I work on the [healthcare SEO consulting](/en/healthcare-seo) page or [book an intro call](/en/book-a-call)."
    ]
   }
  ],

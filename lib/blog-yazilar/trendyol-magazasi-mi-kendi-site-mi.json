@@ -206,14 +206,14 @@
       "You measure visitor behaviour directly with Search Console and GA4."
      ]
     },
-    "When AI assistants recommend a brand, they often cite the brand's own site and what's been written about it. That's why your site sits at the centre of the entity clarity work I describe in the [GEO implementation guide](/en/geo-uygulama). Category and product page structure is covered in the [e-commerce SEO guide](/en/e-ticaret-seo)."
+    "When AI assistants recommend a brand, they often cite the brand's own site and what's been written about it. That's why your site sits at the centre of the entity clarity work I describe in the [GEO implementation guide](/en/geo-implementation-guide). Category and product page structure is covered in the [e-commerce SEO guide](/en/ecommerce-seo-guide)."
    ]
   },
   {
    "baslik": "When might your own site not be the priority yet?",
    "paragraflar": [
     "The right timing differs for every brand. If your range is very narrow, you have no resources for content and cash flow is tight, a marketplace can be a lower-risk way to test demand. Learning which products sell, which words customers use and what questions they ask on the marketplace also strengthens the plan for your own site.",
-    "On the other hand, constantly postponing your own site has a cost. Domain age, accumulated content and links don't appear overnight. If you're weighing how to split budget between channels, the post on [SEO vs Google Ads](/en/seo-mu-google-ads-mi) looks at a similar balance."
+    "On the other hand, constantly postponing your own site has a cost. Domain age, accumulated content and links don't appear overnight. If you're weighing how to split budget between channels, the post on [SEO vs Google Ads](/en/seo-or-google-ads) looks at a similar balance."
    ]
   },
   {
@@ -230,14 +230,14 @@
       "Submit your product data to Google Merchant Center and check the free listing options available in your account."
      ]
     },
-    "On the Merchant Center side, Google's official documentation says free listings are available worldwide on some surfaces and only in certain countries on others; confirm eligibility in your own account. If you've reached the platform decision, the [e-commerce platform SEO comparison](/en/e-ticaret-altyapisi-seo-karsilastirma) will help."
+    "On the Merchant Center side, Google's official documentation says free listings are available worldwide on some surfaces and only in certain countries on others; confirm eligibility in your own account. If you've reached the platform decision, the [e-commerce platform SEO comparison](/en/ecommerce-platforms-seo-comparison) will help."
    ]
   },
   {
    "baslik": "How should you measure organic traffic on your own site and decide?",
    "paragraflar": [
     "Once your site is live, I look at two metrics to guide decisions: clicks from non-branded searches and the trend in branded searches over time. Splitting Search Console queries into those that contain your brand name and those that don't shows whether the site is genuinely bringing in new customers. If branded searches rise, your marketplace visibility is creating demand for your own site too.",
-    "Tracking how often your brand is mentioned online is part of the same picture; a [brand mention](/en/marka-bahsi-brand-mention) carries value for both SEO and GEO. I cover earning links in the [backlink and digital PR guide](/en/backlink-dijital-pr).",
+    "Tracking how often your brand is mentioned online is part of the same picture; a [brand mention](/en/what-is-a-brand-mention) carries value for both SEO and GEO. I cover earning links in the [backlink and digital PR guide](/en/backlink-digital-pr-guide).",
     "If you'd like to set the balance between marketplace and own site for your brand, we can work together through [e-commerce SEO consulting](/en/ecommerce-seo-consulting); for technical and content work on your site see [SEO consulting](/en/seo-consulting), for AI visibility see [GEO consulting](/en/geo-consulting), or simply [book a call](/en/book-a-call)."
    ]
   }

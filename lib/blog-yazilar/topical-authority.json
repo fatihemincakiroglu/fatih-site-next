@@ -255,7 +255,7 @@
   {
    "baslik": "How does the pillar-cluster model work?",
    "paragraflar": [
-    "The logic is simple: one pillar page that summarises a broad topic, cluster pages that each focus on a single sub-question, and meaningful internal links between them. The overall architecture is covered in the [content strategy guide](/en/icerik-stratejisi); here I focus on planning and execution.",
+    "The logic is simple: one pillar page that summarises a broad topic, cluster pages that each focus on a single sub-question, and meaningful internal links between them. The overall architecture is covered in the [content strategy guide](/en/content-strategy-guide); here I focus on planning and execution.",
     "The example below is the kind of cluster I build for an industrial compressor manufacturer:",
     {
      "agac": {
@@ -284,7 +284,7 @@
       ]
      }
     },
-    "This works especially well for [B2B manufacturer websites](/en/b2b-manufacturer-seo) with long sales cycles: every technical question asked during procurement becomes a cluster page. For software companies, I show how the same structure works with feature and integration pages in [SEO for SaaS and B2B software companies](/en/saas-b2b-seo)."
+    "This works especially well for [B2B manufacturer websites](/en/b2b-manufacturer-seo) with long sales cycles: every technical question asked during procurement becomes a cluster page. For software companies, I show how the same structure works with feature and integration pages in [SEO for SaaS and B2B software companies](/en/saas-b2b-seo-tactics)."
    ]
   },
   {
@@ -318,7 +318,7 @@
       ]
      }
     },
-    "For grouping I use the SERP similarity method from the [keyword research guide](/en/anahtar-kelime-arastirmasi): if two queries return largely the same URLs on page one, Google treats them as the same need and one page is enough. I compare the options I use to build the query list in [the best keyword research tools](/en/en-iyi-anahtar-kelime-araclari). To tell apart the needs behind queries, see [the types of search intent](/en/arama-niyeti-nedir)."
+    "For grouping I use the SERP similarity method from the [keyword research guide](/en/keyword-research-guide): if two queries return largely the same URLs on page one, Google treats them as the same need and one page is enough. I compare the options I use to build the query list in [the best keyword research tools](/en/best-keyword-research-tools). To tell apart the needs behind queries, see [the types of search intent](/en/what-is-search-intent)."
    ]
   },
   {
@@ -361,7 +361,7 @@
       ]
      }
     },
-    "The most common problem I see in audits is a pillar and a cluster targeting the same query. The two pages then compete; either their scope is clarified or they are merged. When writing each cluster post, you can follow the [12 rules for an SEO-friendly blog post](/en/seo-uyumlu-blog-yazisi)."
+    "The most common problem I see in audits is a pillar and a cluster targeting the same query. The two pages then compete; either their scope is clarified or they are merged. When writing each cluster post, you can follow the [12 rules for an SEO-friendly blog post](/en/writing-seo-friendly-blog-posts)."
    ]
   },
   {
@@ -377,7 +377,7 @@
       "No cluster is left orphaned; when a new page goes live, related older pages are updated too."
      ]
     },
-    "I cover anchor text, click depth and auditing in detail in the [internal linking strategy](/en/ic-linkleme) article. For the technical side of crawling and site architecture, see the [technical SEO guide](/en/teknik-seo)."
+    "I cover anchor text, click depth and auditing in detail in the [internal linking strategy](/en/internal-linking-strategy) article. For the technical side of crawling and site architecture, see the [technical SEO guide](/en/technical-seo-guide)."
    ]
   },
   {
@@ -407,7 +407,7 @@
       }
      }
     },
-    "Mass-produced near-identical pages usually add risk, not value; see the [programmatic SEO](/en/programatik-seo) article for where Google's spam policies draw the line. To decide what to do with weak older pages in a cluster, see the guide on [content pruning and content updates](/en/content-pruning)."
+    "Mass-produced near-identical pages usually add risk, not value; see the [programmatic SEO](/en/programmatic-seo) article for where Google's spam policies draw the line. To decide what to do with weak older pages in a cluster, see the guide on [content pruning and content updates](/en/content-pruning)."
    ]
   },
   {
@@ -437,7 +437,7 @@
   },
   {
    "s": "Is topical authority the same as E-E-A-T?",
-   "c": "No. Topical authority is about how thoroughly a subject is covered; E-E-A-T is about who created the content, with what experience, and how trustworthy it is. The two complement each other; see [showing E-E-A-T in your content](/en/eeat-icin-icerik) for details."
+   "c": "No. Topical authority is about how thoroughly a subject is covered; E-E-A-T is about who created the content, with what experience, and how trustworthy it is. The two complement each other; see [showing E-E-A-T in your content](/en/what-is-eeat) for details."
   },
   {
    "s": "Do topic clusters help visibility in AI answers?",

@@ -249,7 +249,7 @@
       }
      ]
     },
-    "The content plan comes before the tool. The [content strategy guide](/en/icerik-stratejisi) covers topic clusters and priorities, and the [keyword research guide](/en/anahtar-kelime-arastirmasi) covers how to choose queries."
+    "The content plan comes before the tool. The [content strategy guide](/en/content-strategy-guide) covers topic clusters and priorities, and the [keyword research guide](/en/keyword-research-guide) covers how to choose queries."
    ]
   },
   {
@@ -258,7 +258,7 @@
     {
      "alt": "1. ChatGPT"
     },
-    "OpenAI's assistant. When it searches the web it shows source links next to the answer, and its deep research feature produces longer reports with citations. **Best for:** content drafts, meta description variations, classifying Search Console exports. **Limit:** it can invent volume or ranking numbers, so always take figures from your own tools. I cover use cases in [SEO with ChatGPT](/en/chatgpt-ile-seo) and ready-made prompts in [ChatGPT SEO prompts](/en/chatgpt-seo-promptlari).",
+    "OpenAI's assistant. When it searches the web it shows source links next to the answer, and its deep research feature produces longer reports with citations. **Best for:** content drafts, meta description variations, classifying Search Console exports. **Limit:** it can invent volume or ranking numbers, so always take figures from your own tools. I cover use cases in [SEO with ChatGPT](/en/seo-with-chatgpt) and ready-made prompts in [ChatGPT SEO prompts](/en/best-chatgpt-prompts-for-seo).",
     {
      "alt": "2. Gemini"
     },
@@ -270,7 +270,7 @@
     {
      "alt": "4. Perplexity"
     },
-    "An AI search engine that answers with numbered sources. **Best for:** checking which pages are cited for a query and observing where competitors appear in AI answers. **Limit:** individual manual queries are observation, not measurement. I explain what makes a page a likely source in [getting cited by Perplexity](/en/perplexity-kaynak-gosterilme)."
+    "An AI search engine that answers with numbered sources. **Best for:** checking which pages are cited for a query and observing where competitors appear in AI answers. **Limit:** individual manual queries are observation, not measurement. I explain what makes a page a likely source in [getting cited by Perplexity](/en/getting-cited-in-perplexity)."
    ]
   },
   {
@@ -283,7 +283,7 @@
     {
      "alt": "6. Ahrefs Brand Radar"
     },
-    "According to Ahrefs' official page, Brand Radar tracks brand mentions in AI Overviews, AI Mode, ChatGPT, Perplexity, Gemini and Copilot, and custom prompt tracking also covers Claude. A free AI Visibility Checker offers a preview. **Best for:** anyone who wants brand mentions and backlink data in one place. **Limit:** the full product is paid, and the data involves modeling rather than exact traffic. Measure real visits with the channel setup in [AI traffic in GA4](/en/ga4-yapay-zeka-trafigi)."
+    "According to Ahrefs' official page, Brand Radar tracks brand mentions in AI Overviews, AI Mode, ChatGPT, Perplexity, Gemini and Copilot, and custom prompt tracking also covers Claude. A free AI Visibility Checker offers a preview. **Best for:** anyone who wants brand mentions and backlink data in one place. **Limit:** the full product is paid, and the data involves modeling rather than exact traffic. Measure real visits with the channel setup in [AI traffic in GA4](/en/ai-traffic-in-ga4)."
    ]
   },
   {
@@ -309,7 +309,7 @@
     {
      "alt": "10. Screaming Frog SEO Spider"
     },
-    "According to its official documentation, the SEO Spider connects to the OpenAI, Gemini and Anthropic APIs, and to Ollama for local models, so it can run prompts against every page during a crawl. Examples include language and intent classification, alt text and meta description suggestions, and vector embeddings for semantic similarity. **Best for:** classifying hundreds of pages consistently and finding near-duplicate content. **Limit:** OpenAI, Gemini and Anthropic need your own API key and usage is billed by the provider. For general audit tools, see the [SEO audit tools](/en/seo-audit-araclari) comparison."
+    "According to its official documentation, the SEO Spider connects to the OpenAI, Gemini and Anthropic APIs, and to Ollama for local models, so it can run prompts against every page during a crawl. Examples include language and intent classification, alt text and meta description suggestions, and vector embeddings for semantic similarity. **Best for:** classifying hundreds of pages consistently and finding near-duplicate content. **Limit:** OpenAI, Gemini and Anthropic need your own API key and usage is billed by the provider. For general audit tools, see the [SEO audit tools](/en/seo-audit-tools) comparison."
    ]
   },
   {
@@ -351,13 +351,13 @@
       ]
      }
     },
-    "The [GEO implementation guide](/en/geo-uygulama) covers the content side of appearing in AI answers, and the [AI glossary](/en/ai-glossary) defines the terms."
+    "The [GEO implementation guide](/en/geo-implementation-guide) covers the content side of appearing in AI answers, and the [AI glossary](/en/ai-glossary) defines the terms."
    ]
   },
   {
    "baslik": "How to get AI output ready to publish",
    "paragraflar": [
-    "Google does not penalize AI-generated content by itself; what matters is that content helps people and is not mass-produced to manipulate rankings. I summarize the details in [AI content and Google's policy](/en/yapay-zeka-icerik-google-politikasi). In practice I run every output through this flow:",
+    "Google does not penalize AI-generated content by itself; what matters is that content helps people and is not mass-produced to manipulate rankings. I summarize the details in [AI content and Google's policy](/en/google-ai-generated-content-policy). In practice I run every output through this flow:",
     {
      "akis": {
       "baslik": "AI output publishing flow",

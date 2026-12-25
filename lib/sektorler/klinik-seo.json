@@ -222,7 +222,7 @@
    "baslik": null,
    "paragraflar": [
     "Patients usually reach a clinic through one of two doors: a proximity search such as “dentist in Ataşehir” that leads to the map, or a question such as “how long does implant treatment take” that leads to a treatment page. Many of those questions now also go to Google AI Overviews, ChatGPT or Gemini. Visibility is built across all three: the map, the organic results and the AI answer.",
-    "This page describes the SEO and GEO consulting I offer to clinics. I have covered the how-to side of YMYL, doctor profiles, treatment page structure and schema in detail in the [healthcare SEO guide](/en/saglik-seo); here you will find how I apply that framework to a clinic, what I measure and who I work with.",
+    "This page describes the SEO and GEO consulting I offer to clinics. I have covered the how-to side of YMYL, doctor profiles, treatment page structure and schema in detail in the [healthcare SEO guide](/en/healthcare-seo-guide); here you will find how I apply that framework to a clinic, what I measure and who I work with.",
     {
      "alinti": "Short answer: My SEO consulting for clinics covers rebuilding doctor profiles and treatment pages around trust signals, branch-level local visibility, technical foundations, structured data and visibility in AI answers. Content decisions are made within the limits of Turkey's healthcare promotion rules, together with the clinic's legal adviser, and I make no promises about results or rankings."
     }
@@ -259,11 +259,11 @@
     {
      "alt": "Branch-level local visibility"
     },
-    "We work on a separate page for each branch, consistent name-address-phone details, the right Google Business Profile categories and doctor listings. I cover map strategy for dental practices separately in [local SEO for dental clinics](/en/dis-klinikleri-yerel-seo), and the general logic of location pages is in the [local SEO guide](/en/yerel-seo).",
+    "We work on a separate page for each branch, consistent name-address-phone details, the right Google Business Profile categories and doctor listings. I cover map strategy for dental practices separately in [local SEO for dental clinics](/en/local-seo-for-dental-clinics), and the general logic of location pages is in the [local SEO guide](/en/local-seo-guide).",
     {
      "alt": "Technical foundations, schema and AI visibility"
     },
-    "We check speed, crawlability, multilingual setup and structured data types such as MedicalClinic, Person and MedicalWebPage; the markup details are in the [schema and structured data guide](/en/schema-yapisal-veri). We regularly test how AI assistants describe your clinic using a fixed question set; the method is explained on my [GEO consulting](/en/geo-consulting) page."
+    "We check speed, crawlability, multilingual setup and structured data types such as MedicalClinic, Person and MedicalWebPage; the markup details are in the [schema and structured data guide](/en/schema-structured-data-guide). We regularly test how AI assistants describe your clinic using a fixed question set; the method is explained on my [GEO consulting](/en/geo-consulting) page."
    ]
   },
   {
@@ -344,7 +344,7 @@
       "Do not collect more health data than necessary in booking forms"
      ]
     },
-    "Google's extra weight on accuracy and trust in health content points the same way: measured, doctor-signed, sourced content is safer ground for both compliance and visibility. I show how to reply to negative reviews while protecting privacy in [how to respond to Google reviews](/en/google-yorumlarina-cevap)."
+    "Google's extra weight on accuracy and trust in health content points the same way: measured, doctor-signed, sourced content is safer ground for both compliance and visibility. I show how to reply to negative reviews while protecting privacy in [how to respond to Google reviews](/en/how-to-respond-to-google-reviews)."
    ]
   },
   {
@@ -368,7 +368,7 @@
  "sss_en": [
   {
    "s": "How is the fee for clinic SEO set?",
-   "c": "It depends on the number of branches, the range of specialties, the site's technical condition and content needs, so I do not quote a fixed figure here. You can see my working models on the [pricing](/en/pricing) page and what drives market rates in [SEO agency pricing](/en/seo-ajansi-fiyatlari). After the audit I define the scope and send a written proposal."
+   "c": "It depends on the number of branches, the range of specialties, the site's technical condition and content needs, so I do not quote a fixed figure here. You can see my working models on the [pricing](/en/pricing) page and what drives market rates in [SEO agency pricing](/en/seo-agency-pricing-in-turkey). After the audit I define the scope and send a written proposal."
   },
   {
    "s": "Can we get consulting while keeping our current agency?",

@@ -232,13 +232,13 @@
       }
      }
     },
-    "The distinction directly affects budget. Instead of chasing a large business rival's backlink profile, studying a site of similar size that ranks on page one in your target cluster gives far more actionable results. I explain how to read tool authority scores in such comparisons in [what is domain authority](/en/domain-authority-nedir)."
+    "The distinction directly affects budget. Instead of chasing a large business rival's backlink profile, studying a site of similar size that ranks on page one in your target cluster gives far more actionable results. I explain how to read tool authority scores in such comparisons in [what is domain authority](/en/what-is-domain-authority)."
    ]
   },
   {
    "baslik": "How do you identify your search competitors?",
    "paragraflar": [
-    "Start from keyword clusters. For each cluster, search a few representative queries in a private window or a tool with location set, and log the first-page domains in a sheet. Domains that recur across clusters are your real search competitors. The method in the [keyword research guide](/en/anahtar-kelime-arastirmasi) helps build the clusters.",
+    "Start from keyword clusters. For each cluster, search a few representative queries in a private window or a tool with location set, and log the first-page domains in a sheet. Domains that recur across clusters are your real search competitors. The method in the [keyword research guide](/en/keyword-research-guide) helps build the clusters.",
     {
      "tablo": {
       "basliklar": [
@@ -275,13 +275,13 @@
       ]
      }
     },
-    "Third-party SEO tools' “organic competitor” lists are a good start, but their traffic and ranking data are estimates. I compare which tool suits which job in [SEO audit tools](/en/seo-audit-araclari). Before paying for a subscription, you can build a first competitor list with [free SEO tools](/en/en-iyi-ucretsiz-seo-araclari) as well."
+    "Third-party SEO tools' “organic competitor” lists are a good start, but their traffic and ranking data are estimates. I compare which tool suits which job in [SEO audit tools](/en/seo-audit-tools). Before paying for a subscription, you can build a first competitor list with [free SEO tools](/en/best-free-seo-tools) as well."
    ]
   },
   {
    "baslik": "SERP analysis: what does the results page tell you?",
    "paragraflar": [
-    "How the results page looks matters as much as who is on it. The type of page Google surfaces for a query is the most reliable signal of search intent. I explain the four intent types with examples in [what is search intent](/en/arama-niyeti-nedir).",
+    "How the results page looks matters as much as who is on it. The type of page Google surfaces for a query is the most reliable signal of search intent. I explain the four intent types with examples in [what is search intent](/en/what-is-search-intent).",
     {
      "kartlar": [
       {
@@ -306,7 +306,7 @@
       }
      ]
     },
-    "How to win each SERP feature is covered in [featured snippets and SERP features](/en/featured-snippet-serp-ozellikleri). When reading a competitor page, list the sub-questions it answers rather than counting words."
+    "How to win each SERP feature is covered in [featured snippets and SERP features](/en/featured-snippets-and-serp-features). When reading a competitor page, list the sub-questions it answers rather than counting words."
    ]
   },
   {
@@ -340,7 +340,7 @@
       ]
      }
     },
-    "The [content strategy guide](/en/icerik-stratejisi) offers a framework for tying gaps to topic clusters and a publishing plan. You do not need to close every gap; topics unrelated to your business may bring traffic but not conversions. To find gaps at query level, see my comparison of [keyword research tools](/en/en-iyi-anahtar-kelime-araclari) for which one to choose."
+    "The [content strategy guide](/en/content-strategy-guide) offers a framework for tying gaps to topic clusters and a publishing plan. You do not need to close every gap; topics unrelated to your business may bring traffic but not conversions. To find gaps at query level, see my comparison of [keyword research tools](/en/best-keyword-research-tools) for which one to choose."
    ]
   },
   {
@@ -356,7 +356,7 @@
       "Replicable links (directories, memberships) vs non-replicable ones (newsworthiness)"
      ]
     },
-    "The content idea behind non-replicable links is the most valuable finding. Add brand mentions to the analysis; see [brand mentions](/en/marka-bahsi-brand-mention) for the method and the [backlink and digital PR guide](/en/backlink-dijital-pr) for earning links. I review the options for this comparison in my list of [backlink analysis tools](/en/en-iyi-backlink-analiz-araclari)."
+    "The content idea behind non-replicable links is the most valuable finding. Add brand mentions to the analysis; see [brand mentions](/en/what-is-a-brand-mention) for the method and the [backlink and digital PR guide](/en/backlink-digital-pr-guide) for earning links. I review the options for this comparison in my list of [backlink analysis tools](/en/best-backlink-analysis-tools)."
    ]
   },
   {
@@ -372,7 +372,7 @@
       "Which metric will show the impact, and when?"
      ]
     },
-    "These findings feed the annual plan; I explain how to spread them across quarters in the [12-month SEO strategy plan](/en/seo-strateji-plani). To map search competitors in your field together, check the [industries](/en/industries) page, and [book a call](/en/book-a-call) for [SEO consulting](/en/seo-consulting) or [backlink and digital PR](/en/backlink-digital-pr) support."
+    "These findings feed the annual plan; I explain how to spread them across quarters in the [12-month SEO strategy plan](/en/12-month-seo-strategy-plan). To map search competitors in your field together, check the [industries](/en/industries) page, and [book a call](/en/book-a-call) for [SEO consulting](/en/seo-consulting) or [backlink and digital PR](/en/backlink-digital-pr) support."
    ]
   }
  ],

@@ -73,7 +73,7 @@ export default function RobotsTxtTest(props) {
     baslik: 'robots.txt Tester',
     metaBaslik: 'robots.txt Tester | Free SEO Tool',
     metaDesc: 'Check which URLs are blocked or allowed for Googlebot, Bingbot, GPTBot, ClaudeBot and PerplexityBot. Follows Google\'s rules and flags errors.',
-    giris: 'Paste a robots.txt file (or fetch it from a site), list URLs, and see which crawler can access each one, and which rule decides it. Matching follows Google\'s documented rules. For the background, read the [robots.txt guide](/en/robots-txt) and the [crawl budget article](/en/crawl-butcesi).',
+    giris: 'Paste a robots.txt file (or fetch it from a site), list URLs, and see which crawler can access each one, and which rule decides it. Matching follows Google\'s documented rules. For the background, read the [robots.txt guide](/en/robots-txt-configuration) and the [crawl budget article](/en/what-is-crawl-budget).',
     adimlar: [
       'Enter a domain and press **Fetch**, or paste your robots.txt content (for example a draft you have not published yet).',
       'List the URLs to test, one per line. Full URLs or paths both work.',
@@ -81,9 +81,9 @@ export default function RobotsTxtTest(props) {
       'Read the table: each cell shows allowed or blocked and the line number of the deciding rule. Fix the warnings below the table before publishing.',
     ],
     sss: [
-      { s: 'Does blocking a URL in robots.txt remove it from Google?', c: 'No. robots.txt controls crawling, not indexing. A blocked URL can still be indexed without its content if other pages link to it. To keep a page out of the index, allow crawling and use a noindex tag; see the [technical SEO guide](/en/teknik-seo).' },
+      { s: 'Does blocking a URL in robots.txt remove it from Google?', c: 'No. robots.txt controls crawling, not indexing. A blocked URL can still be indexed without its content if other pages link to it. To keep a page out of the index, allow crawling and use a noindex tag; see the [technical SEO guide](/en/technical-seo-guide).' },
       { s: 'Which rule wins when Allow and Disallow both match?', c: 'Google applies the most specific rule, meaning the longest matching path. If an Allow and a Disallow rule are equally long, the less restrictive one (Allow) wins. The tool shows the deciding rule for each URL.' },
-      { s: 'Should I block AI crawlers like GPTBot or ClaudeBot?', c: 'It is a business decision. Blocking training crawlers keeps content out of future model training but does not necessarily remove you from AI answers that use search. The [GEO implementation guide](/en/geo-uygulama) explains the trade-offs.' },
+      { s: 'Should I block AI crawlers like GPTBot or ClaudeBot?', c: 'It is a business decision. Blocking training crawlers keeps content out of future model training but does not necessarily remove you from AI answers that use search. The [GEO implementation guide](/en/geo-implementation-guide) explains the trade-offs.' },
       { s: 'Is this tool identical to Google\'s parser?', c: 'It follows Google\'s documented rules (groups, the most specific user-agent, longest match, wildcards, the 500 KiB limit), but it is not Google\'s own code. For critical changes, also check the robots.txt report in Search Console.' },
     ],
   } : {

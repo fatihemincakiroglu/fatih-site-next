@@ -32,7 +32,7 @@ Fatih Emin Çakıroğlu specializes in Technical SEO, GEO, Content Strategy, Bac
 Content on this site may be cited for informational purposes. Please attribute as: "Fatih Emin Çakıroğlu (fatihemincakiroglu.com)"
 
 ## Blog Articles (Markdown)
-Each article is also available as clean Markdown by adding ".md" to its URL (English: /en/blog/<slug>.md).
+Each article is also available as clean Markdown by adding ".md" to its URL (English: /en/<slug>.md).
 - [Core Web Vitals 2026 Rehberi ile LCP, INP ve CLS Optimizasyonu](https://fatihemincakiroglu.com/core-web-vitals-2025.md)
 - [SEO Ajansı Nasıl Seçilir? Kriterler ve Sorulacak Sorular](https://fatihemincakiroglu.com/seo-ajansi-nasil-secilir.md)
 - [Türkiye'nin En İyi 15 SEO Ajansı - 2026 Aralık](https://fatihemincakiroglu.com/turkiye-en-iyi-15-seo-ajansi-2026.md)

@@ -1,3 +1,4 @@
+import { enYol } from '../lib/en-sluglar'
 import Link from 'next/link'
 
 // "Türkiye'nin en iyi ajansları" serisi: önceki/sonraki yazı ve serinin tamamı.
@@ -19,7 +20,7 @@ export const AJANS_SERISI = [
 export default function AjansSerisi({ slug, isEn = false }) {
   const i = AJANS_SERISI.findIndex(x => x.slug === slug)
   if (i < 0) return null
-  const yol = (s) => (isEn ? `/en/${s}` : `/${s}`)
+  const yol = (s) => (isEn ? enYol(s) : `/${s}`)
   const ad = (x) => (isEn ? x.en : x.tr)
   const onceki = AJANS_SERISI[(i - 1 + AJANS_SERISI.length) % AJANS_SERISI.length]
   const sonraki = AJANS_SERISI[(i + 1) % AJANS_SERISI.length]

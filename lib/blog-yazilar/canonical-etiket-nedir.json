@@ -215,7 +215,7 @@
    "baslik": "What does a canonical tag do?",
    "paragraflar": [
     "Google groups pages whose content is the same or very similar and picks one of them as the canonical page. That page is usually the one shown in search results, while duplicates are crawled less often. The canonical tag lets you state your preference in that choice.",
-    "In practice it gives you three benefits: you influence which URL ranks, performance data in your reports consolidates on one address, and Googlebot spends less time crawling duplicates. On large sites that last point matters for [crawl budget](/en/crawl-butcesi) too.",
+    "In practice it gives you three benefits: you influence which URL ranks, performance data in your reports consolidates on one address, and Googlebot spends less time crawling duplicates. On large sites that last point matters for [crawl budget](/en/what-is-crawl-budget) too.",
     "The tag goes in the page's `<head>`. For non-HTML files such as PDFs, the same information can be sent in an HTTP header:",
     {
      "kod": "<!-- https://www.examplestore.com/womens-shoes?color=black&sort=price -->\n<head>\n  <link rel=\"canonical\" href=\"https://www.examplestore.com/womens-shoes\" />\n</head>\n\n<!-- HTTP header for non-HTML files such as PDFs -->\nLink: <https://www.examplestore.com/catalog.pdf>; rel=\"canonical\""
@@ -274,11 +274,11 @@
     {
      "alt": "3. Point parameter and filter URLs to the right page"
     },
-    "If sorting (`?sort=price`), tracking (`?utm_source=`) or session parameters do not change the content, the canonical should point to the clean URL. But if a filter page such as \"black leather boots\" has its own search demand and should rank separately, give it its own canonical. You can plan which parameter gets which treatment with the scheme in [URL structure and SEO](/en/url-yapisi-seo).",
+    "If sorting (`?sort=price`), tracking (`?utm_source=`) or session parameters do not change the content, the canonical should point to the clean URL. But if a filter page such as \"black leather boots\" has its own search demand and should rank separately, give it its own canonical. You can plan which parameter gets which treatment with the scheme in [URL structure and SEO](/en/seo-friendly-url-structure).",
     {
      "alt": "4. Do not send conflicting signals"
     },
-    "If the canonical tag points to URL A, the sitemap to URL B and internal links to URL C, Google is very likely to make its own choice. Google explicitly asks you not to specify different URLs for the same page in your sitemap and canonical tag. On multilingual sites the canonical should point to a page in the same language; for the hreflang setup see [hreflang and international SEO](/en/hreflang-uluslararasi-seo) and the [hreflang generator](/en/hreflang-generator).",
+    "If the canonical tag points to URL A, the sitemap to URL B and internal links to URL C, Google is very likely to make its own choice. Google explicitly asks you not to specify different URLs for the same page in your sitemap and canonical tag. On multilingual sites the canonical should point to a page in the same language; for the hreflang setup see [hreflang and international SEO](/en/hreflang-and-international-seo) and the [hreflang generator](/en/hreflang-generator).",
     {
      "alt": "5. Do not use noindex, robots.txt or the removal tool instead"
     },
@@ -320,7 +320,7 @@
       }
      }
     },
-    "Most of these also appear as part of a longer list in [common technical SEO mistakes](/en/teknik-seo-hatalari). Canonicals left on the old domain during a migration are a separate risk; the [site migration SEO guide](/en/site-tasima-seo) covers that check step by step."
+    "Most of these also appear as part of a longer list in [common technical SEO mistakes](/en/common-technical-seo-mistakes). Canonicals left on the old domain during a migration are a separate risk; the [site migration SEO guide](/en/site-migration-seo-guide) covers that check step by step."
    ]
   },
   {
@@ -349,7 +349,7 @@
       ]
      }
     },
-    "I explain where these reports live and how to read them in the [Google Search Console guide](/en/search-console-rehberi). A short checklist before you audit:",
+    "I explain where these reports live and how to read them in the [Google Search Console guide](/en/google-search-console-guide). A short checklist before you audit:",
     {
      "kontrol": [
       "Every page you want indexed has a self-referencing canonical",
@@ -364,7 +364,7 @@
    "baslik": "Canonical tag or 301 redirect?",
    "paragraflar": [
     "If visitors never need to see the duplicate page, a 301 redirect is the stronger and clearer solution; Google itself recommends redirects only when you are retiring a duplicate. For duplicates users do need, such as filter, sort or campaign URLs, the canonical tag is the right tool.",
-    "I cover the difference in detail in [301 vs 302 redirects](/en/301-302-yonlendirme), and you can build the rules with the [redirect generator](/en/redirect-generator). If you want duplicate content issues on your site handled as part of a thorough [technical SEO audit](/en/teknik-seo), we can [book a free intro call](/en/book-a-call) about [SEO consulting](/en/seo-consulting)."
+    "I cover the difference in detail in [301 vs 302 redirects](/en/301-vs-302-redirects), and you can build the rules with the [redirect generator](/en/redirect-generator). If you want duplicate content issues on your site handled as part of a thorough [technical SEO audit](/en/technical-seo-guide), we can [book a free intro call](/en/book-a-call) about [SEO consulting](/en/seo-consulting)."
    ]
   }
  ],

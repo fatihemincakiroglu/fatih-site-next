@@ -135,15 +135,15 @@
   {
    "baslik": "What is programmatic SEO and how does it work?",
    "paragraflar": [
-    "It has three parts: a repeating search pattern (head term plus variable), a source holding separate data for each variable (a database, product feed, inventory or API), and a template that turns this data into a readable page. To find the pattern, the clustering method in the [keyword research guide](/en/anahtar-kelime-arastirmasi) is a good start; grouping queries with the same intent shows which variable truly creates a different need.",
-    "The critical question is not the template but the data: is there information specific to each page that is not available in aggregate anywhere else? If not, the pages become copies of each other no matter how good the template is. To find query patterns that fit a template, [keyword research tools](/en/en-iyi-anahtar-kelime-araclari) are a good starting point."
+    "It has three parts: a repeating search pattern (head term plus variable), a source holding separate data for each variable (a database, product feed, inventory or API), and a template that turns this data into a readable page. To find the pattern, the clustering method in the [keyword research guide](/en/keyword-research-guide) is a good start; grouping queries with the same intent shows which variable truly creates a different need.",
+    "The critical question is not the template but the data: is there information specific to each page that is not available in aggregate anywhere else? If not, the pages become copies of each other no matter how good the template is. To find query patterns that fit a template, [keyword research tools](/en/best-keyword-research-tools) are a good starting point."
    ]
   },
   {
    "baslik": "What do Google's doorway and scaled content policies say?",
    "paragraflar": [
     "According to Google's spam policies documentation, doorway abuse is when sites or pages are created to rank for specific, similar search queries. The examples include region- or city-targeted pages that funnel users to one destination, pages that exist only to push visitors into the useful part of a site, and near-identical pages that rank above a clear, browsable site structure.",
-    "Scaled content abuse is when many pages are generated for the primary purpose of manipulating search rankings. The production method is not what decides it: AI, templates, scraping or human effort all count; the test is whether the pages add value for users. Google's guidance on generative AI content also states plainly that generating many pages without adding value for users may violate this policy. I cover the details in [AI-generated content and Google's policy](/en/yapay-zeka-icerik-google-politikasi)."
+    "Scaled content abuse is when many pages are generated for the primary purpose of manipulating search rankings. The production method is not what decides it: AI, templates, scraping or human effort all count; the test is whether the pages add value for users. Google's guidance on generative AI content also states plainly that generating many pages without adding value for users may violate this policy. I cover the details in [AI-generated content and Google's policy](/en/google-ai-generated-content-policy)."
    ]
   },
   {
@@ -186,7 +186,7 @@
       ]
      }
     },
-    "The example I see most is \"[district] SEO services\" pages opened for dozens of districts the business does not actually serve. I explain how to build local pages properly in the [local SEO guide](/en/yerel-seo): every page needs real information specific to that area."
+    "The example I see most is \"[district] SEO services\" pages opened for dozens of districts the business does not actually serve. I explain how to build local pages properly in the [local SEO guide](/en/local-seo-guide): every page needs real information specific to that area."
    ]
   },
   {
@@ -198,11 +198,11 @@
       "Category and filter combinations in large product catalogues, limited to those with real search demand and enough products.",
       "Location pages for businesses with real branches or service areas, with address, team, opening hours and local details.",
       "Information pages where the data changes per query, such as routes, timetables, exchange rates or weather.",
-      "Product or software comparisons based on technical specifications. For the software side, see [SEO tactics for SaaS and B2B software companies](/en/saas-b2b-seo).",
+      "Product or software comparisons based on technical specifications. For the software side, see [SEO tactics for SaaS and B2B software companies](/en/saas-b2b-seo-tactics).",
       "Hotel, tour and destination pages with room types, location, distances and current availability."
      ]
     },
-    "We build this structure often in travel and hospitality; I describe the approach on the [hotel and tourism SEO](/en/hotel-tourism-seo) page. On the product side, template flexibility of the platform is decisive, and the [ecommerce platform SEO comparison](/en/e-ticaret-altyapisi-seo-karsilastirma) helps with that."
+    "We build this structure often in travel and hospitality; I describe the approach on the [hotel and tourism SEO](/en/hotel-tourism-seo) page. On the product side, template flexibility of the platform is decisive, and the [ecommerce platform SEO comparison](/en/ecommerce-platforms-seo-comparison) helps with that."
    ]
   },
   {
@@ -220,14 +220,14 @@
       "If you showed 10 random pages to an expert, would they say \"this page is useful to me\"?"
      ]
     },
-    "On the structured data side, it makes sense to bind markup such as Product, LocalBusiness or Event to the template; you can find the rules in the [schema structured data guide](/en/schema-yapisal-veri) and prepare sample code with the [schema generator](/en/schema-generator)."
+    "On the structured data side, it makes sense to bind markup such as Product, LocalBusiness or Event to the template; you can find the rules in the [schema structured data guide](/en/schema-structured-data-guide) and prepare sample code with the [schema generator](/en/schema-generator)."
    ]
   },
   {
    "baslik": "Phased rollout and indexing monitoring",
    "paragraflar": [
     "Instead of launching thousands of pages at once, start with a small batch: a few hundred pages chosen from the combinations with the strongest data. Track that batch's indexing rate, impressions and clicks in Search Console for a few weeks.",
-    "If a large share of the pages stays in \"Crawled - currently not indexed\", Google may be telling you the pages are not distinct enough. I explain how to read that signal in [fixing \"Crawled - currently not indexed\"](/en/tarandi-dizine-eklenmemis). In that case, strengthen the template and the data rather than opening a new batch.",
+    "If a large share of the pages stays in \"Crawled - currently not indexed\", Google may be telling you the pages are not distinct enough. I explain how to read that signal in [fixing \"Crawled - currently not indexed\"](/en/crawled-currently-not-indexed). In that case, strengthen the template and the data rather than opening a new batch.",
     "If you want to plan a programmatic project starting from the data model and template design, we can work through it together with [content strategy services](/en/content-strategy) and [SEO consulting](/en/seo-consulting) on the technical side. You can tell me about your project via the [contact page](/en/contact)."
    ]
   }
@@ -269,7 +269,7 @@
   },
   {
    "s": "Can I create pages for cities I do not serve?",
-   "c": "That maps directly onto Google's doorway examples and misleads users. Create pages only for locations you genuinely serve and can describe with area-specific information. I apply this principle to area and neighbourhood pages in [SEO tactics for real estate websites](/en/emlak-seo)."
+   "c": "That maps directly onto Google's doorway examples and misleads users. Create pages only for locations you genuinely serve and can describe with area-specific information. I apply this principle to area and neighbourhood pages in [SEO tactics for real estate websites](/en/real-estate-seo)."
   },
   {
    "s": "Does adding a canonical to programmatic pages solve the problem?",

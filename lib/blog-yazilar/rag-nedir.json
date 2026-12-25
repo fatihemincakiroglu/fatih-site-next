@@ -274,11 +274,11 @@
     {
      "alt": "1. Your page must be crawlable"
     },
-    "To enter retrieval, a page first has to be reachable. Google states that crawling for Search is controlled with robots.txt rules for Googlebot. Other assistants have their own crawlers; check their names and rules in each company's official documentation. Test your rules with the [robots.txt tester](/en/robots-txt-tester) and read the logic in the [robots.txt article](/en/robots-txt).",
+    "To enter retrieval, a page first has to be reachable. Google states that crawling for Search is controlled with robots.txt rules for Googlebot. Other assistants have their own crawlers; check their names and rules in each company's official documentation. Test your rules with the [robots.txt tester](/en/robots-txt-tester) and read the logic in the [robots.txt article](/en/robots-txt-configuration).",
     {
      "alt": "2. It must be indexed and eligible for a snippet"
     },
-    "According to Google's documentation, a page must be indexed and eligible to be shown in Search with a snippet to appear as a supporting link in AI Overviews or AI Mode. There are no additional technical requirements. If your page is not indexed, fix the [crawled but not indexed problem](/en/tarandi-dizine-eklenmemis) first.",
+    "According to Google's documentation, a page must be indexed and eligible to be shown in Search with a snippet to appear as a supporting link in AI Overviews or AI Mode. There are no additional technical requirements. If your page is not indexed, fix the [crawled but not indexed problem](/en/crawled-currently-not-indexed) first.",
     {
      "alt": "3. Key information must be in text"
     },
@@ -318,7 +318,7 @@
     {
      "alt": "6. Information must be verifiable and current"
     },
-    "Author details, an update date, thresholds backed by official sources and consistent figures make a page look trustworthy. A page with conflicting or outdated facts may be skipped when a clearer competitor exists. The checklist in the [content for E-E-A-T article](/en/eeat-icin-icerik) helps here.",
+    "Author details, an update date, thresholds backed by official sources and consistent figures make a page look trustworthy. A page with conflicting or outdated facts may be skipped when a clearer competitor exists. The checklist in the [content for E-E-A-T article](/en/what-is-eeat) helps here.",
     {
      "alt": "7. It should cover the sub questions too"
     },
@@ -327,7 +327,7 @@
      "kutu": {
       "tur": "not",
       "baslik": "No special file or markup needed",
-      "metin": "According to Google's documentation, AI Overviews and AI Mode need no special schema.org markup and no AI specific text file. Other platforms may differ; I discuss the llms.txt debate in the [llms.txt guide](/en/llms-txt-rehberi)."
+      "metin": "According to Google's documentation, AI Overviews and AI Mode need no special schema.org markup and no AI specific text file. Other platforms may differ; I discuss the llms.txt debate in the [llms.txt guide](/en/what-is-llms-txt)."
      }
     }
    ]
@@ -351,8 +351,8 @@
   {
    "baslik": "What changes for AI Overviews, ChatGPT and Perplexity?",
    "paragraflar": [
-    "The core conditions are shared, but each platform has its own crawler, index and citation style. I look at the Google side in the [Google AI Overviews optimisation article](/en/google-ai-overview-optimizasyonu) and at Perplexity's citation behaviour in the [Perplexity citation article](/en/perplexity-kaynak-gosterilme).",
-    "Google reports traffic from sites appearing in AI Overviews and AI Mode in the Search Console Performance report under the \"Web\" search type, together with overall traffic. To separate visits from other assistants in GA4, see the [GA4 AI traffic article](/en/ga4-yapay-zeka-trafigi). For the full implementation, start with the [GEO implementation guide](/en/geo-uygulama) and, for the technical foundation, the [technical SEO guide](/en/teknik-seo)."
+    "The core conditions are shared, but each platform has its own crawler, index and citation style. I look at the Google side in the [Google AI Overviews optimisation article](/en/google-ai-overviews-optimization) and at Perplexity's citation behaviour in the [Perplexity citation article](/en/getting-cited-in-perplexity).",
+    "Google reports traffic from sites appearing in AI Overviews and AI Mode in the Search Console Performance report under the \"Web\" search type, together with overall traffic. To separate visits from other assistants in GA4, see the [GA4 AI traffic article](/en/ai-traffic-in-ga4). For the full implementation, start with the [GEO implementation guide](/en/geo-implementation-guide) and, for the technical foundation, the [technical SEO guide](/en/technical-seo-guide)."
    ]
   },
   {

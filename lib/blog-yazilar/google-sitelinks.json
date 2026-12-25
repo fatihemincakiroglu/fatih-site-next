@@ -242,7 +242,7 @@
       }
      ]
     },
-    "All four are core technical SEO and information architecture work; there is no separate “sitelink optimisation”. For the broader framework, see the [technical SEO guide](/en/teknik-seo)."
+    "All four are core technical SEO and information architecture work; there is no separate “sitelink optimisation”. For the broader framework, see the [technical SEO guide](/en/technical-seo-guide)."
    ]
   },
   {
@@ -284,7 +284,7 @@
       ]
      }
     },
-    "I cover how to plan internal links in [internal linking strategy](/en/ic-linkleme). Folder and slug layout is covered in [SEO-friendly URL structure](/en/url-yapisi-seo): readable paths like /services/implants/ explain your sections to users and Google alike. Since sitelink text is often drawn from page titles, the [rules for writing meta titles and descriptions](/en/meta-baslik-aciklama-kurallari) matter here too."
+    "I cover how to plan internal links in [internal linking strategy](/en/internal-linking-strategy). Folder and slug layout is covered in [SEO-friendly URL structure](/en/seo-friendly-url-structure): readable paths like /services/implants/ explain your sections to users and Google alike. Since sitelink text is often drawn from page titles, the [rules for writing meta titles and descriptions](/en/meta-title-and-description-rules) matter here too."
    ]
   },
   {
@@ -347,7 +347,7 @@
       }
      }
     },
-    "Remember that noindex removes the page from all search results. If the page has value for other queries, strengthening your key pages may be smarter than removing it; the [Search Console guide](/en/search-console-rehberi) shows how to monitor the effect."
+    "Remember that noindex removes the page from all search results. If the page has value for other queries, strengthening your key pages may be smarter than removing it; the [Search Console guide](/en/google-search-console-guide) shows how to monitor the effect."
    ]
   },
   {
@@ -360,7 +360,7 @@
       "metin": "In an October 2024 announcement, Google removed the sitelinks search box in all languages and regions from 21 November 2024. The related Search Console report was removed too. Google says the change does not affect rankings or regular sitelinks."
      }
     },
-    "You do not have to delete the SearchAction part of your WebSite markup; Google said leftover markup causes no issues or errors. WebSite structured data used for site names remains supported. To set up Organization and WebSite schema, the [structured data guide](/en/schema-yapisal-veri) and the [schema generator](/en/schema-generator) help."
+    "You do not have to delete the SearchAction part of your WebSite markup; Google said leftover markup causes no issues or errors. WebSite structured data used for site names remains supported. To set up Organization and WebSite schema, the [structured data guide](/en/schema-structured-data-guide) and the [schema generator](/en/schema-generator) help."
    ]
   },
   {
@@ -425,7 +425,7 @@
   },
   {
    "s": "Are sitelinks the same as Google Ads sitelinks?",
-   "c": "No. Organic sitelinks are automated; sitelink assets in Google Ads are added by the advertiser. Neither affects the other. I discuss the paid and organic balance in [SEO or Google Ads](/en/seo-mu-google-ads-mi)."
+   "c": "No. Organic sitelinks are automated; sitelink assets in Google Ads are added by the advertiser. Neither affects the other. I discuss the paid and organic balance in [SEO or Google Ads](/en/seo-or-google-ads)."
   },
   {
    "s": "Do sitelinks look different on mobile?",

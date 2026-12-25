@@ -329,7 +329,7 @@
       "Do not present uncertain interpretations as fact"
      ]
     },
-    "I explain how this kind of content carries trust signals in the post on [content for E-E-A-T](/en/eeat-icin-icerik)."
+    "I explain how this kind of content carries trust signals in the post on [content for E-E-A-T](/en/what-is-eeat)."
    ]
   },
   {
@@ -359,21 +359,21 @@
       ]
      }
     },
-    "When structuring titles and headings, use the checklist in the [SEO-friendly blog post](/en/seo-uyumlu-blog-yazisi) guide."
+    "When structuring titles and headings, use the checklist in the [SEO-friendly blog post](/en/writing-seo-friendly-blog-posts) guide."
    ]
   },
   {
    "baslik": "6. Make the author and title visible",
    "paragraflar": [
     "The regulation says professionals may use their professional and academic titles in articles and similar work, while limiting promotion of the firm in that work. So add an author box under each post with the professional title and a short note on expertise.",
-    "An author page shows readers who the information comes from. The same approach works in law, which has similar advertising limits; the post on [SEO for lawyers](/en/avukatlar-icin-seo) covers the parallel."
+    "An author page shows readers who the information comes from. The same approach works in law, which has similar advertising limits; the post on [SEO for lawyers](/en/seo-for-lawyers) covers the parallel."
    ]
   },
   {
    "baslik": "7. Answer local searches with address and district details",
    "paragraflar": [
     "For searches like \"accountant in Ümraniye\" or \"accounting firm near me\", Google Maps results stand out. A Business Profile is made of the same kind of details as a professional directory entry (name, address, phone, hours), but ask your chamber before opening one and before using fields like photos or reviews.",
-    "Keep a contact page with your district, directions and an embedded map. The [local SEO guide](/en/yerel-seo) explains local signals, the [Google Business Profile guide](/en/google-business-profile) covers the settings and [local SEO for small businesses](/en/kucuk-isletme-yerel-seo) sets priorities for small offices."
+    "Keep a contact page with your district, directions and an embedded map. The [local SEO guide](/en/local-seo-guide) explains local signals, the [Google Business Profile guide](/en/google-business-profile) covers the settings and [local SEO for small businesses](/en/local-seo-for-small-businesses) sets priorities for small offices."
    ]
   },
   {
@@ -387,7 +387,7 @@
    "baslik": "9. Add AccountingService markup",
    "paragraflar": [
     "The schema.org `AccountingService` type tells machines your business is an accounting service. Name, address, phone, opening hours and service area become explicit with this markup.",
-    "It does not create a special search appearance on its own, but it makes your professional details consistent and machine readable. The basics are in the [schema structured data guide](/en/schema-yapisal-veri), and you can draft the code with the [schema generator](/en/schema-generator)."
+    "It does not create a special search appearance on its own, but it makes your professional details consistent and machine readable. The basics are in the [schema structured data guide](/en/schema-structured-data-guide), and you can draft the code with the [schema generator](/en/schema-generator)."
    ]
   },
   {
@@ -418,7 +418,7 @@
       }
      ]
     },
-    "The setup steps are in the post on [tracking SEO in GA4](/en/ga4-seo-takibi)."
+    "The setup steps are in the post on [tracking SEO in GA4](/en/ga4-reports-for-seo)."
    ]
   },
   {

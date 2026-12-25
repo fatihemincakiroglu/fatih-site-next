@@ -229,7 +229,7 @@
    "baslik": null,
    "paragraflar": [
     "For a neighbourhood hairdresser, car repair shop or bakery, customers often arrive through a “near me” search. These businesses rarely have a big SEO budget, and most do not need one. The biggest loss I see in the field is free tools left half done: an unverified profile, the wrong category, reviews unanswered for years.",
-    "This is not a comprehensive guide but a quick list of 10 tactics you can apply this week. Each one rests on Google's official Business Profile documentation; for the full picture, see the [local SEO guide](/en/yerel-seo).",
+    "This is not a comprehensive guide but a quick list of 10 tactics you can apply this week. Each one rests on Google's official Business Profile documentation; for the full picture, see the [local SEO guide](/en/local-seo-guide).",
     {
      "alinti": "Short answer: For a small business, local SEO starts with a verified, complete Google Business Profile, the right primary category, the same name, address and phone everywhere, reviews that are requested and answered regularly, and one strong local page on the website. According to Google, there is no way to pay for a better local ranking."
     }
@@ -326,7 +326,7 @@
     {
      "alt": "7. Reply to every review briefly and personally"
     },
-    "Google says replying to reviews shows you value customer feedback. Keep replies short, conversational and free of promotion; do not paste the same thank you under every review. I cover negative reviews with sample replies in [how to reply to Google reviews](/en/google-yorumlarina-cevap)."
+    "Google says replying to reviews shows you value customer feedback. Keep replies short, conversational and free of promotion; do not paste the same thank you under every review. I cover negative reviews with sample replies in [how to reply to Google reviews](/en/how-to-respond-to-google-reviews)."
    ]
   },
   {
@@ -339,7 +339,7 @@
     {
      "alt": "9. Build one strong local page on your site"
     },
-    "Create a contact or branch page with address, phone, hours, service area, directions and common questions. Embedding a Google Maps map helps visitors find you. Generate LocalBusiness structured data with the [schema generator](/en/schema-generator) and read the details in the [schema and structured data guide](/en/schema-yapisal-veri).",
+    "Create a contact or branch page with address, phone, hours, service area, directions and common questions. Embedding a Google Maps map helps visitors find you. Generate LocalBusiness structured data with the [schema generator](/en/schema-generator) and read the details in the [schema and structured data guide](/en/schema-structured-data-guide).",
     {
      "alt": "10. Get listed in local directories and neighbouring sites"
     },
@@ -410,7 +410,7 @@
       ]
      }
     },
-    "The order is my field priority; Google does not publish weights for these tactics. If you are in healthcare, [local SEO for dental clinics](/en/dis-klinikleri-yerel-seo) adds sector specific details. For other sectors, see [local SEO tactics for restaurants and cafes](/en/restoran-kafe-seo), [SEO tactics for real estate websites](/en/emlak-seo) and [SEO tactics for accounting firms](/en/muhasebe-burosu-seo)."
+    "The order is my field priority; Google does not publish weights for these tactics. If you are in healthcare, [local SEO for dental clinics](/en/local-seo-for-dental-clinics) adds sector specific details. For other sectors, see [local SEO tactics for restaurants and cafes](/en/local-seo-for-restaurants), [SEO tactics for real estate websites](/en/real-estate-seo) and [SEO tactics for accounting firms](/en/seo-for-accounting-firms)."
    ]
   },
   {
@@ -427,7 +427,7 @@
       "Search and Maps views in the performance screen are noted"
      ]
     },
-    "Checking profile performance monthly is the easiest way to see which tactic works. Since most local searches happen on phones, also review your site's [mobile SEO](/en/mobil-seo)."
+    "Checking profile performance monthly is the easiest way to see which tactic works. Since most local searches happen on phones, also review your site's [mobile SEO](/en/mobile-seo)."
    ]
   },
   {

@@ -272,11 +272,11 @@
     {
      "alt": "1. Google Search Console"
     },
-    "The only source that shows directly how Google sees your site. The Performance report gives clicks, impressions, CTR and average position; the Page indexing report shows which URLs are not indexed and why. **Best for:** every site, every week. **Limit:** no competitor data, and the Links report only shows a sample. I explain the reports in the [Google Search Console guide](/en/search-console-rehberi).",
+    "The only source that shows directly how Google sees your site. The Performance report gives clicks, impressions, CTR and average position; the Page indexing report shows which URLs are not indexed and why. **Best for:** every site, every week. **Limit:** no competitor data, and the Links report only shows a sample. I explain the reports in the [Google Search Console guide](/en/google-search-console-guide).",
     {
      "alt": "2. Google Analytics 4"
     },
-    "Shows what organic visitors do on the site and which pages convert. Once linked to Search Console, you can see query data in the same interface. **Best for:** tying organic traffic to conversions. **Limit:** reports mislead if events and conversions are set up wrongly. Setup details are in [GA4 for SEO tracking](/en/ga4-seo-takibi), and how traffic from AI assistants is separated is covered in [AI traffic in GA4](/en/ga4-yapay-zeka-trafigi).",
+    "Shows what organic visitors do on the site and which pages convert. Once linked to Search Console, you can see query data in the same interface. **Best for:** tying organic traffic to conversions. **Limit:** reports mislead if events and conversions are set up wrongly. Setup details are in [GA4 for SEO tracking](/en/ga4-reports-for-seo), and how traffic from AI assistants is separated is covered in [AI traffic in GA4](/en/ai-traffic-in-ga4).",
     {
      "alt": "3. PageSpeed Insights"
     },
@@ -284,7 +284,7 @@
     {
      "alt": "4. Rich Results Test"
     },
-    "Shows whether Google can read your structured data and which rich result types the page is eligible for. **Best for:** testing product, article or local business markup before release. **Limit:** passing the test does not mean a rich result will appear. FAQ rich results have not been shown in Google Search since 7 May 2026; FAQPage markup is still valid, but do not expect a visible gain. I list the schema types in the [schema and structured data guide](/en/schema-yapisal-veri).",
+    "Shows whether Google can read your structured data and which rich result types the page is eligible for. **Best for:** testing product, article or local business markup before release. **Limit:** passing the test does not mean a rich result will appear. FAQ rich results have not been shown in Google Search since 7 May 2026; FAQPage markup is still valid, but do not expect a visible gain. I list the schema types in the [schema and structured data guide](/en/schema-structured-data-guide).",
     {
      "alt": "5. Google Trends"
     },
@@ -292,7 +292,7 @@
     {
      "alt": "6. Looker Studio"
     },
-    "A free reporting tool that combines Search Console and GA4 data in one dashboard. **Best for:** regular, auto-updating reports for management or clients. **Limit:** building the dashboard takes time. Which metrics belong on it is covered in the [SEO reporting guide](/en/seo-raporlama)."
+    "A free reporting tool that combines Search Console and GA4 data in one dashboard. **Best for:** regular, auto-updating reports for management or clients. **Limit:** building the dashboard takes time. Which metrics belong on it is covered in the [SEO reporting guide](/en/seo-reporting-guide)."
    ]
   },
   {
@@ -309,7 +309,7 @@
     {
      "alt": "9. Screaming Frog SEO Spider (free version)"
     },
-    "A crawler you install on your computer. According to its official site, the free version crawls up to 500 URLs and surfaces broken links, redirect chains, and title and meta description issues. **Best for:** quick technical crawls of small sites. **Limit:** the 500 URL cap, and saving crawls and advanced configuration need a licence. I compare it with other crawlers in [SEO audit tools](/en/seo-audit-araclari).",
+    "A crawler you install on your computer. According to its official site, the free version crawls up to 500 URLs and surfaces broken links, redirect chains, and title and meta description issues. **Best for:** quick technical crawls of small sites. **Limit:** the 500 URL cap, and saving crawls and advanced configuration need a licence. I compare it with other crawlers in [SEO audit tools](/en/seo-audit-tools).",
     {
      "alt": "10. Semrush free account"
     },
@@ -421,7 +421,7 @@
       ]
      }
     },
-    "Add the checks from the [technical SEO guide](/en/teknik-seo) to this routine and you are far less likely to spot a serious problem weeks too late."
+    "Add the checks from the [technical SEO guide](/en/technical-seo-guide) to this routine and you are far less likely to spot a serious problem weeks too late."
    ]
   },
   {
@@ -436,7 +436,7 @@
       "You want daily rank tracking and city-level location data."
      ]
     },
-    "For paid platforms, see the [best keyword research tools](/en/en-iyi-anahtar-kelime-araclari) and [rank tracking tools](/en/en-iyi-siralama-takip-araclari) articles. If you would like to decide together which tools your site really needs, see how I work on the [SEO consulting](/en/seo-consulting) page or [book an intro call](/en/book-a-call)."
+    "For paid platforms, see the [best keyword research tools](/en/best-keyword-research-tools) and [rank tracking tools](/en/best-rank-tracking-tools) articles. If you would like to decide together which tools your site really needs, see how I work on the [SEO consulting](/en/seo-consulting) page or [book an intro call](/en/book-a-call)."
    ]
   }
  ],

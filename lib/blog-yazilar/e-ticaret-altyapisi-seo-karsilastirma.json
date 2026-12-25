@@ -173,7 +173,7 @@
    "baslik": null,
    "paragraflar": [
     "One of the questions I hear most from businesses launching an online store in Turkey, or thinking about switching platforms, is simple: ikas, IdeaSoft, T-Soft or Shopify? From an SEO point of view my answer is usually the same: you can rank with any of the four, but each needs attention in different places. The real difference is which technical controls the platform gives you and how easy they are to use.",
-    "In this post I compare the four platforms only on features listed in their own official SEO pages and help documentation. I don't quote prices; plans change often, so check current pricing on each platform's official site. I have no sponsorship or partnership with any of them. For store-wide SEO work, the [e-commerce SEO guide](/en/e-ticaret-seo) is the companion to this post.",
+    "In this post I compare the four platforms only on features listed in their own official SEO pages and help documentation. I don't quote prices; plans change often, so check current pricing on each platform's official site. I have no sponsorship or partnership with any of them. For store-wide SEO work, the [e-commerce SEO guide](/en/ecommerce-seo-guide) is the companion to this post.",
     {
      "alinti": "Short answer: According to their official documentation, ikas, IdeaSoft, T-Soft and Shopify all offer editable meta titles and descriptions, URL customisation, 301 redirects and automatic XML sitemaps. The choice comes down to bulk editing needs, multilingual plans, access to advanced settings such as robots.txt and canonicals, and which admin panel your team works best in."
     }
@@ -298,8 +298,8 @@
    "baslik": "Which e-commerce platform fits which situation?",
    "paragraflar": [
     "Assuming all four cover the SEO basics, the choice follows your business model. For stores with thousands of products and frequent meta updates, bulk editing and automatic redirects on URL changes save real time; IdeaSoft and T-Soft document these clearly. If you want panel access to robots.txt and conveniences like automatic WebP conversion, match ikas's list against your own requirements.",
-    "If selling to several countries is the priority, Shopify's market-based hreflang handling is worth a look; think ahead about whether its fixed URL paths matter to you. For brands that sell mostly on marketplaces, settling the [Trendyol store vs own website](/en/trendyol-magazasi-mi-kendi-site-mi) question comes before choosing a platform. If you're considering an open-source route such as WooCommerce, the post on [choosing a WordPress SEO plugin](/en/yoast-mu-rank-math-mi) covers a different level of control.",
-    "Payment, shipping, e-invoicing and marketplace integrations sit outside SEO but often decide the matter; add them to the same checklist. If you need help with setup and integrations, see the list of [the best e-commerce agencies](/en/turkiye-en-iyi-10-e-ticaret-ajansi-2026)."
+    "If selling to several countries is the priority, Shopify's market-based hreflang handling is worth a look; think ahead about whether its fixed URL paths matter to you. For brands that sell mostly on marketplaces, settling the [Trendyol store vs own website](/en/trendyol-store-or-own-website) question comes before choosing a platform. If you're considering an open-source route such as WooCommerce, the post on [choosing a WordPress SEO plugin](/en/yoast-or-rank-math) covers a different level of control.",
+    "Payment, shipping, e-invoicing and marketplace integrations sit outside SEO but often decide the matter; add them to the same checklist. If you need help with setup and integrations, see the list of [the best e-commerce agencies](/en/best-10-ecommerce-agencies-in-turkey-2026)."
    ]
   },
   {
@@ -315,14 +315,14 @@
       "After launch, submit the new sitemap in Search Console and review indexing reports weekly."
      ]
     },
-    "A [301 redirect generator](/en/redirect-generator) can speed up building the redirect list. I cover the whole process step by step in the [site migration SEO guide](/en/site-tasima-seo)."
+    "A [301 redirect generator](/en/redirect-generator) can speed up building the redirect list. I cover the whole process step by step in the [site migration SEO guide](/en/site-migration-seo-guide)."
    ]
   },
   {
    "baslik": "What drives e-commerce rankings regardless of platform?",
    "paragraflar": [
     "A platform lays the groundwork but doesn't deliver rankings on its own. When one of two stores on the same platform performs far better, the reason is usually original category content, product description quality, internal linking and page speed. On speed, your theme, apps and image sizes affect [Core Web Vitals](/en/core-web-vitals-2025) as much as the platform does.",
-    "To spot gaps in product structured data, the [product schema guide](/en/schema-yapisal-veri) and the [schema generator](/en/schema-generator) are good starting points. If you'd like to review what your current platform is missing together, see [e-commerce SEO consulting](/en/ecommerce-seo-consulting) or simply [book a call](/en/book-a-call)."
+    "To spot gaps in product structured data, the [product schema guide](/en/schema-structured-data-guide) and the [schema generator](/en/schema-generator) are good starting points. If you'd like to review what your current platform is missing together, see [e-commerce SEO consulting](/en/ecommerce-seo-consulting) or simply [book a call](/en/book-a-call)."
    ]
   }
  ],

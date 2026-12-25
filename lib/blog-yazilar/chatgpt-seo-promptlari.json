@@ -324,7 +324,7 @@
    "baslik": null,
    "paragraflar": [
     "The secret to good SEO output from ChatGPT is feeding it data and saying clearly what it must not do. The 20 prompts below come from patterns I use again and again in my own projects. Fill the fields in square brackets with your own data.",
-    "I explain where ChatGPT helps and where it misleads in [SEO with ChatGPT](/en/chatgpt-ile-seo). This post focuses on ready-to-use prompts, and under each one I note what to verify the output against.",
+    "I explain where ChatGPT helps and where it misleads in [SEO with ChatGPT](/en/seo-with-chatgpt). This post focuses on ready-to-use prompts, and under each one I note what to verify the output against.",
     {
      "alinti": "Short answer: The best SEO prompts include context, real data, a clear task, an output format and constraints. Use ChatGPT for keyword classification, content briefs, meta suggestions, JSON-LD drafts, regex, internal links and competitor comparison, not for volume, rankings or statistics. Verify every output with an official tool or your own data."
     }
@@ -405,7 +405,7 @@
     {
      "kod": "Group the keywords below into sets that can be targeted by a single page. Merge queries with the same intent that one piece of content can answer. For each group, give a primary keyword and a suggested page type (blog, category, product, service). Do not estimate search volume.\n[LIST]"
     },
-    "**Verify:** If two queries share most of their page-one results, one page makes sense. The full method is in the [keyword research guide](/en/anahtar-kelime-arastirmasi).",
+    "**Verify:** If two queries share most of their page-one results, one page makes sense. The full method is in the [keyword research guide](/en/keyword-research-guide).",
     {
      "alt": "3. Generate long-tail questions"
     },
@@ -419,7 +419,7 @@
     {
      "kod": "The attached Search Console query export has these columns: query, clicks, impressions, CTR, average position. Find 20 queries with an average position between 4 and 15, high impressions and a CTR below other queries at similar positions. For each, give a likely cause (title mismatch, intent gap, SERP feature) and a suggested action."
     },
-    "**Verify:** Filter the chosen queries in Search Console and check the numbers one by one. The [Search Console guide](/en/search-console-rehberi) explains how to read the reports."
+    "**Verify:** Filter the chosen queries in Search Console and check the numbers one by one. The [Search Console guide](/en/google-search-console-guide) explains how to read the reports."
    ]
   },
   {
@@ -431,7 +431,7 @@
     {
      "kod": "Prepare a content brief for [KEYWORD]: target reader, search intent, suggested H2 and H3 structure, questions to answer, and ideas for original examples or data to add. Do not invent any numbers or statistics; mark places that need a source as [SOURCE NEEDED]."
     },
-    "**Verify:** Compare the brief with page-one results and decide what experience you can add. The [content strategy guide](/en/icerik-stratejisi) clarifies which topic cluster the brief belongs to.",
+    "**Verify:** Compare the brief with page-one results and decide what experience you can add. The [content strategy guide](/en/content-strategy-guide) clarifies which topic cluster the brief belongs to.",
     {
      "alt": "6. Short answer paragraph"
     },
@@ -471,7 +471,7 @@
     {
      "kod": "Write 3 meta descriptions for the page below that encourage clicks and summarize information that is actually on the page. Keep each under 150 characters with no exaggerated promises.\n[PAGE TEXT]"
     },
-    "**Verify:** Every promise in the description must be backed up on the page. The full rules are in [meta title and description rules](/en/meta-baslik-aciklama-kurallari).",
+    "**Verify:** Every promise in the description must be backed up on the page. The full rules are in [meta title and description rules](/en/meta-title-and-description-rules).",
     {
      "alt": "11. Bulk category meta tags"
     },
@@ -497,7 +497,7 @@
     {
      "kod": "Review the JSON-LD below for syntax errors, wrong property names and values that do not match the visible content of the page. List the errors, then write the corrected code.\n[CODE]"
     },
-    "**Verify:** Confirm which properties each type needs in Google's structured data documentation; the [schema and structured data guide](/en/schema-yapisal-veri) walks through this check."
+    "**Verify:** Confirm which properties each type needs in Google's structured data documentation; the [schema and structured data guide](/en/schema-structured-data-guide) walks through this check."
    ]
   },
   {
@@ -535,7 +535,7 @@
     {
      "kod": "Below is a list of URLs and titles on my site, followed by the text of my new article. Pick the 5 most relevant pages to link to from the new article. For each, suggest the right sentence and a natural, keyword-rich anchor text. Do not use phrases like 'click here'.\nPages: [LIST]\nArticle: [TEXT]"
     },
-    "**Verify:** Check that the suggested URLs really exist in your list; the tool sometimes invents addresses. See [internal linking](/en/ic-linkleme) for the principles.",
+    "**Verify:** Check that the suggested URLs really exist in your list; the tool sometimes invents addresses. See [internal linking](/en/internal-linking-strategy) for the principles.",
     {
      "alt": "18. Pages with few links"
     },
@@ -561,7 +561,7 @@
     {
      "kod": "Below are my service page copy and two competitors' pages. Compare value proposition, trust elements (testimonials, certifications, process description), how pricing information is presented, and calls to action in a table. List what my page is missing separately."
     },
-    "**Verify:** The table is a starting point; base decisions on client conversations and conversion data. The full method is in [SEO competitor analysis](/en/rakip-analizi-seo)."
+    "**Verify:** The table is a starting point; base decisions on client conversations and conversion data. The full method is in [SEO competitor analysis](/en/seo-competitor-analysis)."
    ]
   },
   {
@@ -616,7 +616,7 @@
       "Does the text include your own experience and examples?"
      ]
     },
-    "I summarize what Google expects when you publish AI output in [AI content and Google's policy](/en/yapay-zeka-icerik-google-politikasi). For options beyond ChatGPT, see the list of [AI-powered SEO tools](/en/en-iyi-yapay-zeka-seo-araclari).",
+    "I summarize what Google expects when you publish AI output in [AI content and Google's policy](/en/google-ai-generated-content-policy). For options beyond ChatGPT, see the list of [AI-powered SEO tools](/en/best-ai-seo-tools).",
     {
      "kutu": {
       "tur": "uyari",

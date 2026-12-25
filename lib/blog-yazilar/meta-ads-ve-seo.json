@@ -299,7 +299,7 @@
       ]
      }
     },
-    "The last row matters: a message that grabs attention in a feed may not be something people search for. Validate demand with the methods in the [keyword research guide](/en/anahtar-kelime-arastirmasi) before creating a page. On short-form video, [TikTok SEO tactics](/en/tiktok-seo) also offer a way to validate demand."
+    "The last row matters: a message that grabs attention in a feed may not be something people search for. Validate demand with the methods in the [keyword research guide](/en/keyword-research-guide) before creating a page. On short-form video, [TikTok SEO tactics](/en/tiktok-seo) also offer a way to validate demand."
    ]
   },
   {
@@ -314,7 +314,7 @@
       "Which competitor comparisons come up?"
      ]
     },
-    "The resulting questions can become product page FAQs and blog topics. The clustering approach in the [content strategy guide](/en/icerik-stratejisi) works better than scattering one post per question."
+    "The resulting questions can become product page FAQs and blog topics. The clustering approach in the [content strategy guide](/en/content-strategy-guide) works better than scattering one post per question."
    ]
   },
   {
@@ -343,7 +343,7 @@
       }
      }
     },
-    "Short-lived, thin campaign pages do not need to be open to search results. On permanent pages, a clear benefit and visual at the top with the detail organic visitors need further down works well. I cover conversion in [CRO and SEO](/en/cro-ve-seo). I also compiled the [landing page SEO rules](/en/landing-page-seo) for permanent pages."
+    "Short-lived, thin campaign pages do not need to be open to search results. On permanent pages, a clear benefit and visual at the top with the detail organic visitors need further down works well. I cover conversion in [CRO and SEO](/en/cro-and-seo). I also compiled the [landing page SEO rules](/en/landing-page-seo) for permanent pages."
    ]
   },
   {
@@ -357,14 +357,14 @@
       "metin": "Branded queries rising in Search Console during a campaign are a clue, not evidence. Avoid definitive report lines such as \"ads increased branded search by X\"."
      }
     },
-    "A more reliable reading needs a controlled approach: running the campaign only in some cities and comparing branded search trends with the rest, or comparing before and after periods while accounting for seasonality. Meta also offers experimental methods such as lift measurement for eligible accounts; access varies, so check Meta's help centre for current conditions. For the wider picture of brand signals, see [brand mentions](/en/marka-bahsi-brand-mention)."
+    "A more reliable reading needs a controlled approach: running the campaign only in some cities and comparing branded search trends with the rest, or comparing before and after periods while accounting for seasonality. Meta also offers experimental methods such as lift measurement for eligible accounts; access varies, so check Meta's help centre for current conditions. For the wider picture of brand signals, see [brand mentions](/en/what-is-a-brand-mention)."
    ]
   },
   {
    "baslik": "Measurement setup: UTM, Meta Pixel and Conversions API",
    "paragraflar": [
-    "To compare ad and organic traffic, you first have to separate them. Consistent UTM parameters on Meta ad links stop that traffic blending with organic social and organic search in GA4. I cover the organic setup in [organic traffic tracking in GA4](/en/ga4-seo-takibi).",
-    "On the Meta side, the Meta Pixel sends conversion events from the browser, while according to Meta's developer documentation the Conversions API sends them from the server. When you use both, check deduplication so the same event is not counted twice. The [SEO reporting guide](/en/seo-raporlama) is a useful reference for bringing channel reports into one frame."
+    "To compare ad and organic traffic, you first have to separate them. Consistent UTM parameters on Meta ad links stop that traffic blending with organic social and organic search in GA4. I cover the organic setup in [organic traffic tracking in GA4](/en/ga4-reports-for-seo).",
+    "On the Meta side, the Meta Pixel sends conversion events from the browser, while according to Meta's developer documentation the Conversions API sends them from the server. When you use both, check deduplication so the same event is not counted twice. The [SEO reporting guide](/en/seo-reporting-guide) is a useful reference for bringing channel reports into one frame."
    ]
   },
   {
@@ -397,7 +397,7 @@
       ]
      }
     },
-    "Where this loop exists, ad and SEO teams start looking at the same data in the same meeting. For splitting budget between channels, [SEO or Google Ads](/en/seo-mu-google-ads-mi) offers a framework. See [content strategy services](/en/content-strategy) for production, [performance and growth](/en/performance-growth) for channel measurement, or reach me via the [contact page](/en/contact).",
+    "Where this loop exists, ad and SEO teams start looking at the same data in the same meeting. For splitting budget between channels, [SEO or Google Ads](/en/seo-or-google-ads) offers a framework. See [content strategy services](/en/content-strategy) for production, [performance and growth](/en/performance-growth) for channel measurement, or reach me via the [contact page](/en/contact).",
     {
      "kutu": {
       "tur": "ipucu",

@@ -237,7 +237,7 @@
     {
      "alt": "1. Informational intent"
     },
-    "The user wants an answer or information on a topic. Queries often include question words such as \"what is\", \"how\", \"why\" or \"when\". The right content is a guide or blog post that opens with a clear answer. Featured snippets and AI Overviews are common for these queries; I cover them in the [featured snippets and SERP features article](/en/featured-snippet-serp-ozellikleri).",
+    "The user wants an answer or information on a topic. Queries often include question words such as \"what is\", \"how\", \"why\" or \"when\". The right content is a guide or blog post that opens with a clear answer. Featured snippets and AI Overviews are common for these queries; I cover them in the [featured snippets and SERP features article](/en/featured-snippets-and-serp-features).",
     {
      "alt": "2. Commercial investigation intent"
     },
@@ -245,7 +245,7 @@
     {
      "alt": "3. Transactional intent"
     },
-    "The user is ready to act: buy, book, sign up or download. Queries with \"price\", \"buy\", \"order\", \"discount\", \"appointment\" or a location belong here. These need a product, category or service page, not a blog post. I explain how to build such pages in the [landing page SEO article](/en/landing-page-seo) and product copy in the [ecommerce product description article](/en/e-ticaret-urun-aciklamasi).",
+    "The user is ready to act: buy, book, sign up or download. Queries with \"price\", \"buy\", \"order\", \"discount\", \"appointment\" or a location belong here. These need a product, category or service page, not a blog post. I explain how to build such pages in the [landing page SEO article](/en/landing-page-seo) and product copy in the [ecommerce product description article](/en/writing-product-descriptions).",
     {
      "alt": "4. Navigational intent"
     },
@@ -348,17 +348,17 @@
   {
    "baslik": "How to build a content plan around intent",
    "paragraflar": [
-    "Once you have a keyword list, tag each query with an intent and group close queries with the same intent onto one page. The [keyword clustering tool](/en/keyword-clustering) speeds this up. The whole research process is covered in the [keyword research guide](/en/anahtar-kelime-arastirmasi).",
+    "Once you have a keyword list, tag each query with an intent and group close queries with the same intent onto one page. The [keyword clustering tool](/en/keyword-clustering) speeds this up. The whole research process is covered in the [keyword research guide](/en/keyword-research-guide).",
     {
      "liste": [
-      "Build a blog and guide calendar for informational clusters, following the rules for an [SEO friendly blog post](/en/seo-uyumlu-blog-yazisi).",
+      "Build a blog and guide calendar for informational clusters, following the rules for an [SEO friendly blog post](/en/writing-seo-friendly-blog-posts).",
       "Plan comparison and decision pages for commercial investigation queries.",
       "Map transactional queries to product, category and service pages.",
       "Link from informational pages to the related transactional pages.",
       "Do not write several pages for the same intent and compete with yourself."
      ]
     },
-    "With informational queries, some clicks may be answered on the results page and never reach you; I cover this in the [zero click search article](/en/zero-click-arama). To tie an intent based plan to long term strategy, see the [content strategy guide](/en/icerik-stratejisi)."
+    "With informational queries, some clicks may be answered on the results page and never reach you; I cover this in the [zero click search article](/en/zero-click-search). To tie an intent based plan to long term strategy, see the [content strategy guide](/en/content-strategy-guide)."
    ]
   },
   {

@@ -229,7 +229,7 @@
   {
    "baslik": null,
    "paragraflar": [
-    "Backlink analysis asks two different questions: which links to your site does Google see, and what do your competitors' link profiles look like? Only Search Console answers the first with first-party data. The second needs an independent database that crawls the web with its own bot. To understand links and their types first, see [what is a backlink](/en/backlink-nedir).",
+    "Backlink analysis asks two different questions: which links to your site does Google see, and what do your competitors' link profiles look like? Only Search Console answers the first with first-party data. The second needs an independent database that crawls the web with its own bot. To understand links and their types first, see [what is a backlink](/en/what-is-a-backlink).",
     "I cover the 10 tools below without ranking them, by the job each one does well. For each I note the situation it suits best and its limit. I do not list prices; check current plans on the official sites. There is no sponsorship here.",
     {
      "alinti": "Short answer: To see your own backlinks, start with the free Google Search Console and Bing Webmaster Tools. For competitor and wider link data, use a database such as Ahrefs, Semrush, Majestic, Moz or SE Ranking. Scores like DR, DA and Trust Flow are the tools' own metrics, not Google ranking signals."
@@ -239,7 +239,7 @@
   {
    "baslik": "What do backlink tool metrics mean?",
    "paragraflar": [
-    "Each platform scores link strength with its own formula. The scores help with comparison but differ from tool to tool for the same site. I explain how these scores relate to Google in [what is domain authority](/en/domain-authority-nedir).",
+    "Each platform scores link strength with its own formula. The scores help with comparison but differ from tool to tool for the same site. I explain how these scores relate to Google in [what is domain authority](/en/what-is-domain-authority).",
     {
      "kartlar": [
       {
@@ -420,13 +420,13 @@
       ]
      }
     },
-    "I explain how to read anchor text distribution in [anchor text](/en/anchor-text) and when a disavow is needed in [toxic backlinks and disavow](/en/toksik-backlink-disavow). Unlinked brand mentions also matter, covered in [brand mentions](/en/marka-bahsi-brand-mention). Read the competitor side together with [SEO competitor analysis](/en/rakip-analizi-seo)."
+    "I explain how to read anchor text distribution in [anchor text](/en/anchor-text) and when a disavow is needed in [toxic backlinks and disavow](/en/toxic-backlinks-and-disavow). Unlinked brand mentions also matter, covered in [brand mentions](/en/what-is-a-brand-mention). Read the competitor side together with [SEO competitor analysis](/en/seo-competitor-analysis)."
    ]
   },
   {
    "baslik": "From analysis to earning links",
    "paragraflar": [
-    "Tools show where links could come from, but what earns them is content worth citing and the right relationships. I cover lasting link strategy in the [backlink and digital PR guide](/en/backlink-dijital-pr) and reporting in the [SEO reporting guide](/en/seo-raporlama).",
+    "Tools show where links could come from, but what earns them is content worth citing and the right relationships. I cover lasting link strategy in the [backlink and digital PR guide](/en/backlink-digital-pr-guide) and reporting in the [SEO reporting guide](/en/seo-reporting-guide).",
     "When assessing a link opportunity from a tool, ask:",
     {
      "kontrol": [
@@ -473,7 +473,7 @@
   },
   {
    "s": "What should I do about lost backlinks?",
-   "c": "First find out why the link disappeared: the page was deleted, the link removed, or your target URL started returning 404. In the last case a 301 redirect can recover the value; details in [301 and 302 redirects](/en/301-302-yonlendirme)."
+   "c": "First find out why the link disappeared: the page was deleted, the link removed, or your target URL started returning 404. In the last case a 301 redirect can recover the value; details in [301 and 302 redirects](/en/301-vs-302-redirects)."
   },
   {
    "s": "How often should I run a backlink analysis?",

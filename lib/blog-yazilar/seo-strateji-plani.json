@@ -220,7 +220,7 @@
    "baslik": "Q1 (months 1-3): Audit, measurement and quick fixes",
    "paragraflar": [
     "Do not move on in month one until measurement is in place: Search Console verification, key events in GA4 and baseline data. Without that baseline you cannot show what worked at year end.",
-    "The technical audit comes next. The topics in the [technical SEO guide](/en/teknik-seo) work as a checklist: first errors that block crawling and indexing, then template-level issues. Finally, audience research, keyword clusters and [search competitor analysis](/en/rakip-analizi-seo) produce the content list for Q2. If the budget is tight in Q1, [free SEO tools](/en/en-iyi-ucretsiz-seo-araclari) are often enough for the audit.",
+    "The technical audit comes next. The topics in the [technical SEO guide](/en/technical-seo-guide) work as a checklist: first errors that block crawling and indexing, then template-level issues. Finally, audience research, keyword clusters and [search competitor analysis](/en/seo-competitor-analysis) produce the content list for Q2. If the budget is tight in Q1, [free SEO tools](/en/best-free-seo-tools) are often enough for the audit.",
     {
      "kutu": {
       "tur": "ipucu",
@@ -234,21 +234,21 @@
    "baslik": "Q2 (months 4-6): Content architecture and priority pages",
    "paragraflar": [
     "Pages that drive conversions come first this quarter: service, category and product pages. Blog content is planned as topic clusters supporting them, with each post linking to the relevant commercial page. I explain clustering in [topical authority and the pillar-cluster model](/en/topical-authority).",
-    "Set the publishing pace by team capacity. Fewer pages that fully answer search intent beat many thin ones. The [content strategy guide](/en/icerik-stratejisi) provides a template from brief to publication; if you need production support, see [content strategy services](/en/content-strategy). I gathered other growth levers for the plan in [15 ways to increase organic traffic](/en/organik-trafigi-artirma-yollari)."
+    "Set the publishing pace by team capacity. Fewer pages that fully answer search intent beat many thin ones. The [content strategy guide](/en/content-strategy-guide) provides a template from brief to publication; if you need production support, see [content strategy services](/en/content-strategy). I gathered other growth levers for the plan in [15 ways to increase organic traffic](/en/ways-to-increase-organic-traffic)."
    ]
   },
   {
    "baslik": "Q3 (months 7-9): Authority, digital PR and GEO",
    "paragraflar": [
-    "Earning links without solid pages is inefficient, which is why authority work waits until Q3. The focus is on earning natural links and brand mentions in industry publications through newsworthy content, original data and expert commentary. Methods are in the [backlink and digital PR guide](/en/backlink-dijital-pr).",
-    "In the same period, start measuring visibility in AI assistants: whether your brand is mentioned for a defined question set and which pages are cited. The steps are in the [GEO implementation guide](/en/geo-uygulama)."
+    "Earning links without solid pages is inefficient, which is why authority work waits until Q3. The focus is on earning natural links and brand mentions in industry publications through newsworthy content, original data and expert commentary. Methods are in the [backlink and digital PR guide](/en/backlink-digital-pr-guide).",
+    "In the same period, start measuring visibility in AI assistants: whether your brand is mentioned for a defined question set and which pages are cited. The steps are in the [GEO implementation guide](/en/geo-implementation-guide)."
    ]
   },
   {
    "baslik": "Q4 (months 10-12): Pruning, scaling and the next plan",
    "paragraflar": [
     "By the last quarter you have a year of data. Pages that bring neither traffic nor conversions are updated, merged or removed; I describe the decision process in [content pruning](/en/content-pruning). Page patterns that work (templates, content structure, internal linking) are replicated on new pages.",
-    "In the year-end review, log the effect of Google updates separately; if a core update landed during the period, the steps in [traffic drops after a core update](/en/cekirdek-guncelleme-trafik-dususu) help. This review becomes the input for next year's Q1."
+    "In the year-end review, log the effect of Google updates separately; if a core update landed during the period, the steps in [traffic drops after a core update](/en/traffic-drop-after-core-update) help. This review becomes the input for next year's Q1."
    ]
   },
   {
@@ -338,7 +338,7 @@
       "Quarterly: comparison with goals, completed and deferred work, next quarter's priorities."
      ]
     },
-    "I cover which KPIs to report and how in the [SEO reporting guide](/en/seo-raporlama). If you want to adapt this plan to your site, we can build it together through [SEO consulting](/en/seo-consulting), starting with an initial audit; [book a call](/en/book-a-call) at a time that suits you. I compiled the metrics for quarterly reviews in my guide to [SEO KPIs](/en/seo-kpi)."
+    "I cover which KPIs to report and how in the [SEO reporting guide](/en/seo-reporting-guide). If you want to adapt this plan to your site, we can build it together through [SEO consulting](/en/seo-consulting), starting with an initial audit; [book a call](/en/book-a-call) at a time that suits you. I compiled the metrics for quarterly reviews in my guide to [SEO KPIs](/en/seo-kpi)."
    ]
   }
  ],
@@ -379,7 +379,7 @@
   },
   {
    "s": "Where does a redesign or migration fit in the plan?",
-   "c": "A migration is a project of its own, with URL mapping beforehand and close monitoring afterwards. Ideally schedule it after the Q1 audit, in a period with little content publishing; details are in the [site migration guide](/en/site-tasima-seo)."
+   "c": "A migration is a project of its own, with URL mapping beforehand and close monitoring afterwards. Ideally schedule it after the Q1 audit, in a period with little content publishing; details are in the [site migration guide](/en/site-migration-seo-guide)."
   },
   {
    "s": "Who should own the SEO plan: in-house team or external consultant?",

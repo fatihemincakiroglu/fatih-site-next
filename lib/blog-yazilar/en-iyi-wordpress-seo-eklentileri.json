@@ -243,7 +243,7 @@
       }
      ]
     },
-    "A plugin is the implementation tool for the basics in my [technical SEO guide](/en/teknik-seo). Installing without knowing why each setting matters means missing the cases where defaults do not suit your site."
+    "A plugin is the implementation tool for the basics in my [technical SEO guide](/en/technical-seo-guide). Installing without knowing why each setting matters means missing the cases where defaults do not suit your site."
    ]
   },
   {
@@ -256,7 +256,7 @@
     {
      "alt": "2. Rank Math"
     },
-    "The free version includes five focus keywords per post by default, more than 16 schema types, a redirection manager, a 404 monitor and basic Search Console and Analytics integration. Content AI has a free starting option, while features such as position history are in PRO. **Best for:** sites that want redirects and schema without extra plugins. **Limit:** there are many modules, and the dashboard gets cluttered unless you turn off the ones you do not use. A detailed comparison with Yoast is in [Yoast or Rank Math](/en/yoast-mu-rank-math-mi).",
+    "The free version includes five focus keywords per post by default, more than 16 schema types, a redirection manager, a 404 monitor and basic Search Console and Analytics integration. Content AI has a free starting option, while features such as position history are in PRO. **Best for:** sites that want redirects and schema without extra plugins. **Limit:** there are many modules, and the dashboard gets cluttered unless you turn off the ones you do not use. A detailed comparison with Yoast is in [Yoast or Rank Math](/en/yoast-or-rank-math).",
     {
      "alt": "3. All in One SEO (AIOSEO)"
     },
@@ -277,7 +277,7 @@
     {
      "alt": "6. Redirection"
     },
-    "A free redirect manager with no premium version. It offers 301 redirects, regex support, 404 logging, conditional redirects, Apache and Nginx rule export, and CSV and JSON import and export. **Best for:** sites whose SEO plugin lacks redirects in the free version, and site migration projects. **Limit:** if your SEO plugin's redirect module is also on, do not run both. I explain writing rules in [301 and 302 redirects](/en/301-302-yonlendirme).",
+    "A free redirect manager with no premium version. It offers 301 redirects, regex support, 404 logging, conditional redirects, Apache and Nginx rule export, and CSV and JSON import and export. **Best for:** sites whose SEO plugin lacks redirects in the free version, and site migration projects. **Limit:** if your SEO plugin's redirect module is also on, do not run both. I explain writing rules in [301 and 302 redirects](/en/301-vs-302-redirects).",
     {
      "alt": "7. WP-Optimize"
     },
@@ -286,7 +286,7 @@
      "kutu": {
       "tur": "ipucu",
       "baslik": "Speed is not one plugin",
-      "metin": "A caching plugin cannot fix hosting, theme and heavy plugin problems. I cover every step in [speeding up WordPress](/en/wordpress-site-hizi) and the thresholds in [Core Web Vitals](/en/core-web-vitals-2025)."
+      "metin": "A caching plugin cannot fix hosting, theme and heavy plugin problems. I cover every step in [speeding up WordPress](/en/speed-up-wordpress) and the thresholds in [Core Web Vitals](/en/core-web-vitals-2025)."
      }
     }
    ]
@@ -340,7 +340,7 @@
       ]
      }
     },
-    "WooCommerce stores need extra settings for product and category templates; see [WooCommerce SEO](/en/woocommerce-seo). The [schema and structured data guide](/en/schema-yapisal-veri) explains which types to use on which pages."
+    "WooCommerce stores need extra settings for product and category templates; see [WooCommerce SEO](/en/woocommerce-seo). The [schema and structured data guide](/en/schema-structured-data-guide) explains which types to use on which pages."
    ]
   },
   {
@@ -380,7 +380,7 @@
       "metin": "Redirects defined in the old plugin may not be imported. Export them first, and if needed rewrite them as server rules with the [redirect generator](/en/redirect-generator)."
      }
     },
-    "If the domain or URL structure is also changing, the process is broader; the [site migration SEO guide](/en/site-tasima-seo) walks through it step by step."
+    "If the domain or URL structure is also changing, the process is broader; the [site migration SEO guide](/en/site-migration-seo-guide) walks through it step by step."
    ]
   },
   {
@@ -396,7 +396,7 @@
       "Interpreting indexing issues in Search Console"
      ]
     },
-    "Check the robots.txt file your plugin generates with the [robots.txt tester](/en/robots-txt-tester); the [llms.txt guide](/en/llms-txt-rehberi) explains what to expect from llms.txt. For a technical audit of your WordPress site, see [SEO consulting](/en/seo-consulting) or [book an intro call](/en/book-a-call)."
+    "Check the robots.txt file your plugin generates with the [robots.txt tester](/en/robots-txt-tester); the [llms.txt guide](/en/what-is-llms-txt) explains what to expect from llms.txt. For a technical audit of your WordPress site, see [SEO consulting](/en/seo-consulting) or [book an intro call](/en/book-a-call)."
    ]
   }
  ],
