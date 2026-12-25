@@ -83,7 +83,3 @@ xhtml|link, image|image { display: none; }
   lastmod, changefreq, priority { grid-column: 2; text-align: left; }
 }
 
-/* sitemap.js'in eklediği tıklanabilir linkler */
-xhtml|script { display: none; }
-xhtml|a { color: inherit; text-decoration: none; }
-xhtml|a:hover { text-decoration: underline; }
