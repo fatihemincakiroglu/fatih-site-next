@@ -5,7 +5,6 @@ import { useRouter } from 'next/router';
 import Head from 'next/head';
 import Image from 'next/image';
 import { useState, useEffect } from 'react';
-import { YAZILAR } from '../blog';
 import { getBlogKapak } from '../../lib/blog-kapaklar';
 import AiOzetle from '../../components/AiOzetle';
 import { getBlogMeta, ayYil } from '../../lib/blog-meta';
@@ -14,7 +13,7 @@ import { renderBlok, renderInline } from '../../components/IcerikBlok';
 import IlgiliRehberler from '../../components/IlgiliRehberler';
 import AjansOneriFormu from '../../components/AjansOneriFormu';
 import AjansSerisi from '../../components/AjansSerisi';
-import { ILGILI_YAZILAR, YAZI_REHBERLERI } from '../../lib/ilgili-icerik';
+import { YAZI_REHBERLERI } from '../../lib/ilgili-icerik';
 import LeadMagnet from '../../components/LeadMagnet';
 import { sayfaninListesi } from '../../lib/kontrol-listeleri';
 import { blogStaticPaths, blogStaticProps } from '../../lib/blog-icerikler';
@@ -86,7 +85,7 @@ export default function BlogPost(props) {
   const canonicalUrl = `https://fatihemincakiroglu.com${isEn ? enYol(slug) : `/${slug}`}`
   // Meta başlık biçimi: "Konu | Kategori" (en fazla 54 karakter, iki nokta yok).
   // Konu: meta_baslik_tr/en; kategori: yazının blog kategorisi (pages/blog.js).
-  const kategoriAdi = KATEGORI_ADI[isEn ? 'en' : 'tr'][YAZILAR.find(y => y.slug === slug)?.kategori] || 'Blog'
+  const kategoriAdi = KATEGORI_ADI[isEn ? 'en' : 'tr'][props.kategori] || 'Blog'
   // Bu yazılarda meta başlık H1 ile birebir aynıdır (" | Kategori" eki yok); liste başlıklarına ay ve yıl yazılır
   const sayfaBasligi = H1_META_AYNI.has(slug) ? baslik : `${metaBaslik} | ${kategoriAdi}`
   // Yayın ve güncelleme tarihleri: lib/blog-meta.js
@@ -99,12 +98,8 @@ export default function BlogPost(props) {
 
   // İlgili rehberler ve yazılar: lib/ilgili-icerik.js (elle seçilmiş eşlemeler)
   const ilgiliRehberSluglari = YAZI_REHBERLERI[slug] || ['icerik-stratejisi', 'seo-raporlama', 'teknik-seo']
-  const mevcutYazi = YAZILAR.find(y => y.slug === slug)
-  const secili = (ILGILI_YAZILAR[slug] || []).map(s => YAZILAR.find(y => y.slug === s)).filter(Boolean)
-  const ilgiliYazilar = [
-    ...secili,
-    ...YAZILAR.filter(y => y.slug !== slug && mevcutYazi && y.kategori === mevcutYazi.kategori && !secili.includes(y)),
-  ].slice(0, 3)
+  // Kategori ve ilgili yazılar getStaticProps'ta hazırlanır (lib/blog-liste.js)
+  const ilgiliYazilar = props.ilgili || []
 
   useEffect(() => {
     if (isMobile) return
@@ -143,7 +138,7 @@ export default function BlogPost(props) {
       {bolumler.map((b, i) => ({ b, i })).filter(x => x.b.baslik).map(({ b, i }, sira) => (
         <a className={__si.sd4QpJm} key={i} href={`#${b.id || `bolum-${i}`}`} data-toc={i}
           style={{ background: !isMobile && aktifBolum === i ? 'rgba(232,86,10,0.08)' : 'transparent' }}>
-          <span className={__si.s6dx1nX} style={{ color: !isMobile && aktifBolum === i ? 'var(--orange)' : '#ccc' }}>{String(sira + 1).padStart(2, '0')}</span>
+          <span className={__si.s6dx1nX} style={{ color: !isMobile && aktifBolum === i ? 'var(--orange)' : '#767676' }}>{String(sira + 1).padStart(2, '0')}</span>
           <span className={__si.sA2lhvG} style={{ color: !isMobile && aktifBolum === i ? 'var(--orange)' : '#555', fontWeight: !isMobile && aktifBolum === i ? 600 : 400 }}>{b.baslik}</span>
         </a>
       ))}
@@ -491,12 +486,12 @@ export default function BlogPost(props) {
                     onMouseLeave={e => { e.currentTarget.style.transform = 'none'; e.currentTarget.style.boxShadow = 'none' }}>
                     {yKapak && (
                       <div className={__si.sFSFSad} style={{ position: 'relative' }}>
-                        <Image src={yKapak} alt={isEn ? y.en.baslik : y.tr.baslik} fill sizes="(max-width: 768px) 100vw, 320px" style={{ objectFit: 'cover' }} />
+                        <Image src={yKapak} alt={y.baslik} fill sizes="(max-width: 768px) 100vw, 320px" style={{ objectFit: 'cover' }} />
                       </div>
                     )}
                     <div className={__si.s7ckxfZ}>
                       <div className={__si.szWcztx}>{y.sure} {isEn ? 'min read' : 'dk okuma'}</div>
-                      <div className={__si.sWr5Lpb}>{isEn ? y.en.baslik : y.tr.baslik}</div>
+                      <div className={__si.sWr5Lpb}>{y.baslik}</div>
                       <span className={__si.sSJyDG6}>{isEn ? 'Read →' : 'Oku →'}</span>
                     </div>
                   </Link>

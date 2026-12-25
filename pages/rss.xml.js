@@ -7,7 +7,7 @@
 // Feed sayfa <head>'inde <link rel="alternate" type="application/rss+xml">
 // ile duyuruluyor (pages/_app.js).
 
-import { YAZILAR } from './blog'
+import { YAZILAR } from '../lib/blog-liste'
 import { getBlogMeta } from '../lib/blog-meta'
 
 const BASE = 'https://fatihemincakiroglu.com'
