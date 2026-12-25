@@ -1,3 +1,4 @@
+import __si from '../../styles/si/pages/araclar/meta-etiket-olusturucu.module.css'
 import { useEffect, useMemo, useState } from 'react'
 import { useRouter } from 'next/router'
 import AracSayfa, { formStil as F } from '../../components/AracSayfa'
@@ -22,11 +23,11 @@ function Cubuk({ px, sinir, isEn }) {
   const oran = Math.min(1.25, px / sinir)
   const metin = { bos: isEn ? 'empty' : 'boş', iyi: isEn ? 'fits' : 'sığıyor', sinirda: isEn ? 'at the limit' : 'sınırda', uzun: isEn ? 'likely truncated' : 'büyük ihtimalle kesilir' }[d]
   return (
-    <div style={{ marginTop: '6px' }}>
-      <div style={{ display: 'flex', justifyContent: 'flex-end', fontSize: '12px', color: RENK[d], fontWeight: 700, marginBottom: '3px' }}>{px} / ~{sinir} px · {metin}</div>
-      <div style={{ position: 'relative', height: '6px', background: '#f0ece6', borderRadius: '3px', overflow: 'hidden' }} aria-hidden="true">
-        <div style={{ width: `${(oran / 1.25) * 100}%`, height: '100%', background: RENK[d], borderRadius: '3px' }} />
-        <div style={{ position: 'absolute', left: `${100 / 1.25}%`, top: 0, bottom: 0, width: '2px', background: '#111', opacity: 0.35 }} />
+    <div className={__si.spVldEV}>
+      <div className={__si.sfuN2ti} style={{ color: RENK[d] }}>{px} / ~{sinir} px · {metin}</div>
+      <div className={__si.scF7iAH} style={{ position: 'relative' }} aria-hidden="true">
+        <div className={__si.s4gMkg6} style={{ width: `${(oran / 1.25) * 100}%`, background: RENK[d] }} />
+        <div className={__si.sGUse8g} style={{ position: 'absolute', left: `${100 / 1.25}%`, top: 0 }} />
       </div>
     </div>
   )
@@ -38,8 +39,7 @@ function Gorsel({ src, yok, yuklenemedi }) {
   if (!src || hata || !/^https?:\/\//i.test(src)) return <div style={kutu}>{!src ? yok : yuklenemedi}</div>
   return (
     // eslint-disable-next-line @next/next/no-img-element
-    <img src={src} alt="" referrerPolicy="no-referrer" loading="lazy" decoding="async" onError={() => setHata(true)}
-      style={{ display: 'block', width: '100%', aspectRatio: '1.91 / 1', objectFit: 'cover', background: '#e5e7eb' }} />
+    <img className={__si.sFaODf2} src={src} alt="" referrerPolicy="no-referrer" loading="lazy" decoding="async" onError={() => setHata(true)} />
   )
 }
 
@@ -161,48 +161,48 @@ export default function MetaEtiketOlusturucu(props) {
       {satir
         ? <textarea id={`me-${k}`} value={f[k]} onChange={deg(k)} rows={satir} placeholder={ph} style={{ ...F.girdi, resize: 'vertical', lineHeight: 1.6 }} />
         : <input id={`me-${k}`} type={tip} value={f[k]} onChange={deg(k)} placeholder={ph} inputMode={tip === 'url' ? 'url' : undefined} style={{ ...F.girdi, ...(mono ? { fontFamily: 'ui-monospace, Menlo, Consolas, monospace', fontSize: '13px' } : {}) }} />}
-      {not && <div style={{ fontSize: '12px', color: '#888', marginTop: '4px' }}>{not}</div>}
+      {not && <div className={__si.s9WQ0f2}>{not}</div>}
     </div>
   )
   const secim = (ad, ad2, k, ev, hayir) => (
-    <div role="radiogroup" aria-label={ad} style={{ display: 'flex', gap: '6px' }}>
+    <div className={__si.sxr1Q0x} role="radiogroup" aria-label={ad}>
       {[[true, ev], [false, hayir]].map(([v, l]) => (
         <button key={l} type="button" role="radio" aria-checked={f[k] === v} onClick={() => setF(s => ({ ...s, [k]: v }))}
           style={{ ...F.ikincil, padding: '8px 12px', fontSize: '13px', fontFamily: 'ui-monospace, Menlo, Consolas, monospace', ...(f[k] === v ? { background: 'var(--orange)', color: '#fff', borderColor: 'var(--orange)' } : {}) }}>{l}</button>
       ))}
-      <span style={{ fontSize: '12px', color: '#888', alignSelf: 'center' }}>{ad2}</span>
+      <span className={__si.seIWIq9}>{ad2}</span>
     </div>
   )
 
   return (
     <AracSayfa isEn={isEn} yol="/meta-etiket-olusturucu" yolEn="/en/meta-tag-generator" baslik={icerik.baslik} metaBaslik={icerik.metaBaslik} metaDesc={icerik.metaDesc}
       giris={icerik.giris} adimlar={icerik.adimlar} sss={icerik.sss} rehberler={['teknik-seo', 'icerik-stratejisi', 'schema-yapisal-veri']}>
-      <div style={{ display: 'grid', gap: '18px' }}>
-        <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
+      <div className={__si.sXcGvY7} style={{ display: 'grid' }}>
+        <div className={__si.srqgLcr}>
           <button type="button" style={F.ikincil} onClick={() => setF(ornek)}>{t('Örnek değerler', 'Sample values')}</button>
           <button type="button" style={F.ikincil} onClick={() => setF({ ...BOS_FORM, ogLocale: isEn ? 'en_US' : 'tr_TR' })}>{t('Formu temizle', 'Clear form')}</button>
         </div>
 
-        <div className="me-izgara" style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: '16px' }}>
+        <div className={`me-izgara ${__si.sxzz4Rd}`} style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))' }}>
           <section style={kutu} aria-labelledby="me-temel">
             <h2 id="me-temel" style={bolumBaslik}>{t('Arama', 'Search')}</h2>
             <div>
-              {girdi('baslik', <>{t('Başlık (title)', 'Title')} <span style={{ color: '#999', fontWeight: 400 }}>· {[...e.baslik].length} {t('karakter', 'characters')}</span></>, { ph: t('Sayfa başlığı | Marka', 'Page title | Brand') })}
+              {girdi('baslik', <>{t('Başlık (title)', 'Title')} <span className={__si.sta8ZW9}>· {[...e.baslik].length} {t('karakter', 'characters')}</span></>, { ph: t('Sayfa başlığı | Marka', 'Page title | Brand') })}
               {olc && <Cubuk px={olc.bPx} sinir={M.baslik.px} isEn={isEn} />}
             </div>
             <div>
-              {girdi('aciklama', <>{t('Meta açıklama', 'Meta description')} <span style={{ color: '#999', fontWeight: 400 }}>· {[...e.aciklama].length} {t('karakter', 'characters')}</span></>, { satir: 3, ph: t('Sayfanın neyi neden sunduğunu anlatan bir iki cümle', 'One or two sentences on what the page offers and why') })}
+              {girdi('aciklama', <>{t('Meta açıklama', 'Meta description')} <span className={__si.sta8ZW9}>· {[...e.aciklama].length} {t('karakter', 'characters')}</span></>, { satir: 3, ph: t('Sayfanın neyi neden sunduğunu anlatan bir iki cümle', 'One or two sentences on what the page offers and why') })}
               {olc && <Cubuk px={olc.aPx} sinir={M.aciklama.px} isEn={isEn} />}
             </div>
             {girdi('canonical', t('Canonical adres', 'Canonical URL'), { tip: 'url', ph: isEn ? 'https://www.example.com/page' : 'https://www.ornek.com/sayfa' })}
             <div>
               <div style={F.etiket}>robots</div>
-              <div style={{ display: 'grid', gap: '8px' }}>
+              <div className={__si.s8XABw8} style={{ display: 'grid' }}>
                 {secim('index', t('dizine ekleme', 'indexing'), 'index', 'index', 'noindex')}
                 {secim('follow', t('linkleri takip', 'link following'), 'follow', 'follow', 'nofollow')}
-                <label style={{ display: 'flex', gap: '8px', alignItems: 'flex-start', fontSize: '13px', color: '#333', cursor: 'pointer' }}>
-                  <input type="checkbox" checked={f.buyukGorsel} onChange={deg('buyukGorsel')} style={{ marginTop: '3px', accentColor: 'var(--orange)' }} />
-                  <span>max-image-preview:large <span style={{ color: '#888' }}>{t('(büyük görsel önizlemesine izin ver)', '(allow large image previews)')}</span></span>
+                <label className={__si.sNWWJWV}>
+                  <input className={__si.sU4L9DF} type="checkbox" checked={f.buyukGorsel} onChange={deg('buyukGorsel')} />
+                  <span>max-image-preview:large <span className={__si.sna4jGo}>{t('(büyük görsel önizlemesine izin ver)', '(allow large image previews)')}</span></span>
                 </label>
               </div>
             </div>
@@ -215,7 +215,7 @@ export default function MetaEtiketOlusturucu(props) {
             {girdi('ogGorsel', 'og:image', { tip: 'url', ph: 'https://…/paylasim-1200x630.jpg', not: t('Önerilen boyut 1200×630 piksel.', 'Recommended size 1200×630 px.') })}
             {girdi('ogGorselAlt', 'og:image:alt', { ph: t('Görselin kısa tarifi', 'Short description of the image') })}
             {girdi('ogUrl', 'og:url', { tip: 'url', ph: e.canonical || t('Boşsa canonical kullanılır', 'Falls back to the canonical') })}
-            <div className="me-iki" style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: '12px' }}>
+            <div className={`me-iki ${__si.szmix9B}`} style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))' }}>
               <div>
                 <label htmlFor="me-ogTur" style={F.etiket}>og:type</label>
                 <select id="me-ogTur" value={f.ogTur} onChange={deg('ogTur')} style={F.girdi}>
@@ -229,7 +229,7 @@ export default function MetaEtiketOlusturucu(props) {
 
           <section style={kutu} aria-labelledby="me-x">
             <h2 id="me-x" style={bolumBaslik}>X (TWITTER)</h2>
-            <div className="me-iki" style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: '12px' }}>
+            <div className={`me-iki ${__si.szmix9B}`} style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))' }}>
               <div>
                 <label htmlFor="me-twitterKart" style={F.etiket}>twitter:card</label>
                 <select id="me-twitterKart" value={f.twitterKart} onChange={deg('twitterKart')} style={F.girdi}>
@@ -238,48 +238,48 @@ export default function MetaEtiketOlusturucu(props) {
               </div>
               {girdi('twitterSite', 'twitter:site', { ph: '@marka' })}
             </div>
-            <p style={{ margin: 0, fontSize: '12px', color: '#888' }}>{t('X, twitter:title, twitter:description ve twitter:image yoksa og etiketlerini kullanır; bu yüzden yalnızca kart tipi ve hesap yazılır.', 'X falls back to og tags when twitter:title, twitter:description and twitter:image are missing, so only the card type and account are written.')}</p>
+            <p className={__si.siZF9xx}>{t('X, twitter:title, twitter:description ve twitter:image yoksa og etiketlerini kullanır; bu yüzden yalnızca kart tipi ve hesap yazılır.', 'X falls back to og tags when twitter:title, twitter:description and twitter:image are missing, so only the card type and account are written.')}</p>
           </section>
 
           <section style={kutu} aria-labelledby="me-diger">
             <h2 id="me-diger" style={bolumBaslik}>{t('Tarayıcı', 'Browser')}</h2>
             <div>
               <label htmlFor="me-temaRengi" style={F.etiket}>theme-color</label>
-              <div style={{ display: 'flex', gap: '8px' }}>
-                <input type="color" aria-label={t('Renk seç', 'Pick a colour')} value={/^#[0-9a-f]{6}$/i.test(f.temaRengi) ? f.temaRengi : '#ffffff'} onChange={deg('temaRengi')} style={{ width: '46px', height: '42px', padding: '2px', border: '1px solid #ddd', borderRadius: '8px', background: '#fff', cursor: 'pointer' }} />
+              <div className={__si.sube1N6}>
+                <input className={__si.siht7hx} type="color" aria-label={t('Renk seç', 'Pick a colour')} value={/^#[0-9a-f]{6}$/i.test(f.temaRengi) ? f.temaRengi : '#ffffff'} onChange={deg('temaRengi')} />
                 <input id="me-temaRengi" value={f.temaRengi} onChange={deg('temaRengi')} placeholder={t('#e8560a (boşsa eklenmez)', '#e8560a (left out if empty)')} style={{ ...F.girdi, fontFamily: 'ui-monospace, Menlo, Consolas, monospace', fontSize: '13px' }} />
               </div>
             </div>
             {girdi('viewport', 'viewport', { ph: VARSAYILAN_VIEWPORT, mono: true })}
-            <label style={{ display: 'flex', gap: '8px', alignItems: 'flex-start', fontSize: '13px', color: '#333', cursor: 'pointer' }}>
-              <input type="checkbox" checked={yorumlar} onChange={ev => setYorumlar(ev.target.checked)} style={{ marginTop: '3px', accentColor: 'var(--orange)' }} />
+            <label className={__si.sNWWJWV}>
+              <input className={__si.sU4L9DF} type="checkbox" checked={yorumlar} onChange={ev => setYorumlar(ev.target.checked)} />
               <span>{t('Koda bölüm açıklamaları (HTML yorumu) ekle', 'Add section comments (HTML comments) to the code')}</span>
             </label>
           </section>
         </div>
 
-        <div className="me-izgara" style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1.4fr) minmax(0, 1fr)', gap: '18px', alignItems: 'start' }} aria-live="polite">
-          <figure style={{ margin: 0, minWidth: 0 }}>
-            <figcaption style={{ fontSize: '12.5px', fontWeight: 700, color: '#555', marginBottom: '8px' }}>{t('Google (masaüstü, yaklaşık)', 'Google (desktop, approximate)')}</figcaption>
-            <div style={{ background: '#fff', border: '1px solid #e5e5e5', borderRadius: '12px', padding: '18px 20px', fontFamily: 'Arial, sans-serif' }}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '6px' }}>
-                <span aria-hidden="true" style={{ width: '26px', height: '26px', borderRadius: '50%', background: '#f1f3f4', border: '1px solid #e5e5e5', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '12px', color: '#5f6368', flexShrink: 0 }}>{(alan[0] || '•').toUpperCase()}</span>
-                <div style={{ minWidth: 0, lineHeight: 1.3 }}>
-                  <div style={{ fontSize: '14px', color: '#202124', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{e.ogSiteAdi || alan}</div>
-                  <div style={{ fontSize: '12px', color: '#4d5156', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{gu.tam}{gu.parcalar.map(p => ` › ${p}`).join('')}</div>
+        <div className={`me-izgara ${__si.swW8zZ0}`} style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1.4fr) minmax(0, 1fr)' }} aria-live="polite">
+          <figure className={__si.s5lLayE}>
+            <figcaption className={__si.sWagjvJ}>{t('Google (masaüstü, yaklaşık)', 'Google (desktop, approximate)')}</figcaption>
+            <div className={__si.slKDDp3}>
+              <div className={__si.srktaOx}>
+                <span className={__si.suOTxKN} aria-hidden="true">{(alan[0] || '•').toUpperCase()}</span>
+                <div className={__si.sFfYtva}>
+                  <div className={__si.snvGUuy}>{e.ogSiteAdi || alan}</div>
+                  <div className={__si.s4khDfz}>{gu.tam}{gu.parcalar.map(p => ` › ${p}`).join('')}</div>
                 </div>
               </div>
-              <div style={{ fontSize: '20px', lineHeight: 1.3, color: '#1a0dab', marginBottom: '4px', overflowWrap: 'anywhere' }}>{(olc ? olc.bKisa.metin : e.baslik) || t('(başlık yok)', '(no title)')}</div>
-              <div style={{ fontSize: '14px', lineHeight: 1.58, color: '#4d5156', overflowWrap: 'anywhere' }}>{(olc ? olc.aKisa.metin : e.aciklama) || t('(açıklama yok, Google sayfa içeriğinden bir parça gösterir)', '(no description; Google shows a passage from the page)')}</div>
+              <div className={__si.sdSauDd}>{(olc ? olc.bKisa.metin : e.baslik) || t('(başlık yok)', '(no title)')}</div>
+              <div className={__si.sqpVARY}>{(olc ? olc.aKisa.metin : e.aciklama) || t('(açıklama yok, Google sayfa içeriğinden bir parça gösterir)', '(no description; Google shows a passage from the page)')}</div>
             </div>
-            {!f.index && <p style={{ margin: '6px 0 0', fontSize: '12.5px', color: '#b91c1c' }}>{t('noindex seçili olduğu için bu sayfa arama sonuçlarında görünmez.', 'With noindex selected, this page will not appear in search results.')}</p>}
+            {!f.index && <p className={__si.sHqMKlQ}>{t('noindex seçili olduğu için bu sayfa arama sonuçlarında görünmez.', 'With noindex selected, this page will not appear in search results.')}</p>}
           </figure>
-          <figure style={{ margin: 0, minWidth: 0 }}>
-            <figcaption style={{ fontSize: '12.5px', fontWeight: 700, color: '#555', marginBottom: '8px' }}>{t('Paylaşım kartı (Facebook, LinkedIn, yaklaşık)', 'Share card (Facebook, LinkedIn, approximate)')}</figcaption>
-            <div style={{ border: '1px solid #dddfe2', borderRadius: '8px', overflow: 'hidden', fontFamily: SISTEM_FONT, background: '#fff', maxWidth: '420px' }}>
+          <figure className={__si.s5lLayE}>
+            <figcaption className={__si.sWagjvJ}>{t('Paylaşım kartı (Facebook, LinkedIn, yaklaşık)', 'Share card (Facebook, LinkedIn, approximate)')}</figcaption>
+            <div className={__si.scwircq} style={{ fontFamily: SISTEM_FONT }}>
               <Gorsel key={e.ogGorsel} src={e.ogGorsel} yok={t('og:image yok', 'No og:image')} yuklenemedi={t('Görsel yüklenemedi', 'Image could not be loaded')} />
-              <div style={{ background: '#f0f2f5', padding: '10px 12px', borderTop: '1px solid #dddfe2' }}>
-                <div style={{ fontSize: '12px', color: '#65676b', textTransform: 'uppercase', letterSpacing: '0.2px' }}>{gorunenUrl(e.ogUrl || e.canonical || alan).alan}</div>
+              <div className={__si.s7vlJai}>
+                <div className={__si.sQ8QBQj}>{gorunenUrl(e.ogUrl || e.canonical || alan).alan}</div>
                 <div style={{ ...satirKes(2), fontSize: '16px', fontWeight: 600, color: '#050505', lineHeight: 1.3, margin: '3px 0 2px' }}>{e.ogBaslik || t('(og:title yok)', '(no og:title)')}</div>
                 {e.ogAciklama && <div style={{ ...satirKes(1), fontSize: '14px', color: '#65676b' }}>{e.ogAciklama}</div>}
               </div>
@@ -288,17 +288,17 @@ export default function MetaEtiketOlusturucu(props) {
         </div>
 
         <div>
-          <h2 style={{ fontSize: '16px', fontWeight: 800, color: '#111', margin: '0 0 10px' }}>{t('Kontrol listesi', 'Checklist')}</h2>
+          <h2 className={__si.sCUJa7n}>{t('Kontrol listesi', 'Checklist')}</h2>
           {sorunlar.length === 0 ? (
-            <p style={{ color: '#15803d', fontSize: '14px', margin: 0 }}>{t('✓ Temel etiketlerin hepsi yerinde.', '✓ All the basic tags are in place.')}</p>
+            <p className={__si.scQ20Tm}>{t('✓ Temel etiketlerin hepsi yerinde.', '✓ All the basic tags are in place.')}</p>
           ) : (
-            <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: '6px' }}>
+            <ul className={__si.sGyM0gx} style={{ display: 'grid' }}>
               {sorunlar.map((s, i) => {
                 const r = SEVIYE_RENK[s.seviye]
                 return (
-                  <li key={i} style={{ display: 'flex', gap: '10px', alignItems: 'flex-start', background: r.zemin, borderRadius: '8px', padding: '8px 12px', fontSize: '13.5px', color: '#333', lineHeight: 1.6, overflowWrap: 'anywhere' }}>
-                    <span aria-hidden="true" style={{ flexShrink: 0, width: '20px', height: '20px', borderRadius: '50%', background: r.renk, color: '#fff', fontSize: '12px', fontWeight: 800, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', marginTop: '1px' }}>{r.isaret}</span>
-                    <span><span style={{ position: 'absolute', width: '1px', height: '1px', overflow: 'hidden', clip: 'rect(0 0 0 0)' }}>{s.seviye === 'hata' ? t('Hata', 'Error') : s.seviye === 'uyari' ? t('Uyarı', 'Warning') : t('Öneri', 'Tip')}. </span>{sorunMetni(s)}</span>
+                  <li className={__si.sS3K8aF} key={i} style={{ background: r.zemin }}>
+                    <span className={__si.shb3vWP} aria-hidden="true" style={{ background: r.renk }}>{r.isaret}</span>
+                    <span><span className={__si.sfeFxwh} style={{ position: 'absolute' }}>{s.seviye === 'hata' ? t('Hata', 'Error') : s.seviye === 'uyari' ? t('Uyarı', 'Warning') : t('Öneri', 'Tip')}. </span>{sorunMetni(s)}</span>
                   </li>
                 )
               })}
@@ -307,12 +307,12 @@ export default function MetaEtiketOlusturucu(props) {
         </div>
 
         <div>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '10px', flexWrap: 'wrap', marginBottom: '10px' }}>
-            <h2 style={{ fontSize: '16px', fontWeight: 800, color: '#111', margin: 0 }}>{t('HTML kodu', 'HTML code')}</h2>
+          <div className={__si.s7BDoh1}>
+            <h2 className={__si.sxsE1IR}>{t('HTML kodu', 'HTML code')}</h2>
             <button type="button" onClick={kopyala} style={F.buton}>{kopyalandi ? t('Kopyalandı ✓', 'Copied ✓') : t('Kopyala', 'Copy')}</button>
           </div>
           <pre style={F.kod}>{html}</pre>
-          <p style={{ fontSize: '12.5px', color: '#666', margin: '8px 0 0', lineHeight: 1.6 }}>{t('Kodu sayfanızın <head> bölümüne yapıştırın. WordPress gibi bir CMS kullanıyorsanız aynı değerleri SEO eklentinizin alanlarına girin; aynı etiketin iki kez yazılmamasına dikkat edin. Tüm değerler HTML için kaçışlanır.', 'Paste the code into the <head> of your page. If you use a CMS such as WordPress, enter the same values in your SEO plugin instead, and make sure no tag is written twice. All values are HTML escaped.')}</p>
+          <p className={__si.sOtOP1d}>{t('Kodu sayfanızın <head> bölümüne yapıştırın. WordPress gibi bir CMS kullanıyorsanız aynı değerleri SEO eklentinizin alanlarına girin; aynı etiketin iki kez yazılmamasına dikkat edin. Tüm değerler HTML için kaçışlanır.', 'Paste the code into the <head> of your page. If you use a CMS such as WordPress, enter the same values in your SEO plugin instead, and make sure no tag is written twice. All values are HTML escaped.')}</p>
         </div>
       </div>
       <style dangerouslySetInnerHTML={{ __html: '@media (max-width: 760px){.me-izgara,.me-iki{grid-template-columns:minmax(0,1fr)!important}}' }} />

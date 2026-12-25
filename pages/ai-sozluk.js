@@ -1,3 +1,4 @@
+import __si from '../styles/si/pages/ai-sozluk.module.css'
 import Link from 'next/link';
 import { useRouter } from 'next/router';
 import Head from 'next/head';
@@ -233,33 +234,33 @@ export default function Page(props) {
         }).replace(/</g, '\\u003c') }} />
       </Head>
 
-      <div style={{ paddingTop: 'var(--nav-h)', minHeight: '100vh', background: '#faf9f7' }}>
+      <div className={__si.sBFQdb7}>
         {/* Breadcrumb */}
-        <div style={{ background: '#faf9f7', borderBottom: '1px solid #ede8e0', padding: '10px 16px' }}>
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', display: 'flex', alignItems: 'center', gap: '6px' }}>
-            <Link href={isEn ? "/en" : "/"} style={{ color: '#aaa', fontSize: '13px' }}>{isEn ? 'Home' : 'Ana Sayfa'}</Link>
-            <span style={{ color: '#ccc' }}>›</span>
-            <Link href={isEn ? '/en/resources' : '/kaynaklar'} style={{ color: '#aaa', fontSize: '13px' }}>{isEn ? 'Resources' : 'Kaynaklar'}</Link>
-            <span style={{ color: '#ccc' }}>›</span>
-            <span style={{ color: '#555', fontSize: '13px' }}>{isEn ? 'AI Glossary' : 'AI Sözlük'}</span>
+        <div className={__si.s41ibU1}>
+          <div className={__si.s2Ax4pw}>
+            <Link className={__si.srq4xF1} href={isEn ? "/en" : "/"}>{isEn ? 'Home' : 'Ana Sayfa'}</Link>
+            <span className={__si.swK1RP6}>›</span>
+            <Link className={__si.srq4xF1} href={isEn ? '/en/resources' : '/kaynaklar'}>{isEn ? 'Resources' : 'Kaynaklar'}</Link>
+            <span className={__si.swK1RP6}>›</span>
+            <span className={__si.sFmQd1T}>{isEn ? 'AI Glossary' : 'AI Sözlük'}</span>
           </div>
         </div>
 
         {/* Header */}
-        <div style={{ background: '#fff', borderBottom: '1px solid #eee', padding: '32px 16px' }}>
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto' }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '10px' }}>
-              <span style={{ fontSize: '11px', color: '#aaa', fontWeight: 700, padding: '3px 10px', border: '1px solid #eee', borderRadius: '20px', letterSpacing: '1px' }}>
+        <div className={__si.sxG0DxA}>
+          <div className={__si.swj1Pn6}>
+            <div className={__si.scm5a5r}>
+              <span className={__si.s52u5Oj}>
                 {isEn ? 'GLOSSARY' : 'SÖZLÜK'}
               </span>
-              <span style={{ fontSize: '12px', color: '#aaa' }}>
+              <span className={__si.svMI5sx}>
                 {TERIMLER.length}+ {isEn ? 'terms · GEO, AI search & classic SEO' : 'terim · GEO, AI araması ve klasik SEO'}
               </span>
             </div>
-            <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(28px, 4vw, 44px)', fontWeight: 800, color: '#111', marginBottom: '8px', borderLeft: '4px solid var(--orange)', paddingLeft: '14px' }}>
+            <h1 className={__si.sOvIvAI}>
               {isEn ? 'AI Glossary' : 'AI Sözlük'}
             </h1>
-            <p style={{ color: '#777', fontSize: '15px', paddingLeft: '18px' }}>
+            <p className={__si.sp7tuLT}>
               {isEn
                 ? 'Filter by category, jump to a letter on the A-Z strip, or search within terms and definitions.'
                 : 'Kategori seçerek daraltın, A-Z şeridinden harfe atlayın veya arama kutusuyla terim ve tanım içinde arayın.'}
@@ -267,32 +268,31 @@ export default function Page(props) {
           </div>
         </div>
 
-        <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', padding: '24px 16px 96px' }}>
+        <div className={__si.s6phyge}>
           {/* Filters */}
-          <div style={{ background: '#fff', borderRadius: '16px', border: '1px solid #eee', padding: '20px 24px', marginBottom: '32px' }}>
+          <div className={__si.sPp0EbL}>
             {/* Kategori */}
-            <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', marginBottom: '16px' }}>
+            <div className={__si.sIaXXgn}>
               {KATEGORILER.map(k => (
-                <button key={k} onClick={() => { setAktifKat(k); setArama(''); setAktifHarf('Tümü') }}
-                  style={{ padding: '7px 16px', borderRadius: '20px', border: 'none', cursor: 'pointer', background: aktifKat === k ? 'var(--orange)' : '#f5f5f5', color: aktifKat === k ? '#fff' : '#555', fontSize: '13px', fontWeight: aktifKat === k ? 700 : 500, fontFamily: 'var(--font-body)', transition: 'all 0.15s' }}>
+                <button className={__si.szU4xlA} key={k} onClick={() => { setAktifKat(k); setArama(''); setAktifHarf('Tümü') }}
+                  style={{ background: aktifKat === k ? 'var(--orange)' : '#f5f5f5', color: aktifKat === k ? '#fff' : '#555', fontWeight: aktifKat === k ? 700 : 500 }}>
                   {k}
                 </button>
               ))}
             </div>
             {/* Arama */}
-            <div style={{ display: 'flex', alignItems: 'center', gap: '10px', border: '1px solid #eee', borderRadius: '10px', padding: '11px 16px', background: '#faf9f7', marginBottom: '16px' }}>
-              <span style={{ color: '#bbb' }}>🔍</span>
-              <input type="text" value={arama}
+            <div className={__si.sZrlvo8}>
+              <span className={__si.scKZmfP}>🔍</span>
+              <input className={__si.snbN2oU} type="text" value={arama}
                 placeholder={isEn ? 'Search terms and definitions... (e.g. "AI Overview", "hreflang", "entity")' : 'Terim veya tanım içinde ara... (ör: "AI Overview", "hreflang", "entity")'}
-                onChange={e => { setArama(e.target.value); setAktifKat(allLabel); setAktifHarf('Tümü') }}
-                style={{ border: 'none', outline: 'none', fontSize: '14px', background: 'transparent', fontFamily: 'var(--font-body)', width: '100%' }} />
-              {arama && <button onClick={() => setArama('')} style={{ background: 'none', border: 'none', cursor: 'pointer', color: '#bbb', fontSize: '16px' }}>✕</button>}
+                onChange={e => { setArama(e.target.value); setAktifKat(allLabel); setAktifHarf('Tümü') }} />
+              {arama && <button className={__si.sT08WZm} onClick={() => setArama('')}>✕</button>}
             </div>
             {/* A-Z */}
-            <div style={{ display: 'flex', gap: '4px', flexWrap: 'wrap' }}>
+            <div className={__si.sDpQcSw}>
               {['Tümü', ...ALFABE].map(h => (
-                <button key={h} onClick={() => setAktifHarf(h)}
-                  style={{ width: h === 'Tümü' ? '44px' : '32px', height: '32px', borderRadius: '6px', border: 'none', cursor: mevcutHarfler.has(h) || h === 'Tümü' ? 'pointer' : 'default', background: aktifHarf === h ? 'var(--orange)' : mevcutHarfler.has(h) ? '#f5f5f5' : '#fafafa', color: aktifHarf === h ? '#fff' : mevcutHarfler.has(h) ? '#333' : '#ddd', fontSize: h === 'Tümü' ? '11px' : '13px', fontWeight: 600, fontFamily: 'var(--font-body)', transition: 'all 0.15s' }}>
+                <button className={__si.sI73Y7s} key={h} onClick={() => setAktifHarf(h)}
+                  style={{ width: h === 'Tümü' ? '44px' : '32px', cursor: mevcutHarfler.has(h) || h === 'Tümü' ? 'pointer' : 'default', background: aktifHarf === h ? 'var(--orange)' : mevcutHarfler.has(h) ? '#f5f5f5' : '#fafafa', color: aktifHarf === h ? '#fff' : mevcutHarfler.has(h) ? '#333' : '#ddd', fontSize: h === 'Tümü' ? '11px' : '13px' }}>
                   {h === 'Tümü' ? (isEn ? 'All' : 'Tüm') : h}
                 </button>
               ))}
@@ -301,50 +301,50 @@ export default function Page(props) {
 
           {/* Sonuçlar */}
           {Object.keys(gruplar).length === 0 ? (
-            <div style={{ textAlign: 'center', padding: '64px 20px', color: '#aaa' }}>
-              <div style={{ fontSize: '48px', marginBottom: '12px' }}>🔍</div>
-              <div style={{ fontSize: '16px' }}>{isEn ? 'No results found.' : 'Sonuç bulunamadı.'}</div>
+            <div className={__si.swq3cqO}>
+              <div className={__si.s0RtMrn}>🔍</div>
+              <div className={__si.sfaToIf}>{isEn ? 'No results found.' : 'Sonuç bulunamadı.'}</div>
             </div>
           ) : (
             Object.entries(gruplar).sort(([a], [b]) => a.localeCompare(b)).map(([harf, terimler]) => (
-              <div key={harf} id={`harf-${harf}`} style={{ marginBottom: '32px', scrollMarginTop: '80px' }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '16px', paddingBottom: '8px', borderBottom: '2px solid var(--orange)' }}>
-                  <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '28px', fontWeight: 900, color: '#111', margin: 0 }}>{harf}</h2>
-                  <span style={{ fontSize: '12px', color: '#aaa', background: '#f5f5f5', padding: '2px 8px', borderRadius: '10px' }}>{terimler.length}</span>
+              <div className={__si.sKM1NIT} key={harf} id={`harf-${harf}`}>
+                <div className={__si.syVgrrx}>
+                  <h2 className={__si.sbKeDxu}>{harf}</h2>
+                  <span className={__si.smsu35Q}>{terimler.length}</span>
                 </div>
-                <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
+                <div className={__si.skFQ7HG}>
                   {terimler.map((t, i) => {
                     const renk = katRenk[isEn ? KAT_MAP_TR_TO_EN[t.kategori] || t.kategori : t.kategori] || katRenk['SEO']
                     const displayKat = isEn ? (KAT_MAP_TR_TO_EN[t.kategori] || t.kategori) : t.kategori
                     return (
-                      <div key={i} id={terimId(t.terim)} style={{ scrollMarginTop: '90px', background: '#fff', borderRadius: '14px', padding: '22px 24px', border: '1px solid #eee', borderLeft: `4px solid ${renk.color}` }}>
-                        <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', gap: '12px', marginBottom: '10px', flexWrap: 'wrap' }}>
+                      <div className={__si.s4kechY} key={i} id={terimId(t.terim)} style={{ borderLeft: `4px solid ${renk.color}` }}>
+                        <div className={__si.sdYaqVy}>
                           <div>
-                            <strong style={{ fontSize: '17px', color: '#111', fontWeight: 800 }}>{t.terim}</strong>
-                            {!isEn && t.trTerim && <span style={{ fontSize: '12px', color: '#aaa', marginLeft: '8px' }}>({t.trTerim})</span>}
+                            <strong className={__si.sZ5cpBc}>{t.terim}</strong>
+                            {!isEn && t.trTerim && <span className={__si.spx7AP1}>({t.trTerim})</span>}
                           </div>
-                          <span style={{ fontSize: '11px', fontWeight: 700, padding: '3px 10px', borderRadius: '20px', background: renk.bg, color: renk.color, border: `1px solid ${renk.border}`, flexShrink: 0 }}>
+                          <span className={__si.swx5fXA} style={{ borderRadius: '20px', background: renk.bg, color: renk.color, border: `1px solid ${renk.border}` }}>
                             {displayKat}
                           </span>
                         </div>
-                        <p style={{ fontSize: '14px', color: '#555', lineHeight: 1.75, marginBottom: t.ilgili.length ? '14px' : '0' }}>
+                        <p className={__si.sWC9mdi} style={{ marginBottom: t.ilgili.length ? '14px' : '0' }}>
                           {isEn ? (t.aciklama_en || t.aciklama) : t.aciklama}
                         </p>
                         {t.oku && t.oku.length > 0 && (
-                          <div style={{ display: 'flex', alignItems: 'center', gap: '8px 14px', flexWrap: 'wrap', marginBottom: t.ilgili.length ? '12px' : '0' }}>
-                            <span style={{ fontSize: '11px', color: '#bbb', fontWeight: 700 }}>{isEn ? 'Read more:' : 'Ayrıntılı okuyun:'}</span>
+                          <div className={__si.sAnkdNU} style={{ marginBottom: t.ilgili.length ? '12px' : '0' }}>
+                            <span className={__si.sKxZ119}>{isEn ? 'Read more:' : 'Ayrıntılı okuyun:'}</span>
                             {t.oku.map((o, j) => (
-                              <Link key={j} href={isEn ? o.en : o.tr} style={{ fontSize: '13px', color: 'var(--orange)', fontWeight: 600 }}>
+                              <Link className={__si.s5x5BsS} key={j} href={isEn ? o.en : o.tr}>
                                 {isEn ? o.en_ad : o.tr_ad} →
                               </Link>
                             ))}
                           </div>
                         )}
                         {t.ilgili.length > 0 && (
-                          <div style={{ display: 'flex', alignItems: 'center', gap: '6px', flexWrap: 'wrap' }}>
-                            <span style={{ fontSize: '11px', color: '#bbb', fontWeight: 700 }}>{isEn ? 'Related:' : 'İlgili:'}</span>
+                          <div className={__si.sxtFtgp}>
+                            <span className={__si.sKxZ119}>{isEn ? 'Related:' : 'İlgili:'}</span>
                             {t.ilgili.map((il, j) => (
-                              <span key={j} style={{ fontSize: '11px', color: '#888', padding: '2px 8px', background: '#f5f5f5', borderRadius: '4px', cursor: 'pointer' }}
+                              <span className={__si.suOghgn} key={j}
                                 onClick={() => setArama(il)}>
                                 {il}
                               </span>

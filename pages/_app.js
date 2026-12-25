@@ -1,3 +1,4 @@
+import __si from '../styles/si/pages/_app.module.css'
 import '../styles/globals.css'
 import Navbar from '../components/Navbar'
 import Footer from '../components/Footer'
@@ -129,58 +130,56 @@ function GlobalSearch({ isEn, onClose }) {
   }
 
   return (
-    <div role="dialog" aria-modal="true" aria-label={isEn ? 'Site search' : 'Site içi arama'} style={{ position: 'fixed', inset: 0, zIndex: 9998, background: 'rgba(0,0,0,0.6)', backdropFilter: 'blur(4px)', display: 'flex', alignItems: 'flex-start', justifyContent: 'center', paddingTop: '80px', padding: '80px 16px 16px' }}
+    <div className={__si.sGbN4Fh} role="dialog" aria-modal="true" aria-label={isEn ? 'Site search' : 'Site içi arama'} style={{ position: 'fixed' }}
       onClick={(e) => { if (e.target === e.currentTarget) onClose() }}>
-      <div style={{ background: 'var(--card-bg)', borderRadius: '16px', width: '100%', maxWidth: '560px', border: '1px solid var(--card-border)', boxShadow: '0 24px 80px rgba(0,0,0,0.3)', overflow: 'hidden' }}>
+      <div className={__si.sp2cN5L}>
         {/* Input */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: '12px', padding: '16px 20px', borderBottom: '1px solid var(--border)' }}>
-          <span style={{ fontSize: '18px', color: 'var(--text3)' }}>🔍</span>
-          <input autoFocus type="text" value={q} onChange={e => setQ(e.target.value)} onKeyDown={onInputKey}
+        <div className={__si.su4szCI}>
+          <span className={__si.sAKXHfV}>🔍</span>
+          <input className={__si.sbuRq0x} autoFocus type="text" value={q} onChange={e => setQ(e.target.value)} onKeyDown={onInputKey}
             role="combobox" aria-expanded={results.length > 0} aria-controls="arama-sonuclari" aria-autocomplete="list"
             aria-activedescendant={results.length ? `arama-sonuc-${aktif}` : undefined}
             aria-label={isEn ? 'Search the site' : 'Sitede ara'}
-            placeholder={isEn ? 'Search pages, guides, blog...' : 'Sayfa, rehber, blog ara...'}
-            style={{ flex: 1, border: 'none', outline: 'none', fontSize: '16px', background: 'transparent', fontFamily: 'var(--font-body)', color: 'var(--text)' }} />
-          <button onClick={onClose} aria-label={isEn ? 'Close search' : 'Aramayı kapat'} style={{ background: 'none', border: 'none', cursor: 'pointer', fontSize: '18px', color: 'var(--text3)', padding: '4px' }}>✕</button>
+            placeholder={isEn ? 'Search pages, guides, blog...' : 'Sayfa, rehber, blog ara...'} />
+          <button className={__si.sT2x5G3} onClick={onClose} aria-label={isEn ? 'Close search' : 'Aramayı kapat'}>✕</button>
         </div>
         {/* Results */}
         {results.length > 0 ? (
-          <div id="arama-sonuclari" role="listbox" style={{ maxHeight: '400px', overflowY: 'auto' }}>
+          <div className={__si.smMeMA4} id="arama-sonuclari" role="listbox">
             {results.map((item, i) => (
-              <button key={i} id={`arama-sonuc-${i}`} role="option" aria-selected={i === aktif} tabIndex={-1} onClick={() => go(item)}
-                style={{ width: '100%', display: 'flex', alignItems: 'center', gap: '12px', padding: '14px 20px', background: i === aktif ? 'var(--input-bg)' : 'none', border: 'none', cursor: 'pointer', textAlign: 'left', borderBottom: '1px solid var(--border)', fontFamily: 'var(--font-body)', transition: 'background 0.15s' }}
+              <button className={__si.sGeGZGY} key={i} id={`arama-sonuc-${i}`} role="option" aria-selected={i === aktif} tabIndex={-1} onClick={() => go(item)}
+                style={{ background: i === aktif ? 'var(--input-bg)' : 'none' }}
                 onMouseEnter={() => setAktif(i)}>
-                <span style={{ fontSize: '10px', fontWeight: 700, color: 'var(--orange)', padding: '3px 8px', borderRadius: '4px', border: '1px solid rgba(232,86,10,0.3)', flexShrink: 0 }}>
+                <span className={__si.sqj9KfW}>
                   {item.cat}
                 </span>
-                <span style={{ fontSize: '15px', color: 'var(--text)', fontWeight: 600 }}>
+                <span className={__si.shnoZKe}>
                   {isEn ? item.title_en : item.title}
                 </span>
-                <span style={{ marginLeft: 'auto', fontSize: '16px', color: 'var(--text3)' }}>→</span>
+                <span className={__si.slYf9Ff}>→</span>
               </button>
             ))}
           </div>
         ) : q.length > 1 ? (
-          <div style={{ padding: '32px', textAlign: 'center', color: 'var(--text3)', fontSize: '14px' }}>
+          <div className={__si.sQHgOLV}>
             {isEn ? 'No results found.' : 'Sonuç bulunamadı.'}
           </div>
         ) : (
-          <div style={{ padding: '20px 20px 16px' }}>
-            <div style={{ fontSize: '11px', color: 'var(--text3)', fontWeight: 700, letterSpacing: '1px', marginBottom: '10px' }}>{isEn ? 'POPULAR' : 'POPÜLER'}</div>
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
+          <div className={__si.sPSbVDJ}>
+            <div className={__si.skmVcHt}>{isEn ? 'POPULAR' : 'POPÜLER'}</div>
+            <div className={__si.sGSkCxa}>
               {['SEO', 'GEO', 'Core Web Vitals', 'Backlink', isEn ? 'Pricing' : 'Fiyatlandırma', 'Blog'].map(tag => (
-                <button key={tag} onClick={() => setQ(tag)}
-                  style={{ padding: '6px 14px', borderRadius: '20px', background: 'var(--input-bg)', border: '1px solid var(--border)', fontSize: '13px', color: 'var(--text2)', cursor: 'pointer', fontFamily: 'var(--font-body)' }}>
+                <button className={__si.suEp9qN} key={tag} onClick={() => setQ(tag)}>
                   {tag}
                 </button>
               ))}
             </div>
           </div>
         )}
-        <div style={{ padding: '10px 20px', borderTop: '1px solid var(--border)', display: 'flex', gap: '16px' }}>
-          <span style={{ fontSize: '11px', color: 'var(--text3)' }}>↑↓ {isEn ? 'navigate' : 'gezin'}</span>
-          <span style={{ fontSize: '11px', color: 'var(--text3)' }}>↵ {isEn ? 'open' : 'aç'}</span>
-          <span style={{ fontSize: '11px', color: 'var(--text3)' }}>Esc {isEn ? 'close' : 'kapat'}</span>
+        <div className={__si.sajCJJ2}>
+          <span className={__si.sYvgQN2}>↑↓ {isEn ? 'navigate' : 'gezin'}</span>
+          <span className={__si.sYvgQN2}>↵ {isEn ? 'open' : 'aç'}</span>
+          <span className={__si.sYvgQN2}>Esc {isEn ? 'close' : 'kapat'}</span>
         </div>
       </div>
     </div>
@@ -214,16 +213,16 @@ function CookieBanner({ isEn }) {
   const decline = () => karar('0')
   if (!visible) return null
   return (
-    <div role="region" aria-label={isEn ? 'Cookie notice' : 'Çerez bildirimi'} style={{ position: 'fixed', bottom: 0, left: 0, right: 0, zIndex: 9999, background: '#111', padding: '14px 24px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '16px', flexWrap: 'wrap', boxShadow: '0 -4px 24px rgba(0,0,0,0.2)' }}>
-      <p style={{ color: '#ccc', fontSize: '13px', margin: 0, flex: 1 }}>
+    <div className={__si.sMdcxqF} role="region" aria-label={isEn ? 'Cookie notice' : 'Çerez bildirimi'} style={{ position: 'fixed' }}>
+      <p className={__si.sbS9n1x}>
         {isEn ? 'We use cookies to improve your experience. ' : 'Deneyiminizi geliştirmek için çerezler kullanıyoruz. '}
-        <a href={isEn ? '/en/privacy' : '/gizlilik'} style={{ color: 'var(--orange)' }}>{isEn ? 'Privacy Policy' : 'Gizlilik Politikası'}</a>
+        <a className={__si.s4TW1EX} href={isEn ? '/en/privacy' : '/gizlilik'}>{isEn ? 'Privacy Policy' : 'Gizlilik Politikası'}</a>
       </p>
-      <div style={{ display: 'flex', gap: '8px' }}>
-        <button onClick={decline} style={{ padding: '7px 14px', borderRadius: '6px', background: 'transparent', color: '#888', border: '1px solid #333', cursor: 'pointer', fontSize: '13px', fontFamily: 'var(--font-body)' }}>
+      <div className={__si.sube1N6}>
+        <button className={__si.sa0dsrI} onClick={decline}>
           {isEn ? 'Decline' : 'Reddet'}
         </button>
-        <button onClick={accept} style={{ padding: '7px 18px', borderRadius: '6px', background: 'var(--orange)', color: '#fff', border: 'none', cursor: 'pointer', fontSize: '13px', fontWeight: 700, fontFamily: 'var(--font-body)' }}>
+        <button className={__si.s9Cf1HD} onClick={accept}>
           {isEn ? 'Accept' : 'Kabul Et'}
         </button>
       </div>
@@ -252,16 +251,15 @@ function WhatsAppButton({ isEn }) {
   }, [])
 
   return (
-    <div className="yuzen-buton" style={{ position: 'fixed', bottom: 'calc(84px + env(safe-area-inset-bottom, 0px))', right: 'calc(16px + env(safe-area-inset-right, 0px))', zIndex: 998, display: 'flex', alignItems: 'center', gap: '10px' }}>
+    <div className={`yuzen-buton ${__si.suxdWI9}`} style={{ position: 'fixed' }}>
       {bubbleVisible && (
-        <div style={{ position: 'relative', background: '#fff', borderRadius: '14px', padding: '12px 16px', boxShadow: '0 6px 24px rgba(0,0,0,0.15)', maxWidth: '220px', fontSize: '13px', color: '#333', lineHeight: 1.5, animation: 'waBubbleIn 0.3s ease', order: -1 }}>
-          <button onClick={() => setBubbleVisible(false)} aria-label="Kapat" style={{ position: 'absolute', top: '-6px', right: '-6px', width: '20px', height: '20px', borderRadius: '50%', border: 'none', background: '#ddd', color: '#666', fontSize: '11px', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', lineHeight: 1 }}>✕</button>
+        <div className={__si.sY32jr8} style={{ position: 'relative' }}>
+          <button className={__si.s7WRnLH} onClick={() => setBubbleVisible(false)} aria-label="Kapat" style={{ position: 'absolute', top: '-6px' }}>✕</button>
           {isEn ? 'Hi! Have a question about SEO? 👋' : 'Merhaba! SEO ile ilgili bir sorunuz mu var? 👋'}
         </div>
       )}
-      <a href="https://wa.me/905325766383?text=Merhaba%2C%20SEO%20dan%C4%B1%C5%9Fmanl%C4%B1%C4%9F%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum."
+      <a className={__si.siDHMHJ} href="https://wa.me/905325766383?text=Merhaba%2C%20SEO%20dan%C4%B1%C5%9Fmanl%C4%B1%C4%9F%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum."
         target="_blank" rel="noreferrer" aria-label="WhatsApp"
-        style={{ width: '52px', height: '52px', borderRadius: '50%', background: '#25D366', display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 4px 20px rgba(37,211,102,0.4)', transition: 'transform 0.2s', flexShrink: 0 }}
         onMouseEnter={e => e.currentTarget.style.transform = 'scale(1.1)'}
         onMouseLeave={e => e.currentTarget.style.transform = 'scale(1)'}>
         <svg width="26" height="26" viewBox="0 0 24 24" fill="white">
@@ -279,9 +277,9 @@ function WhatsAppButton({ isEn }) {
 // ── PHONE ─────────────────────────────────────────────────
 function PhoneButton() {
   return (
-    <a href="tel:+905325766383" className="yuzen-buton"
+    <a href="tel:+905325766383" className={`yuzen-buton ${__si.sxBxb2Q}`}
       aria-label="Telefonla Ara"
-      style={{ position: 'fixed', bottom: 'calc(16px + env(safe-area-inset-bottom, 0px))', right: 'calc(16px + env(safe-area-inset-right, 0px))', zIndex: 998, width: '52px', height: '52px', borderRadius: '50%', background: 'var(--orange)', display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 4px 20px rgba(255,122,0,0.4)', transition: 'transform 0.2s' }}
+      style={{ position: 'fixed' }}
       onMouseEnter={e => e.currentTarget.style.transform = 'scale(1.1)'}
       onMouseLeave={e => e.currentTarget.style.transform = 'scale(1)'}>
       <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
@@ -308,8 +306,8 @@ function ReadingProgress() {
   }, [show])
   if (!show) return null
   return (
-    <div style={{ position: 'fixed', top: 'var(--nav-h)', left: 0, right: 0, zIndex: 999, height: '3px', background: 'var(--border)' }}>
-      <div style={{ height: '100%', background: 'var(--orange)', width: `${progress}%`, transition: 'width 0.1s linear' }} />
+    <div className={__si.sT8jEVO} style={{ position: 'fixed', top: 'var(--nav-h)' }}>
+      <div className={__si.saePs0E} style={{ width: `${progress}%` }} />
     </div>
   )
 }
@@ -324,8 +322,8 @@ function BackToTop() {
   }, [])
   if (!visible) return null
   return (
-    <button className="yuzen-buton" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} aria-label="Yukarı"
-      style={{ position: 'fixed', bottom: 'calc(148px + env(safe-area-inset-bottom, 0px))', right: 'calc(20px + env(safe-area-inset-right, 0px))', zIndex: 997, width: '44px', height: '44px', borderRadius: '50%', background: 'var(--card-bg)', border: '1px solid var(--card-border)', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '18px', boxShadow: '0 2px 12px rgba(0,0,0,0.1)', transition: 'transform 0.2s', color: 'var(--text)' }}
+    <button className={`yuzen-buton ${__si.sKDUFy2}`} onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} aria-label="Yukarı"
+      style={{ position: 'fixed' }}
       onMouseEnter={e => e.currentTarget.style.transform = 'scale(1.1)'}
       onMouseLeave={e => e.currentTarget.style.transform = 'scale(1)'}>↑</button>
   )

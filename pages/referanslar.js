@@ -1,3 +1,4 @@
+import __si from '../styles/si/pages/referanslar.module.css'
 import Image from 'next/image'
 import Link from 'next/link';
 import { useRouter } from 'next/router';
@@ -89,28 +90,28 @@ export default function Page(props) {
         <meta name="description" content={isEn ? "Real testimonials from 150+ businesses and measurable organic growth results. Read what clients say about their SEO and GEO consulting experience." : "150'den fazla işletmeden gerçek referanslar ve ölçülebilir organik büyüme sonuçları. Müşterilerin SEO ve GEO danışmanlığı deneyimlerini okuyun."} />
         <link rel="canonical" href={isEn ? 'https://fatihemincakiroglu.com/en/testimonials' : 'https://fatihemincakiroglu.com/referanslar'} />
       </Head>
-      <div style={{ paddingTop: 'var(--nav-h)', minHeight: '100vh', background: '#f8f7f5' }}>
-        <div style={{ background: '#faf9f7', borderBottom: '1px solid #ede8e0', padding: '10px 32px' }}>
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', display: 'flex', alignItems: 'center', gap: '6px' }}>
-            <Link href={isEn ? "/en" : "/"} style={{ color: '#aaa', fontSize: '13px' }}>{t.breadcrumb[0]}</Link>
-            <span style={{ color: '#ccc' }}>›</span>
-            <Link href={`/${t.breadLinks[1]}`} style={{ color: '#aaa', fontSize: '13px' }}>{t.breadcrumb[1]}</Link>
-            <span style={{ color: '#ccc' }}>›</span>
-            <span style={{ color: '#555', fontSize: '13px' }}>{t.breadcrumb[2]}</span>
+      <div className={__si.s6XCpt9}>
+        <div className={__si.swm5nIU}>
+          <div className={__si.s2Ax4pw}>
+            <Link className={__si.srq4xF1} href={isEn ? "/en" : "/"}>{t.breadcrumb[0]}</Link>
+            <span className={__si.swK1RP6}>›</span>
+            <Link className={__si.srq4xF1} href={`/${t.breadLinks[1]}`}>{t.breadcrumb[1]}</Link>
+            <span className={__si.swK1RP6}>›</span>
+            <span className={__si.sFmQd1T}>{t.breadcrumb[2]}</span>
           </div>
         </div>
-        <div style={{ background: '#fff', borderBottom: '1px solid #eee', padding: '48px 32px 40px' }}>
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto' }}>
-            <span style={{ fontSize: '11px', color: 'var(--orange)', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', display: 'block', marginBottom: '12px' }}>{t.badge}</span>
-            <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(28px, 4vw, 48px)', fontWeight: 800, color: '#111', marginBottom: '12px' }}>
-              {t.h1a} <span style={{ color: 'var(--orange)', fontStyle: 'italic' }}>{t.h1b}</span>
+        <div className={__si.sQv4Rrr}>
+          <div className={__si.swj1Pn6}>
+            <span className={__si.s35CxhV}>{t.badge}</span>
+            <h1 className={__si.snGY7yR}>
+              {t.h1a} <span className={__si.sxZGVjx}>{t.h1b}</span>
             </h1>
-            <p style={{ color: '#777', fontSize: '16px' }}>{t.desc}</p>
+            <p className={__si.sVYWz7D}>{t.desc}</p>
           </div>
         </div>
-        <div style={{ background: '#fff', borderBottom: '1px solid #eee', padding: '48px 32px' }}>
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto' }}>
-            <p style={{ textAlign: 'center', fontSize: '13px', fontWeight: 700, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#aaa', marginBottom: '32px' }}>{t.brandsTitle}</p>
+        <div className={__si.s2m3d4o}>
+          <div className={__si.swj1Pn6}>
+            <p className={__si.sxi68u6}>{t.brandsTitle}</p>
             <div className="brand-grid">
               {BRAND_LOGOS.map((b, i) => (
                 <div key={i} className="brand-card">
@@ -129,31 +130,31 @@ export default function Page(props) {
             ))}
           </div>
         </div>
-        <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', padding: '48px 32px 96px' }}>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(340px, 1fr))', gap: '20px', marginBottom: '48px' }}>
+        <div className={__si.sv4vksh}>
+          <div className={__si.snOLb7A} style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(340px, 1fr))' }}>
             {REFS.map((r, i) => (
-              <div key={i} style={{ background: '#fff', borderRadius: '16px', padding: '28px', border: '1px solid #eee', display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
+              <div className={__si.snBb284} key={i}>
                 <div>
-                  <div style={{ fontSize: '36px', color: 'var(--orange)', fontFamily: 'Georgia', lineHeight: 1, marginBottom: '14px' }}>&quot;</div>
-                  <p style={{ fontSize: '15px', color: '#444', lineHeight: 1.75, marginBottom: '20px' }}>{isEn ? r.yorum_en : r.yorum_tr}</p>
+                  <div className={__si.sx04Nw5}>&quot;</div>
+                  <p className={__si.sHO5Ky4}>{isEn ? r.yorum_en : r.yorum_tr}</p>
                 </div>
-                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', paddingTop: '16px', borderTop: '1px solid #f0f0f0' }}>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-                    <div style={{ width: '38px', height: '38px', borderRadius: '50%', background: 'var(--orange)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#fff', fontWeight: 700, fontSize: '16px', flexShrink: 0 }}>{r.isim[0]}</div>
+                <div className={__si.sKtzNnx}>
+                  <div className={__si.s8mXtN7}>
+                    <div className={__si.s4avkSX}>{r.isim[0]}</div>
                     <div>
-                      <div style={{ fontWeight: 700, fontSize: '14px', color: '#111' }}>{r.isim}</div>
-                      <div style={{ fontSize: '12px', color: '#aaa' }}>{isEn ? r.unvan_en : r.unvan_tr} · {r.sirket}</div>
+                      <div className={__si.soDbMmd}>{r.isim}</div>
+                      <div className={__si.svMI5sx}>{isEn ? r.unvan_en : r.unvan_tr} · {r.sirket}</div>
                     </div>
                   </div>
-                  <span style={{ fontSize: '11px', color: '#aaa', padding: '3px 8px', background: '#f8f7f5', borderRadius: '4px' }}>{isEn ? r.sektor_en : r.sektor_tr}</span>
+                  <span className={__si.spk7Wwn}>{isEn ? r.sektor_en : r.sektor_tr}</span>
                 </div>
               </div>
             ))}
           </div>
-          <div style={{ background: '#1a1612', borderRadius: '16px', padding: '48px', textAlign: 'center' }}>
-            <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '28px', color: '#fff', marginBottom: '12px' }}>{t.ctaTitle}</h2>
-            <p style={{ color: '#6b6b6b', marginBottom: '24px' }}>{t.ctaDesc}</p>
-            <Link href={isEn ? '/en/contact' : '/iletisim'} style={{ display: 'inline-block', textAlign: 'center', padding: '14px 32px', borderRadius: '8px', background: 'var(--orange)', color: '#fff', fontWeight: 700, fontSize: '16px', fontFamily: 'var(--font-body)' }}>{t.ctaBtn}</Link>
+          <div className={__si.suOxTVk}>
+            <h2 className={__si.slPRB6r}>{t.ctaTitle}</h2>
+            <p className={__si.svHILDU}>{t.ctaDesc}</p>
+            <Link className={__si.sS8DWv6} href={isEn ? '/en/contact' : '/iletisim'}>{t.ctaBtn}</Link>
           </div>
         </div>
       </div>

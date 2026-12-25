@@ -1,3 +1,4 @@
+import __si from '../styles/si/components/SektorSayfasi.module.css'
 import Head from 'next/head'
 import Link from 'next/link'
 import { renderBlok, renderInline } from './IcerikBlok'
@@ -61,7 +62,7 @@ export default function SektorSayfasi({ veri, isEn, yazilar = [] }) {
   }
 
   const h2Stil = { fontFamily: 'var(--font-display)', fontSize: 'clamp(20px, 3vw, 26px)', fontWeight: 800, color: '#111', lineHeight: 1.3, margin: '40px 0 14px', display: 'flex', alignItems: 'flex-start', gap: '10px' }
-  const cizgi = <span style={{ width: '4px', minHeight: '22px', background: 'var(--orange)', borderRadius: '2px', flexShrink: 0, display: 'inline-block', marginTop: '4px' }}></span>
+  const cizgi = <span className={__si.sJbAeux}></span>
 
   return (
     <>
@@ -71,33 +72,33 @@ export default function SektorSayfasi({ veri, isEn, yazilar = [] }) {
         <link rel="canonical" href={canonical} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       </Head>
-      <div style={{ paddingTop: 'var(--nav-h)', minHeight: '100vh', background: '#f8f7f5' }}>
-        <nav aria-label="breadcrumb" style={{ background: '#faf9f7', borderBottom: '1px solid #ede8e0', padding: '10px 16px' }}>
-          <div style={{ maxWidth: '920px', margin: '0 auto', display: 'flex', gap: '6px', flexWrap: 'wrap', fontSize: '13px' }}>
-            <Link href={isEn ? '/en' : '/'} style={{ color: '#aaa' }}>{isEn ? 'Home' : 'Ana Sayfa'}</Link>
-            <span style={{ color: '#ccc' }}>›</span>
-            <Link href={hubYol} style={{ color: '#aaa' }}>{isEn ? 'Industries' : 'Sektörler'}</Link>
-            <span style={{ color: '#ccc' }}>›</span>
-            <span style={{ color: '#555' }} aria-current="page">{v('ad')}</span>
+      <div className={__si.s6XCpt9}>
+        <nav className={__si.s41ibU1} aria-label="breadcrumb">
+          <div className={__si.sUJwjZE}>
+            <Link className={__si.sFWNWj3} href={isEn ? '/en' : '/'}>{isEn ? 'Home' : 'Ana Sayfa'}</Link>
+            <span className={__si.swK1RP6}>›</span>
+            <Link className={__si.sFWNWj3} href={hubYol}>{isEn ? 'Industries' : 'Sektörler'}</Link>
+            <span className={__si.swK1RP6}>›</span>
+            <span className={__si.sVra9rT} aria-current="page">{v('ad')}</span>
           </div>
         </nav>
 
-        <header style={{ background: '#fff', borderBottom: '1px solid #eee', padding: '44px 16px 36px' }}>
-          <div style={{ maxWidth: '920px', margin: '0 auto' }}>
-            <span style={{ display: 'inline-block', fontSize: '11px', fontWeight: 800, color: 'var(--orange)', letterSpacing: '1.5px', padding: '4px 10px', border: '1px solid rgba(232,86,10,0.3)', borderRadius: '4px', marginBottom: '14px' }}>
+        <header className={__si.sHOKIiL}>
+          <div className={__si.s9xUDo3}>
+            <span className={__si.sfPQh7P}>
               {isEn ? 'INDUSTRY SEO' : 'SEKTÖREL SEO'}
             </span>
-            <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(28px, 5vw, 46px)', fontWeight: 800, color: '#111', lineHeight: 1.15, marginBottom: '14px' }}>{v('h1')}</h1>
-            <p style={{ fontSize: '17px', color: '#555', lineHeight: 1.6, margin: '0 0 22px', maxWidth: '700px' }}>{v('alt')}</p>
-            <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap' }}>
-              <Link href={isEn ? '/en/book-a-call' : '/randevu'} style={{ padding: '12px 20px', borderRadius: '8px', background: 'var(--orange)', color: '#fff', fontWeight: 700, fontSize: '14px' }}>{isEn ? 'Book a free call →' : 'Ücretsiz görüşme al →'}</Link>
-              <Link href={isEn ? '/en/contact' : '/iletisim'} style={{ padding: '12px 20px', borderRadius: '8px', border: '1px solid #ddd', color: '#333', fontWeight: 600, fontSize: '14px', background: '#fff' }}>{isEn ? 'Get in touch' : 'İletişime geç'}</Link>
+            <h1 className={__si.s0tSCOn}>{v('h1')}</h1>
+            <p className={__si.sP5q4id}>{v('alt')}</p>
+            <div className={__si.s9JdZlH}>
+              <Link className={__si.sGY17Ax} href={isEn ? '/en/book-a-call' : '/randevu'}>{isEn ? 'Book a free call →' : 'Ücretsiz görüşme al →'}</Link>
+              <Link className={__si.sQeQAlN} href={isEn ? '/en/contact' : '/iletisim'}>{isEn ? 'Get in touch' : 'İletişime geç'}</Link>
             </div>
           </div>
         </header>
 
-        <main style={{ maxWidth: '920px', margin: '0 auto', padding: '28px 16px 24px' }}>
-          <article style={{ background: '#fff', borderRadius: '16px', padding: 'clamp(22px, 4vw, 44px)', border: '1px solid #eee' }}>
+        <main className={__si.sDrXocQ}>
+          <article className={__si.sCSqhYc}>
             {bolumler.map((b, bi) => (
               <section key={bi}>
                 {b.baslik && <h2 style={{ ...h2Stil, marginTop: bi === 0 ? 0 : '40px' }}>{cizgi}{b.baslik}</h2>}
@@ -108,9 +109,9 @@ export default function SektorSayfasi({ veri, isEn, yazilar = [] }) {
             {!isEn && ilceler.length > 0 && (
               <section>
                 <h2 style={h2Stil}>{cizgi}{`${v('ad')}: İstanbul'da yoğun çalıştığım ilçeler`}</h2>
-                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
+                <div className={__si.sGSkCxa}>
                   {ilceler.map(k => (
-                    <Link key={k.slug} href={`/${k.slug}-seo-uzmani`} style={{ padding: '8px 14px', borderRadius: '20px', border: '1px solid #eee', background: '#faf9f7', fontSize: '14px', color: '#333', fontWeight: 600 }}>
+                    <Link className={__si.sNzwkgi} key={k.slug} href={`/${k.slug}-seo-uzmani`}>
                       {k.ad} SEO Uzmanı
                     </Link>
                   ))}
@@ -122,9 +123,9 @@ export default function SektorSayfasi({ veri, isEn, yazilar = [] }) {
               <section id="sss">
                 <h2 style={h2Stil}>{cizgi}{isEn ? 'Frequently Asked Questions' : 'Sıkça Sorulan Sorular'}</h2>
                 {sss.map((f, i) => (
-                  <div key={i} style={{ borderTop: '1px solid #f0ece6', padding: '16px 0' }}>
-                    <h3 style={{ fontSize: '16px', fontWeight: 700, color: '#111', marginBottom: '6px' }}>{f.s}</h3>
-                    <p style={{ color: '#555', fontSize: '15px', lineHeight: 1.8, margin: 0 }}>{renderInline(f.c)}</p>
+                  <div className={__si.s7fFxl0} key={i}>
+                    <h3 className={__si.sJzMV1G}>{f.s}</h3>
+                    <p className={__si.sd7ZTSZ}>{renderInline(f.c)}</p>
                   </div>
                 ))}
               </section>
@@ -139,29 +140,29 @@ export default function SektorSayfasi({ veri, isEn, yazilar = [] }) {
         <YaziKartlari kartlar={yazilar} isEn={isEn}
           baslik={isEn ? 'Related articles' : 'İlgili yazılar'} />
 
-        <section style={{ maxWidth: '920px', margin: '0 auto', padding: '24px 16px 8px' }}>
-          <h2 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(20px, 3vw, 26px)', fontWeight: 800, color: '#111', marginBottom: '14px' }}>
+        <section className={__si.sUhhegP}>
+          <h2 className={__si.sTB3tbV}>
             {isEn ? 'Other industries' : 'Diğer sektörler'}
           </h2>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
+          <div className={__si.sGSkCxa}>
             {digerSektorler.map(s => (
-              <Link key={s.slug} href={isEn ? `/en/${s.slug_en}` : `/${s.slug}`} style={{ padding: '8px 14px', borderRadius: '8px', border: '1px solid #eee', background: '#fff', fontSize: '14px', color: '#333', fontWeight: 600 }}>
+              <Link className={__si.swHixSG} key={s.slug} href={isEn ? `/en/${s.slug_en}` : `/${s.slug}`}>
                 {isEn ? s.en.ad : s.tr.ad}
               </Link>
             ))}
           </div>
         </section>
 
-        <section style={{ maxWidth: '920px', margin: '0 auto', padding: '28px 16px 80px' }}>
-          <div style={{ background: '#111', borderRadius: '16px', padding: '32px', textAlign: 'center' }}>
-            <div style={{ fontSize: '11px', color: 'var(--orange)', fontWeight: 800, letterSpacing: '2px', marginBottom: '10px' }}>{isEn ? 'FREE DISCOVERY CALL' : 'ÜCRETSİZ KEŞİF GÖRÜŞMESİ'}</div>
-            <h2 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(20px, 3vw, 26px)', color: '#fff', marginBottom: '12px', lineHeight: 1.3 }}>
+        <section className={__si.s85xVUY}>
+          <div className={__si.sxDWgg4}>
+            <div className={__si.s2lkaT6}>{isEn ? 'FREE DISCOVERY CALL' : 'ÜCRETSİZ KEŞİF GÖRÜŞMESİ'}</div>
+            <h2 className={__si.sRK4nVB}>
               {isEn ? `Let's look at your site together` : 'Sitenize birlikte bakalım'}
             </h2>
-            <p style={{ color: '#bbb', fontSize: '14px', lineHeight: 1.7, maxWidth: '560px', margin: '0 auto 20px' }}>
+            <p className={__si.s6yZjhd}>
               {isEn ? 'In a 30-minute call we review your current visibility, your competitors and the first priorities for the next 90 days.' : '30 dakikalık görüşmede mevcut görünürlüğünüzü, rakiplerinizi ve önümüzdeki 90 günün ilk önceliklerini birlikte inceleyelim.'}
             </p>
-            <Link href={isEn ? '/en/book-a-call' : '/randevu'} style={{ display: 'inline-block', padding: '13px 24px', borderRadius: '8px', background: 'var(--orange)', color: '#fff', fontWeight: 700, fontSize: '14px' }}>{isEn ? 'Book a call →' : 'Randevu al →'}</Link>
+            <Link className={__si.sFSxxTr} href={isEn ? '/en/book-a-call' : '/randevu'}>{isEn ? 'Book a call →' : 'Randevu al →'}</Link>
           </div>
         </section>
       </div>

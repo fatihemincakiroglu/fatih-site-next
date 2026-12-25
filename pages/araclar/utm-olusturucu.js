@@ -1,3 +1,4 @@
+import __si from '../../styles/si/pages/araclar/utm-olusturucu.module.css'
 import { useMemo, useState } from 'react'
 import { useRouter } from 'next/router'
 import AracSayfa, { formStil as F } from '../../components/AracSayfa'
@@ -79,7 +80,7 @@ export default function UtmOlusturucu(props) {
   }
 
   const secenek = (k, deger, etiket) => (
-    <label style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', fontSize: '13.5px', color: '#333', cursor: 'pointer' }}>
+    <label className={__si.snJvCuJ}>
       <input type="checkbox" checked={!!ayar[k]} onChange={e => setAyar(a => ({ ...a, [k]: e.target.checked ? deger : (k === 'bosluk' ? '' : false) }))} />{etiket}
     </label>
   )
@@ -87,7 +88,7 @@ export default function UtmOlusturucu(props) {
   return (
     <AracSayfa isEn={isEn} yol="/utm-olusturucu" yolEn="/en/utm-builder" baslik={icerik.baslik} metaBaslik={icerik.metaBaslik} metaDesc={icerik.metaDesc}
       giris={icerik.giris} adimlar={icerik.adimlar} sss={icerik.sss} rehberler={['seo-raporlama', 'icerik-stratejisi', 'teknik-seo']}>
-      <div style={{ display: 'grid', gap: '16px' }}>
+      <div className={__si.sxzz4Rd} style={{ display: 'grid' }}>
         <div>
           <label htmlFor="utm-url" style={F.etiket}>{t('Sayfa adresi (birden fazlaysa her satıra bir tane)', 'Page URL (one per line for several)')}</label>
           <textarea id="utm-url" value={urller} onChange={e => setUrller(e.target.value)} rows={2} spellCheck={false} style={{ ...F.girdi, resize: 'vertical', fontFamily: 'ui-monospace, Menlo, Consolas, monospace', fontSize: '13px' }} />
@@ -95,7 +96,7 @@ export default function UtmOlusturucu(props) {
 
         <div>
           <div style={F.etiket}>{t('Hazır ayarlar', 'Presets')}</div>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px' }}>
+          <div className={__si.sKxabtu}>
             {HAZIR.map(h => (
               <button key={h.id} type="button" onClick={() => setD(x => ({ ...x, utm_source: h.source, utm_medium: h.medium }))}
                 style={{ ...F.ikincil, padding: '6px 12px', fontSize: '13px', ...(d.utm_source === h.source && d.utm_medium === h.medium ? { borderColor: 'var(--orange)', color: 'var(--orange)' } : {}) }}>
@@ -105,34 +106,34 @@ export default function UtmOlusturucu(props) {
           </div>
         </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '12px' }}>
+        <div className={__si.szmix9B} style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))' }}>
           {ALAN_BILGI.map(a => (
             <div key={a.k}>
-              <label htmlFor={`utm-${a.k}`} style={F.etiket}>{isEn ? a.en : a.tr}{a.zorunlu && <span style={{ color: '#b91c1c' }}> *</span>}</label>
+              <label htmlFor={`utm-${a.k}`} style={F.etiket}>{isEn ? a.en : a.tr}{a.zorunlu && <span className={__si.sO81dE7}> *</span>}</label>
               <input id={`utm-${a.k}`} value={d[a.k]} onChange={e => setD(x => ({ ...x, [a.k]: e.target.value }))}
                 placeholder={a.ornek} style={F.girdi} />
             </div>
           ))}
         </div>
 
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px 18px' }}>
+        <div className={__si.sc34Qkn}>
           {secenek('kucukHarf', true, t('Küçük harfe çevir', 'Convert to lowercase'))}
           {secenek('bosluk', '-', t('Boşlukları tireye çevir', 'Replace spaces with hyphens'))}
           {secenek('ascii', true, t('Türkçe karakterleri dönüştür (ş → s)', 'Convert Turkish characters (ş → s)'))}
         </div>
 
         <div aria-live="polite">
-          <h2 style={{ fontSize: '16px', fontWeight: 800, color: '#111', margin: '0 0 10px' }}>{sonuclar.length > 1 ? t('Oluşturulan linkler', 'Generated links') : t('Oluşturulan link', 'Generated link')}</h2>
-          {sonuclar.length === 0 && <p style={{ color: '#888', fontSize: '14px' }}>{t('Bir sayfa adresi girin.', 'Enter a page URL.')}</p>}
-          <div style={{ display: 'grid', gap: '8px' }}>
+          <h2 className={__si.sCUJa7n}>{sonuclar.length > 1 ? t('Oluşturulan linkler', 'Generated links') : t('Oluşturulan link', 'Generated link')}</h2>
+          {sonuclar.length === 0 && <p className={__si.sep4z0L}>{t('Bir sayfa adresi girin.', 'Enter a page URL.')}</p>}
+          <div className={__si.s8XABw8} style={{ display: 'grid' }}>
             {sonuclar.map((r, i) => (
               r.hatalar.length ? (
-                <p key={i} role="alert" style={{ margin: 0, padding: '10px 12px', background: '#fef2f2', border: '1px solid #fecaca', borderRadius: '8px', fontSize: '13.5px', color: '#b91c1c' }}>
+                <p className={__si.sp8lIDe} key={i} role="alert">
                   {tabanlar[i]}: {r.hatalar.map(h => h === 'url' ? t('tam adres değil (https:// ile başlamalı)', 'not a full URL (must start with https://)') : h === 'source' ? t('utm_source zorunlu', 'utm_source is required') : t('utm_medium zorunlu', 'utm_medium is required')).join(' · ')}
                 </p>
               ) : (
-                <div key={i} style={{ display: 'flex', gap: '8px', alignItems: 'stretch' }}>
-                  <code style={{ flex: 1, minWidth: 0, background: '#1a1612', color: '#f5efe8', padding: '10px 12px', borderRadius: '8px', fontSize: '13px', lineHeight: 1.5, overflowWrap: 'anywhere' }}>{r.url}</code>
+                <div className={__si.s2Gulq4} key={i}>
+                  <code className={__si.sSls10o}>{r.url}</code>
                   <button type="button" onClick={() => kopyala(r.url, i)} style={{ ...F.buton, whiteSpace: 'nowrap' }}>{kopya === i ? '✓' : t('Kopyala', 'Copy')}</button>
                 </div>
               )
@@ -142,13 +143,13 @@ export default function UtmOlusturucu(props) {
             <button type="button" onClick={() => kopyala(sonuclar.map(r => r.url).join('\n'), 999)} style={{ ...F.ikincil, marginTop: '10px' }}>{kopya === 999 ? t('Kopyalandı ✓', 'Copied ✓') : t('Hepsini kopyala', 'Copy all')}</button>
           )}
           {ilk && !ilk.hatalar.length && (
-            <p style={{ fontSize: '13.5px', color: '#555', margin: '12px 0 0' }}>
+            <p className={__si.sQbLAtq}>
               {t('GA4 varsayılan kanal tahmini:', 'Estimated GA4 default channel:')} <strong>{ilk.kanal}</strong>{' '}
-              <span style={{ color: '#999' }}>{t('(kaynak listesine bağlı; raporda doğrulayın)', '(depends on the source list; verify in your reports)')}</span>
+              <span className={__si.skA91VY}>{t('(kaynak listesine bağlı; raporda doğrulayın)', '(depends on the source list; verify in your reports)')}</span>
             </p>
           )}
           {ortakUyari.length > 0 && (
-            <ul style={{ margin: '10px 0 0', paddingLeft: '18px', fontSize: '13.5px', color: '#92400e', lineHeight: 1.7 }}>
+            <ul className={__si.sCFXE4p}>
               {ortakUyari.map((u, i) => <li key={i}>{uyariMetni(u)}</li>)}
             </ul>
           )}

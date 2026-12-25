@@ -1,3 +1,4 @@
+import __si from '../../styles/si/pages/araclar/serp-onizleme.module.css'
 import { useEffect, useMemo, useState } from 'react'
 import { useRouter } from 'next/router'
 import AracSayfa, { formStil as F } from '../../components/AracSayfa'
@@ -13,14 +14,14 @@ function Cubuk({ px, sinir, etiket, isEn }) {
   const oran = Math.min(1.25, px / sinir)
   const metin = { bos: isEn ? 'empty' : 'boş', iyi: isEn ? 'fits' : 'sığıyor', sinirda: isEn ? 'at the limit' : 'sınırda', uzun: isEn ? 'likely truncated' : 'büyük ihtimalle kesilir' }[d]
   return (
-    <div style={{ marginTop: '6px' }}>
-      <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '12.5px', color: '#555', marginBottom: '4px', gap: '8px', flexWrap: 'wrap' }}>
+    <div className={__si.spVldEV}>
+      <div className={__si.sGFDD3Q}>
         <span>{etiket}</span>
-        <span style={{ color: RENK[d], fontWeight: 700 }}>{px} / ~{sinir} px · {metin}</span>
+        <span className={__si.sXbddTU} style={{ color: RENK[d] }}>{px} / ~{sinir} px · {metin}</span>
       </div>
-      <div style={{ position: 'relative', height: '8px', background: '#f0ece6', borderRadius: '4px', overflow: 'hidden' }} aria-hidden="true">
-        <div style={{ width: `${(oran / 1.25) * 100}%`, height: '100%', background: RENK[d], borderRadius: '4px' }} />
-        <div style={{ position: 'absolute', left: `${100 / 1.25}%`, top: 0, bottom: 0, width: '2px', background: '#111', opacity: 0.35 }} />
+      <div className={__si.sPJAEjV} style={{ position: 'relative' }} aria-hidden="true">
+        <div className={__si.sz5jNhW} style={{ width: `${(oran / 1.25) * 100}%`, background: RENK[d] }} />
+        <div className={__si.sGUse8g} style={{ position: 'absolute', left: `${100 / 1.25}%`, top: 0 }} />
       </div>
     </div>
   )
@@ -112,24 +113,24 @@ export default function SerpOnizleme(props) {
   return (
     <AracSayfa isEn={isEn} yol="/serp-onizleme" yolEn="/en/serp-preview" baslik={icerik.baslik} metaBaslik={icerik.metaBaslik} metaDesc={icerik.metaDesc}
       giris={icerik.giris} adimlar={icerik.adimlar} sss={icerik.sss} rehberler={['icerik-stratejisi', 'anahtar-kelime-arastirmasi', 'teknik-seo']}>
-      <div style={{ display: 'grid', gap: '16px' }}>
+      <div className={__si.sxzz4Rd} style={{ display: 'grid' }}>
         <div>
           <label htmlFor="sp-getir" style={F.etiket}>{t('Canlı sayfadan getir (isteğe bağlı)', 'Fetch from a live page (optional)')}</label>
-          <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
+          <div className={__si.srqgLcr}>
             <input id="sp-getir" value={getir.url} onChange={e => setGetir(g => ({ ...g, url: e.target.value }))} onKeyDown={e => { if (e.key === 'Enter') sayfadanGetir() }}
               placeholder="https://www.ornek.com/sayfa" style={{ ...F.girdi, flex: '1 1 240px', width: 'auto' }} />
             <button type="button" onClick={sayfadanGetir} style={F.buton} disabled={getir.durum === 'yukleniyor'}>{getir.durum === 'yukleniyor' ? t('Getiriliyor…', 'Fetching…') : t('Getir', 'Fetch')}</button>
           </div>
-          {getir.durum === 'hata' && <p role="alert" style={{ color: '#b91c1c', fontSize: '13px', margin: '6px 0 0' }}>{getir.mesaj || t('Sayfa getirilemedi.', 'Could not fetch the page.')}</p>}
+          {getir.durum === 'hata' && <p className={__si.sgBlQyc} role="alert">{getir.mesaj || t('Sayfa getirilemedi.', 'Could not fetch the page.')}</p>}
         </div>
 
         <div>
-          <label htmlFor="sp-baslik" style={F.etiket}>{t('Başlık (title)', 'Title')} <span style={{ color: '#999', fontWeight: 400 }}>· {baslik.trim().length} {t('karakter', 'characters')}</span></label>
+          <label htmlFor="sp-baslik" style={F.etiket}>{t('Başlık (title)', 'Title')} <span className={__si.sta8ZW9}>· {baslik.trim().length} {t('karakter', 'characters')}</span></label>
           <input id="sp-baslik" value={baslik} onChange={e => setBaslik(e.target.value)} style={F.girdi} />
           {olc && <Cubuk px={olc.bPx} sinir={S.baslik.px} etiket={t('Genişlik', 'Width')} isEn={isEn} />}
         </div>
         <div>
-          <label htmlFor="sp-aciklama" style={F.etiket}>{t('Meta açıklama', 'Meta description')} <span style={{ color: '#999', fontWeight: 400 }}>· {aciklama.trim().length} {t('karakter', 'characters')}</span></label>
+          <label htmlFor="sp-aciklama" style={F.etiket}>{t('Meta açıklama', 'Meta description')} <span className={__si.sta8ZW9}>· {aciklama.trim().length} {t('karakter', 'characters')}</span></label>
           <textarea id="sp-aciklama" value={aciklama} onChange={e => setAciklama(e.target.value)} rows={3} style={{ ...F.girdi, resize: 'vertical', lineHeight: 1.6 }} />
           {olc && <Cubuk px={olc.aPx} sinir={S.aciklama.px} etiket={t('Genişlik', 'Width')} isEn={isEn} />}
         </div>
@@ -138,34 +139,34 @@ export default function SerpOnizleme(props) {
           <input id="sp-url" value={url} onChange={e => setUrl(e.target.value)} style={F.girdi} />
         </div>
 
-        <div role="radiogroup" aria-label={t('Cihaz', 'Device')} style={{ display: 'flex', gap: '8px' }}>
+        <div className={__si.sube1N6} role="radiogroup" aria-label={t('Cihaz', 'Device')}>
           {[['masaustu', t('Masaüstü', 'Desktop')], ['mobil', t('Mobil', 'Mobile')]].map(([id, ad]) => (
             <button key={id} type="button" role="radio" aria-checked={cihaz === id} onClick={() => setCihaz(id)}
               style={{ ...F.ikincil, ...(cihaz === id ? { background: 'var(--orange)', color: '#fff', borderColor: 'var(--orange)' } : {}) }}>{ad}</button>
           ))}
         </div>
 
-        <figure style={{ margin: 0 }}>
-          <figcaption style={{ fontSize: '12px', color: '#999', marginBottom: '6px' }}>{t('Önizleme (yaklaşık)', 'Preview (approximate)')}</figcaption>
-          <div style={{ background: '#fff', border: '1px solid #e5e5e5', borderRadius: '12px', padding: cihaz === 'mobil' ? '14px 16px' : '18px 20px', maxWidth: cihaz === 'mobil' ? '412px' : '652px', overflow: 'hidden' }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '6px' }}>
-              <span aria-hidden="true" style={{ width: '26px', height: '26px', borderRadius: '50%', background: '#f1f3f4', border: '1px solid #e5e5e5', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '12px', color: '#5f6368', fontFamily: 'Arial, sans-serif', flexShrink: 0 }}>{(gu.alan[0] || '•').toUpperCase()}</span>
-              <div style={{ minWidth: 0, fontFamily: 'Arial, sans-serif', lineHeight: 1.3 }}>
-                <div style={{ fontSize: '14px', color: '#202124', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{gu.alan}</div>
-                <div style={{ fontSize: '12px', color: '#4d5156', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{gu.tam}{gu.parcalar.map(p => ` › ${p}`).join('')}</div>
+        <figure className={__si.sKgyoNQ}>
+          <figcaption className={__si.soxq3Vj}>{t('Önizleme (yaklaşık)', 'Preview (approximate)')}</figcaption>
+          <div className={__si.sZUtJf8} style={{ padding: cihaz === 'mobil' ? '14px 16px' : '18px 20px', maxWidth: cihaz === 'mobil' ? '412px' : '652px' }}>
+            <div className={__si.srktaOx}>
+              <span className={__si.swFU6P0} aria-hidden="true">{(gu.alan[0] || '•').toUpperCase()}</span>
+              <div className={__si.s7rxQYs}>
+                <div className={__si.snvGUuy}>{gu.alan}</div>
+                <div className={__si.s4khDfz}>{gu.tam}{gu.parcalar.map(p => ` › ${p}`).join('')}</div>
               </div>
             </div>
-            <div style={{ fontFamily: 'Arial, sans-serif', fontSize: cihaz === 'mobil' ? '18px' : '20px', lineHeight: 1.3, color: '#1a0dab', marginBottom: '4px', overflowWrap: 'anywhere' }}>
+            <div className={__si.sXQTZHb} style={{ fontSize: cihaz === 'mobil' ? '18px' : '20px' }}>
               {olc ? (olc.bKisa.metin || t('(başlık yok)', '(no title)')) : baslik}
             </div>
-            <div style={{ fontFamily: 'Arial, sans-serif', fontSize: '14px', lineHeight: 1.58, color: '#4d5156', overflowWrap: 'anywhere' }}>
+            <div className={__si.sLjEQCO}>
               {olc ? (olc.aKisa.metin || t('(açıklama yok, Google sayfa içeriğinden bir parça gösterir)', '(no description; Google shows a passage from the page)')) : aciklama}
             </div>
           </div>
         </figure>
 
         {olc && (
-          <ul style={{ margin: 0, paddingLeft: '18px', fontSize: '13.5px', color: '#444', lineHeight: 1.7 }}>
+          <ul className={__si.sxDxo7d}>
             <li>{cihaz === 'masaustu' ? t('Mobilde', 'On mobile') : t('Masaüstünde', 'On desktop')}: {t('başlık', 'title')} <strong style={{ color: RENK[olc.diger.b] }}>{olc.diger.b === 'uzun' ? t('kesilir', 'truncated') : olc.diger.b === 'sinirda' ? t('sınırda', 'at the limit') : t('sığıyor', 'fits')}</strong>, {t('açıklama', 'description')} <strong style={{ color: RENK[olc.diger.a] }}>{olc.diger.a === 'uzun' ? t('kesilir', 'truncated') : olc.diger.a === 'sinirda' ? t('sınırda', 'at the limit') : t('sığıyor', 'fits')}</strong>.</li>
             {ip.map((x, i) => <li key={i}>{ipucuMetni(x)}</li>)}
           </ul>

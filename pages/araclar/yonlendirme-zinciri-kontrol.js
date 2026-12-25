@@ -1,3 +1,4 @@
+import __si from '../../styles/si/pages/araclar/yonlendirme-zinciri-kontrol.module.css'
 import { useMemo, useState } from 'react'
 import Link from 'next/link'
 import { useRouter } from 'next/router'
@@ -28,8 +29,8 @@ function durumRengi(kod) {
 function Rozet({ kod, metin }) {
   const r = durumRengi(kod)
   return (
-    <span style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', background: r.zemin, color: r.renk, border: `1px solid ${r.renk}33`, borderRadius: '6px', padding: '2px 8px', fontSize: '12.5px', fontWeight: 700, fontFamily: MONO, whiteSpace: 'nowrap' }}>
-      {kod ?? '?'}{metin ? <span style={{ fontWeight: 500, fontFamily: 'var(--font-body)' }}>{metin}</span> : null}
+    <span className={__si.srqNQwh} style={{ background: r.zemin, color: r.renk, border: `1px solid ${r.renk}33`, borderRadius: '6px', fontFamily: MONO }}>
+      {kod ?? '?'}{metin ? <span className={__si.sguM4LA}>{metin}</span> : null}
     </span>
   )
 }
@@ -220,67 +221,67 @@ export default function YonlendirmeZinciriKontrol(props) {
 
   const seviyeRozeti = (s) => {
     const r = SEVIYE_RENK[s]
-    return <span style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', color: r.renk, fontWeight: 700, fontSize: '13px' }}><span aria-hidden="true" style={{ width: '18px', height: '18px', borderRadius: '50%', background: r.renk, color: '#fff', fontSize: '11px', display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}>{r.isaret}</span>{seviyeAd(s)}</span>
+    return <span className={__si.sP6FWsd} style={{ color: r.renk }}><span className={__si.sxsK6CG} aria-hidden="true" style={{ background: r.renk }}>{r.isaret}</span>{seviyeAd(s)}</span>
   }
 
   // Bileşen değil, düz fonksiyon: her çizimde yeniden bağlanıp <details> durumunu kaybetmesin
   const sonucGoster = (r, acik, key) => {
     if (!r.sonuc) {
-      return <div key={key} role="alert" style={{ border: '1px solid #fecaca', background: '#fef2f2', borderRadius: '10px', padding: '12px 14px', fontSize: '13.5px', color: '#b91c1c', overflowWrap: 'anywhere' }}><strong>{kisaUrl(r.istenen)}</strong> · {r.hata}</div>
+      return <div className={__si.sAke6V8} key={key} role="alert"><strong>{kisaUrl(r.istenen)}</strong> · {r.hata}</div>
     }
     const s = r.sonuc
     const yonSayisi = s.adimlar.filter(a => yonlendirmeMi(a.durum) && a.sonraki).length
     const seviye = genelSeviye(r.bulgular)
     const o = oneriler(s, r.bulgular)
     return (
-      <details key={key} open={acik} style={{ border: '1px solid #eee', borderRadius: '12px', background: '#fff' }}>
-        <summary style={{ cursor: 'pointer', padding: '12px 14px' }}>
-          <span style={{ display: 'inline-flex', flexWrap: 'wrap', gap: '8px 14px', alignItems: 'center', verticalAlign: 'middle', width: 'calc(100% - 24px)' }}>
-            <span style={{ fontFamily: MONO, fontSize: '13px', color: '#111', overflowWrap: 'anywhere', flex: '1 1 240px' }}>{kisaUrl(s.baslangic)}</span>
+      <details className={__si.sIWrgze} key={key} open={acik}>
+        <summary className={__si.s0QaCz7}>
+          <span className={__si.ssJ798c}>
+            <span className={__si.sEppgx7} style={{ fontFamily: MONO }}>{kisaUrl(s.baslangic)}</span>
             {seviyeRozeti(seviye)}
-            <span style={{ fontSize: '12.5px', color: '#555' }}>{t(`${yonSayisi} yönlendirme`, `${yonSayisi} redirect${yonSayisi === 1 ? '' : 's'}`)} · {s.toplamSureMs} ms</span>
+            <span className={__si.sQ3VQ1t}>{t(`${yonSayisi} yönlendirme`, `${yonSayisi} redirect${yonSayisi === 1 ? '' : 's'}`)} · {s.toplamSureMs} ms</span>
             {s.sonDurum != null && <Rozet kod={s.sonDurum} />}
           </span>
         </summary>
-        <div style={{ padding: '4px 14px 16px', display: 'grid', gap: '16px' }}>
-          <ol style={{ listStyle: 'none', margin: 0, padding: 0 }} aria-label={t('Yönlendirme adımları', 'Redirect hops')}>
+        <div className={__si.sxXYWYL} style={{ display: 'grid' }}>
+          <ol className={__si.sVR22wT} aria-label={t('Yönlendirme adımları', 'Redirect hops')}>
             {s.adimlar.map((a, i) => {
               const sonAdim = i === s.adimlar.length - 1
               const etiketler = a.sonraki ? turEtiketleri(a.url, a.sonraki) : []
               return (
-                <li key={i} style={{ position: 'relative', paddingLeft: '34px', paddingBottom: sonAdim ? 0 : '14px' }}>
-                  {!sonAdim && <span aria-hidden="true" style={{ position: 'absolute', left: '11px', top: '24px', bottom: 0, width: '2px', background: '#e5e7eb' }} />}
-                  <span aria-hidden="true" style={{ position: 'absolute', left: 0, top: '1px', width: '24px', height: '24px', borderRadius: '50%', background: durumRengi(a.durum).renk, color: '#fff', fontSize: '12px', fontWeight: 800, display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}>{i + 1}</span>
-                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px 10px', alignItems: 'center' }}>
+                <li className={__si.snrhOx4} key={i} style={{ position: 'relative', paddingBottom: sonAdim ? 0 : '14px' }}>
+                  {!sonAdim && <span className={__si.sFpxDyX} aria-hidden="true" style={{ position: 'absolute', top: '24px' }} />}
+                  <span className={__si.s0mISoY} aria-hidden="true" style={{ position: 'absolute', top: '1px', background: durumRengi(a.durum).renk }}>{i + 1}</span>
+                  <div className={__si.sg06dIA}>
                     {a.durum != null ? <Rozet kod={a.durum} metin={a.durumMetni} /> : <Rozet kod={null} metin={t('yanıt yok', 'no response')} />}
-                    {a.sureMs != null && <span style={{ fontSize: '12px', color: '#777', fontVariantNumeric: 'tabular-nums' }}>{a.sureMs} ms · {a.yontem}</span>}
-                    {etiketler.map(e => <span key={e} style={{ fontSize: '11.5px', color: '#555', background: '#f5f5f4', borderRadius: '999px', padding: '2px 8px' }}>{e}</span>)}
+                    {a.sureMs != null && <span className={__si.sTIG5nR}>{a.sureMs} ms · {a.yontem}</span>}
+                    {etiketler.map(e => <span className={__si.s5d157c} key={e}>{e}</span>)}
                   </div>
-                  <div style={{ fontFamily: MONO, fontSize: '12.5px', color: '#222', marginTop: '4px', overflowWrap: 'anywhere' }}>{a.url}</div>
+                  <div className={__si.sLbCIKK} style={{ fontFamily: MONO }}>{a.url}</div>
                   {a.location != null && (
-                    <div style={{ fontSize: '12.5px', color: '#666', marginTop: '2px', overflowWrap: 'anywhere' }}>
+                    <div className={__si.svYwBic}>
                       Location: <span style={{ fontFamily: MONO }}>{a.location}</span>
                       {a.sonraki && a.sonraki !== a.location && <span> → <span style={{ fontFamily: MONO }}>{a.sonraki}</span></span>}
                     </div>
                   )}
-                  {a.hata && <div style={{ fontSize: '12.5px', color: '#b91c1c', marginTop: '2px' }}>{hataMetni(a.hata, a.detay)}</div>}
+                  {a.hata && <div className={__si.syNAi0B}>{hataMetni(a.hata, a.detay)}</div>}
                 </li>
               )
             })}
           </ol>
           {s.sonUrl && yonSayisi > 0 && (
-            <p style={{ margin: 0, fontSize: '13px', color: '#444', overflowWrap: 'anywhere' }}>{t('Son adres', 'Final address')}: <strong style={{ fontFamily: MONO, fontWeight: 600 }}>{s.sonUrl}</strong></p>
+            <p className={__si.s5nEX4U}>{t('Son adres', 'Final address')}: <strong className={__si.sIaGxig} style={{ fontFamily: MONO }}>{s.sonUrl}</strong></p>
           )}
 
           <div>
-            <h3 style={{ fontSize: '14px', fontWeight: 800, color: '#111', margin: '0 0 8px' }}>{t('Bulgular', 'Findings')}</h3>
-            <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: '6px' }}>
+            <h3 className={__si.sttxDiR}>{t('Bulgular', 'Findings')}</h3>
+            <ul className={__si.sGyM0gx} style={{ display: 'grid' }}>
               {r.bulgular.map((b, i) => {
                 const c = SEVIYE_RENK[b.seviye]
                 return (
-                  <li key={i} style={{ display: 'flex', gap: '10px', alignItems: 'flex-start', background: c.zemin, borderRadius: '8px', padding: '8px 12px', fontSize: '13.5px', color: '#333', lineHeight: 1.6, overflowWrap: 'anywhere' }}>
-                    <span aria-hidden="true" style={{ flexShrink: 0, width: '20px', height: '20px', borderRadius: '50%', background: c.renk, color: '#fff', fontSize: '12px', fontWeight: 800, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', marginTop: '1px' }}>{c.isaret}</span>
-                    <span><span style={{ position: 'absolute', width: '1px', height: '1px', overflow: 'hidden', clip: 'rect(0 0 0 0)' }}>{b.seviye === 'hata' ? t('Hata', 'Error') : b.seviye === 'uyari' ? t('Uyarı', 'Warning') : b.seviye === 'iyi' ? t('Tamam', 'OK') : t('Bilgi', 'Info')}. </span>{bulguMetni(b)}</span>
+                  <li className={__si.sS3K8aF} key={i} style={{ background: c.zemin }}>
+                    <span className={__si.shb3vWP} aria-hidden="true" style={{ background: c.renk }}>{c.isaret}</span>
+                    <span><span className={__si.sfeFxwh} style={{ position: 'absolute' }}>{b.seviye === 'hata' ? t('Hata', 'Error') : b.seviye === 'uyari' ? t('Uyarı', 'Warning') : b.seviye === 'iyi' ? t('Tamam', 'OK') : t('Bilgi', 'Info')}. </span>{bulguMetni(b)}</span>
                   </li>
                 )
               })}
@@ -288,15 +289,15 @@ export default function YonlendirmeZinciriKontrol(props) {
           </div>
 
           {o.length > 0 && (
-            <div style={{ background: '#faf9f7', border: '1px solid #f0ece6', borderRadius: '10px', padding: '12px 14px' }}>
-              <h3 style={{ fontSize: '14px', fontWeight: 800, color: '#111', margin: '0 0 6px' }}>{t('Öneriler', 'Recommendations')}</h3>
-              <ul style={{ margin: 0, paddingLeft: '18px', fontSize: '13.5px', color: '#333', lineHeight: 1.7, overflowWrap: 'anywhere' }}>
+            <div className={__si.shXE2BG}>
+              <h3 className={__si.sBsX3SS}>{t('Öneriler', 'Recommendations')}</h3>
+              <ul className={__si.sBDLpxg}>
                 {o.map((x, i) => <li key={i}>{x}</li>)}
               </ul>
               {(r.bulgular.some(b => b.kod === 'zincir' || b.kod === 'gecici-kalici-gibi' || b.kod === 'son-404')) && (
-                <p style={{ margin: '8px 0 0', fontSize: '13px', color: '#555' }}>
+                <p className={__si.sjCQQpY}>
                   {t('Sunucu kurallarını hazırlamak için', 'To prepare the server rules, use the')}{' '}
-                  <Link href={isEn ? '/en/redirect-generator' : '/yonlendirme-olusturucu'} style={{ color: 'var(--orange)', fontWeight: 600 }}>{t('301 yönlendirme oluşturucuyu kullanın', '301 redirect generator')}</Link>.
+                  <Link className={__si.sBf1nl6} href={isEn ? '/en/redirect-generator' : '/yonlendirme-olusturucu'}>{t('301 yönlendirme oluşturucuyu kullanın', '301 redirect generator')}</Link>.
                 </p>
               )}
             </div>
@@ -311,8 +312,8 @@ export default function YonlendirmeZinciriKontrol(props) {
   return (
     <AracSayfa isEn={isEn} yol="/yonlendirme-zinciri-kontrol" yolEn="/en/redirect-checker" baslik={icerik.baslik} metaBaslik={icerik.metaBaslik} metaDesc={icerik.metaDesc}
       giris={icerik.giris} adimlar={icerik.adimlar} sss={icerik.sss} rehberler={['site-tasima-seo', 'teknik-seo', 'seo-raporlama']}>
-      <div style={{ display: 'grid', gap: '18px' }}>
-        <div role="radiogroup" aria-label={t('Kontrol türü', 'Check type')} style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
+      <div className={__si.sXcGvY7} style={{ display: 'grid' }}>
+        <div className={__si.srqgLcr} role="radiogroup" aria-label={t('Kontrol türü', 'Check type')}>
           {[['tek', t('Tek adres', 'Single address')], ['toplu', t(`Toplu (en fazla ${EN_FAZLA_ADRES})`, `Bulk (up to ${EN_FAZLA_ADRES})`)]].map(([id, ad]) => (
             <button key={id} type="button" role="radio" aria-checked={mod === id} onClick={() => setMod(id)}
               style={{ ...F.ikincil, ...(mod === id ? { background: 'var(--orange)', color: '#fff', borderColor: 'var(--orange)' } : {}) }}>{ad}</button>
@@ -322,7 +323,7 @@ export default function YonlendirmeZinciriKontrol(props) {
         {mod === 'tek' ? (
           <div>
             <label htmlFor="yk-url" style={F.etiket}>{t('Adres', 'Address')}</label>
-            <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
+            <div className={__si.srqgLcr}>
               <input id="yk-url" value={url} onChange={ev => setUrl(ev.target.value)} onKeyDown={ev => { if (ev.key === 'Enter' && !yukleniyor) kontrolEt() }}
                 placeholder="http://ornek.com/eski-sayfa" inputMode="url" style={{ ...F.girdi, flex: '1 1 260px', width: 'auto' }} />
               <button type="button" onClick={kontrolEt} style={F.buton} disabled={yukleniyor}>{yukleniyor ? t('Kontrol ediliyor…', 'Checking…') : t('Kontrol et', 'Check')}</button>
@@ -334,39 +335,39 @@ export default function YonlendirmeZinciriKontrol(props) {
             <textarea id="yk-toplu" value={toplu} onChange={ev => setToplu(ev.target.value)} rows={7} spellCheck={false}
               placeholder={'http://ornek.com/\nhttps://ornek.com/eski-kategori\nornek.com/hakkimizda'}
               style={{ ...F.girdi, fontFamily: MONO, fontSize: '13px', lineHeight: 1.6, resize: 'vertical' }} />
-            <div style={{ display: 'flex', gap: '10px', alignItems: 'center', flexWrap: 'wrap', marginTop: '8px' }}>
+            <div className={__si.s4x6a3E}>
               <button type="button" onClick={kontrolEt} style={F.buton} disabled={yukleniyor || !topluOku.adresler.length}>{yukleniyor ? t(`Kontrol ediliyor (${durum.sira}/${durum.toplam})…`, `Checking (${durum.sira}/${durum.toplam})…`) : t(`${topluOku.adresler.length} adresi kontrol et`, `Check ${topluOku.adresler.length} address${topluOku.adresler.length === 1 ? '' : 'es'}`)}</button>
-              {topluOku.fazla > 0 && <span style={{ fontSize: '12.5px', color: '#b45309' }}>{t(`İlk ${EN_FAZLA_ADRES} adres kontrol edilir, ${topluOku.fazla} adres atlandı.`, `Only the first ${EN_FAZLA_ADRES} addresses are checked; ${topluOku.fazla} skipped.`)}</span>}
-              {topluOku.gecersiz.length > 0 && <span style={{ fontSize: '12.5px', color: '#b91c1c', overflowWrap: 'anywhere' }}>{t('Geçersiz satır', 'Invalid line')}: {topluOku.gecersiz.slice(0, 3).join(', ')}{topluOku.gecersiz.length > 3 ? '…' : ''}</span>}
+              {topluOku.fazla > 0 && <span className={__si.sZN9Dw5}>{t(`İlk ${EN_FAZLA_ADRES} adres kontrol edilir, ${topluOku.fazla} adres atlandı.`, `Only the first ${EN_FAZLA_ADRES} addresses are checked; ${topluOku.fazla} skipped.`)}</span>}
+              {topluOku.gecersiz.length > 0 && <span className={__si.sNCymoI}>{t('Geçersiz satır', 'Invalid line')}: {topluOku.gecersiz.slice(0, 3).join(', ')}{topluOku.gecersiz.length > 3 ? '…' : ''}</span>}
             </div>
           </div>
         )}
-        {durum?.hata && <p role="alert" style={{ color: '#b91c1c', fontSize: '13px', margin: 0 }}>{durum.hata}</p>}
-        <p style={{ color: '#888', fontSize: '12.5px', margin: 0 }}>{t(`Adres başına en fazla ${EN_FAZLA_ADIM} adım izlenir. İstekler sunucumuzdan bot kimliğiyle ve çerezsiz gönderilir; özel ve iç ağ adresleri kontrol edilmez.`, `Up to ${EN_FAZLA_ADIM} hops are followed per address. Requests are sent from our server with a bot user agent and no cookies; private and internal network addresses are not checked.`)}</p>
+        {durum?.hata && <p className={__si.suwhS62} role="alert">{durum.hata}</p>}
+        <p className={__si.sWkxgA2}>{t(`Adres başına en fazla ${EN_FAZLA_ADIM} adım izlenir. İstekler sunucumuzdan bot kimliğiyle ve çerezsiz gönderilir; özel ve iç ağ adresleri kontrol edilmez.`, `Up to ${EN_FAZLA_ADIM} hops are followed per address. Requests are sent from our server with a bot user agent and no cookies; private and internal network addresses are not checked.`)}</p>
 
-        <div aria-live="polite" style={{ display: 'grid', gap: '12px' }}>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '10px', flexWrap: 'wrap' }}>
-            <h2 style={{ fontSize: '16px', fontWeight: 800, color: '#111', margin: 0 }}>{t('Sonuç', 'Result')}{ornekMi ? t(' (örnek)', ' (sample)') : sonuclar.length > 1 ? ` (${sonuclar.length})` : ''}</h2>
+        <div className={__si.szmix9B} aria-live="polite" style={{ display: 'grid' }}>
+          <div className={__si.sep1Mr0}>
+            <h2 className={__si.sxsE1IR}>{t('Sonuç', 'Result')}{ornekMi ? t(' (örnek)', ' (sample)') : sonuclar.length > 1 ? ` (${sonuclar.length})` : ''}</h2>
             {!ornekMi && sonuclar.length > 1 && !yukleniyor && <button type="button" onClick={csvIndir} style={F.ikincil}>{t('CSV indir', 'Download CSV')}</button>}
           </div>
-          {ornekMi && <p style={{ color: '#888', fontSize: '13px', margin: 0 }}>{t('Aşağıda örnek bir zincir gösteriliyor. Kendi adresinizi yazıp Kontrol et\'e basın.', 'Below is a sample chain. Enter your own address and press Check.')}</p>}
+          {ornekMi && <p className={__si.sY4nXpD}>{t('Aşağıda örnek bir zincir gösteriliyor. Kendi adresinizi yazıp Kontrol et\'e basın.', 'Below is a sample chain. Enter your own address and press Check.')}</p>}
 
           {!ornekMi && sonuclar.length > 1 && (
-            <div style={{ overflowX: 'auto', border: '1px solid #eee', borderRadius: '10px' }}>
-              <table style={{ borderCollapse: 'collapse', width: '100%', fontSize: '13px', minWidth: '560px' }}>
+            <div className={__si.s5hELWM}>
+              <table className={__si.sX0AjxJ}>
                 <thead>
-                  <tr style={{ background: '#faf9f7' }}>
-                    {[t('Adres', 'Address'), t('Durum zinciri', 'Status chain'), t('Sonuç', 'Result')].map(b => <th key={b} scope="col" style={{ textAlign: 'left', padding: '8px 10px', borderBottom: '1px solid #eee' }}>{b}</th>)}
+                  <tr className={__si.syWYwmZ}>
+                    {[t('Adres', 'Address'), t('Durum zinciri', 'Status chain'), t('Sonuç', 'Result')].map(b => <th className={__si.sF2i0by} key={b} scope="col">{b}</th>)}
                   </tr>
                 </thead>
                 <tbody>
                   {sonuclar.map((r, i) => (
                     <tr key={i}>
-                      <td style={{ padding: '8px 10px', borderBottom: '1px solid #f0ece6', fontFamily: MONO, fontSize: '12.5px', overflowWrap: 'anywhere' }}>{kisaUrl(r.istenen)}</td>
-                      <td style={{ padding: '8px 10px', borderBottom: '1px solid #f0ece6' }}>
-                        {r.sonuc ? <span style={{ display: 'inline-flex', flexWrap: 'wrap', gap: '4px', alignItems: 'center' }}>{r.sonuc.adimlar.map((a, j) => <span key={j} style={{ display: 'inline-flex', gap: '4px', alignItems: 'center' }}>{j > 0 && <span aria-hidden="true" style={{ color: '#bbb' }}>→</span>}<Rozet kod={a.durum} /></span>)}</span> : <span style={{ color: '#b91c1c' }}>{r.hata}</span>}
+                      <td className={__si.sEKQSLV} style={{ fontFamily: MONO }}>{kisaUrl(r.istenen)}</td>
+                      <td className={__si.sq8i0p2}>
+                        {r.sonuc ? <span className={__si.s7Bik7g}>{r.sonuc.adimlar.map((a, j) => <span className={__si.sZQrtLU} key={j}>{j > 0 && <span className={__si.scKZmfP} aria-hidden="true">→</span>}<Rozet kod={a.durum} /></span>)}</span> : <span className={__si.sO81dE7}>{r.hata}</span>}
                       </td>
-                      <td style={{ padding: '8px 10px', borderBottom: '1px solid #f0ece6' }}>{r.sonuc ? seviyeRozeti(genelSeviye(r.bulgular)) : seviyeRozeti('hata')}</td>
+                      <td className={__si.sq8i0p2}>{r.sonuc ? seviyeRozeti(genelSeviye(r.bulgular)) : seviyeRozeti('hata')}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -377,7 +378,7 @@ export default function YonlendirmeZinciriKontrol(props) {
           {gosterilen.map((r, i) => sonucGoster(r, gosterilen.length === 1 || i === 0, `${r.istenen}-${i}`))}
         </div>
 
-        <p style={{ fontSize: '12.5px', color: '#666', margin: 0, lineHeight: 1.6 }}>
+        <p className={__si.sFwnje5}>
           {t('Rozet renkleri: yeşil 2xx (başarılı), mavi 301 ve 308 (kalıcı), sarı 302, 303 ve 307 (geçici), kırmızı 4xx ve 5xx (hata). HEAD isteğini desteklemeyen sunucularda araç aynı adresi GET ile yeniden dener.', 'Badge colours: green 2xx (success), blue 301 and 308 (permanent), amber 302, 303 and 307 (temporary), red 4xx and 5xx (error). For servers that do not support HEAD, the tool retries the same address with GET.')}
         </p>
       </div>

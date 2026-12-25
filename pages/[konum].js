@@ -1,3 +1,4 @@
+import __si from '../styles/si/pages/[konum].module.css'
 // ─────────────────────────────────────────────────────────────
 // Yerel GEO ve SEO uzmanı sayfaları:
 //   /kadikoy-geo-uzmani, /kartal-geo-uzmani ...    (içerik: lib/geo-konum/ilceler-icerik.json)
@@ -59,7 +60,7 @@ function satirIci(text) {
         ? <Link key={key} href={m[2]} style={linkStil}>{m[1]}</Link>
         : <a key={key} href={m[2]} target="_blank" rel="noopener noreferrer" style={linkStil}>{m[1]}</a>)
     } else {
-      parcalar.push(<strong key={key} style={{ color: '#222' }}>{m[3]}</strong>)
+      parcalar.push(<strong className={__si.seJaR2l} key={key}>{m[3]}</strong>)
     }
     son = INLINE_RE.lastIndex
   }
@@ -72,30 +73,30 @@ function Blok({ b }) {
   switch (b.t) {
     case 'h2':
       return (
-        <h2 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(20px, 3vw, 26px)', fontWeight: 800, color: '#111', lineHeight: 1.3, margin: '44px 0 16px', display: 'flex', alignItems: 'center', gap: '10px' }}>
-          <span style={{ width: '4px', height: '22px', background: 'var(--orange)', borderRadius: '2px', flexShrink: 0, display: 'inline-block' }}></span>{b.x}
+        <h2 className={__si.sBLtpFg}>
+          <span className={__si.sWeTl9S}></span>{b.x}
         </h2>
       )
     case 'h3':
-      return <h3 style={{ fontSize: '17px', fontWeight: 700, color: '#111', margin: '24px 0 8px' }}>{b.x}</h3>
+      return <h3 className={__si.snvhGUz}>{b.x}</h3>
     case 'q':
       return (
-        <blockquote style={{ margin: '12px 0', padding: '12px 18px', borderLeft: '3px solid var(--orange)', background: '#faf9f7', borderRadius: '0 10px 10px 0', color: '#333', fontSize: '15px', lineHeight: 1.7, fontStyle: 'italic' }}>
+        <blockquote className={__si.sdomW39}>
           {b.x}
         </blockquote>
       )
     case 'ol':
       return (
-        <ol style={{ margin: '4px 0 18px', paddingLeft: '22px', color: '#555', fontSize: '15px', lineHeight: 1.8 }}>
-          {b.x.map((li, i) => <li key={i} style={{ marginBottom: '6px' }}>{satirIci(li)}</li>)}
+        <ol className={__si.sON65S5}>
+          {b.x.map((li, i) => <li className={__si.s57EwaZ} key={i}>{satirIci(li)}</li>)}
         </ol>
       )
     case 'table':
       return (
-        <div style={{ overflowX: 'auto', margin: '6px 0 18px', border: '1px solid #eee', borderRadius: '10px' }}>
-          <table style={{ width: '100%', borderCollapse: 'collapse', minWidth: '520px' }}>
+        <div className={__si.shi9lco}>
+          <table className={__si.s5OWvRU}>
             <thead>
-              <tr style={{ background: '#faf9f7' }}>{b.x.basliklar.map((h, i) => <th key={i} style={{ ...tdStil, color: '#111', fontWeight: 700 }}>{h}</th>)}</tr>
+              <tr className={__si.syWYwmZ}>{b.x.basliklar.map((h, i) => <th key={i} style={{ ...tdStil, color: '#111', fontWeight: 700 }}>{h}</th>)}</tr>
             </thead>
             <tbody>
               {b.x.satirlar.map((r, ri) => <tr key={ri}>{r.map((c, i) => <td key={i} style={{ ...tdStil, color: '#555', fontWeight: i === 0 ? 600 : 400 }}>{satirIci(c)}</td>)}</tr>)}
@@ -105,12 +106,12 @@ function Blok({ b }) {
       )
     case 'ul':
       return (
-        <ul style={{ margin: '4px 0 18px', paddingLeft: '22px', color: '#555', fontSize: '15px', lineHeight: 1.8 }}>
-          {b.x.map((li, i) => <li key={i} style={{ marginBottom: '4px' }}>{satirIci(li)}</li>)}
+        <ul className={__si.sON65S5}>
+          {b.x.map((li, i) => <li className={__si.sc4PxVs} key={i}>{satirIci(li)}</li>)}
         </ul>
       )
     default:
-      return <p style={{ color: '#555', fontSize: '15.5px', lineHeight: 1.85, margin: '0 0 14px' }}>{satirIci(b.x)}</p>
+      return <p className={__si.sg9mIrx}>{satirIci(b.x)}</p>
   }
 }
 
@@ -170,49 +171,49 @@ export default function KonumUzmani({ tip = 'geo', slug, meta, alt = null, blokl
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       </Head>
 
-      <div style={{ paddingTop: 'var(--nav-h)', minHeight: '100vh', background: '#f8f7f5' }}>
+      <div className={__si.s6XCpt9}>
         {/* Breadcrumb: Ana Sayfa › {İlçe} GEO/SEO Uzmanı */}
-        <nav aria-label="breadcrumb" style={{ background: '#faf9f7', borderBottom: '1px solid #ede8e0', padding: '10px 16px' }}>
-          <div style={{ maxWidth: '900px', margin: '0 auto', display: 'flex', alignItems: 'center', gap: '6px', flexWrap: 'wrap' }}>
-            <Link href="/" style={{ color: '#aaa', fontSize: '13px' }}>Ana Sayfa</Link>
-            <span style={{ color: '#ccc' }}>›</span>
-            <Link href={tip === 'seo' ? '/seo-uzmani' : '/geo-uzmani'} style={{ color: '#aaa', fontSize: '13px' }}>{tip === 'seo' ? 'SEO Uzmanı' : 'GEO Uzmanı'}</Link>
-            <span style={{ color: '#ccc' }}>›</span>
-            <span style={{ color: '#555', fontSize: '13px' }} aria-current="page">{meta.h1}</span>
+        <nav className={__si.s41ibU1} aria-label="breadcrumb">
+          <div className={__si.s65RIwg}>
+            <Link className={__si.srq4xF1} href="/">Ana Sayfa</Link>
+            <span className={__si.swK1RP6}>›</span>
+            <Link className={__si.srq4xF1} href={tip === 'seo' ? '/seo-uzmani' : '/geo-uzmani'}>{tip === 'seo' ? 'SEO Uzmanı' : 'GEO Uzmanı'}</Link>
+            <span className={__si.swK1RP6}>›</span>
+            <span className={__si.sFmQd1T} aria-current="page">{meta.h1}</span>
           </div>
         </nav>
 
         {/* Hero */}
-        <header style={{ background: '#fff', borderBottom: '1px solid #eee', padding: '40px 16px 36px' }}>
-          <div style={{ maxWidth: '900px', margin: '0 auto' }}>
-            <div style={{ display: 'inline-block', fontSize: '11px', fontWeight: 800, color: 'var(--orange)', letterSpacing: '1.5px', padding: '4px 10px', border: '1px solid rgba(232,86,10,0.3)', borderRadius: '4px', marginBottom: '14px' }}>
+        <header className={__si.sdnOtvz}>
+          <div className={__si.slLBRgi}>
+            <div className={__si.sfPQh7P}>
               {T.rozet} · {konumAdi.toLocaleUpperCase('tr')}
             </div>
-            <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(28px, 5vw, 46px)', fontWeight: 800, color: '#111', lineHeight: 1.15, marginBottom: '18px' }}>{meta.h1}</h1>
-            {alt && <p style={{ fontSize: '17px', color: '#555', lineHeight: 1.6, margin: '-6px 0 20px', maxWidth: '680px' }}>{alt}</p>}
-            <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap' }}>
-              <Link href="/randevu" style={{ padding: '12px 20px', borderRadius: '8px', background: 'var(--orange)', color: '#fff', fontWeight: 700, fontSize: '14px' }}>{T.heroCta}</Link>
-              <Link href="/iletisim" style={{ padding: '12px 20px', borderRadius: '8px', border: '1px solid #ddd', color: '#333', fontWeight: 600, fontSize: '14px', background: '#fff' }}>İletişime Geç</Link>
+            <h1 className={__si.sZ5M81J}>{meta.h1}</h1>
+            {alt && <p className={__si.sGlYSJr}>{alt}</p>}
+            <div className={__si.s9JdZlH}>
+              <Link className={__si.sGY17Ax} href="/randevu">{T.heroCta}</Link>
+              <Link className={__si.sQeQAlN} href="/iletisim">İletişime Geç</Link>
             </div>
           </div>
         </header>
 
         {/* İçerik */}
-        <main style={{ maxWidth: '900px', margin: '0 auto', padding: '32px 16px 24px' }}>
-          <article style={{ background: '#fff', borderRadius: '16px', padding: 'clamp(22px, 4vw, 44px)', border: '1px solid #eee' }}>
+        <main className={__si.sHdZjx4}>
+          <article className={__si.sCSqhYc}>
             <AiOzetle url={canonical} baslik={meta.h1} tur="sayfa" />
             {bloklar.map((b, i) => <Blok key={i} b={b} />)}
 
-            <h2 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(20px, 3vw, 26px)', fontWeight: 800, color: '#111', lineHeight: 1.3, margin: '44px 0 16px', display: 'flex', alignItems: 'center', gap: '10px' }}>
-              <span style={{ width: '4px', height: '22px', background: 'var(--orange)', borderRadius: '2px', flexShrink: 0, display: 'inline-block' }}></span>Sıkça Sorulan Sorular
+            <h2 className={__si.sBLtpFg}>
+              <span className={__si.sWeTl9S}></span>Sıkça Sorulan Sorular
             </h2>
             {sss.map((f, i) => (
-              <div key={i} style={{ borderTop: '1px solid #f0ece6', padding: '16px 0' }}>
-                <h3 style={{ fontSize: '16px', fontWeight: 700, color: '#111', marginBottom: '6px' }}>{f.s}</h3>
-                <p style={{ color: '#555', fontSize: '15px', lineHeight: 1.8, margin: 0 }}>{satirIci(f.c)}</p>
+              <div className={__si.s7fFxl0} key={i}>
+                <h3 className={__si.sJzMV1G}>{f.s}</h3>
+                <p className={__si.sd7ZTSZ}>{satirIci(f.c)}</p>
               </div>
             ))}
-            {sssNot && <p style={{ color: '#555', fontSize: '15px', lineHeight: 1.8, margin: '8px 0 0' }}>{satirIci(sssNot)}</p>}
+            {sssNot && <p className={__si.s22dxJz}>{satirIci(sssNot)}</p>}
           </article>
         </main>
 
@@ -223,12 +224,12 @@ export default function KonumUzmani({ tip = 'geo', slug, meta, alt = null, blokl
             : `${konumAdi} bölgesindeki işletmelerin yapay zekâ cevaplarında ve yerel aramalarda görünür olması için okunacak yazılar.`} />
 
         {/* CTA */}
-        <section style={{ maxWidth: '900px', margin: '0 auto', padding: '0 16px 80px' }}>
-          <div style={{ background: '#111', borderRadius: '16px', padding: '32px', textAlign: 'center' }}>
-            <div style={{ fontSize: '11px', color: 'var(--orange)', fontWeight: 800, letterSpacing: '2px', marginBottom: '10px' }}>{T.ctaRozet}</div>
-            <h2 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(20px, 3vw, 26px)', color: '#fff', marginBottom: '12px', lineHeight: 1.3 }}>{T.ctaBaslik}</h2>
-            <p style={{ color: '#bbb', fontSize: '14px', lineHeight: 1.7, maxWidth: '560px', margin: '0 auto 20px' }}>{T.ctaMetin}</p>
-            <Link href="/randevu" style={{ display: 'inline-block', padding: '13px 24px', borderRadius: '8px', background: 'var(--orange)', color: '#fff', fontWeight: 700, fontSize: '14px' }}>Ücretsiz görüşme al →</Link>
+        <section className={__si.skk8LmY}>
+          <div className={__si.sxDWgg4}>
+            <div className={__si.s2lkaT6}>{T.ctaRozet}</div>
+            <h2 className={__si.sRK4nVB}>{T.ctaBaslik}</h2>
+            <p className={__si.s6yZjhd}>{T.ctaMetin}</p>
+            <Link className={__si.sFSxxTr} href="/randevu">Ücretsiz görüşme al →</Link>
           </div>
         </section>
       </div>

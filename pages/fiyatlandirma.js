@@ -1,3 +1,4 @@
+import __si from '../styles/si/pages/fiyatlandirma.module.css'
 import Link from 'next/link';
 import { useRouter } from 'next/router';
 import Head from 'next/head';
@@ -32,44 +33,44 @@ export default function Page(props) {
         <meta name="description" content={isEn ? 'SEO consulting packages and pricing. Monthly retainer, project-based work and one-time technical SEO audit options to fit your budget and goals.' : 'Aylık retainer, proje bazlı çalışma ve tek seferlik teknik SEO denetimi seçenekleriyle SEO danışmanlık paketleri. Bütçenize uygun çözümü bulun.'} />
         <link rel="canonical" href={isEn ? 'https://fatihemincakiroglu.com/en/pricing' : 'https://fatihemincakiroglu.com/fiyatlandirma'} />
       </Head>
-      <div style={{ paddingTop: 'var(--nav-h)', minHeight: '100vh', background: '#f8f7f5' }}>
-        <div style={{ background: '#faf9f7', borderBottom: '1px solid #ede8e0', padding: '10px 32px' }}>
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', display: 'flex', alignItems: 'center', gap: '6px' }}>
-            <Link href={isEn ? "/en" : "/"} style={{ color: '#aaa', fontSize: '13px' }}>{t.breadcrumb[0]}</Link>
-            <span style={{ color: '#ccc' }}>›</span>
-            <span style={{ color: '#555', fontSize: '13px' }}>{t.breadcrumb[1]}</span>
+      <div className={__si.s6XCpt9}>
+        <div className={__si.swm5nIU}>
+          <div className={__si.s2Ax4pw}>
+            <Link className={__si.srq4xF1} href={isEn ? "/en" : "/"}>{t.breadcrumb[0]}</Link>
+            <span className={__si.swK1RP6}>›</span>
+            <span className={__si.sFmQd1T}>{t.breadcrumb[1]}</span>
           </div>
         </div>
-        <div style={{ background: '#fff', borderBottom: '1px solid #eee', padding: '48px 32px 40px', textAlign: 'center' }}>
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto' }}>
-            <span style={{ fontSize: '11px', color: 'var(--orange)', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', display: 'block', marginBottom: '12px' }}>{t.badge}</span>
-            <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(28px, 4vw, 48px)', fontWeight: 800, color: '#111', marginBottom: '12px' }}>{t.h1}</h1>
-            <p style={{ color: '#777', fontSize: '16px' }}>{t.desc}</p>
+        <div className={__si.spx0rKZ}>
+          <div className={__si.swj1Pn6}>
+            <span className={__si.s35CxhV}>{t.badge}</span>
+            <h1 className={__si.snGY7yR}>{t.h1}</h1>
+            <p className={__si.sVYWz7D}>{t.desc}</p>
           </div>
         </div>
-        <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', padding: '48px 32px 96px' }}>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '20px', marginBottom: '40px' }}>
+        <div className={__si.sv4vksh}>
+          <div className={__si.slpvzkX} style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)' }}>
             {t.paketler.map((p, i) => (
-              <div key={i} style={{ background: '#fff', borderRadius: '16px', padding: '32px', border: p.popular ? '2px solid var(--orange)' : '1px solid #eee', position: 'relative' }}>
-                {p.popular && <div style={{ position: 'absolute', top: '-12px', left: '50%', transform: 'translateX(-50%)', background: 'var(--orange)', color: '#fff', fontSize: '11px', fontWeight: 700, padding: '4px 14px', borderRadius: '20px', whiteSpace: 'nowrap' }}>{t.popularBadge}</div>}
-                <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '20px', fontWeight: 800, color: '#111', marginBottom: '8px' }}>{p.isim}</h3>
-                <p style={{ fontSize: '14px', color: '#777', marginBottom: '20px', lineHeight: 1.5 }}>{p.aciklama}</p>
-                <div style={{ fontFamily: 'var(--font-display)', fontSize: '24px', fontWeight: 800, color: p.popular ? 'var(--orange)' : '#111', marginBottom: '24px' }}>{p.fiyat}</div>
-                <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', marginBottom: '28px' }}>
+              <div className={__si.sx7Upgx} key={i} style={{ borderRadius: '16px', border: p.popular ? '2px solid var(--orange)' : '1px solid #eee', position: 'relative' }}>
+                {p.popular && <div className={__si.sx98wUW} style={{ position: 'absolute', top: '-12px' }}>{t.popularBadge}</div>}
+                <h3 className={__si.sEHj79M}>{p.isim}</h3>
+                <p className={__si.srDoi91}>{p.aciklama}</p>
+                <div className={__si.sJmNDZ9} style={{ color: p.popular ? 'var(--orange)' : '#111' }}>{p.fiyat}</div>
+                <div className={__si.sYFxUxk}>
                   {p.ozellikler.map((o, j) => (
-                    <div key={j} style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '14px', color: '#555' }}>
-                      <span style={{ color: 'var(--orange)', fontWeight: 700 }}>✓</span> {o}
+                    <div className={__si.spUlyxR} key={j}>
+                      <span className={__si.ssf8IK3}>✓</span> {o}
                     </div>
                   ))}
                 </div>
-                <Link href={isEn?'/en/contact':'/iletisim'} style={{ display: 'block', textAlign: 'center', width: '100%', padding: '12px', borderRadius: '8px', background: p.popular ? 'var(--orange)' : '#f8f7f5', color: p.popular ? '#fff' : '#333', border: p.popular ? 'none' : '1px solid #eee', fontWeight: 700, fontSize: '14px', fontFamily: 'var(--font-body)' }}>{p.btn}</Link>
+                <Link className={__si.s9GOgCn} href={isEn?'/en/contact':'/iletisim'} style={{ borderRadius: '8px', background: p.popular ? 'var(--orange)' : '#f8f7f5', color: p.popular ? '#fff' : '#333', border: p.popular ? 'none' : '1px solid #eee' }}>{p.btn}</Link>
               </div>
             ))}
           </div>
-          <div style={{ background: '#1a1612', borderRadius: '16px', padding: '40px', textAlign: 'center' }}>
-            <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '24px', color: '#fff', marginBottom: '12px' }}>{t.notitle}</h2>
-            <p style={{ color: '#6b6b6b', marginBottom: '24px', maxWidth: '500px', margin: '0 auto 24px' }}>{t.nodesc}</p>
-            <Link href={isEn?'/en/contact':'/iletisim'} style={{ display: 'inline-block', textAlign: 'center', padding: '14px 32px', borderRadius: '8px', background: 'var(--orange)', color: '#fff', fontWeight: 700, fontSize: '16px', fontFamily: 'var(--font-body)' }}>{t.nobtn}</Link>
+          <div className={__si.sZr6bxb}>
+            <h2 className={__si.sfGq7iV}>{t.notitle}</h2>
+            <p className={__si.ssQcNpb}>{t.nodesc}</p>
+            <Link className={__si.sS8DWv6} href={isEn?'/en/contact':'/iletisim'}>{t.nobtn}</Link>
           </div>
         </div>
       </div>

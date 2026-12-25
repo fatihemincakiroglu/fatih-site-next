@@ -1,3 +1,4 @@
+import __si from '../styles/si/pages/kullanim-kosullari.module.css'
 import { useRouter } from 'next/router'
 import Head from 'next/head'
 import Link from 'next/link'
@@ -13,12 +14,12 @@ export default function Page(props) {
         <meta name="description" content={isEn ? 'The terms governing use of this website\'s content, intellectual property, limitation of liability and the conditions for using the free SEO tools.' : 'Sitedeki içeriklerin kullanımı, fikri mülkiyet, sorumluluk sınırları ve ücretsiz araçların kullanım şartlarını düzenleyen kullanım koşulları.'} />
         <link rel="canonical" href={isEn ? 'https://fatihemincakiroglu.com/en/terms' : 'https://fatihemincakiroglu.com/kullanim-kosullari'} />
       </Head>
-      <div style={{ paddingTop: 'var(--nav-h)', minHeight: '100vh', background: '#faf9f7' }}>
-        <div style={{ maxWidth: '780px', margin: '0 auto', padding: '64px 32px 96px' }}>
-          <span style={{ fontSize: '11px', color: 'var(--orange)', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', display: 'block', marginBottom: '12px' }}>
+      <div className={__si.sBFQdb7}>
+        <div className={__si.sZ93fVP}>
+          <span className={__si.s35CxhV}>
             {isEn ? 'TERMS OF SERVICE' : 'KULLANIM KOŞULLARI'}
           </span>
-          <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(28px, 4vw, 40px)', fontWeight: 800, color: '#111', marginBottom: '48px' }}>
+          <h1 className={__si.s8Zfhxz}>
             {isEn ? 'Terms of Service' : 'Kullanım Koşulları'}
           </h1>
           {(isEn ? [
@@ -38,9 +39,9 @@ export default function Page(props) {
             { baslik: '6. Değişiklikler', icerik: 'Bu koşulları dilediğimiz zaman değiştirme hakkını saklı tutarız. Değişikliklerden sonra siteyi kullanmaya devam etmek güncel koşulları kabul etmek anlamına gelir.' },
             { baslik: '7. Uygulanacak Hukuk', icerik: 'Bu koşullar Türkiye Cumhuriyeti hukukuna tabidir. Uyuşmazlıklar İstanbul mahkemelerinde çözüme kavuşturulur.' },
           ]).map((b, i) => (
-            <div key={i} style={{ marginBottom: '32px' }}>
-              <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '18px', fontWeight: 800, color: '#111', marginBottom: '10px' }}>{b.baslik}</h2>
-              <p style={{ fontSize: '15px', color: '#555', lineHeight: 1.8 }}>{b.icerik}</p>
+            <div className={__si.sVzEfv2} key={i}>
+              <h2 className={__si.sSkxl71}>{b.baslik}</h2>
+              <p className={__si.sXU8kxK}>{b.icerik}</p>
             </div>
           ))}
         </div>

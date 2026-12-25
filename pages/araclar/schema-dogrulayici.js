@@ -1,3 +1,4 @@
+import __si from '../../styles/si/pages/araclar/schema-dogrulayici.module.css'
 import { useDeferredValue, useEffect, useMemo, useState } from 'react'
 import Link from 'next/link'
 import { useRouter } from 'next/router'
@@ -166,13 +167,13 @@ export default function SchemaDogrulayici(props) {
   const bulguSatiri = (b, i) => {
     const c = SEVIYE_RENK[b.seviye]
     return (
-      <li key={i} style={{ display: 'flex', gap: '10px', alignItems: 'flex-start', background: c.zemin, borderRadius: '8px', padding: '8px 12px', fontSize: '13.5px', color: '#333', lineHeight: 1.6, overflowWrap: 'anywhere' }}>
-        <span aria-hidden="true" style={{ flexShrink: 0, width: '20px', height: '20px', borderRadius: '50%', background: c.renk, color: '#fff', fontSize: '12px', fontWeight: 800, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', marginTop: '1px' }}>{c.isaret}</span>
-        <span style={{ flex: 1, minWidth: 0 }}>
-          <span style={{ position: 'absolute', width: '1px', height: '1px', overflow: 'hidden', clip: 'rect(0 0 0 0)' }}>{b.seviye === 'hata' ? t('Hata', 'Error') : b.seviye === 'uyari' ? t('Uyarı', 'Warning') : t('Bilgi', 'Info')}. </span>
+      <li className={__si.sS3K8aF} key={i} style={{ background: c.zemin }}>
+        <span className={__si.shb3vWP} aria-hidden="true" style={{ background: c.renk }}>{c.isaret}</span>
+        <span className={__si.si0q38I}>
+          <span className={__si.sfeFxwh} style={{ position: 'absolute' }}>{b.seviye === 'hata' ? t('Hata', 'Error') : b.seviye === 'uyari' ? t('Uyarı', 'Warning') : t('Bilgi', 'Info')}. </span>
           {bulguMetni(b)}
         </span>
-        {b.satir ? <span style={{ flexShrink: 0, fontSize: '11.5px', color: '#777', fontFamily: MONO, whiteSpace: 'nowrap' }}>{t('satır', 'line')} {b.satir}</span> : null}
+        {b.satir ? <span className={__si.smXecVX} style={{ fontFamily: MONO }}>{t('satır', 'line')} {b.satir}</span> : null}
       </li>
     )
   }
@@ -233,11 +234,11 @@ export default function SchemaDogrulayici(props) {
   return (
     <AracSayfa isEn={isEn} yol="/schema-dogrulayici" yolEn="/en/schema-validator" baslik={icerik.baslik} metaBaslik={icerik.metaBaslik} metaDesc={icerik.metaDesc}
       giris={icerik.giris} adimlar={icerik.adimlar} sss={icerik.sss} rehberler={['schema-yapisal-veri', 'teknik-seo', 'yerel-seo']}>
-      <div style={{ display: 'grid', gap: '18px' }}>
+      <div className={__si.sXcGvY7} style={{ display: 'grid' }}>
         <div>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', gap: '10px', flexWrap: 'wrap', marginBottom: '6px' }}>
+          <div className={__si.sYRxdSx}>
             <label htmlFor="sd-kod" style={{ ...F.etiket, marginBottom: 0 }}>{t('JSON-LD, script blokları ya da sayfa kaynağı', 'JSON-LD, script blocks or page source')}</label>
-            <div style={{ display: 'flex', gap: '6px', flexWrap: 'wrap' }}>
+            <div className={__si.sRUwiHs}>
               {ornekDugmeleri.map(([id, ad]) => (
                 <button key={id} type="button" onClick={() => setMetin(ornekler[id])} style={{ ...F.ikincil, padding: '5px 10px', fontSize: '12.5px' }}>{ad}</button>
               ))}
@@ -247,16 +248,16 @@ export default function SchemaDogrulayici(props) {
           <textarea id="sd-kod" value={metin} onChange={e => setMetin(e.target.value)} rows={14} spellCheck={false} autoCapitalize="off" autoCorrect="off"
             placeholder={'<script type="application/ld+json">\n{ "@context": "https://schema.org", "@type": "Organization", ... }\n</script>'}
             style={{ ...F.girdi, fontFamily: MONO, fontSize: '12.5px', lineHeight: 1.55, resize: 'vertical', whiteSpace: 'pre', overflowWrap: 'normal', overflowX: 'auto' }} />
-          <p style={{ color: '#888', fontSize: '12.5px', margin: '6px 0 0' }}>{t('Kod tarayıcınızda doğrulanır, hiçbir yere gönderilmez.', 'The code is validated in your browser and is not sent anywhere.')}</p>
+          <p className={__si.sBK47ii}>{t('Kod tarayıcınızda doğrulanır, hiçbir yere gönderilmez.', 'The code is validated in your browser and is not sent anywhere.')}</p>
         </div>
 
-        <div aria-live="polite" style={{ display: 'grid', gap: '14px' }}>
+        <div className={__si.sFx2w6u} aria-live="polite" style={{ display: 'grid' }}>
           {genelDurum ? (
-            <div style={{ display: 'flex', gap: '14px', alignItems: 'flex-start', background: SEVIYE_RENK[genelDurum].zemin, border: `1px solid ${SEVIYE_RENK[genelDurum].renk}33`, borderRadius: '12px', padding: '14px 16px' }}>
-              <span aria-hidden="true" style={{ flexShrink: 0, width: '32px', height: '32px', borderRadius: '50%', background: SEVIYE_RENK[genelDurum].renk, color: '#fff', fontSize: '16px', fontWeight: 800, display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}>{SEVIYE_RENK[genelDurum].isaret}</span>
-              <div style={{ minWidth: 0 }}>
-                <div style={{ fontFamily: 'var(--font-display)', fontSize: '19px', fontWeight: 800, color: SEVIYE_RENK[genelDurum].renk }}>{genelBaslik[genelDurum]}</div>
-                <p style={{ margin: '4px 0 0', fontSize: '13.5px', color: '#333' }}>
+            <div className={__si.s5999m1} style={{ background: SEVIYE_RENK[genelDurum].zemin, border: `1px solid ${SEVIYE_RENK[genelDurum].renk}33`, borderRadius: '12px' }}>
+              <span className={__si.sgZDx46} aria-hidden="true" style={{ background: SEVIYE_RENK[genelDurum].renk }}>{SEVIYE_RENK[genelDurum].isaret}</span>
+              <div className={__si.sMxKmbZ}>
+                <div className={__si.scvwkFs} style={{ color: SEVIYE_RENK[genelDurum].renk }}>{genelBaslik[genelDurum]}</div>
+                <p className={__si.spwmE4S}>
                   {t(`${o.blok} blok, ${o.varlik} öğe, ${o.hata} hata, ${o.uyari} uyarı.`, `${o.blok} block${o.blok === 1 ? '' : 's'}, ${o.varlik} item${o.varlik === 1 ? '' : 's'}, ${o.hata} error${o.hata === 1 ? '' : 's'}, ${o.uyari} warning${o.uyari === 1 ? '' : 's'}.`)}
                   {o.uygun.length > 0 && <> {t('Zengin sonuç alanları tamam olanlar', 'Rich result fields complete for')}: <strong>{o.uygun.map(kuralAdi).join(', ')}</strong>.</>}
                   {jsonHatasi && <> {t('JSON hatası olan bloklar denetlenemedi.', 'Blocks with JSON errors could not be checked.')}</>}
@@ -264,53 +265,53 @@ export default function SchemaDogrulayici(props) {
               </div>
             </div>
           ) : (
-            <p style={{ color: '#888', fontSize: '13.5px', margin: 0 }}>{t('Doğrulamak için kodu yukarıya yapıştırın ya da bir örnek yükleyin.', 'Paste code above or load a sample to validate it.')}</p>
+            <p className={__si.s3HqnU0}>{t('Doğrulamak için kodu yukarıya yapıştırın ya da bir örnek yükleyin.', 'Paste code above or load a sample to validate it.')}</p>
           )}
 
-          {sonuc.genel.length > 0 && <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: '6px' }}>{sonuc.genel.map(bulguSatiri)}</ul>}
+          {sonuc.genel.length > 0 && <ul className={__si.sGyM0gx} style={{ display: 'grid' }}>{sonuc.genel.map(bulguSatiri)}</ul>}
 
           {sonuc.bloklar.map(b => (
-            <div key={b.no} style={{ display: 'grid', gap: '10px' }}>
+            <div className={__si.sHmiQOe} key={b.no} style={{ display: 'grid' }}>
               {(sonuc.bloklar.length > 1 || sonuc.tur === 'html') && (
-                <h3 style={{ fontSize: '13px', fontWeight: 800, color: '#777', letterSpacing: '1px', textTransform: 'uppercase', margin: '4px 0 0' }}>{t(`Blok ${b.no}`, `Block ${b.no}`)} · {t('satır', 'line')} {b.satir}</h3>
+                <h3 className={__si.sIUIKCw}>{t(`Blok ${b.no}`, `Block ${b.no}`)} · {t('satır', 'line')} {b.satir}</h3>
               )}
-              {b.bos && <ul style={{ listStyle: 'none', margin: 0, padding: 0 }}>{bulguSatiri({ seviye: 'uyari', kod: 'bos-blok' }, 0)}</ul>}
+              {b.bos && <ul className={__si.sVR22wT}>{bulguSatiri({ seviye: 'uyari', kod: 'bos-blok' }, 0)}</ul>}
               {b.hata && (
-                <div role="alert" style={{ border: '1px solid #fecaca', background: '#fef2f2', borderRadius: '10px', padding: '12px 14px', display: 'grid', gap: '8px' }}>
-                  <div style={{ fontSize: '14px', fontWeight: 700, color: '#b91c1c' }}>{t('JSON sözdizimi hatası', 'JSON syntax error')} · {t('satır', 'line')} {b.hata.satir}, {t('sütun', 'column')} {b.hata.sutun}</div>
-                  <div style={{ fontSize: '13.5px', color: '#333', lineHeight: 1.6 }}>{jsonHataMetni(b.hata)}</div>
+                <div className={__si.scDX5Gb} role="alert" style={{ display: 'grid' }}>
+                  <div className={__si.s0t0KwW}>{t('JSON sözdizimi hatası', 'JSON syntax error')} · {t('satır', 'line')} {b.hata.satir}, {t('sütun', 'column')} {b.hata.sutun}</div>
+                  <div className={__si.sxco1sx}>{jsonHataMetni(b.hata)}</div>
                   <pre style={{ ...F.kod, fontSize: '12.5px', padding: '10px 12px', maxHeight: 'none' }}><code>{`${String(b.hata.satir).padStart(4)} | ${b.hata.satirMetni}\n${' '.repeat(7 + Math.max(0, b.hata.sutun - 1))}^`}</code></pre>
                 </div>
               )}
-              {b.uyarilar.length > 0 && <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: '6px' }}>{b.uyarilar.map(bulguSatiri)}</ul>}
+              {b.uyarilar.length > 0 && <ul className={__si.sGyM0gx} style={{ display: 'grid' }}>{b.uyarilar.map(bulguSatiri)}</ul>}
               {b.varliklar.filter(v => v.durum !== 'referans').map((v, i) => {
                 const dr = DURUM_RENK[v.durum]
                 const bulgular = [...v.bulgular].sort((x, y) => SIRA[x.seviye] - SIRA[y.seviye])
                 return (
-                  <div key={i} style={{ border: '1px solid #eee', borderRadius: '12px', background: '#fff', padding: '12px 14px', display: 'grid', gap: '10px' }}>
-                    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px 12px', alignItems: 'center' }}>
-                      <span style={{ fontFamily: MONO, fontSize: '14px', fontWeight: 700, color: '#111' }}>{v.tipler.length ? v.tipler.join(', ') : t('(tür yok)', '(no type)')}</span>
-                      <span style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', background: dr.zemin, color: dr.renk, border: `1px solid ${dr.renk}33`, borderRadius: '999px', padding: '2px 10px', fontSize: '12px', fontWeight: 700 }}>
+                  <div className={__si.sQJVKUg} key={i} style={{ display: 'grid' }}>
+                    <div className={__si.sLe7Fz9}>
+                      <span className={__si.sG9bqgr} style={{ fontFamily: MONO }}>{v.tipler.length ? v.tipler.join(', ') : t('(tür yok)', '(no type)')}</span>
+                      <span className={__si.sef1xN7} style={{ background: dr.zemin, color: dr.renk, border: `1px solid ${dr.renk}33`, borderRadius: '999px' }}>
                         <span aria-hidden="true">{dr.isaret}</span>{durumAdi(v.durum)}
                       </span>
-                      {v.kural && <span style={{ fontSize: '12.5px', color: '#555' }}>{t('Google özelliği', 'Google feature')}: {kuralAdi(v.kural)}</span>}
+                      {v.kural && <span className={__si.sQ3VQ1t}>{t('Google özelliği', 'Google feature')}: {kuralAdi(v.kural)}</span>}
                     </div>
                     {(v.ad || v.yol || v.satir) && (
-                      <div style={{ fontSize: '12.5px', color: '#666', overflowWrap: 'anywhere' }}>
+                      <div className={__si.ssKpdiZ}>
                         {v.ad && <span>{`"${v.ad}"`}</span>}
                         {v.yol && <span style={{ fontFamily: MONO }}>{v.ad ? ' · ' : ''}{v.yol}</span>}
                         {v.satir && <span>{v.ad || v.yol ? ' · ' : ''}{t('satır', 'line')} {v.satir}</span>}
                       </div>
                     )}
                     {v.icTurler.length > 0 && (
-                      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px', alignItems: 'center', fontSize: '12px', color: '#666' }}>
+                      <div className={__si.sQY2SiV}>
                         <span>{t('İç içe türler', 'Nested types')}:</span>
-                        {v.icTurler.map(x => <span key={x} style={{ fontFamily: MONO, background: '#f5f5f4', borderRadius: '999px', padding: '2px 8px', color: '#444' }}>{x}</span>)}
+                        {v.icTurler.map(x => <span className={__si.sZn06DA} key={x} style={{ fontFamily: MONO }}>{x}</span>)}
                       </div>
                     )}
                     {bulgular.length > 0
-                      ? <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: '6px' }}>{bulgular.map(bulguSatiri)}</ul>
-                      : <p style={{ margin: 0, fontSize: '13px', color: '#15803d' }}>{t('Bu öğede sorun bulunmadı.', 'No issues found in this item.')}</p>}
+                      ? <ul className={__si.sGyM0gx} style={{ display: 'grid' }}>{bulgular.map(bulguSatiri)}</ul>
+                      : <p className={__si.saHEu9Y}>{t('Bu öğede sorun bulunmadı.', 'No issues found in this item.')}</p>}
                   </div>
                 )
               })}
@@ -318,9 +319,9 @@ export default function SchemaDogrulayici(props) {
           ))}
         </div>
 
-        <div style={{ background: '#faf9f7', border: '1px solid #f0ece6', borderRadius: '12px', padding: '14px 16px' }}>
-          <h3 style={{ fontSize: '14px', fontWeight: 800, color: '#111', margin: '0 0 6px' }}>{t('Bu araç neyin yerini tutmaz?', 'What this tool does not replace')}</h3>
-          <p style={{ margin: 0, fontSize: '13.5px', color: '#444', lineHeight: 1.7 }}>
+        <div className={__si.sWx0lXt}>
+          <h3 className={__si.sBsX3SS}>{t('Bu araç neyin yerini tutmaz?', 'What this tool does not replace')}</h3>
+          <p className={__si.smvbSxu}>
             {t(
               'Bu araç Google\'ın Zengin Sonuçlar Testi\'nin yerini tutmaz. Google\'ın Kasım 2026 itibarıyla belgelediği zorunlu ve önerilen alanları kontrol eder; ama sayfanızın Googlebot tarafından nasıl işlendiğini, JavaScript ile eklenen şemayı, işaretlemenin sayfada görünen içerikle uyumunu ve yapısal veri politikalarını göremez. Yayından önce ve sonra Google\'ın Zengin Sonuçlar Testi ile, genel schema.org uyumu için Schema Markup Validator ile de kontrol edin.',
               'This tool does not replace Google\'s Rich Results Test. It checks the required and recommended properties Google documents as of November 2026, but it cannot see how Googlebot renders your page, schema added by JavaScript, whether the markup matches the visible content or structured data policy issues. Before and after publishing, also check with Google\'s Rich Results Test, and with the Schema Markup Validator for general schema.org conformance.'
@@ -329,13 +330,13 @@ export default function SchemaDogrulayici(props) {
         </div>
 
         <div>
-          <h3 style={{ fontSize: '14px', fontWeight: 800, color: '#111', margin: '0 0 8px' }}>{t('İlgili araçlar ve yazılar', 'Related tools and articles')}</h3>
-          <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
+          <h3 className={__si.sttxDiR}>{t('İlgili araçlar ve yazılar', 'Related tools and articles')}</h3>
+          <div className={__si.srqgLcr}>
             {ilgili.map(([href, ad]) => (
-              <Link key={href} href={href} style={{ fontSize: '13px', fontWeight: 600, color: 'var(--orange)', border: '1px solid #f3d9c9', background: '#fff', borderRadius: '999px', padding: '6px 12px' }}>{ad} →</Link>
+              <Link className={__si.s2WcH8p} key={href} href={href}>{ad} →</Link>
             ))}
           </div>
-          <p style={{ fontSize: '13px', color: '#555', margin: '10px 0 0', lineHeight: 1.6 }}>{renderInline(t('Bir sayfanın dizine eklenmesini engelleyen sinyalleri görmek için [indekslenebilirlik kontrolünü](/indekslenebilirlik-kontrolu) kullanın.', 'To see the signals that keep a page out of the index, use the [indexability checker](/en/indexability-checker).'))}</p>
+          <p className={__si.sUDwrrk}>{renderInline(t('Bir sayfanın dizine eklenmesini engelleyen sinyalleri görmek için [indekslenebilirlik kontrolünü](/indekslenebilirlik-kontrolu) kullanın.', 'To see the signals that keep a page out of the index, use the [indexability checker](/en/indexability-checker).'))}</p>
         </div>
       </div>
     </AracSayfa>

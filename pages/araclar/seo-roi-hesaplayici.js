@@ -1,3 +1,4 @@
+import __si from '../../styles/si/pages/araclar/seo-roi-hesaplayici.module.css'
 import { useMemo, useState } from 'react'
 import { useRouter } from 'next/router'
 import AracSayfa, { formStil as F } from '../../components/AracSayfa'
@@ -94,13 +95,13 @@ export default function SeoRoiHesaplayici(props) {
   return (
     <AracSayfa isEn={isEn} yol="/seo-roi-hesaplayici" yolEn="/en/seo-roi-calculator" baslik={icerik.baslik} metaBaslik={icerik.metaBaslik} metaDesc={icerik.metaDesc}
       giris={icerik.giris} adimlar={icerik.adimlar} sss={icerik.sss} rehberler={['seo-raporlama', 'icerik-stratejisi', 'teknik-seo']}>
-      <div style={{ display: 'grid', gap: '20px' }}>
-        <div className="roi-girdi" style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: '14px 18px' }}>
+      <div className={__si.sZAcFvi} style={{ display: 'grid' }}>
+        <div className={`roi-girdi ${__si.sJlyLTr}`} style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))' }}>
           {alanlar.map(a => (
             <div key={a.k}>
               <label htmlFor={`roi-${a.k}`} style={F.etiket}>{a.ad}{a.para ? ` (${para})` : ''}</label>
               <input id={`roi-${a.k}`} type="number" inputMode="decimal" min="0" step={a.adim} value={g[a.k]} onChange={degistir(a.k)} style={F.girdi} />
-              {a.not && <div style={{ fontSize: '12px', color: '#888', marginTop: '4px' }}>{a.not}</div>}
+              {a.not && <div className={__si.s9WQ0f2}>{a.not}</div>}
             </div>
           ))}
           <div>
@@ -109,62 +110,62 @@ export default function SeoRoiHesaplayici(props) {
               {PARA_BIRIMLERI.map(p => <option key={p} value={p}>{p === 'TRY' ? 'TL (TRY)' : p}</option>)}
             </select>
           </div>
-          <div style={{ display: 'flex', alignItems: 'flex-end' }}>
+          <div className={__si.sCHTnIe}>
             <button type="button" style={F.ikincil} onClick={() => setG(Object.fromEntries(Object.entries(VARSAYILAN).map(([k, x]) => [k, String(x)])))}>{t('Örnek değerlere dön', 'Reset to sample values')}</button>
           </div>
         </div>
 
-        <div role="note" style={{ background: '#fffbeb', border: '1px solid #fde68a', borderRadius: '10px', padding: '12px 14px', fontSize: '13.5px', color: '#444', lineHeight: 1.6 }}>
-          <strong style={{ color: '#b45309' }}>{t('Tahmindir, garanti değildir.', 'This is an estimate, not a guarantee.')}</strong>{' '}
+        <div className={__si.s3pOjNC} role="note">
+          <strong className={__si.sb9vaqr}>{t('Tahmindir, garanti değildir.', 'This is an estimate, not a guarantee.')}</strong>{' '}
           {t('Sonuçlar yalnızca yukarıda girdiğiniz varsayımlardan hesaplanır; araç hiçbir sektör ortalaması ya da hazır kıyas verisi kullanmaz. Açılıştaki rakamlar yalnızca örnektir. SEO olmasa organik trafiğin mevcut seviyede sabit kalacağı varsayılır.', 'Results are calculated only from the assumptions you enter above; the tool uses no industry averages or benchmark data. The starting figures are just an example. Without SEO, organic traffic is assumed to stay at its current level.')}
         </div>
 
         <div aria-live="polite">
-          <h2 style={{ fontSize: '16px', fontWeight: 800, color: '#111', margin: '0 0 10px' }}>{t(`${r.girdi.ay} aylık tahmini sonuç`, `Estimated result over ${r.girdi.ay} months`)}</h2>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(170px, 1fr))', gap: '10px' }}>
+          <h2 className={__si.sCUJa7n}>{t(`${r.girdi.ay} aylık tahmini sonuç`, `Estimated result over ${r.girdi.ay} months`)}</h2>
+          <div className={__si.sHmiQOe} style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(170px, 1fr))' }}>
             {kartlar.map(k => (
-              <div key={k.ad} style={{ border: '1px solid #eee', borderRadius: '10px', padding: '12px 14px', background: k.vurgu ? '#faf9f7' : '#fff' }}>
-                <div style={{ fontSize: '12px', color: '#777', marginBottom: '4px' }}>{k.ad}</div>
-                <div style={{ fontSize: k.vurgu ? '22px' : '18px', fontWeight: 800, color: k.renk || '#111', fontVariantNumeric: 'tabular-nums', overflowWrap: 'anywhere' }}>{k.deger}</div>
+              <div className={__si.sxE80ZT} key={k.ad} style={{ background: k.vurgu ? '#faf9f7' : '#fff' }}>
+                <div className={__si.sCd1NnA}>{k.ad}</div>
+                <div className={__si.sm0dtoA} style={{ fontSize: k.vurgu ? '22px' : '18px', color: k.renk || '#111' }}>{k.deger}</div>
               </div>
             ))}
           </div>
-          <p style={{ fontSize: '13px', color: '#555', margin: '10px 0 0', lineHeight: 1.6 }}>
+          <p className={__si.sUDwrrk}>
             {t('Dönem sonunda ulaşılan seviye: ayda', 'Level reached at period end:')} <strong>{adet(r.donemSonuAylikEkOturum)}</strong> {t('ek oturum. Aylık maliyet aynı kalırsa dönem sonu aylık net', 'extra sessions per month. If the monthly cost stays the same, monthly net at period end is')} <strong style={{ color: r.donemSonuAylikNet >= 0 ? RENK.arti : RENK.eksi }}>{tutar(r.donemSonuAylikNet)}</strong>.
           </p>
         </div>
 
-        <figure style={{ margin: 0 }}>
-          <figcaption style={{ display: 'flex', gap: '14px', flexWrap: 'wrap', alignItems: 'center', fontSize: '12.5px', color: '#555', marginBottom: '8px' }}>
-            <strong style={{ color: '#111' }}>{t('Aylık ek brüt kâr ve maliyet', 'Monthly extra gross profit and cost')}</strong>
-            <span><span aria-hidden="true" style={{ display: 'inline-block', width: '10px', height: '10px', borderRadius: '2px', background: RENK.brut, marginRight: '5px' }} />{t('Ek brüt kâr', 'Extra gross profit')}</span>
-            <span><span aria-hidden="true" style={{ display: 'inline-block', width: '10px', height: '10px', borderRadius: '2px', background: RENK.maliyet, marginRight: '5px' }} />{t('Maliyet', 'Cost')}</span>
-            {r.geriOdemeAyi && <span><span aria-hidden="true" style={{ display: 'inline-block', width: '10px', height: '2px', background: RENK.arti, marginRight: '5px', verticalAlign: 'middle' }} />{t('Geri ödeme ayı', 'Payback month')}</span>}
+        <figure className={__si.sKgyoNQ}>
+          <figcaption className={__si.sUiNfSj}>
+            <strong className={__si.sxrjmQ0}>{t('Aylık ek brüt kâr ve maliyet', 'Monthly extra gross profit and cost')}</strong>
+            <span><span className={__si.sxtQxOe} aria-hidden="true" style={{ background: RENK.brut }} />{t('Ek brüt kâr', 'Extra gross profit')}</span>
+            <span><span className={__si.sxtQxOe} aria-hidden="true" style={{ background: RENK.maliyet }} />{t('Maliyet', 'Cost')}</span>
+            {r.geriOdemeAyi && <span><span className={__si.sBye7DA} aria-hidden="true" style={{ background: RENK.arti }} />{t('Geri ödeme ayı', 'Payback month')}</span>}
           </figcaption>
-          <div aria-hidden="true" style={{ border: '1px solid #eee', borderRadius: '10px', padding: '14px 12px 8px', overflowX: 'auto' }}>
-            <div style={{ display: 'flex', alignItems: 'flex-end', gap: r.aylar.length > 24 ? '2px' : '6px', height: '180px', minWidth: `${r.aylar.length * (r.aylar.length > 24 ? 10 : 22)}px` }}>
+          <div className={__si.scB5x4J} aria-hidden="true">
+            <div className={__si.sGSawnF} style={{ gap: r.aylar.length > 24 ? '2px' : '6px', minWidth: `${r.aylar.length * (r.aylar.length > 24 ? 10 : 22)}px` }}>
               {r.aylar.map(a => (
-                <div key={a.ay} title={`${t('Ay', 'Month')} ${a.ay}: ${tutar(a.ekBrut)} / ${tutar(a.maliyet)}`}
-                  style={{ flex: 1, height: '100%', display: 'flex', alignItems: 'flex-end', gap: '1px', borderBottom: a.ay === r.geriOdemeAyi ? `3px solid ${RENK.arti}` : '3px solid transparent' }}>
-                  <div style={{ flex: 1, height: `${(a.ekBrut / enBuyuk) * 100}%`, minHeight: a.ekBrut > 0 ? '1px' : 0, background: RENK.brut, borderRadius: '2px 2px 0 0' }} />
-                  <div style={{ flex: 1, height: `${(a.maliyet / enBuyuk) * 100}%`, minHeight: a.maliyet > 0 ? '1px' : 0, background: RENK.maliyet, borderRadius: '2px 2px 0 0' }} />
+                <div className={__si.sDztN1x} key={a.ay} title={`${t('Ay', 'Month')} ${a.ay}: ${tutar(a.ekBrut)} / ${tutar(a.maliyet)}`}
+                  style={{ borderBottom: a.ay === r.geriOdemeAyi ? `3px solid ${RENK.arti}` : '3px solid transparent' }}>
+                  <div className={__si.sA5TAgw} style={{ height: `${(a.ekBrut / enBuyuk) * 100}%`, minHeight: a.ekBrut > 0 ? '1px' : 0, background: RENK.brut }} />
+                  <div className={__si.sA5TAgw} style={{ height: `${(a.maliyet / enBuyuk) * 100}%`, minHeight: a.maliyet > 0 ? '1px' : 0, background: RENK.maliyet }} />
                 </div>
               ))}
             </div>
-            <div style={{ display: 'flex', gap: r.aylar.length > 24 ? '2px' : '6px', minWidth: `${r.aylar.length * (r.aylar.length > 24 ? 10 : 22)}px`, marginTop: '4px' }}>
+            <div className={__si.shpfr3g} style={{ gap: r.aylar.length > 24 ? '2px' : '6px', minWidth: `${r.aylar.length * (r.aylar.length > 24 ? 10 : 22)}px` }}>
               {r.aylar.map(a => (
-                <div key={a.ay} style={{ flex: 1, textAlign: 'center', fontSize: '10.5px', color: '#888' }}>{a.ay === 1 || a.ay % etiketAraligi === 0 ? a.ay : ''}</div>
+                <div className={__si.s24hfhQ} key={a.ay}>{a.ay === 1 || a.ay % etiketAraligi === 0 ? a.ay : ''}</div>
               ))}
             </div>
           </div>
         </figure>
 
         <div>
-          <h2 style={{ fontSize: '16px', fontWeight: 800, color: '#111', margin: '0 0 10px' }}>{t('Ay ay tablo', 'Month by month')}</h2>
-          <div style={{ overflowX: 'auto', border: '1px solid #eee', borderRadius: '10px', maxHeight: '460px', overflowY: 'auto' }}>
-            <table style={{ borderCollapse: 'collapse', width: '100%', fontSize: '13px', minWidth: '720px' }}>
+          <h2 className={__si.sCUJa7n}>{t('Ay ay tablo', 'Month by month')}</h2>
+          <div className={__si.slidFtw}>
+            <table className={__si.sWU3gV6}>
               <thead>
-                <tr style={{ background: '#faf9f7', position: 'sticky', top: 0 }}>
+                <tr className={__si.syWYwmZ} style={{ position: 'sticky', top: 0 }}>
                   {[t('Ay', 'Month'), t('Ek oturum', 'Extra sessions'), t('Ek dönüşüm', 'Extra conv.'), t('Ek gelir', 'Extra revenue'), t('Ek brüt kâr', 'Extra gross profit'), t('Maliyet', 'Cost'), t('Kümülatif net', 'Cumulative net')].map((b, i) => (
                     <th key={b} scope="col" style={{ ...hucre, textAlign: i ? 'right' : 'left', fontWeight: 700, borderBottom: '1px solid #eee', background: '#faf9f7' }}>{b}</th>
                   ))}
@@ -184,7 +185,7 @@ export default function SeoRoiHesaplayici(props) {
                 ))}
               </tbody>
               <tfoot>
-                <tr style={{ background: '#faf9f7' }}>
+                <tr className={__si.syWYwmZ}>
                   <th scope="row" style={{ ...hucre, textAlign: 'left' }}>{t('Toplam', 'Total')}</th>
                   <td style={{ ...hucre, fontWeight: 700 }}>{adet(r.toplam.ekOturum)}</td>
                   <td style={{ ...hucre, fontWeight: 700 }}>{adet(r.toplam.ekDonusum, 1)}</td>
@@ -196,7 +197,7 @@ export default function SeoRoiHesaplayici(props) {
               </tfoot>
             </table>
           </div>
-          <p style={{ fontSize: '12.5px', color: '#666', margin: '8px 0 0', lineHeight: 1.6 }}>
+          <p className={__si.sOtOP1d}>
             {t('ROI = (toplam ek brüt kâr - toplam maliyet) / toplam maliyet. Geri ödeme ayı, kümülatif ek brüt kârın kümülatif maliyete ilk ulaştığı aydır.', 'ROI = (total extra gross profit - total cost) / total cost. The payback month is the first month in which cumulative extra gross profit reaches cumulative cost.')}
           </p>
         </div>

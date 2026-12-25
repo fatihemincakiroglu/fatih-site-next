@@ -1,3 +1,4 @@
+import __si from '../../styles/si/pages/araclar/hreflang-olusturucu.module.css'
 import { useMemo, useState } from 'react'
 import { useRouter } from 'next/router'
 import AracSayfa, { formStil as F } from '../../components/AracSayfa'
@@ -105,7 +106,7 @@ export default function HreflangOlusturucu(props) {
   return (
     <AracSayfa isEn={isEn} yol="/hreflang-olusturucu" yolEn="/en/hreflang-generator" baslik={icerik.baslik} metaBaslik={icerik.metaBaslik} metaDesc={icerik.metaDesc}
       giris={icerik.giris} adimlar={icerik.adimlar} sss={icerik.sss} rehberler={['teknik-seo', 'site-tasima-seo', 'e-ticaret-seo']}>
-      <div style={{ display: 'grid', gap: '16px' }}>
+      <div className={__si.sxzz4Rd} style={{ display: 'grid' }}>
         <div>
           <label htmlFor="hl-sutun" style={F.etiket}>{t('Dil kodları (sütun sırasıyla)', 'Language codes (in column order)')}</label>
           <input id="hl-sutun" value={sutunMetni} onChange={e => setSutunMetni(e.target.value)} spellCheck={false} style={{ ...F.girdi, fontFamily: 'ui-monospace, Menlo, Consolas, monospace' }} />
@@ -117,18 +118,18 @@ export default function HreflangOlusturucu(props) {
         </div>
 
         {analiz.hatalar.length > 0 && (
-          <div role="alert" style={{ background: '#fef2f2', border: '1px solid #fecaca', borderRadius: '10px', padding: '12px 14px' }}>
-            <div style={{ fontWeight: 800, color: '#b91c1c', fontSize: '14px', marginBottom: '6px' }}>{t('Düzeltilmesi gerekenler', 'Fix these first')} ({analiz.hatalar.length})</div>
-            <ul style={{ margin: 0, paddingLeft: '18px', fontSize: '13.5px', color: '#444', lineHeight: 1.7 }}>{analiz.hatalar.map((h, i) => <li key={i}>{hataMetni(h)}</li>)}</ul>
+          <div className={__si.s75W6nV} role="alert">
+            <div className={__si.s0R4ySx}>{t('Düzeltilmesi gerekenler', 'Fix these first')} ({analiz.hatalar.length})</div>
+            <ul className={__si.sxDxo7d}>{analiz.hatalar.map((h, i) => <li key={i}>{hataMetni(h)}</li>)}</ul>
           </div>
         )}
         {analiz.uyarilar.length > 0 && (
-          <div style={{ background: '#fffbeb', border: '1px solid #fde68a', borderRadius: '10px', padding: '12px 14px' }}>
-            <ul style={{ margin: 0, paddingLeft: '18px', fontSize: '13.5px', color: '#444', lineHeight: 1.7 }}>{analiz.uyarilar.map((u, i) => <li key={i}>{uyariMetni(u)}</li>)}</ul>
+          <div className={__si.sBGdHHr}>
+            <ul className={__si.sxDxo7d}>{analiz.uyarilar.map((u, i) => <li key={i}>{uyariMetni(u)}</li>)}</ul>
           </div>
         )}
 
-        <div role="radiogroup" aria-label={t('Çıktı biçimi', 'Output format')} style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
+        <div className={__si.srqgLcr} role="radiogroup" aria-label={t('Çıktı biçimi', 'Output format')}>
           {FORMATLAR.map(f => (
             <button key={f.id} type="button" role="radio" aria-checked={format === f.id} onClick={() => setFormat(f.id)}
               style={{ ...F.ikincil, ...(format === f.id ? { background: 'var(--orange)', color: '#fff', borderColor: 'var(--orange)' } : {}) }}>
@@ -139,7 +140,7 @@ export default function HreflangOlusturucu(props) {
 
         <div>
           <pre style={F.kod} aria-label={t('Oluşturulan kod', 'Generated code')}>{cikti || t('// Önce yukarıdaki hataları düzeltin.', '// Fix the errors above first.')}</pre>
-          <div style={{ display: 'flex', gap: '8px', marginTop: '10px', flexWrap: 'wrap' }}>
+          <div className={__si.ss1jr6R}>
             <button type="button" onClick={kopyala} disabled={!cikti} style={F.buton}>{kopyalandi ? t('Kopyalandı ✓', 'Copied ✓') : t('Kopyala', 'Copy')}</button>
             <button type="button" onClick={indir} disabled={!cikti} style={F.ikincil}>{t('İndir', 'Download')} ({dosyaAdi})</button>
           </div>

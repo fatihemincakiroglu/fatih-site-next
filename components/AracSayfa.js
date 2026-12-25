@@ -1,3 +1,4 @@
+import __si from '../styles/si/components/AracSayfa.module.css'
 import Head from 'next/head'
 import Link from 'next/link'
 import IlgiliRehberler from './IlgiliRehberler'
@@ -51,28 +52,28 @@ export default function AracSayfa({ isEn, yol, yolEn, baslik, metaBaslik, metaDe
         <link rel="canonical" href={canonical} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       </Head>
-      <div style={{ paddingTop: 'var(--nav-h)', minHeight: '100vh', background: '#f8f7f5' }}>
-        <nav aria-label="breadcrumb" style={{ background: '#faf9f7', borderBottom: '1px solid #ede8e0', padding: '10px 16px' }}>
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', display: 'flex', gap: '6px', flexWrap: 'wrap', fontSize: '13px' }}>
-            <Link href={isEn ? '/en' : '/'} style={{ color: '#aaa' }}>{isEn ? 'Home' : 'Ana Sayfa'}</Link>
-            <span style={{ color: '#ccc' }}>›</span>
-            <Link href={isEn ? '/en/tools' : '/araclar'} style={{ color: '#aaa' }}>{isEn ? 'Tools' : 'Araçlar'}</Link>
-            <span style={{ color: '#ccc' }}>›</span>
-            <span style={{ color: '#555' }} aria-current="page">{baslik}</span>
+      <div className={__si.s6XCpt9}>
+        <nav className={__si.s41ibU1} aria-label="breadcrumb">
+          <div className={__si.s13NCN3}>
+            <Link className={__si.sFWNWj3} href={isEn ? '/en' : '/'}>{isEn ? 'Home' : 'Ana Sayfa'}</Link>
+            <span className={__si.swK1RP6}>›</span>
+            <Link className={__si.sFWNWj3} href={isEn ? '/en/tools' : '/araclar'}>{isEn ? 'Tools' : 'Araçlar'}</Link>
+            <span className={__si.swK1RP6}>›</span>
+            <span className={__si.sVra9rT} aria-current="page">{baslik}</span>
           </div>
         </nav>
 
-        <header style={{ background: '#fff', borderBottom: '1px solid #eee', padding: '40px 16px 32px' }}>
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto' }}>
-            <span style={{ fontSize: '11px', color: 'var(--orange)', fontWeight: 800, letterSpacing: '2px', textTransform: 'uppercase', display: 'block', marginBottom: '10px' }}>
+        <header className={__si.sMuhIOx}>
+          <div className={__si.swj1Pn6}>
+            <span className={__si.sZqNsvF}>
               {isEn ? 'FREE TOOL' : 'ÜCRETSİZ ARAÇ'}
             </span>
-            <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(28px, 4.5vw, 44px)', fontWeight: 800, color: '#111', lineHeight: 1.15, marginBottom: '12px' }}>{baslik}</h1>
-            <p style={{ color: '#666', fontSize: '16px', lineHeight: 1.7, maxWidth: '760px', margin: 0 }}>{renderInline(giris)}</p>
+            <h1 className={__si.sgpBGgA}>{baslik}</h1>
+            <p className={__si.s4A1XUG}>{renderInline(giris)}</p>
           </div>
         </header>
 
-        <main style={{ maxWidth: 'var(--max-w)', margin: '0 auto', padding: '28px 16px 32px', display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: '20px' }}>
+        <main className={__si.sJsX1KA} style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)' }}>
           {/* dangerouslySetInnerHTML: tırnaklar sunucu HTML'inde kaçışlanınca hidrasyon uyuşmazlığı olmasın */}
           <style dangerouslySetInnerHTML={{ __html: ARAC_KUTU_CSS }} />
           <section className="arac-kutu" style={kutu} aria-label={baslik}>{children}</section>
@@ -80,8 +81,8 @@ export default function AracSayfa({ isEn, yol, yolEn, baslik, metaBaslik, metaDe
           {adimlar.length > 0 && (
             <section style={kutu}>
               <h2 style={h2}>{isEn ? 'How to use it' : 'Nasıl kullanılır?'}</h2>
-              <ol style={{ margin: 0, paddingLeft: '22px', color: '#555', fontSize: '15px', lineHeight: 1.8 }}>
-                {adimlar.map((a, i) => <li key={i} style={{ marginBottom: '6px' }}>{renderInline(a)}</li>)}
+              <ol className={__si.s1VwArZ}>
+                {adimlar.map((a, i) => <li className={__si.s57EwaZ} key={i}>{renderInline(a)}</li>)}
               </ol>
             </section>
           )}
@@ -90,9 +91,9 @@ export default function AracSayfa({ isEn, yol, yolEn, baslik, metaBaslik, metaDe
             <section style={kutu}>
               <h2 style={h2}>{isEn ? 'Frequently Asked Questions' : 'Sıkça Sorulan Sorular'}</h2>
               {sss.map((f, i) => (
-                <div key={i} style={{ borderTop: i ? '1px solid #f0ece6' : 'none', padding: '14px 0' }}>
-                  <h3 style={{ fontSize: '16px', fontWeight: 700, color: '#111', marginBottom: '6px' }}>{f.s}</h3>
-                  <p style={{ color: '#555', fontSize: '15px', lineHeight: 1.8, margin: 0 }}>{renderInline(f.c)}</p>
+                <div className={__si.sEVJjRi} key={i} style={{ borderTop: i ? '1px solid #f0ece6' : 'none' }}>
+                  <h3 className={__si.sJzMV1G}>{f.s}</h3>
+                  <p className={__si.sd7ZTSZ}>{renderInline(f.c)}</p>
                 </div>
               ))}
             </section>

@@ -1,3 +1,4 @@
+import __si from '../../styles/si/pages/araclar/og-onizleme.module.css'
 import { useMemo, useState } from 'react'
 import { useRouter } from 'next/router'
 import AracSayfa, { formStil as F } from '../../components/AracSayfa'
@@ -36,8 +37,8 @@ function Gorsel({ src, oran = '1.91 / 1', yok, yuklenemedi, stil = {} }) {
 
 function Onizleme({ ad, children }) {
   return (
-    <figure style={{ margin: 0, minWidth: 0 }}>
-      <figcaption style={{ fontSize: '12.5px', fontWeight: 700, color: '#555', marginBottom: '8px' }}>{ad}</figcaption>
+    <figure className={__si.s5lLayE}>
+      <figcaption className={__si.sWagjvJ}>{ad}</figcaption>
       {children}
     </figure>
   )
@@ -194,8 +195,8 @@ export default function OgOnizleme(props) {
   return (
     <AracSayfa isEn={isEn} yol="/og-onizleme" yolEn="/en/og-preview" baslik={icerik.baslik} metaBaslik={icerik.metaBaslik} metaDesc={icerik.metaDesc}
       giris={icerik.giris} adimlar={icerik.adimlar} sss={icerik.sss} rehberler={['schema-yapisal-veri', 'teknik-seo', 'icerik-stratejisi']}>
-      <div style={{ display: 'grid', gap: '18px' }}>
-        <div role="radiogroup" aria-label={t('Giriş yöntemi', 'Input method')} style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
+      <div className={__si.sXcGvY7} style={{ display: 'grid' }}>
+        <div className={__si.srqgLcr} role="radiogroup" aria-label={t('Giriş yöntemi', 'Input method')}>
           {[['url', t('URL\'den getir', 'Fetch from URL')], ['html', t('HTML yapıştır', 'Paste HTML')]].map(([id, ad]) => (
             <button key={id} type="button" role="radio" aria-checked={mod === id} onClick={() => setMod(id)}
               style={{ ...F.ikincil, ...(mod === id ? { background: 'var(--orange)', color: '#fff', borderColor: 'var(--orange)' } : {}) }}>{ad}</button>
@@ -205,17 +206,17 @@ export default function OgOnizleme(props) {
         {mod === 'url' ? (
           <div>
             <label htmlFor="og-url" style={F.etiket}>{t('Sayfa adresi', 'Page address')}</label>
-            <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
+            <div className={__si.srqgLcr}>
               <input id="og-url" value={url} onChange={ev => setUrl(ev.target.value)} onKeyDown={ev => { if (ev.key === 'Enter') getir() }}
                 placeholder="https://www.ornek.com/sayfa" inputMode="url" style={{ ...F.girdi, flex: '1 1 260px', width: 'auto' }} />
               <button type="button" onClick={getir} style={F.buton} disabled={getirDurum?.yukleniyor}>{getirDurum?.yukleniyor ? t('Getiriliyor…', 'Fetching…') : t('Getir', 'Fetch')}</button>
             </div>
-            {getirDurum?.hata && <p role="alert" style={{ color: '#b91c1c', fontSize: '13px', margin: '6px 0 0', overflowWrap: 'anywhere' }}>{getirDurum.hata}</p>}
-            {getirDurum?.bilgi && <p role="status" style={{ color: '#15803d', fontSize: '13px', margin: '6px 0 0', overflowWrap: 'anywhere' }}>{getirDurum.bilgi}</p>}
-            {ornekMi && <p style={{ color: '#888', fontSize: '13px', margin: '6px 0 0' }}>{t('Aşağıda örnek bir sayfanın sonucu gösteriliyor. Kendi adresinizi yazıp Getir\'e basın.', 'Below is the result for a sample page. Enter your own address and press Fetch.')}</p>}
+            {getirDurum?.hata && <p className={__si.sxuhf5z} role="alert">{getirDurum.hata}</p>}
+            {getirDurum?.bilgi && <p className={__si.sZxY9Pd} role="status">{getirDurum.bilgi}</p>}
+            {ornekMi && <p className={__si.s8Jco55}>{t('Aşağıda örnek bir sayfanın sonucu gösteriliyor. Kendi adresinizi yazıp Getir\'e basın.', 'Below is the result for a sample page. Enter your own address and press Fetch.')}</p>}
           </div>
         ) : (
-          <div style={{ display: 'grid', gap: '12px' }}>
+          <div className={__si.szmix9B} style={{ display: 'grid' }}>
             <div>
               <label htmlFor="og-html" style={F.etiket}>{t('Sayfanın HTML kodu (en azından <head> bölümü)', 'Page HTML (at least the <head> section)')}</label>
               <textarea id="og-html" value={html} onChange={ev => setHtml(ev.target.value)} spellCheck={false} rows={12}
@@ -225,45 +226,45 @@ export default function OgOnizleme(props) {
               <label htmlFor="og-html-url" style={F.etiket}>{t('Sayfa adresi (göreli adresleri çözmek için, isteğe bağlı)', 'Page address (to resolve relative URLs, optional)')}</label>
               <input id="og-html-url" value={htmlUrl} onChange={ev => setHtmlUrl(ev.target.value)} placeholder="https://www.ornek.com/sayfa" style={F.girdi} />
             </div>
-            <p style={{ color: '#888', fontSize: '12.5px', margin: 0 }}>{t('Yapıştırılan kod yalnızca tarayıcınızda işlenir, sunucuya gönderilmez. Görseller ise önizleme için doğrudan kendi adreslerinden yüklenir.', 'Pasted code is processed only in your browser and is not sent to the server. Images are loaded directly from their own addresses for the preview.')}</p>
+            <p className={__si.sWkxgA2}>{t('Yapıştırılan kod yalnızca tarayıcınızda işlenir, sunucuya gönderilmez. Görseller ise önizleme için doğrudan kendi adreslerinden yüklenir.', 'Pasted code is processed only in your browser and is not sent to the server. Images are loaded directly from their own addresses for the preview.')}</p>
           </div>
         )}
 
         <div aria-live="polite">
-          <h2 style={{ fontSize: '16px', fontWeight: 800, color: '#111', margin: '0 0 4px' }}>{t('Önizlemeler', 'Previews')}{ornekMi ? t(' (örnek)', ' (sample)') : ''}</h2>
-          <p style={{ color: '#888', fontSize: '12.5px', margin: '0 0 14px' }}>{t('Temsilîdir: platform arayüzleri ve kesme noktaları cihaza ve sürüme göre değişir, karakter sınırları yaklaşıktır.', 'Illustrative only: platform layouts and cut-off points vary by device and version, and character limits are approximate.')}</p>
+          <h2 className={__si.srBhjtu}>{t('Önizlemeler', 'Previews')}{ornekMi ? t(' (örnek)', ' (sample)') : ''}</h2>
+          <p className={__si.s9dbAYN}>{t('Temsilîdir: platform arayüzleri ve kesme noktaları cihaza ve sürüme göre değişir, karakter sınırları yaklaşıktır.', 'Illustrative only: platform layouts and cut-off points vary by device and version, and character limits are approximate.')}</p>
 
-          <div className="og-izgara" style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: '22px' }}>
+          <div className={`og-izgara ${__si.sTQa0Ji}`} style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))' }}>
             <Onizleme ad="WhatsApp">
-              <div style={{ background: '#efeae2', borderRadius: '12px', padding: '16px 14px', fontFamily: SISTEM_FONT }}>
-                <div style={{ background: '#d9fdd3', borderRadius: '8px', padding: '4px', maxWidth: '330px', marginLeft: 'auto', boxShadow: '0 1px 0.5px rgba(11,20,26,.13)' }}>
-                  <div style={{ background: 'rgba(11,20,26,0.05)', borderRadius: '6px', overflow: 'hidden' }}>
+              <div className={__si.sUS5Fg3} style={{ fontFamily: SISTEM_FONT }}>
+                <div className={__si.sxYFMln}>
+                  <div className={__si.sRBKj1l}>
                     <Gorsel key={e.og.gorsel} src={e.og.gorsel} {...gorselYazi} />
-                    <div style={{ padding: '6px 8px 8px' }}>
+                    <div className={__si.sxixvc7}>
                       <div style={{ ...satirKes(2), fontSize: '13.5px', fontWeight: 600, color: '#111b21', lineHeight: 1.35 }}>{kisalt(ogBaslik, L.whatsapp.baslik)}</div>
                       {e.og.aciklama && <div style={{ ...satirKes(2), fontSize: '12.5px', color: '#667781', lineHeight: 1.35, marginTop: '2px' }}>{kisalt(e.og.aciklama, L.whatsapp.aciklama)}</div>}
-                      <div style={{ fontSize: '12px', color: '#8696a0', marginTop: '3px' }}>{alan}</div>
+                      <div className={__si.sYqA8sd}>{alan}</div>
                     </div>
                   </div>
-                  <div style={{ padding: '6px 4px 0', fontSize: '13.5px', color: '#027eb5', overflowWrap: 'anywhere' }}>{sayfaUrl || `https://${alan}`}</div>
-                  <div style={{ textAlign: 'right', fontSize: '11px', color: '#667781', padding: '0 4px 2px' }}>12:00 ✓✓</div>
+                  <div className={__si.svVWv3H}>{sayfaUrl || `https://${alan}`}</div>
+                  <div className={__si.sMnQOpf}>12:00 ✓✓</div>
                 </div>
               </div>
             </Onizleme>
 
             <Onizleme ad="LinkedIn">
-              <div style={{ background: '#fff', border: '1px solid #e0dfdc', borderRadius: '10px', overflow: 'hidden', fontFamily: SISTEM_FONT }}>
-                <div style={{ display: 'flex', gap: '8px', alignItems: 'center', padding: '12px 14px 10px' }}>
-                  <span aria-hidden="true" style={{ width: '40px', height: '40px', borderRadius: '50%', background: '#dbe7f0', flexShrink: 0 }} />
-                  <div style={{ lineHeight: 1.3 }}>
-                    <div style={{ fontSize: '14px', fontWeight: 600, color: 'rgba(0,0,0,.9)' }}>{t('Ad Soyad', 'Jane Doe')}</div>
-                    <div style={{ fontSize: '12px', color: 'rgba(0,0,0,.6)' }}>{t('1 sa', '1h')} · 🌐</div>
+              <div className={__si.sTVBI2o} style={{ fontFamily: SISTEM_FONT }}>
+                <div className={__si.sSbWcb8}>
+                  <span className={__si.sejQo28} aria-hidden="true" />
+                  <div className={__si.sSEzfIl}>
+                    <div className={__si.spVH1ri}>{t('Ad Soyad', 'Jane Doe')}</div>
+                    <div className={__si.s0RQhCw}>{t('1 sa', '1h')} · 🌐</div>
                   </div>
                 </div>
                 <Gorsel key={e.og.gorsel} src={e.og.gorsel} {...gorselYazi} />
-                <div style={{ background: '#eef3f8', padding: '10px 14px' }}>
+                <div className={__si.sx6frWZ}>
                   <div style={{ ...satirKes(2), fontSize: '14px', fontWeight: 600, color: 'rgba(0,0,0,.9)', lineHeight: 1.35 }}>{kisalt(ogBaslik, L.linkedin.baslik)}</div>
-                  <div style={{ fontSize: '12px', color: 'rgba(0,0,0,.6)', marginTop: '2px' }}>{alan}</div>
+                  <div className={__si.sxPnLTE}>{alan}</div>
                 </div>
               </div>
             </Onizleme>
@@ -272,33 +273,33 @@ export default function OgOnizleme(props) {
               <div style={{ fontFamily: SISTEM_FONT }}>
                 {e.x.kart === 'buyuk' ? (
                   <>
-                    <div style={{ position: 'relative', border: '1px solid #cfd9de', borderRadius: '16px', overflow: 'hidden' }}>
+                    <div className={__si.sRrxG4e} style={{ position: 'relative' }}>
                       <Gorsel key={e.x.gorsel} src={e.x.gorsel} {...gorselYazi} />
-                      <span style={{ position: 'absolute', left: '12px', bottom: '12px', maxWidth: 'calc(100% - 24px)', background: 'rgba(0,0,0,0.77)', color: '#fff', fontSize: '13px', padding: '2px 6px', borderRadius: '4px', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{kisalt(e.x.baslik || alan, L.x.baslik)}</span>
+                      <span className={__si.sx59cnS} style={{ position: 'absolute' }}>{kisalt(e.x.baslik || alan, L.x.baslik)}</span>
                     </div>
-                    <div style={{ fontSize: '13px', color: '#536471', marginTop: '4px' }}>{t(`${alan} adresinden`, `From ${alan}`)}</div>
+                    <div className={__si.ss1wKTw}>{t(`${alan} adresinden`, `From ${alan}`)}</div>
                   </>
                 ) : (
-                  <div style={{ display: 'flex', border: '1px solid #cfd9de', borderRadius: '16px', overflow: 'hidden', minHeight: '120px' }}>
-                    <div style={{ width: '120px', flexShrink: 0, borderRight: '1px solid #cfd9de' }}>
+                  <div className={__si.swh34BQ}>
+                    <div className={__si.sKobsrq}>
                       <Gorsel key={e.x.gorsel} src={e.x.gorsel} oran="1 / 1" {...gorselYazi} stil={{ height: '100%' }} />
                     </div>
-                    <div style={{ padding: '10px 12px', minWidth: 0, display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: '2px' }}>
-                      <div style={{ fontSize: '14px', color: '#536471' }}>{alan}</div>
+                    <div className={__si.sVGqrL7}>
+                      <div className={__si.sGXjCwb}>{alan}</div>
                       <div style={{ ...satirKes(1), fontSize: '14px', color: '#0f1419' }}>{kisalt(e.x.baslik || alan, L.x.baslik)}</div>
                       {e.x.aciklama && <div style={{ ...satirKes(2), fontSize: '14px', color: '#536471', lineHeight: 1.35 }}>{kisalt(e.x.aciklama, L.x.aciklama)}</div>}
                     </div>
                   </div>
                 )}
-                {!v.twitter.card && <div style={{ fontSize: '12px', color: '#b45309', marginTop: '6px' }}>{t('twitter:card olmadığı için X\'in nasıl bir kart göstereceği belirsiz; burada küçük kart varsayıldı.', 'Without twitter:card the card X shows is uncertain; a small card is assumed here.')}</div>}
+                {!v.twitter.card && <div className={__si.svDdl7K}>{t('twitter:card olmadığı için X\'in nasıl bir kart göstereceği belirsiz; burada küçük kart varsayıldı.', 'Without twitter:card the card X shows is uncertain; a small card is assumed here.')}</div>}
               </div>
             </Onizleme>
 
             <Onizleme ad="Facebook">
-              <div style={{ border: '1px solid #dddfe2', borderRadius: '8px', overflow: 'hidden', fontFamily: SISTEM_FONT, background: '#fff' }}>
+              <div className={__si.seVvSit} style={{ fontFamily: SISTEM_FONT }}>
                 <Gorsel key={e.og.gorsel} src={e.og.gorsel} {...gorselYazi} />
-                <div style={{ background: '#f0f2f5', padding: '10px 12px', borderTop: '1px solid #dddfe2' }}>
-                  <div style={{ fontSize: '12px', color: '#65676b', textTransform: 'uppercase', letterSpacing: '0.2px' }}>{alan}</div>
+                <div className={__si.s7vlJai}>
+                  <div className={__si.sQ8QBQj}>{alan}</div>
                   <div style={{ ...satirKes(2), fontSize: '16px', fontWeight: 600, color: '#050505', lineHeight: 1.3, margin: '3px 0 2px' }}>{kisalt(ogBaslik, L.facebook.baslik)}</div>
                   {e.og.aciklama && <div style={{ ...satirKes(1), fontSize: '14px', color: '#65676b' }}>{kisalt(e.og.aciklama, L.facebook.aciklama)}</div>}
                 </div>
@@ -306,54 +307,54 @@ export default function OgOnizleme(props) {
             </Onizleme>
           </div>
 
-          <div style={{ marginTop: '22px' }}>
+          <div className={__si.sx8b39J}>
             <Onizleme ad={t('Google (masaüstü, yaklaşık)', 'Google (desktop, approximate)')}>
-              <div style={{ background: '#fff', border: '1px solid #e5e5e5', borderRadius: '12px', padding: '18px 20px', maxWidth: '652px', fontFamily: 'Arial, sans-serif' }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '6px' }}>
-                  <span aria-hidden="true" style={{ width: '26px', height: '26px', borderRadius: '50%', background: '#f1f3f4', border: '1px solid #e5e5e5', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '12px', color: '#5f6368', flexShrink: 0 }}>{(alan[0] || '•').toUpperCase()}</span>
-                  <div style={{ minWidth: 0, lineHeight: 1.3 }}>
-                    <div style={{ fontSize: '14px', color: '#202124', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{v.og.siteName || alan}</div>
-                    <div style={{ fontSize: '12px', color: '#4d5156', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>https://{alan}{yolParcalari.map(p => ` › ${p}`).join('')}</div>
+              <div className={__si.smt6GxQ}>
+                <div className={__si.srktaOx}>
+                  <span className={__si.suOTxKN} aria-hidden="true">{(alan[0] || '•').toUpperCase()}</span>
+                  <div className={__si.sFfYtva}>
+                    <div className={__si.snvGUuy}>{v.og.siteName || alan}</div>
+                    <div className={__si.s4khDfz}>https://{alan}{yolParcalari.map(p => ` › ${p}`).join('')}</div>
                   </div>
                 </div>
-                <div style={{ fontSize: '20px', lineHeight: 1.3, color: '#1a0dab', marginBottom: '4px', overflowWrap: 'anywhere' }}>{kisalt(e.google.baslik, L.google.baslik) || t('(başlık yok)', '(no title)')}</div>
-                <div style={{ fontSize: '14px', lineHeight: 1.58, color: '#4d5156', overflowWrap: 'anywhere' }}>{kisalt(e.google.aciklama, L.google.aciklama) || t('(açıklama yok, Google sayfa içeriğinden bir parça gösterir)', '(no description; Google shows a passage from the page)')}</div>
+                <div className={__si.sdSauDd}>{kisalt(e.google.baslik, L.google.baslik) || t('(başlık yok)', '(no title)')}</div>
+                <div className={__si.sqpVARY}>{kisalt(e.google.aciklama, L.google.aciklama) || t('(açıklama yok, Google sayfa içeriğinden bir parça gösterir)', '(no description; Google shows a passage from the page)')}</div>
               </div>
             </Onizleme>
           </div>
         </div>
 
         <div>
-          <h2 style={{ fontSize: '16px', fontWeight: 800, color: '#111', margin: '0 0 10px' }}>{t('Kontrol listesi', 'Checklist')}</h2>
+          <h2 className={__si.sCUJa7n}>{t('Kontrol listesi', 'Checklist')}</h2>
           {sorunlar.length === 0 ? (
-            <p style={{ color: '#15803d', fontSize: '14px', margin: 0 }}>{t('✓ Temel paylaşım etiketlerinin hepsi yerinde.', '✓ All the basic sharing tags are in place.')}</p>
+            <p className={__si.scQ20Tm}>{t('✓ Temel paylaşım etiketlerinin hepsi yerinde.', '✓ All the basic sharing tags are in place.')}</p>
           ) : (
-            <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: '6px' }}>
+            <ul className={__si.sGyM0gx} style={{ display: 'grid' }}>
               {sorunlar.map((s, i) => {
                 const r = SEVIYE_RENK[s.seviye]
                 return (
-                  <li key={i} style={{ display: 'flex', gap: '10px', alignItems: 'flex-start', background: r.zemin, borderRadius: '8px', padding: '8px 12px', fontSize: '13.5px', color: '#333', lineHeight: 1.6, overflowWrap: 'anywhere' }}>
-                    <span aria-hidden="true" style={{ flexShrink: 0, width: '20px', height: '20px', borderRadius: '50%', background: r.renk, color: '#fff', fontSize: '12px', fontWeight: 800, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', marginTop: '1px' }}>{r.isaret}</span>
-                    <span><span className="sr-only" style={{ position: 'absolute', width: '1px', height: '1px', overflow: 'hidden', clip: 'rect(0 0 0 0)' }}>{s.seviye === 'hata' ? t('Hata', 'Error') : s.seviye === 'uyari' ? t('Uyarı', 'Warning') : t('Öneri', 'Tip')}. </span>{sorunMetni(s)}</span>
+                  <li className={__si.sS3K8aF} key={i} style={{ background: r.zemin }}>
+                    <span className={__si.shb3vWP} aria-hidden="true" style={{ background: r.renk }}>{r.isaret}</span>
+                    <span><span className={`sr-only ${__si.sfeFxwh}`} style={{ position: 'absolute' }}>{s.seviye === 'hata' ? t('Hata', 'Error') : s.seviye === 'uyari' ? t('Uyarı', 'Warning') : t('Öneri', 'Tip')}. </span>{sorunMetni(s)}</span>
                   </li>
                 )
               })}
             </ul>
           )}
-          {v.ogGorselSayisi > 1 && <p style={{ fontSize: '12.5px', color: '#666', margin: '8px 0 0' }}>{t(`Sayfada ${v.ogGorselSayisi} og:image var; platformlar genellikle ilkini kullanır.`, `The page has ${v.ogGorselSayisi} og:image tags; platforms usually use the first one.`)}</p>}
+          {v.ogGorselSayisi > 1 && <p className={__si.sxHFy1L}>{t(`Sayfada ${v.ogGorselSayisi} og:image var; platformlar genellikle ilkini kullanır.`, `The page has ${v.ogGorselSayisi} og:image tags; platforms usually use the first one.`)}</p>}
         </div>
 
         <div>
-          <h2 style={{ fontSize: '16px', fontWeight: 800, color: '#111', margin: '0 0 10px' }}>{t('Bulunan etiketler', 'Tags found')}</h2>
-          <div style={{ overflowX: 'auto', border: '1px solid #eee', borderRadius: '10px' }}>
-            <table style={{ borderCollapse: 'collapse', width: '100%', fontSize: '13px' }}>
+          <h2 className={__si.sCUJa7n}>{t('Bulunan etiketler', 'Tags found')}</h2>
+          <div className={__si.s5hELWM}>
+            <table className={__si.sFiaURG}>
               <tbody>
                 {etiketSatirlari.map(([ad, deger, say]) => (
                   <tr key={ad}>
-                    <th scope="row" style={{ textAlign: 'left', padding: '8px 10px', borderBottom: '1px solid #f0ece6', fontFamily: 'ui-monospace, Menlo, Consolas, monospace', fontWeight: 600, color: '#333', whiteSpace: 'nowrap', verticalAlign: 'top', background: '#faf9f7' }}>{ad}</th>
-                    <td style={{ padding: '8px 10px', borderBottom: '1px solid #f0ece6', color: deger ? '#222' : '#aaa', wordBreak: 'break-word' }}>
+                    <th className={__si.sHxdSdJ} scope="row">{ad}</th>
+                    <td className={__si.suoTVab} style={{ color: deger ? '#222' : '#aaa' }}>
                       {deger || t('yok', 'missing')}
-                      {deger && say ? <span style={{ color: '#999', marginLeft: '6px' }}>({[...deger].length})</span> : null}
+                      {deger && say ? <span className={__si.s0LXktE}>({[...deger].length})</span> : null}
                     </td>
                   </tr>
                 ))}
@@ -363,12 +364,12 @@ export default function OgOnizleme(props) {
         </div>
 
         <div>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '10px', flexWrap: 'wrap', marginBottom: '10px' }}>
-            <h2 style={{ fontSize: '16px', fontWeight: 800, color: '#111', margin: 0 }}>{t('Önerilen etiketler', 'Recommended tags')}</h2>
+          <div className={__si.s7BDoh1}>
+            <h2 className={__si.sxsE1IR}>{t('Önerilen etiketler', 'Recommended tags')}</h2>
             <button type="button" onClick={kopyala} style={F.ikincil}>{kopyalandi ? t('Kopyalandı ✓', 'Copied ✓') : t('Kopyala', 'Copy')}</button>
           </div>
           <pre style={F.kod}>{onerilen}</pre>
-          <p style={{ fontSize: '12.5px', color: '#666', margin: '8px 0 0', lineHeight: 1.6 }}>{t(`Mevcut değerler korunur, eksikler yer tutucuyla doldurulur. Görseli ${ONERILEN_GORSEL.genislik}×${ONERILEN_GORSEL.yukseklik} piksel hazırlayın ve önemli içeriği ortada tutun. Yazı başlığınız uzunsa og:title için marka ekisiz, kısa bir sürüm kullanabilirsiniz.`, `Existing values are kept and missing ones get placeholders. Prepare the image at ${ONERILEN_GORSEL.genislik}×${ONERILEN_GORSEL.yukseklik} px and keep key content in the centre. If your page title is long, use a shorter version without the brand suffix for og:title.`)}</p>
+          <p className={__si.sOtOP1d}>{t(`Mevcut değerler korunur, eksikler yer tutucuyla doldurulur. Görseli ${ONERILEN_GORSEL.genislik}×${ONERILEN_GORSEL.yukseklik} piksel hazırlayın ve önemli içeriği ortada tutun. Yazı başlığınız uzunsa og:title için marka ekisiz, kısa bir sürüm kullanabilirsiniz.`, `Existing values are kept and missing ones get placeholders. Prepare the image at ${ONERILEN_GORSEL.genislik}×${ONERILEN_GORSEL.yukseklik} px and keep key content in the centre. If your page title is long, use a shorter version without the brand suffix for og:title.`)}</p>
         </div>
       </div>
       <style dangerouslySetInnerHTML={{ __html: '@media (max-width: 760px){.og-izgara{grid-template-columns:minmax(0,1fr)!important}}' }} />

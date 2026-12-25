@@ -1,3 +1,4 @@
+import __si from '../styles/si/components/AnimatedBar.module.css'
 import { useEffect, useRef, useState } from 'react'
 
 export default function AnimatedBar({ percent, color, duration = 1000, height = 4 }) {
@@ -14,8 +15,8 @@ export default function AnimatedBar({ percent, color, duration = 1000, height = 
   }, [percent])
 
   return (
-    <div ref={ref} style={{ height: `${height}px`, background: '#f0f0f0', borderRadius: '2px', overflow: 'hidden' }}>
-      <div style={{ height: '100%', width: `${width}%`, background: color, borderRadius: '2px', transition: `width ${duration}ms cubic-bezier(0.22, 1, 0.36, 1)` }} />
+    <div className={__si.s3jHM8V} ref={ref} style={{ height: `${height}px` }}>
+      <div className={__si.sxaNGxx} style={{ width: `${width}%`, background: color, transition: `width ${duration}ms cubic-bezier(0.22, 1, 0.36, 1)` }} />
     </div>
   )
 }

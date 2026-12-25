@@ -1,3 +1,4 @@
+import __si from '../styles/si/pages/google-guncellemeleri.module.css'
 import Head from 'next/head'
 import Link from 'next/link'
 import { useMemo, useState } from 'react'
@@ -87,28 +88,28 @@ export default function GoogleGuncellemeleri({ isEn = false, veri }) {
         <meta property="og:type" content="article" key="og-type" />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       </Head>
-      <div style={{ paddingTop: 'var(--nav-h)', minHeight: '100vh', background: '#f8f7f5' }}>
-        <header style={{ background: '#fff', borderBottom: '1px solid #eee', padding: '44px 16px 32px' }}>
-          <div style={{ maxWidth: '920px', margin: '0 auto' }}>
-            <nav aria-label="breadcrumb" style={{ fontSize: '13px', marginBottom: '14px' }}>
-              <Link href={isEn ? '/en' : '/'} style={{ color: '#aaa' }}>{isEn ? 'Home' : 'Ana Sayfa'}</Link>
-              <span style={{ color: '#ccc', margin: '0 6px' }}>›</span>
-              <span style={{ color: '#555' }} aria-current="page">{t.h1}</span>
+      <div className={__si.s6XCpt9}>
+        <header className={__si.sRQuyEZ}>
+          <div className={__si.s9xUDo3}>
+            <nav className={__si.seaRXDL} aria-label="breadcrumb">
+              <Link className={__si.sFWNWj3} href={isEn ? '/en' : '/'}>{isEn ? 'Home' : 'Ana Sayfa'}</Link>
+              <span className={__si.sZP0Oy4}>›</span>
+              <span className={__si.sVra9rT} aria-current="page">{t.h1}</span>
             </nav>
-            <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(28px, 4.5vw, 44px)', fontWeight: 800, color: '#111', lineHeight: 1.15, marginBottom: '10px' }}>{t.h1}</h1>
-            <div style={{ fontSize: '13px', color: '#999', marginBottom: '16px' }}>{t.son}: <time dateTime={veri.son_kontrol}>{tarihMetni(veri.son_kontrol, isEn)}</time></div>
-            {veri.giris.map((p, i) => <p key={i} style={{ color: '#555', fontSize: '15.5px', lineHeight: 1.8, margin: '0 0 12px', maxWidth: '780px' }}>{renderInline(p)}</p>)}
+            <h1 className={__si.sbcBQhQ}>{t.h1}</h1>
+            <div className={__si.sZLjkk9}>{t.son}: <time dateTime={veri.son_kontrol}>{tarihMetni(veri.son_kontrol, isEn)}</time></div>
+            {veri.giris.map((p, i) => <p className={__si.sOQJGfI} key={i}>{renderInline(p)}</p>)}
           </div>
         </header>
 
-        <main style={{ maxWidth: '920px', margin: '0 auto', padding: '24px 16px 32px' }}>
-          <div role="group" aria-label={isEn ? 'Filter by type' : 'Türe göre filtrele'} style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', marginBottom: '20px' }}>
+        <main className={__si.smBbxmI}>
+          <div className={__si.spwdz5L} role="group" aria-label={isEn ? 'Filter by type' : 'Türe göre filtrele'}>
             {['hepsi', ...mevcutTurler].map(tur => {
               const aktif = filtre === tur
               const etiket = tur === 'hepsi' ? t.hepsi : (isEn ? TURLER[tur].en : TURLER[tur].tr)
               return (
-                <button key={tur} type="button" aria-pressed={aktif} onClick={() => setFiltre(tur)}
-                  style={{ padding: '7px 14px', borderRadius: '20px', border: aktif ? '1px solid var(--orange)' : '1px solid #e5e5e5', background: aktif ? 'var(--orange)' : '#fff', color: aktif ? '#fff' : '#444', fontWeight: 600, fontSize: '13px', cursor: 'pointer', fontFamily: 'var(--font-body)' }}>
+                <button className={__si.sim9Q2a} key={tur} type="button" aria-pressed={aktif} onClick={() => setFiltre(tur)}
+                  style={{ borderRadius: '20px', border: aktif ? '1px solid var(--orange)' : '1px solid #e5e5e5', background: aktif ? 'var(--orange)' : '#fff', color: aktif ? '#fff' : '#444' }}>
                   {etiket}
                 </button>
               )
@@ -116,28 +117,28 @@ export default function GoogleGuncellemeleri({ isEn = false, veri }) {
           </div>
 
           {yillar.map(([yil, liste]) => (
-            <section key={yil} aria-labelledby={`yil-${yil}`} style={{ marginBottom: '28px' }}>
-              <h2 id={`yil-${yil}`} style={{ fontFamily: 'var(--font-display)', fontSize: '22px', fontWeight: 800, color: '#111', margin: '0 0 12px' }}>{yil}</h2>
-              <ol style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: '12px' }}>
+            <section className={__si.syhSrcc} key={yil} aria-labelledby={`yil-${yil}`}>
+              <h2 className={__si.sHg9lue} id={`yil-${yil}`}>{yil}</h2>
+              <ol className={__si.smQVS5Z} style={{ display: 'grid' }}>
                 {liste.map(k => {
                   const tur = TURLER[k.tur] || TURLER.core
                   return (
-                    <li key={k.id} id={k.id} style={{ background: '#fff', border: '1px solid #eee', borderLeft: `4px solid ${tur.renk}`, borderRadius: '12px', padding: '18px 20px' }}>
-                      <div style={{ display: 'flex', gap: '8px', alignItems: 'center', flexWrap: 'wrap', marginBottom: '6px' }}>
-                        <span style={{ fontSize: '11px', fontWeight: 700, color: tur.renk, background: tur.bg, padding: '3px 8px', borderRadius: '4px' }}>{isEn ? tur.en : tur.tr}</span>
-                        <span style={{ fontSize: '13px', color: '#888' }}>
+                    <li className={__si.sfw74CZ} key={k.id} id={k.id} style={{ borderLeft: `4px solid ${tur.renk}` }}>
+                      <div className={__si.sKOJ4t0}>
+                        <span className={__si.sBMv29L} style={{ color: tur.renk, background: tur.bg }}>{isEn ? tur.en : tur.tr}</span>
+                        <span className={__si.sh8UpUF}>
                           <time dateTime={k.baslangic}>{tarihMetni(k.baslangic, isEn)}</time>
                           {k.bitis ? <> -<time dateTime={k.bitis}>{tarihMetni(k.bitis, isEn)}</time></> : (k.tur === 'core' || k.tur === 'spam' ? ` (${t.devam})` : '')}
                         </span>
                       </div>
-                      <h3 style={{ fontSize: '17px', fontWeight: 800, color: '#111', margin: '0 0 8px', lineHeight: 1.35 }}>{k.ad}</h3>
-                      <p style={{ color: '#555', fontSize: '14.5px', lineHeight: 1.75, margin: '0 0 8px' }}>{renderInline(k.ozet)}</p>
+                      <h3 className={__si.sW49nhV}>{k.ad}</h3>
+                      <p className={__si.sJm23xX}>{renderInline(k.ozet)}</p>
                       {k.ne_yapmali && (
-                        <p style={{ color: '#333', fontSize: '14px', lineHeight: 1.7, margin: '0 0 8px', background: '#faf9f7', padding: '8px 12px', borderRadius: '8px' }}>
+                        <p className={__si.sYElfeb}>
                           <strong>{t.ne}</strong> {renderInline(k.ne_yapmali)}
                         </p>
                       )}
-                      {k.kaynak && <a href={k.kaynak} target="_blank" rel="noopener noreferrer" style={{ fontSize: '13px', color: 'var(--orange)', fontWeight: 600 }}>{t.kaynak}</a>}
+                      {k.kaynak && <a className={__si.s5x5BsS} href={k.kaynak} target="_blank" rel="noopener noreferrer">{t.kaynak}</a>}
                     </li>
                   )
                 })}
@@ -146,12 +147,12 @@ export default function GoogleGuncellemeleri({ isEn = false, veri }) {
           ))}
 
           {veri.sss?.length > 0 && (
-            <section style={{ background: '#fff', border: '1px solid #eee', borderRadius: '16px', padding: 'clamp(20px, 4vw, 32px)', marginTop: '12px' }}>
-              <h2 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(19px, 3vw, 24px)', fontWeight: 800, color: '#111', margin: '0 0 10px' }}>{isEn ? 'Frequently Asked Questions' : 'Sıkça Sorulan Sorular'}</h2>
+            <section className={__si.sksSXkq}>
+              <h2 className={__si.sxOKwa8}>{isEn ? 'Frequently Asked Questions' : 'Sıkça Sorulan Sorular'}</h2>
               {veri.sss.map((f, i) => (
-                <div key={i} style={{ borderTop: i ? '1px solid #f0ece6' : 'none', padding: '14px 0' }}>
-                  <h3 style={{ fontSize: '16px', fontWeight: 700, color: '#111', marginBottom: '6px' }}>{f.s}</h3>
-                  <p style={{ color: '#555', fontSize: '15px', lineHeight: 1.8, margin: 0 }}>{renderInline(f.c)}</p>
+                <div className={__si.sEVJjRi} key={i} style={{ borderTop: i ? '1px solid #f0ece6' : 'none' }}>
+                  <h3 className={__si.sJzMV1G}>{f.s}</h3>
+                  <p className={__si.sd7ZTSZ}>{renderInline(f.c)}</p>
                 </div>
               ))}
             </section>

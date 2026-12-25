@@ -1,3 +1,4 @@
+import __si from '../styles/si/components/IcerikBlok.module.css'
 // Blog yazıları ve rehberler için ortak içerik blokları (paragraf, h3, liste,
 // kontrol listesi, alıntı, tablo, kod) ve satır içi link/kalın biçimlendirme.
 // Markdown karşılığı: lib/blog-markdown.js
@@ -31,7 +32,7 @@ export function renderInline(text) {
         ? <Link key={key} href={url} style={inlineLinkStyle}>{m[1]}</Link>
         : <a key={key} href={url} target="_blank" rel="nofollow noopener noreferrer" style={inlineLinkStyle}>{m[1]}</a>)
     } else {
-      parts.push(<strong key={key} style={{ color: '#222', fontWeight: 700 }}>{m[3]}</strong>)
+      parts.push(<strong className={__si.shTsc7G} key={key}>{m[3]}</strong>)
     }
     last = INLINE_RE.lastIndex
   }
@@ -75,18 +76,18 @@ export function renderBlok(p, key, isMobile, mb) {
   if (p.akis) {
     const { baslik, adimlar } = p.akis
     return (
-      <figure key={key} style={{ margin: `4px 0 ${mb === '0' ? '0' : '18px'}`, background: '#faf9f7', border: '1px solid #f0ece6', borderRadius: '14px', padding: '18px' }}>
+      <figure className={__si.sQO4vWH} key={key} style={{ margin: `4px 0 ${mb === '0' ? '0' : '18px'}` }}>
         {baslik && <figcaption style={sekilBaslik}>{renderInline(baslik)}</figcaption>}
-        <ol style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))', gap: '10px', counterReset: 'adim' }}>
+        <ol className={__si.smbuHyG} style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))' }}>
           {adimlar.map((a, i) => {
             const ad = typeof a === 'string' ? a : a.baslik
             const ac = typeof a === 'string' ? null : a.metin
             return (
-              <li key={i} style={{ position: 'relative', background: '#fff', border: '1px solid #eee', borderTop: `3px solid ${TURUNCU}`, borderRadius: '10px', padding: '12px 12px 12px', minWidth: 0 }}>
-                <span aria-hidden="true" style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: '24px', height: '24px', borderRadius: '50%', background: TURUNCU, color: '#fff', fontSize: '12px', fontWeight: 800, marginBottom: '6px' }}>{i + 1}</span>
-                <div style={{ fontSize: '14px', fontWeight: 700, color: '#111', lineHeight: 1.4 }}>{renderInline(ad)}</div>
-                {ac && <div style={{ fontSize: '13px', color: '#666', lineHeight: 1.55, marginTop: '4px' }}>{renderInline(ac)}</div>}
-                {i < adimlar.length - 1 && <span aria-hidden="true" style={{ position: 'absolute', right: '-9px', top: '50%', transform: 'translateY(-50%)', color: '#d6cfc6', fontSize: '14px', zIndex: 1 }}>▸</span>}
+              <li className={__si.soQPGTp} key={i} style={{ position: 'relative', borderTop: `3px solid ${TURUNCU}` }}>
+                <span className={__si.sfJPKMk} aria-hidden="true" style={{ background: TURUNCU }}>{i + 1}</span>
+                <div className={__si.sUvjkOI}>{renderInline(ad)}</div>
+                {ac && <div className={__si.sbhPvjL}>{renderInline(ac)}</div>}
+                {i < adimlar.length - 1 && <span className={__si.srKzQ5l} aria-hidden="true" style={{ position: 'absolute', top: '50%' }}>▸</span>}
               </li>
             )
           })}
@@ -98,24 +99,24 @@ export function renderBlok(p, key, isMobile, mb) {
   if (p.kunye) {
     const { baslik, satirlar } = p.kunye
     return (
-      <figure key={key} style={{ margin: `4px 0 ${mb === '0' ? '0' : '18px'}`, background: '#faf9f7', border: '1px solid #f0ece6', borderRadius: '14px', padding: isMobile ? '14px' : '16px 18px' }}>
+      <figure className={__si.smvbv9y} key={key} style={{ margin: `4px 0 ${mb === '0' ? '0' : '18px'}`, padding: isMobile ? '14px' : '16px 18px' }}>
         {baslik && <figcaption style={sekilBaslik}>{renderInline(baslik)}</figcaption>}
-        <dl style={{ margin: 0, display: 'grid', gridTemplateColumns: isMobile ? 'minmax(0, 1fr)' : 'minmax(0, 170px) minmax(0, 1fr)', gap: isMobile ? '2px 0' : '8px 16px' }}>
+        <dl className={__si.sKgyoNQ} style={{ display: 'grid', gridTemplateColumns: isMobile ? 'minmax(0, 1fr)' : 'minmax(0, 170px) minmax(0, 1fr)', gap: isMobile ? '2px 0' : '8px 16px' }}>
           {satirlar.map(([et, de], i) => [
-            <dt key={`t${i}`} style={{ fontSize: '12.5px', fontWeight: 700, color: '#888', marginTop: isMobile && i ? '8px' : 0 }}>{renderInline(et)}</dt>,
-            <dd key={`d${i}`} style={{ margin: 0, fontSize: '14px', color: '#222', lineHeight: 1.6 }}>{renderInline(de)}</dd>,
+            <dt className={__si.sZvmhPn} key={`t${i}`} style={{ marginTop: isMobile && i ? '8px' : 0 }}>{renderInline(et)}</dt>,
+            <dd className={__si.sb2vPdO} key={`d${i}`}>{renderInline(de)}</dd>,
           ])}
         </dl>
       </figure>
     )
   }
   if (p.kartlar) return (
-    <div key={key} style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '10px', margin: `4px 0 ${mb === '0' ? '0' : '18px'}` }}>
+    <div className={__si.sHmiQOe} key={key} style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', margin: `4px 0 ${mb === '0' ? '0' : '18px'}` }}>
       {p.kartlar.map((k, i) => (
-        <div key={i} style={{ background: '#fff', border: '1px solid #eee', borderRadius: '12px', padding: '14px 16px', minWidth: 0, boxShadow: '0 1px 2px rgba(0,0,0,.03)' }}>
-          {k.ikon && <div aria-hidden="true" style={{ fontSize: '22px', marginBottom: '6px' }}>{k.ikon}</div>}
-          <div style={{ fontSize: '14.5px', fontWeight: 800, color: '#111', marginBottom: '4px', lineHeight: 1.35 }}>{renderInline(k.baslik)}</div>
-          <div style={{ fontSize: '13.5px', color: '#555', lineHeight: 1.6 }}>{renderInline(k.metin)}</div>
+        <div className={__si.sJLCPOw} key={i}>
+          {k.ikon && <div className={__si.sgpDg6y} aria-hidden="true">{k.ikon}</div>}
+          <div className={__si.s2buCdI}>{renderInline(k.baslik)}</div>
+          <div className={__si.sTvM6XI}>{renderInline(k.metin)}</div>
         </div>
       ))}
     </div>
@@ -124,12 +125,12 @@ export function renderBlok(p, key, isMobile, mb) {
     const taraf = (t, i) => {
       const r = KARS_RENK[t.tur] || KARS_RENK.notr
       return (
-        <div key={i} style={{ background: r.bg, border: `1px solid ${r.kenar}`, borderRadius: '12px', padding: '14px 16px', minWidth: 0 }}>
-          <div style={{ fontSize: '14.5px', fontWeight: 800, color: r.renk, marginBottom: '8px' }}>{renderInline(t.baslik)}</div>
-          <ul style={{ listStyle: 'none', margin: 0, padding: 0 }}>
+        <div className={__si.scWn5Ob} key={i} style={{ background: r.bg, border: `1px solid ${r.kenar}`, borderRadius: '12px' }}>
+          <div className={__si.s8vtW27} style={{ color: r.renk }}>{renderInline(t.baslik)}</div>
+          <ul className={__si.sVR22wT}>
             {t.maddeler.map((m, j) => (
-              <li key={j} style={{ display: 'flex', gap: '8px', fontSize: '14px', color: '#333', lineHeight: 1.6, marginBottom: '5px' }}>
-                <span aria-hidden="true" style={{ color: r.renk, fontWeight: 800, flexShrink: 0 }}>{r.isaret}</span><span>{renderInline(m)}</span>
+              <li className={__si.sETY4zL} key={j}>
+                <span className={__si.sWoIxNK} aria-hidden="true" style={{ color: r.renk }}>{r.isaret}</span><span>{renderInline(m)}</span>
               </li>
             ))}
           </ul>
@@ -137,7 +138,7 @@ export function renderBlok(p, key, isMobile, mb) {
       )
     }
     return (
-      <div key={key} style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '10px', margin: `4px 0 ${mb === '0' ? '0' : '18px'}` }}>
+      <div className={__si.sHmiQOe} key={key} style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', margin: `4px 0 ${mb === '0' ? '0' : '18px'}` }}>
         {[p.karsilastir.sol, p.karsilastir.sag].map(taraf)}
       </div>
     )
@@ -145,16 +146,16 @@ export function renderBlok(p, key, isMobile, mb) {
   if (p.agac) {
     const { kok, dallar } = p.agac
     return (
-      <figure key={key} style={{ margin: `4px 0 ${mb === '0' ? '0' : '18px'}`, background: '#faf9f7', border: '1px solid #f0ece6', borderRadius: '14px', padding: '18px' }}>
-        <div style={{ display: 'inline-block', background: '#111', color: '#fff', fontWeight: 800, fontSize: '14px', padding: '8px 14px', borderRadius: '8px', marginBottom: '10px', maxWidth: '100%', overflowWrap: 'anywhere' }}>{renderInline(kok)}</div>
-        <ul style={{ listStyle: 'none', margin: '0 0 0 12px', padding: '0 0 0 16px', borderLeft: `2px solid ${TURUNCU}` }}>
+      <figure className={__si.sQO4vWH} key={key} style={{ margin: `4px 0 ${mb === '0' ? '0' : '18px'}` }}>
+        <div className={__si.svUhVWE}>{renderInline(kok)}</div>
+        <ul className={__si.s1KiJjx} style={{ borderLeft: `2px solid ${TURUNCU}` }}>
           {dallar.map((d, i) => (
-            <li key={i} style={{ position: 'relative', margin: '0 0 10px' }}>
-              <span aria-hidden="true" style={{ position: 'absolute', left: '-16px', top: '14px', width: '12px', borderTop: `2px solid ${TURUNCU}` }} />
-              <div style={{ display: 'inline-block', background: '#fff', border: '1px solid #e8e2d9', borderRadius: '8px', padding: '6px 12px', fontSize: '14px', fontWeight: 700, color: '#111', maxWidth: '100%', overflowWrap: 'anywhere' }}>{renderInline(d.ad)}</div>
+            <li className={__si.smkEezj} key={i} style={{ position: 'relative' }}>
+              <span className={__si.s2hwVW2} aria-hidden="true" style={{ position: 'absolute', top: '14px', borderTop: `2px solid ${TURUNCU}` }} />
+              <div className={__si.sY01ePw}>{renderInline(d.ad)}</div>
               {d.alt?.length > 0 && (
-                <ul style={{ listStyle: 'none', margin: '6px 0 0 14px', padding: '0 0 0 14px', borderLeft: '1px dashed #cfc6ba' }}>
-                  {d.alt.map((a, j) => <li key={j} style={{ fontSize: '13.5px', color: '#555', lineHeight: 1.6, padding: '2px 0', overflowWrap: 'anywhere' }}>{renderInline(a)}</li>)}
+                <ul className={__si.s97jm2Q}>
+                  {d.alt.map((a, j) => <li className={__si.s9diLtT} key={j}>{renderInline(a)}</li>)}
                 </ul>
               )}
             </li>
@@ -167,47 +168,47 @@ export function renderBlok(p, key, isMobile, mb) {
     const { baslik, birim = '', veriler, not } = p.cubuk
     const enBuyuk = Math.max(...veriler.map(v => Number(v.deger) || 0), 1)
     return (
-      <figure key={key} style={{ margin: `4px 0 ${mb === '0' ? '0' : '18px'}`, background: '#fff', border: '1px solid #eee', borderRadius: '14px', padding: '18px' }}>
+      <figure className={__si.sA2Z68c} key={key} style={{ margin: `4px 0 ${mb === '0' ? '0' : '18px'}` }}>
         {baslik && <figcaption style={sekilBaslik}>{renderInline(baslik)}</figcaption>}
-        <div style={{ display: 'grid', gap: '8px' }}>
+        <div className={__si.s8XABw8} style={{ display: 'grid' }}>
           {veriler.map((v, i) => (
-            <div key={i} style={{ display: 'grid', gridTemplateColumns: 'minmax(90px, 34%) 1fr', alignItems: 'center', gap: '10px' }}>
-              <div style={{ fontSize: '13px', color: '#444', lineHeight: 1.35 }}>{renderInline(v.etiket)}</div>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '8px', minWidth: 0 }}>
-                <div style={{ height: '14px', width: `${Math.max(2, (Number(v.deger) / enBuyuk) * 100)}%`, background: TURUNCU, borderRadius: '0 7px 7px 0', opacity: 0.55 + 0.45 * (Number(v.deger) / enBuyuk) }} />
-                <span style={{ fontSize: '12.5px', fontWeight: 700, color: '#111', whiteSpace: 'nowrap' }}>{v.deger}{birim}</span>
+            <div className={__si.sEEOSFI} key={i} style={{ display: 'grid', gridTemplateColumns: 'minmax(90px, 34%) 1fr' }}>
+              <div className={__si.sRxe1DE}>{renderInline(v.etiket)}</div>
+              <div className={__si.sm5LSaO}>
+                <div className={__si.sPIiuRn} style={{ width: `${Math.max(2, (Number(v.deger) / enBuyuk) * 100)}%`, background: TURUNCU, opacity: 0.55 + 0.45 * (Number(v.deger) / enBuyuk) }} />
+                <span className={__si.sxQRbZz}>{v.deger}{birim}</span>
               </div>
             </div>
           ))}
         </div>
-        {not && <p style={{ fontSize: '12px', color: '#999', margin: '10px 0 0', lineHeight: 1.5 }}>{renderInline(not)}</p>}
+        {not && <p className={__si.shJMww4}>{renderInline(not)}</p>}
       </figure>
     )
   }
   if (p.kutu) {
     const r = KUTU_RENK[p.kutu.tur] || KUTU_RENK.not
     return (
-      <aside key={key} style={{ display: 'flex', gap: '12px', background: r.bg, border: `1px solid ${r.kenar}`, borderRadius: '12px', padding: '14px 16px', margin: `4px 0 ${mb === '0' ? '0' : '18px'}` }}>
-        <span aria-hidden="true" style={{ fontSize: '18px', lineHeight: 1.4 }}>{r.ikon}</span>
-        <div style={{ minWidth: 0 }}>
-          {p.kutu.baslik && <div style={{ fontWeight: 800, color: r.renk, fontSize: '14.5px', marginBottom: '4px' }}>{renderInline(p.kutu.baslik)}</div>}
-          <div style={{ fontSize: '14.5px', color: '#333', lineHeight: 1.7 }}>{renderInline(p.kutu.metin)}</div>
+      <aside className={__si.s0pSOM1} key={key} style={{ background: r.bg, border: `1px solid ${r.kenar}`, borderRadius: '12px', margin: `4px 0 ${mb === '0' ? '0' : '18px'}` }}>
+        <span className={__si.sxHRzjk} aria-hidden="true">{r.ikon}</span>
+        <div className={__si.sMxKmbZ}>
+          {p.kutu.baslik && <div className={__si.s9Se60a} style={{ color: r.renk }}>{renderInline(p.kutu.baslik)}</div>}
+          <div className={__si.sjMskI1}>{renderInline(p.kutu.metin)}</div>
         </div>
       </aside>
     )
   }
   if (p.alt) return (
-    <h3 key={key} style={{ fontFamily: 'var(--font-display)', fontSize: isMobile ? '16px' : '17px', fontWeight: 800, color: '#222', margin: `10px 0 ${mb === '0' ? '0' : '10px'}` }}>{renderInline(p.alt)}</h3>
+    <h3 className={__si.sg1gLDO} key={key} style={{ fontSize: isMobile ? '16px' : '17px', margin: `10px 0 ${mb === '0' ? '0' : '10px'}` }}>{renderInline(p.alt)}</h3>
   )
   if (p.liste || p.kontrol) {
     const kontrol = !!p.kontrol
     return (
-      <ul key={key} style={{ listStyle: 'none', padding: 0, margin: `0 0 ${mb}` }}>
+      <ul className={__si.scxMKvf} key={key} style={{ margin: `0 0 ${mb}` }}>
         {(p.liste || p.kontrol).map((li, j) => (
           <li key={j} style={{ ...metin, marginBottom: '6px', display: 'flex', gap: '10px', alignItems: 'flex-start' }}>
             {kontrol
-              ? <span aria-hidden="true" style={{ flexShrink: 0, width: '16px', height: '16px', marginTop: '5px', border: '2px solid var(--orange)', borderRadius: '4px' }} />
-              : <span aria-hidden="true" style={{ flexShrink: 0, width: '6px', height: '6px', marginTop: '11px', background: 'var(--orange)', borderRadius: '50%' }} />}
+              ? <span className={__si.sZ16ON4} aria-hidden="true" />
+              : <span className={__si.sn11WIa} aria-hidden="true" />}
             <span>{renderInline(li)}</span>
           </li>
         ))}
@@ -218,16 +219,16 @@ export function renderBlok(p, key, isMobile, mb) {
     <p key={key} style={{ ...metin, color: '#222', fontWeight: 600, borderLeft: '3px solid var(--orange)', background: '#faf9f7', padding: '10px 16px', borderRadius: '0 8px 8px 0' }}>{renderInline(p.alinti)}</p>
   )
   if (p.kod) return (
-    <pre key={key} style={{ background: '#1a1612', color: '#f5efe8', padding: '16px 18px', borderRadius: '10px', overflowX: 'auto', fontSize: '13px', lineHeight: 1.65, margin: `0 0 ${mb}`, fontFamily: 'ui-monospace, SFMono-Regular, Menlo, Consolas, monospace', whiteSpace: 'pre-wrap', overflowWrap: 'anywhere', maxWidth: '100%' }}><code>{p.kod}</code></pre>
+    <pre className={__si.sEx3QPK} key={key} style={{ margin: `0 0 ${mb}` }}><code>{p.kod}</code></pre>
   )
   if (p.tablo) {
     const { basliklar, satirlar, sag = [] } = p.tablo
     const hucre = (i) => ({ padding: '10px 14px', textAlign: sag.includes(i) ? 'right' : 'left', borderBottom: '1px solid #eee', fontSize: '14px' })
     return (
-      <div key={key} style={{ overflowX: 'auto', marginBottom: mb, border: '1px solid #eee', borderRadius: '10px' }}>
-        <table style={{ width: '100%', borderCollapse: 'collapse', minWidth: '320px' }}>
+      <div className={__si.s5hELWM} key={key} style={{ marginBottom: mb }}>
+        <table className={__si.si75Yp0}>
           <thead>
-            <tr style={{ background: '#faf9f7' }}>
+            <tr className={__si.syWYwmZ}>
               {basliklar.map((h, i) => <th key={i} style={{ ...hucre(i), color: '#111', fontWeight: 700 }}>{h}</th>)}
             </tr>
           </thead>

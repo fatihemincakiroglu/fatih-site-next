@@ -1,3 +1,4 @@
+import __si from '../styles/si/components/BrandMark.module.css'
 // ─────────────────────────────────────────────────────────────
 // Marka rozetleri
 //
@@ -45,36 +46,21 @@ export function BrandMark({ id, boyut = 30 }) {
 
   if (b.logo) {
     return (
-      <img
+      <img className={__si.ssUMsGx}
         src={b.logo}
         alt={b.isim}
         width={boyut}
         height={boyut}
         loading="lazy"
-        style={{ width: boyut, height: boyut, objectFit: 'contain', display: 'block' }}
+        style={{ width: boyut, height: boyut }}
       />
     )
   }
 
   return (
-    <span
+    <span className={__si.stlRN2z}
       aria-hidden="true"
-      style={{
-        width: boyut,
-        height: boyut,
-        flexShrink: 0,
-        borderRadius: Math.round(boyut * 0.3),
-        display: 'inline-flex',
-        alignItems: 'center',
-        justifyContent: 'center',
-        fontSize: Math.round(boyut * 0.46),
-        fontWeight: 800,
-        lineHeight: 1,
-        color: b.renk,
-        background: `${b.renk}1a`,
-        border: `1px solid ${b.renk}33`,
-        fontFamily: 'var(--font-body)',
-      }}
+      style={{ width: boyut, height: boyut, borderRadius: Math.round(boyut * 0.3), fontSize: Math.round(boyut * 0.46), color: b.renk, background: `${b.renk}1a`, border: `1px solid ${b.renk}33` }}
     >
       {b.kisa}
     </span>

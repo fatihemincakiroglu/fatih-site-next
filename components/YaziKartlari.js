@@ -1,3 +1,4 @@
+import __si from '../styles/si/components/YaziKartlari.module.css'
 import Link from 'next/link'
 import Image from 'next/image'
 
@@ -8,21 +9,21 @@ export default function YaziKartlari({ kartlar = [], baslik, aciklama, isEn = fa
   return (
     <section style={{ maxWidth: '920px', margin: '0 auto', padding: '24px 16px 8px', ...stil }}>
       {baslik && (
-        <h2 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(20px, 3vw, 26px)', fontWeight: 800, color: '#111', marginBottom: aciklama ? '6px' : '14px' }}>{baslik}</h2>
+        <h2 className={__si.s0a0eCH} style={{ marginBottom: aciklama ? '6px' : '14px' }}>{baslik}</h2>
       )}
-      {aciklama && <p style={{ color: '#666', fontSize: '15px', lineHeight: 1.7, margin: '0 0 16px' }}>{aciklama}</p>}
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '14px' }}>
+      {aciklama && <p className={__si.sH2Q9M5}>{aciklama}</p>}
+      <div className={__si.sFx2w6u} style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))' }}>
         {kartlar.map(k => (
-          <Link key={k.slug} href={k.href} style={{ display: 'flex', flexDirection: 'column', overflow: 'hidden', borderRadius: '12px', border: '1px solid #eee', background: '#fff', textDecoration: 'none' }}>
+          <Link className={__si.sahxEM5} key={k.slug} href={k.href}>
             {k.kapak && (
-              <div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', background: '#f3f3f3' }}>
+              <div className={__si.sFSFSad} style={{ position: 'relative' }}>
                 <Image src={k.kapak} alt={k.baslik} fill sizes="(max-width: 768px) 100vw, 300px" style={{ objectFit: 'cover' }} />
               </div>
             )}
-            <div style={{ padding: '14px 16px 16px', display: 'flex', flexDirection: 'column', flex: 1 }}>
-              <div style={{ fontSize: '15px', fontWeight: 700, color: '#111', lineHeight: 1.4, marginBottom: '6px' }}>{k.baslik}</div>
-              {k.ozet && <div style={{ fontSize: '13px', color: '#777', lineHeight: 1.55, marginBottom: '10px', flex: 1 }}>{k.ozet}</div>}
-              <span style={{ fontSize: '12.5px', color: 'var(--orange)', fontWeight: 600 }}>{isEn ? 'Read →' : 'Yazıyı oku →'}</span>
+            <div className={__si.smdvU5l}>
+              <div className={__si.sHX4CGW}>{k.baslik}</div>
+              {k.ozet && <div className={__si.srumOx6}>{k.ozet}</div>}
+              <span className={__si.ssueTvi}>{isEn ? 'Read →' : 'Yazıyı oku →'}</span>
             </div>
           </Link>
         ))}

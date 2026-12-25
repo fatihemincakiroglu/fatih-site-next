@@ -1,3 +1,4 @@
+import __si from '../../styles/si/pages/sektorler/index.module.css'
 import Head from 'next/head'
 import Link from 'next/link'
 import { useRouter } from 'next/router'
@@ -45,27 +46,26 @@ export default function Sektorler(props) {
         <link rel="canonical" href={canonical} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       </Head>
-      <div style={{ paddingTop: 'var(--nav-h)', minHeight: '100vh', background: '#f8f7f5' }}>
-        <header style={{ background: '#fff', borderBottom: '1px solid #eee', padding: '48px 16px 36px' }}>
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto' }}>
-            <span style={{ fontSize: '11px', color: 'var(--orange)', fontWeight: 800, letterSpacing: '2px', textTransform: 'uppercase', display: 'block', marginBottom: '10px' }}>
+      <div className={__si.s6XCpt9}>
+        <header className={__si.sWYZx9x}>
+          <div className={__si.swj1Pn6}>
+            <span className={__si.sZqNsvF}>
               {isEn ? 'INDUSTRIES' : 'SEKTÖRLER'}
             </span>
-            <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(28px, 4.5vw, 46px)', fontWeight: 800, color: '#111', lineHeight: 1.15, marginBottom: '12px' }}>{t.h1}</h1>
-            <p style={{ color: '#666', fontSize: '16px', lineHeight: 1.7, maxWidth: '760px', margin: 0 }}>{t.giris}</p>
+            <h1 className={__si.sMGc92t}>{t.h1}</h1>
+            <p className={__si.s4A1XUG}>{t.giris}</p>
           </div>
         </header>
-        <main style={{ maxWidth: 'var(--max-w)', margin: '0 auto', padding: '32px 16px 96px' }}>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: '16px' }}>
+        <main className={__si.se5Ap9O}>
+          <div className={__si.sxzz4Rd} style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))' }}>
             {SEKTOR_LISTE.map(s => {
               const l = isEn ? s.en : s.tr
               return (
-                <Link key={s.slug} href={isEn ? `/en/${s.slug_en}` : `/${s.slug}`}
-                  style={{ display: 'block', background: '#fff', border: '1px solid #eee', borderRadius: '14px', padding: '24px', textDecoration: 'none' }}>
-                  <div aria-hidden="true" style={{ fontSize: '26px', marginBottom: '10px' }}>{s.ikon}</div>
-                  <h2 style={{ fontSize: '18px', fontWeight: 800, color: '#111', marginBottom: '8px', lineHeight: 1.35 }}>{l.ad}</h2>
-                  <p style={{ fontSize: '14px', color: '#666', lineHeight: 1.6, marginBottom: '12px' }}>{l.ozet}</p>
-                  <span style={{ fontSize: '13px', color: 'var(--orange)', fontWeight: 700 }}>{t.kart}</span>
+                <Link className={__si.sOmWHxp} key={s.slug} href={isEn ? `/en/${s.slug_en}` : `/${s.slug}`}>
+                  <div className={__si.sxSmMh0} aria-hidden="true">{s.ikon}</div>
+                  <h2 className={__si.s4gR9wV}>{l.ad}</h2>
+                  <p className={__si.sx7j1DF}>{l.ozet}</p>
+                  <span className={__si.s4CyPFh}>{t.kart}</span>
                 </Link>
               )
             })}

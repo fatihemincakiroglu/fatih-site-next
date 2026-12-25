@@ -1,3 +1,4 @@
+import __si from '../../styles/si/pages/araclar/anahtar-kelime-gruplama.module.css'
 import { useDeferredValue, useMemo, useState } from 'react'
 import { useRouter } from 'next/router'
 import AracSayfa, { formStil as F } from '../../components/AracSayfa'
@@ -96,75 +97,75 @@ export default function AnahtarKelimeGruplama(props) {
   return (
     <AracSayfa isEn={isEn} yol="/anahtar-kelime-gruplama" yolEn="/en/keyword-clustering" baslik={icerik.baslik} metaBaslik={icerik.metaBaslik} metaDesc={icerik.metaDesc}
       giris={icerik.giris} adimlar={icerik.adimlar} sss={icerik.sss} rehberler={['anahtar-kelime-arastirmasi', 'icerik-stratejisi', 'e-ticaret-seo']}>
-      <div style={{ display: 'grid', gap: '18px' }}>
+      <div className={__si.sXcGvY7} style={{ display: 'grid' }}>
         <div>
           <label htmlFor="akg-liste" style={F.etiket}>{t('Anahtar kelimeler (her satıra bir tane, isteğe bağlı hacimle)', 'Keywords (one per line, optional volume)')}</label>
           <textarea id="akg-liste" value={metin} onChange={ev => { setMetin(ev.target.value); setGosterilecek(SAYFA_BOYUTU) }} rows={10} spellCheck={false}
             placeholder={t('seo ajansı\t2400\nistanbul seo ajansı, 880\nseo ajansı fiyatları', 'seo agency\t2400\nseo agency london, 880\nseo agency pricing')}
             style={{ ...F.girdi, fontFamily: 'ui-monospace, SFMono-Regular, Menlo, Consolas, monospace', fontSize: '13px', lineHeight: 1.6, resize: 'vertical' }} />
-          <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap', alignItems: 'center', marginTop: '8px' }}>
+          <div className={__si.sY7KwQJ}>
             <button type="button" style={F.ikincil} onClick={() => setMetin('')}>{t('Temizle', 'Clear')}</button>
             <button type="button" style={F.ikincil} onClick={() => setMetin(ORNEK_LISTE)}>{t('Örnek listeyi yükle', 'Load sample list')}</button>
-            <span style={{ fontSize: '12.5px', color: '#888' }}>
+            <span className={__si.swLrglf}>
               {okunan.tekrar > 0 && t(`${okunan.tekrar} tekrar birleştirildi. `, `${okunan.tekrar} duplicate(s) merged. `)}
-              {okunan.fazla > 0 && <span style={{ color: '#b45309' }}>{t(`İlk ${sayi(EN_FAZLA_SATIR)} kelime işlendi, ${sayi(okunan.fazla)} kelime atlandı.`, `Only the first ${sayi(EN_FAZLA_SATIR)} keywords are processed; ${sayi(okunan.fazla)} skipped.`)}</span>}
+              {okunan.fazla > 0 && <span className={__si.sb9vaqr}>{t(`İlk ${sayi(EN_FAZLA_SATIR)} kelime işlendi, ${sayi(okunan.fazla)} kelime atlandı.`, `Only the first ${sayi(EN_FAZLA_SATIR)} keywords are processed; ${sayi(okunan.fazla)} skipped.`)}</span>}
             </span>
           </div>
         </div>
 
-        <div className="akg-ayar" style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) minmax(0, 1fr)', gap: '14px 22px', alignItems: 'start' }}>
+        <div className={`akg-ayar ${__si.sdgDfSE}`} style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) minmax(0, 1fr)' }}>
           <div>
-            <label htmlFor="akg-esik" style={F.etiket}>{t('Benzerlik eşiği', 'Similarity threshold')}: <strong style={{ color: 'var(--orange)' }}>{isEn ? `${yuzde}%` : `%${yuzde}`}</strong></label>
-            <input id="akg-esik" type="range" min="0.2" max="1" step="0.05" value={esik} onChange={ev => { setEsik(Number(ev.target.value)); setGosterilecek(SAYFA_BOYUTU) }} style={{ width: '100%', accentColor: 'var(--orange)' }} />
-            <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '12px', color: '#888' }}>
+            <label htmlFor="akg-esik" style={F.etiket}>{t('Benzerlik eşiği', 'Similarity threshold')}: <strong className={__si.s4TW1EX}>{isEn ? `${yuzde}%` : `%${yuzde}`}</strong></label>
+            <input className={__si.siAxxpG} id="akg-esik" type="range" min="0.2" max="1" step="0.05" value={esik} onChange={ev => { setEsik(Number(ev.target.value)); setGosterilecek(SAYFA_BOYUTU) }} />
+            <div className={__si.s6r4zD6}>
               <span>{t('Geniş konular', 'Broad topics')}</span><span>{t('Sıkı kümeler', 'Tight clusters')}</span>
             </div>
           </div>
-          <div style={{ display: 'grid', gap: '8px', fontSize: '13.5px', color: '#333' }}>
-            <label style={{ display: 'flex', gap: '8px', alignItems: 'flex-start', cursor: 'pointer' }}>
-              <input type="checkbox" checked={asciiKatla} onChange={ev => setAsciiKatla(ev.target.checked)} style={{ marginTop: '3px', accentColor: 'var(--orange)' }} />
+          <div className={__si.sbusPuE} style={{ display: 'grid' }}>
+            <label className={__si.siQDODt}>
+              <input className={__si.sU4L9DF} type="checkbox" checked={asciiKatla} onChange={ev => setAsciiKatla(ev.target.checked)} />
               <span>{t('Türkçe karakterleri eşle (ş = s, ı = i, ğ = g); "ayakkabı" ile "ayakkabi" aynı sayılır', 'Fold Turkish letters (ş = s, ı = i, ğ = g) so "ayakkabı" and "ayakkabi" match')}</span>
             </label>
-            <label style={{ display: 'flex', gap: '8px', alignItems: 'flex-start', cursor: 'pointer' }}>
-              <input type="checkbox" checked={durakAt} onChange={ev => setDurakAt(ev.target.checked)} style={{ marginTop: '3px', accentColor: 'var(--orange)' }} />
+            <label className={__si.siQDODt}>
+              <input className={__si.sU4L9DF} type="checkbox" checked={durakAt} onChange={ev => setDurakAt(ev.target.checked)} />
               <span>{t('Bağlaç ve edatları yok say (ve, ile, için, en, the, for ...)', 'Ignore conjunctions and prepositions (ve, ile, için, the, for ...)')}</span>
             </label>
-            <label style={{ display: 'flex', gap: '8px', alignItems: 'flex-start', cursor: 'pointer' }}>
-              <input type="checkbox" checked={tekilGoster} onChange={ev => setTekilGoster(ev.target.checked)} style={{ marginTop: '3px', accentColor: 'var(--orange)' }} />
+            <label className={__si.siQDODt}>
+              <input className={__si.sU4L9DF} type="checkbox" checked={tekilGoster} onChange={ev => setTekilGoster(ev.target.checked)} />
               <span>{t('Gruplanmamış kelimeleri göster ve CSV\'ye ekle', 'Show unclustered keywords and include them in the CSV')}</span>
             </label>
           </div>
         </div>
 
-        <div aria-live="polite" aria-busy={hesaplaniyor} style={{ display: 'grid', gap: '14px', opacity: hesaplaniyor ? 0.6 : 1, transition: 'opacity .15s' }}>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(150px, 1fr))', gap: '10px' }}>
+        <div className={__si.sUwD74K} aria-live="polite" aria-busy={hesaplaniyor} style={{ display: 'grid', opacity: hesaplaniyor ? 0.6 : 1 }}>
+          <div className={__si.sHmiQOe} style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(150px, 1fr))' }}>
             {ozet.map(k => (
-              <div key={k.ad} style={{ border: '1px solid #eee', borderRadius: '10px', padding: '12px 14px', background: k.vurgu ? '#faf9f7' : '#fff' }}>
-                <div style={{ fontSize: '12px', color: '#777', marginBottom: '4px' }}>{k.ad}</div>
-                <div style={{ fontSize: k.vurgu ? '22px' : '18px', fontWeight: 800, color: '#111', fontVariantNumeric: 'tabular-nums' }}>{k.deger}</div>
+              <div className={__si.sxE80ZT} key={k.ad} style={{ background: k.vurgu ? '#faf9f7' : '#fff' }}>
+                <div className={__si.sCd1NnA}>{k.ad}</div>
+                <div className={__si.s6qNUku} style={{ fontSize: k.vurgu ? '22px' : '18px' }}>{k.deger}</div>
               </div>
             ))}
           </div>
 
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '10px', flexWrap: 'wrap' }}>
-            <h2 style={{ fontSize: '16px', fontWeight: 800, color: '#111', margin: 0 }}>{t('Kümeler', 'Clusters')}</h2>
+          <div className={__si.sep1Mr0}>
+            <h2 className={__si.sxsE1IR}>{t('Kümeler', 'Clusters')}</h2>
             <button type="button" onClick={csvIndir} style={F.buton} disabled={!okunan.kelimeler.length}>{t('CSV indir', 'Download CSV')}</button>
           </div>
-          {!hacimVar && okunan.kelimeler.length > 0 && <p style={{ margin: 0, fontSize: '12.5px', color: '#888' }}>{t('Listede hacim yok; kümeler kelime sayısına göre sıralanıyor.', 'The list has no volumes, so clusters are ordered by keyword count.')}</p>}
-          {okunan.kelimeler.length > 0 && sonuc.kumeler.length === 0 && <p style={{ margin: 0, fontSize: '13.5px', color: '#555' }}>{t('Bu eşikte hiç küme oluşmadı. Eşiği düşürmeyi deneyin.', 'No clusters at this threshold. Try lowering it.')}</p>}
+          {!hacimVar && okunan.kelimeler.length > 0 && <p className={__si.sszJyl5}>{t('Listede hacim yok; kümeler kelime sayısına göre sıralanıyor.', 'The list has no volumes, so clusters are ordered by keyword count.')}</p>}
+          {okunan.kelimeler.length > 0 && sonuc.kumeler.length === 0 && <p className={__si.sO9xAxk}>{t('Bu eşikte hiç küme oluşmadı. Eşiği düşürmeyi deneyin.', 'No clusters at this threshold. Try lowering it.')}</p>}
 
-          <div className="akg-izgara" style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: '12px' }}>
+          <div className={`akg-izgara ${__si.szmix9B}`} style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))' }}>
             {sonuc.kumeler.slice(0, gosterilecek).map((k, i) => (
               <section key={`${k.bas}-${i}`} style={kutuStil} aria-label={k.ad}>
-                <div style={{ padding: '12px 14px', background: '#faf9f7', borderBottom: '1px solid #f0ece6' }}>
-                  <div style={{ display: 'flex', gap: '8px', alignItems: 'baseline', justifyContent: 'space-between', flexWrap: 'wrap' }}>
-                    <h3 style={{ fontSize: '15px', fontWeight: 800, color: '#111', margin: 0, overflowWrap: 'anywhere' }}><span style={{ color: '#bbb', fontWeight: 700, marginRight: '6px' }}>{i + 1}.</span>{k.ad}</h3>
-                    <span style={{ fontSize: '12.5px', color: '#555', whiteSpace: 'nowrap' }}>{t(`${k.adet} kelime`, `${k.adet} keywords`)}{k.hacimli ? ` · ${sayi(k.toplamHacim)}` : ''}</span>
+                <div className={__si.sMHXCAA}>
+                  <div className={__si.sTxb232}>
+                    <h3 className={__si.snek6Eo}><span className={__si.sSygYo6}>{i + 1}.</span>{k.ad}</h3>
+                    <span className={__si.skCT9uY}>{t(`${k.adet} kelime`, `${k.adet} keywords`)}{k.hacimli ? ` · ${sayi(k.toplamHacim)}` : ''}</span>
                   </div>
-                  <div style={{ fontSize: '12px', color: '#888', marginTop: '2px', overflowWrap: 'anywhere' }}>{t('Baş kelime', 'Head term')}: {k.bas}</div>
+                  <div className={__si.s7ESd88}>{t('Baş kelime', 'Head term')}: {k.bas}</div>
                 </div>
-                <table style={{ borderCollapse: 'collapse', width: '100%' }}>
-                  <thead className="sr-only" style={{ position: 'absolute', width: '1px', height: '1px', overflow: 'hidden', clip: 'rect(0 0 0 0)' }}>
+                <table className={__si.szHyuhe}>
+                  <thead className={`sr-only ${__si.sfeFxwh}`} style={{ position: 'absolute' }}>
                     <tr><th scope="col">{t('Anahtar kelime', 'Keyword')}</th><th scope="col">{t('Hacim', 'Volume')}</th></tr>
                   </thead>
                   <tbody>
@@ -187,19 +188,19 @@ export default function AnahtarKelimeGruplama(props) {
 
           {tekilGoster && sonuc.tekiller.length > 0 && (
             <div>
-              <h2 style={{ fontSize: '16px', fontWeight: 800, color: '#111', margin: '4px 0 6px' }}>{t('Gruplanmamış kelimeler', 'Unclustered keywords')} ({sayi(sonuc.tekiller.length)})</h2>
-              <p style={{ margin: '0 0 8px', fontSize: '12.5px', color: '#888' }}>{t('Bu kelimeler eşikte başka hiçbir kelimeyle eşleşmedi. Kendi sayfasını hak eden ayrı bir niyet olabilir ya da eşik yüksek olabilir.', 'These keywords did not match any other keyword at this threshold. They may be a separate intent worth their own page, or the threshold may be too high.')}</p>
-              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px', maxHeight: '220px', overflowY: 'auto' }}>
+              <h2 className={__si.s9NnWm9}>{t('Gruplanmamış kelimeler', 'Unclustered keywords')} ({sayi(sonuc.tekiller.length)})</h2>
+              <p className={__si.spByCWn}>{t('Bu kelimeler eşikte başka hiçbir kelimeyle eşleşmedi. Kendi sayfasını hak eden ayrı bir niyet olabilir ya da eşik yüksek olabilir.', 'These keywords did not match any other keyword at this threshold. They may be a separate intent worth their own page, or the threshold may be too high.')}</p>
+              <div className={__si.s2WSw9m}>
                 {sonuc.tekiller.slice(0, 500).map(w => (
-                  <span key={w.kelime} style={{ fontSize: '12.5px', background: '#f5f5f4', borderRadius: '999px', padding: '3px 10px', color: '#333' }}>{w.kelime}{w.hacim != null ? <span style={{ color: '#999' }}> · {sayi(w.hacim)}</span> : null}</span>
+                  <span className={__si.sknWLnx} key={w.kelime}>{w.kelime}{w.hacim != null ? <span className={__si.skA91VY}> · {sayi(w.hacim)}</span> : null}</span>
                 ))}
-                {sonuc.tekiller.length > 500 && <span style={{ fontSize: '12.5px', color: '#888' }}>{t(`ve ${sayi(sonuc.tekiller.length - 500)} kelime daha (CSV'de)`, `and ${sayi(sonuc.tekiller.length - 500)} more (in the CSV)`)}</span>}
+                {sonuc.tekiller.length > 500 && <span className={__si.swLrglf}>{t(`ve ${sayi(sonuc.tekiller.length - 500)} kelime daha (CSV'de)`, `and ${sayi(sonuc.tekiller.length - 500)} more (in the CSV)`)}</span>}
               </div>
             </div>
           )}
         </div>
 
-        <p style={{ fontSize: '12.5px', color: '#666', margin: 0, lineHeight: 1.6 }}>
+        <p className={__si.sFwnje5}>
           {t('Gruplama kelime benzerliğine dayanır, arama sonuçlarına bakmaz. Aynı kelimeleri paylaşan ama niyeti farklı aramaları (ör. "nedir" ile "fiyatları") ayrı sayfalarda ele almanız gerekebilir. Listeniz yalnızca tarayıcınızda işlenir.', 'Grouping is based on word similarity, not on search results. Searches that share words but differ in intent (e.g. "what is" and "pricing") may still need separate pages. Your list is processed only in your browser.')}
         </p>
       </div>

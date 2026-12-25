@@ -1,3 +1,4 @@
+import __si from '../styles/si/pages/gizlilik.module.css'
 import Link from 'next/link'
 import { useRouter } from 'next/router'
 import Head from 'next/head'
@@ -15,15 +16,15 @@ export default function Page(props) {
         <meta name="description" content={isEn ? 'Learn what personal data this website collects, how cookies and analytics tools are used, and what rights you have under data protection law.' : 'Sitede hangi kişisel verilerin toplandığını, çerez ve analiz araçlarının kullanımını ve KVKK kapsamındaki haklarınızı açıklayan gizlilik politikası.'} />
         <link rel="canonical" href={isEn ? 'https://fatihemincakiroglu.com/en/privacy' : 'https://fatihemincakiroglu.com/gizlilik'} />
       </Head>
-      <div style={{ paddingTop: 'var(--nav-h)', minHeight: '100vh', background: '#faf9f7' }}>
-        <div style={{ maxWidth: '780px', margin: '0 auto', padding: '64px 32px 96px' }}>
-          <span style={{ fontSize: '11px', color: 'var(--orange)', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', display: 'block', marginBottom: '12px' }}>
+      <div className={__si.sBFQdb7}>
+        <div className={__si.sZ93fVP}>
+          <span className={__si.s35CxhV}>
             {isEn ? 'PRIVACY POLICY' : 'GİZLİLİK POLİTİKASI'}
           </span>
-          <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(28px, 4vw, 40px)', fontWeight: 800, color: '#111', marginBottom: '12px' }}>
+          <h1 className={__si.stFiZfn}>
             {isEn ? 'Privacy Policy' : 'Gizlilik Politikası'}
           </h1>
-          <p style={{ color: '#aaa', fontSize: '14px', marginBottom: '48px' }}>
+          <p className={__si.sBGGTAG}>
             {isEn ? `Last updated: ${guncelleme}` : `Son güncelleme: ${guncelleme}`}
           </p>
 
@@ -46,9 +47,9 @@ export default function Page(props) {
             { baslik: '7. Üçüncü Taraf Hizmetler', icerik: 'Web sitesi analitiği için Google Analytics, etiket yönetimi için Google Tag Manager kullanıyoruz. Bu hizmetlerin kendi gizlilik politikaları bulunmaktadır. İncelemenizi öneririz.' },
             { baslik: '8. İletişim', icerik: 'Gizlilikle ilgili sorularınız için: info@fatihemincakiroglu.com | fatihemincakiroglu.com/iletisim' },
           ]).map((b, i) => (
-            <div key={i} style={{ marginBottom: '32px' }}>
-              <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '18px', fontWeight: 800, color: '#111', marginBottom: '10px' }}>{b.baslik}</h2>
-              <p style={{ fontSize: '15px', color: '#555', lineHeight: 1.8 }}>{b.icerik}</p>
+            <div className={__si.sVzEfv2} key={i}>
+              <h2 className={__si.sSkxl71}>{b.baslik}</h2>
+              <p className={__si.sXU8kxK}>{b.icerik}</p>
             </div>
           ))}
         </div>

@@ -1,3 +1,4 @@
+import __si from '../../styles/si/pages/blog/[slug].module.css'
 import { enYol } from '../../lib/en-sluglar'
 import Link from 'next/link';
 import { useRouter } from 'next/router';
@@ -133,23 +134,23 @@ export default function BlogPost(props) {
   if (!slug || !veri) return null
 
   const TOC = (
-    <div style={{ background: '#fff', borderRadius: '14px', padding: '20px', border: '1px solid #eee', marginBottom: isMobile ? '24px' : '16px' }}>
-      <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '14px' }}>
-        <span style={{ width: '12px', height: '12px', background: 'var(--orange)', borderRadius: '3px', display: 'inline-block' }}></span>
-        <span style={{ fontSize: '11px', color: '#111', fontWeight: 800, letterSpacing: '1.5px', textTransform: 'uppercase' }}>{isEn ? 'CONTENTS' : 'İÇİNDEKİLER'}</span>
+    <div className={__si.szLxETV} style={{ marginBottom: isMobile ? '24px' : '16px' }}>
+      <div className={__si.sgRQ1FJ}>
+        <span className={__si.skbrNFg}></span>
+        <span className={__si.sS8aB6q}>{isEn ? 'CONTENTS' : 'İÇİNDEKİLER'}</span>
       </div>
-      <div data-toc-scroll style={{ maxHeight: isMobile ? '320px' : '45vh', overflowY: 'auto', overscrollBehavior: 'contain' }}>
+      <div className={__si.spbb5Zt} data-toc-scroll style={{ maxHeight: isMobile ? '320px' : '45vh' }}>
       {bolumler.map((b, i) => ({ b, i })).filter(x => x.b.baslik).map(({ b, i }, sira) => (
-        <a key={i} href={`#${b.id || `bolum-${i}`}`} data-toc={i}
-          style={{ display: 'flex', alignItems: 'flex-start', gap: '10px', padding: '8px 10px', borderRadius: '8px', marginBottom: '2px', textDecoration: 'none', background: !isMobile && aktifBolum === i ? 'rgba(232,86,10,0.08)' : 'transparent' }}>
-          <span style={{ fontSize: '12px', fontWeight: 700, flexShrink: 0, color: !isMobile && aktifBolum === i ? 'var(--orange)' : '#ccc', minWidth: '20px' }}>{String(sira + 1).padStart(2, '0')}</span>
-          <span style={{ fontSize: '13px', lineHeight: 1.4, color: !isMobile && aktifBolum === i ? 'var(--orange)' : '#555', fontWeight: !isMobile && aktifBolum === i ? 600 : 400 }}>{b.baslik}</span>
+        <a className={__si.sd4QpJm} key={i} href={`#${b.id || `bolum-${i}`}`} data-toc={i}
+          style={{ background: !isMobile && aktifBolum === i ? 'rgba(232,86,10,0.08)' : 'transparent' }}>
+          <span className={__si.s6dx1nX} style={{ color: !isMobile && aktifBolum === i ? 'var(--orange)' : '#ccc' }}>{String(sira + 1).padStart(2, '0')}</span>
+          <span className={__si.sA2lhvG} style={{ color: !isMobile && aktifBolum === i ? 'var(--orange)' : '#555', fontWeight: !isMobile && aktifBolum === i ? 600 : 400 }}>{b.baslik}</span>
         </a>
       ))}
       {sss.length > 0 && (
-        <a href="#sss" style={{ display: 'flex', alignItems: 'flex-start', gap: '10px', padding: '8px 10px', borderRadius: '8px', textDecoration: 'none' }}>
-          <span style={{ fontSize: '12px', fontWeight: 700, flexShrink: 0, color: '#ccc', minWidth: '20px' }}>{String(bolumler.filter(b => b.baslik).length + 1).padStart(2, '0')}</span>
-          <span style={{ fontSize: '13px', lineHeight: 1.4, color: '#555' }}>{sssBaslik}</span>
+        <a className={__si.sksL4rG} href="#sss">
+          <span className={__si.s85NkHB}>{String(bolumler.filter(b => b.baslik).length + 1).padStart(2, '0')}</span>
+          <span className={__si.saHwNxx}>{sssBaslik}</span>
         </a>
       )}
       </div>
@@ -157,24 +158,24 @@ export default function BlogPost(props) {
   )
 
   const AuthorCard = (
-    <div style={{ background: '#fff', borderRadius: '14px', padding: '20px', border: '1px solid #eee', marginTop: isMobile ? '24px' : '16px' }}>
-      <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '10px' }}>
+    <div className={__si.szLxETV} style={{ marginTop: isMobile ? '24px' : '16px' }}>
+      <div className={__si.svVkcBH}>
         <YazarFoto size={44} />
         <div>
-          <div style={{ fontSize: '14px', fontWeight: 700, color: '#111' }}>Fatih Emin Çakıroğlu</div>
-          <div style={{ fontSize: '12px', color: '#aaa' }}>{isEn ? 'SEO Expert · Istanbul' : 'SEO Uzmanı · İstanbul'}</div>
+          <div className={__si.sG9bqgr}>Fatih Emin Çakıroğlu</div>
+          <div className={__si.svMI5sx}>{isEn ? 'SEO Expert · Istanbul' : 'SEO Uzmanı · İstanbul'}</div>
         </div>
       </div>
-      <p style={{ fontSize: '13px', color: '#666', lineHeight: 1.65, marginBottom: '12px' }}>{isEn ? '8+ years of SEO and digital marketing expertise.' : '8+ yıl deneyimli SEO ve dijital pazarlama danışmanı.'}</p>
-      <a href="https://www.linkedin.com/in/fatihemincakiroglu/" target="_blank" rel="noreferrer" style={{ fontSize: '13px', color: 'var(--orange)', fontWeight: 600 }}>LinkedIn →</a>
+      <p className={__si.sQAvgwy}>{isEn ? '8+ years of SEO and digital marketing expertise.' : '8+ yıl deneyimli SEO ve dijital pazarlama danışmanı.'}</p>
+      <a className={__si.s5x5BsS} href="https://www.linkedin.com/in/fatihemincakiroglu/" target="_blank" rel="noreferrer">LinkedIn →</a>
     </div>
   )
 
   const CTACard = (
-    <div style={{ background: '#111', borderRadius: '14px', padding: '22px', textAlign: 'center', marginTop: isMobile ? '24px' : '16px' }}>
-      <div style={{ fontSize: '10px', color: 'var(--orange)', fontWeight: 800, letterSpacing: '2px', textTransform: 'uppercase', marginBottom: '10px' }}>{isEn ? 'FREE CONSULTING' : 'ÜCRETSİZ DANIŞMA'}</div>
-      <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '16px', color: '#fff', marginBottom: '16px', lineHeight: 1.4 }}>{isEn ? 'Want help with this topic?' : 'Bunu uygulamak ister misiniz?'}</h3>
-      <Link href={isEn ? '/en/contact' : '/iletisim'} style={{ display: 'block', padding: '12px', borderRadius: '8px', background: 'var(--orange)', color: '#fff', fontWeight: 700, fontSize: '14px', fontFamily: 'var(--font-body)' }}>{isEn ? 'Get in Touch →' : 'İletişime Geç →'}</Link>
+    <div className={__si.s3gLR8h} style={{ marginTop: isMobile ? '24px' : '16px' }}>
+      <div className={__si.spSXtyR}>{isEn ? 'FREE CONSULTING' : 'ÜCRETSİZ DANIŞMA'}</div>
+      <h3 className={__si.sFjQOHI}>{isEn ? 'Want help with this topic?' : 'Bunu uygulamak ister misiniz?'}</h3>
+      <Link className={__si.sCxIodf} href={isEn ? '/en/contact' : '/iletisim'}>{isEn ? 'Get in Touch →' : 'İletişime Geç →'}</Link>
     </div>
   )
 
@@ -259,15 +260,15 @@ export default function BlogPost(props) {
   // Makalenin ortasına yakın bir yerde gösterilecek bağlamsal CTA
   // SSS bölümü (yeni yazılarda sss_tr / sss_en; eski yazılarda yok)
   const SssBolumu = sss.length > 0 ? (
-    <section id="sss" style={{ marginTop: '44px', scrollMarginTop: '90px' }}>
-      <h2 style={{ fontFamily: 'var(--font-display)', fontSize: isMobile ? '17px' : '20px', fontWeight: 800, color: '#111', marginBottom: '8px', display: 'flex', alignItems: 'center', gap: '10px' }}>
-        <span style={{ width: '4px', height: '20px', background: 'var(--orange)', borderRadius: '2px', flexShrink: 0, display: 'inline-block' }}></span>
+    <section className={__si.sgOTl3o} id="sss">
+      <h2 className={__si.sanFIq9} style={{ fontSize: isMobile ? '17px' : '20px' }}>
+        <span className={__si.sZfhg6B}></span>
         {sssBaslik}
       </h2>
       {sss.map((f, i) => (
-        <div key={i} style={{ borderTop: '1px solid #f0ece6', padding: '16px 0' }}>
-          <h3 style={{ fontSize: '16px', fontWeight: 700, color: '#111', marginBottom: '6px', lineHeight: 1.45 }}>{f.s}</h3>
-          <p style={{ color: '#555', fontSize: '15px', lineHeight: 1.8, margin: 0 }}>{renderInline(f.c)}</p>
+        <div className={__si.s7fFxl0} key={i}>
+          <h3 className={__si.s8Jxo1z}>{f.s}</h3>
+          <p className={__si.sd7ZTSZ}>{renderInline(f.c)}</p>
         </div>
       ))}
     </section>
@@ -276,22 +277,22 @@ export default function BlogPost(props) {
   const midCtaIndex = bolumler.length >= 4 ? Math.floor(bolumler.length / 2) - 1 : -1
   // Yazının sonunda konuya uygun ücretsiz kontrol listesi (lib/kontrol-listeleri.js)
   const IndirmeKutusu = (
-    <div style={{ marginTop: '44px' }}>
+    <div className={__si.s202QCf}>
       <LeadMagnet isEn={isEn} compact liste={sayfaninListesi(slug).id} />
     </div>
   )
   const MidArticleCTA = (
-    <div style={{ margin: '32px 0', padding: '24px', borderRadius: '14px', background: 'linear-gradient(135deg, rgba(232,86,10,0.08), rgba(232,86,10,0.02))', border: '1px solid rgba(232,86,10,0.2)', display: 'flex', alignItems: 'center', gap: '16px', flexWrap: 'wrap' }}>
-      <div style={{ fontSize: '28px' }}>💡</div>
-      <div style={{ flex: 1, minWidth: '200px' }}>
-        <div style={{ fontSize: '14px', fontWeight: 700, color: '#111', marginBottom: '2px' }}>
+    <div className={__si.sXzlnw2}>
+      <div className={__si.sZlE1P5}>💡</div>
+      <div className={__si.s3zu2w0}>
+        <div className={__si.sMzPSHk}>
           {isEn ? 'Made it this far? You might be dealing with this yourself.' : 'Bu noktaya kadar geldiyseniz, muhtemelen bununla kendiniz uğraşıyorsunuzdur.'}
         </div>
-        <div style={{ fontSize: '13px', color: '#777' }}>
+        <div className={__si.seXsDz4}>
           {isEn ? 'Let\'s talk about how this applies to your site (free, no obligation).' : 'Bunun sizin sitenize nasıl uygulanacağını konuşalım. Ücretsiz, hiçbir taahhüt yok.'}
         </div>
       </div>
-      <Link href={isEn ? '/en/book-a-call' : '/randevu'} style={{ padding: '11px 20px', borderRadius: '8px', background: 'var(--orange)', color: '#fff', fontWeight: 700, fontSize: '13px', fontFamily: 'var(--font-body)', whiteSpace: 'nowrap', flexShrink: 0 }}>
+      <Link className={__si.sZAeQhy} href={isEn ? '/en/book-a-call' : '/randevu'}>
         {isEn ? 'Book a free call →' : 'Ücretsiz görüşme al →'}
       </Link>
     </div>
@@ -321,33 +322,33 @@ export default function BlogPost(props) {
         {kapakUrl && <meta name="twitter:image" content={kapakUrl} key="twitter-image" />}
       </Head>
 
-      <div style={{ paddingTop: 'var(--nav-h)', minHeight: '100vh', background: '#f8f7f5' }}>
+      <div className={__si.s6XCpt9}>
         {/* Breadcrumb */}
-        <div style={{ background: '#faf9f7', borderBottom: '1px solid #ede8e0', padding: '10px 16px' }}>
-          <div style={{ maxWidth: '1100px', margin: '0 auto', display: 'flex', alignItems: 'center', gap: '6px', flexWrap: 'wrap' }}>
-            <Link href={isEn ? "/en" : "/"} style={{ color: '#aaa', fontSize: '13px' }}>{isEn ? 'Home' : 'Ana Sayfa'}</Link>
-            <span style={{ color: '#ccc' }}>›</span>
-            <Link href={isEn ? '/en/blog' : '/blog'} style={{ color: '#aaa', fontSize: '13px' }}>Blog</Link>
-            <span style={{ color: '#ccc' }}>›</span>
-            <span style={{ color: '#555', fontSize: '13px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', maxWidth: '160px' }}>{baslik}</span>
+        <div className={__si.s41ibU1}>
+          <div className={__si.sVRG4NV}>
+            <Link className={__si.srq4xF1} href={isEn ? "/en" : "/"}>{isEn ? 'Home' : 'Ana Sayfa'}</Link>
+            <span className={__si.swK1RP6}>›</span>
+            <Link className={__si.srq4xF1} href={isEn ? '/en/blog' : '/blog'}>Blog</Link>
+            <span className={__si.swK1RP6}>›</span>
+            <span className={__si.soJNDt8}>{baslik}</span>
           </div>
         </div>
 
         {/* Hero */}
-        <div style={{ background: '#fff', borderBottom: '1px solid #eee', padding: '32px 16px' }}>
-          <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '12px', flexWrap: 'wrap' }}>
-              <span style={{ fontSize: '11px', fontWeight: 700, color: 'var(--orange)', padding: '3px 8px', border: '1px solid rgba(232,86,10,0.3)', borderRadius: '4px' }}>{etiket}</span>
-              <span style={{ fontSize: '12px', color: '#aaa' }}>{sure} {isEn ? 'min read' : 'dk okuma'}</span>
-              <span style={{ fontSize: '12px', color: '#ccc' }}>·</span>
-              <span style={{ fontSize: '12px', color: '#aaa' }}>🔄 {isEn ? 'Updated' : 'Son güncelleme'}: {guncelleme}</span>
+        <div className={__si.sxG0DxA}>
+          <div className={__si.sxxZpJA}>
+            <div className={__si.sawaz8B}>
+              <span className={__si.sH4R6bV}>{etiket}</span>
+              <span className={__si.svMI5sx}>{sure} {isEn ? 'min read' : 'dk okuma'}</span>
+              <span className={__si.ssdDrDm}>·</span>
+              <span className={__si.svMI5sx}>🔄 {isEn ? 'Updated' : 'Son güncelleme'}: {guncelleme}</span>
             </div>
-            <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(22px, 4vw, 40px)', fontWeight: 800, color: '#111', lineHeight: 1.2, marginBottom: '16px' }}>{baslik}</h1>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+            <h1 className={__si.sgxPeDK}>{baslik}</h1>
+            <div className={__si.s8mXtN7}>
               <YazarFoto size={36} />
               <div>
-                <div style={{ fontSize: '13px', fontWeight: 700, color: '#111' }}>Fatih Emin Çakıroğlu</div>
-                <div style={{ fontSize: '12px', color: '#aaa' }}>{isEn ? 'SEO Expert · Istanbul' : 'SEO Uzmanı · İstanbul'}</div>
+                <div className={__si.sPxCzi4}>Fatih Emin Çakıroğlu</div>
+                <div className={__si.svMI5sx}>{isEn ? 'SEO Expert · Istanbul' : 'SEO Uzmanı · İstanbul'}</div>
               </div>
             </div>
           </div>
@@ -355,34 +356,34 @@ export default function BlogPost(props) {
 
         {/* MOBILE: TOC → Article → Author → CTA */}
         {isMobile ? (
-          <div style={{ padding: '20px 16px 64px', maxWidth: '1100px', margin: '0 auto' }}>
+          <div className={__si.s4Feri1}>
             {TOC}
-            <div style={{ background: '#fff', borderRadius: '14px', padding: '24px', border: '1px solid #eee' }}>
+            <div className={__si.sFw0FHH}>
               <AiOzetle url={canonicalUrl} baslik={baslik} isEn={isEn} isMobile={isMobile} sure={sure} />
               {KapakGorseli}
               {bolumler.map((b, bi) => (
-                <div key={bi} id={b.id || `bolum-${bi}`} data-bolum={bi} style={{ marginBottom: bi < bolumler.length - 1 ? '36px' : '0', scrollMarginTop: '80px' }}>
-                  {b.baslik && <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '18px', fontWeight: 800, color: '#111', marginBottom: '14px', display: 'flex', alignItems: 'center', gap: '8px' }}>
-                    <span style={{ width: '3px', height: '18px', background: 'var(--orange)', borderRadius: '2px', flexShrink: 0, display: 'inline-block' }}></span>{b.baslik}
+                <div className={__si.slkMuoK} key={bi} id={b.id || `bolum-${bi}`} data-bolum={bi} style={{ marginBottom: bi < bolumler.length - 1 ? '36px' : '0' }}>
+                  {b.baslik && <h2 className={__si.sWXRC1x}>
+                    <span className={__si.sBUKGvm}></span>{b.baslik}
                   </h2>}
                   {b.paragraflar.map((p, pi) => renderBlok(p, pi, true, pi < b.paragraflar.length - 1 ? '14px' : (b.linkler ? '18px' : '0')))}
                   {b.linkler && (
-                    <div style={{ display: 'grid', gridTemplateColumns: '1fr', gap: '10px' }}>
+                    <div className={__si.sHmiQOe} style={{ display: 'grid', gridTemplateColumns: '1fr' }}>
                       {b.linkler.map((l, li) => (
-                        <div key={li} style={{ background: '#faf9f7', border: '1px solid #ede8e0', borderRadius: '10px', padding: '12px 16px', display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', gap: '12px', flexWrap: 'wrap' }}>
-                          <div style={{ flex: 1, minWidth: '200px' }}>
-                            <div style={{ fontSize: '14px', fontWeight: 700, color: '#111', marginBottom: '2px' }}>{l.isim}</div>
-                            <div style={{ fontSize: '13px', color: '#777', lineHeight: 1.5 }}>{l.aciklama}</div>
+                        <div className={__si.sPyedfM} key={li}>
+                          <div className={__si.s3zu2w0}>
+                            <div className={__si.sMzPSHk}>{l.isim}</div>
+                            <div className={__si.s0ex8Fw}>{l.aciklama}</div>
                           </div>
                           {l.url && (
                             /* İç linkler (/ ile başlayan) nofollow veya yeni sekme almaz:
                                kendi sayfalarımıza nofollow vermek link akışını boşa harcar. */
                             l.url.startsWith('/') ? (
-                              <Link href={l.url} style={{ fontSize: '12px', fontWeight: 700, color: 'var(--orange)', whiteSpace: 'nowrap', flexShrink: 0, paddingTop: '2px' }}>
+                              <Link className={__si.sx0uiTa} href={l.url}>
                                 {kartEtiketi(l.url, isEn)}
                               </Link>
                             ) : (
-                              <a href={l.url} target="_blank" rel={l.dofollow ? 'noopener noreferrer' : 'nofollow noopener noreferrer'} style={{ fontSize: '12px', fontWeight: 700, color: 'var(--orange)', whiteSpace: 'nowrap', flexShrink: 0, paddingTop: '2px' }}>
+                              <a className={__si.sx0uiTa} href={l.url} target="_blank" rel={l.dofollow ? 'noopener noreferrer' : 'nofollow noopener noreferrer'}>
                                 {isEn ? 'Visit site →' : 'Siteyi ziyaret et →'}
                               </a>
                             )
@@ -404,29 +405,29 @@ export default function BlogPost(props) {
           </div>
         ) : (
           /* DESKTOP: 2-col layout */
-          <div style={{ maxWidth: '1100px', margin: '0 auto', padding: '32px 16px 96px', display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) 280px', gap: '32px', alignItems: 'start' }}>
-            <div style={{ background: '#fff', borderRadius: '16px', padding: '40px', border: '1px solid #eee' }}>
+          <div className={__si.sUsAS5t} style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) 280px' }}>
+            <div className={__si.sDUfmfC}>
               <AiOzetle url={canonicalUrl} baslik={baslik} isEn={isEn} isMobile={isMobile} sure={sure} />
               {KapakGorseli}
               {bolumler.map((b, bi) => (
-                <div key={bi} id={b.id || `bolum-${bi}`} data-bolum={bi} style={{ marginBottom: bi < bolumler.length - 1 ? '44px' : '0', scrollMarginTop: '90px' }}>
-                  {b.baslik && <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '20px', fontWeight: 800, color: '#111', marginBottom: '16px', display: 'flex', alignItems: 'center', gap: '10px' }}>
-                    <span style={{ width: '4px', height: '20px', background: 'var(--orange)', borderRadius: '2px', flexShrink: 0, display: 'inline-block' }}></span>{b.baslik}
+                <div className={__si.s1sJk8R} key={bi} id={b.id || `bolum-${bi}`} data-bolum={bi} style={{ marginBottom: bi < bolumler.length - 1 ? '44px' : '0' }}>
+                  {b.baslik && <h2 className={__si.s31Kmkm}>
+                    <span className={__si.sZfhg6B}></span>{b.baslik}
                   </h2>}
                   {b.paragraflar.map((p, pi) => renderBlok(p, pi, false, pi < b.paragraflar.length - 1 ? '14px' : (b.linkler ? '18px' : '0')))}
                   {b.linkler && (
-                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: '10px' }}>
+                    <div className={__si.sHmiQOe} style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))' }}>
                       {b.linkler.map((l, li) => (
-                        <div key={li} style={{ background: '#faf9f7', border: '1px solid #ede8e0', borderRadius: '10px', padding: '12px 16px', display: 'flex', flexDirection: 'column', gap: '6px' }}>
-                          <div style={{ fontSize: '14px', fontWeight: 700, color: '#111' }}>{l.isim}</div>
-                          <div style={{ fontSize: '13px', color: '#777', lineHeight: 1.5, flex: 1 }}>{l.aciklama}</div>
+                        <div className={__si.slF4MUV} key={li}>
+                          <div className={__si.sG9bqgr}>{l.isim}</div>
+                          <div className={__si.shRwB2T}>{l.aciklama}</div>
                           {l.url && (
                             l.url.startsWith('/') ? (
-                              <Link href={l.url} style={{ fontSize: '12px', fontWeight: 700, color: 'var(--orange)' }}>
+                              <Link className={__si.sNmjZyk} href={l.url}>
                                 {kartEtiketi(l.url, isEn)}
                               </Link>
                             ) : (
-                              <a href={l.url} target="_blank" rel={l.dofollow ? 'noopener noreferrer' : 'nofollow noopener noreferrer'} style={{ fontSize: '12px', fontWeight: 700, color: 'var(--orange)' }}>
+                              <a className={__si.sNmjZyk} href={l.url} target="_blank" rel={l.dofollow ? 'noopener noreferrer' : 'nofollow noopener noreferrer'}>
                                 {isEn ? 'Visit site →' : 'Siteyi ziyaret et →'}
                               </a>
                             )
@@ -443,7 +444,7 @@ export default function BlogPost(props) {
               {SssBolumu}
               {veri.ajans_listesi && <AjansSerisi slug={slug} isEn={isEn} />}
             </div>
-            <div className="sticky-sidebar" style={{ position: 'sticky', top: 'calc(var(--nav-h) + 24px)', display: 'flex', flexDirection: 'column', gap: '12px' }}>
+            <div className={`sticky-sidebar ${__si.spK6kjG}`} style={{ position: 'sticky', top: 'calc(var(--nav-h) + 24px)' }}>
               {TOC}
               {AuthorCard}
               {CTACard}
@@ -452,22 +453,22 @@ export default function BlogPost(props) {
         )}
 
         {/* Genişletilmiş Yazar Kutusu (E-E-A-T) - içeriğin hemen altında, tüm görünümlerde */}
-        <div style={{ maxWidth: '1100px', margin: '0 auto', padding: '0 16px 48px' }}>
-          <div style={{ background: '#fff', borderRadius: '16px', padding: '32px', border: '1px solid #eee', display: 'flex', gap: '20px', alignItems: 'flex-start', flexWrap: 'wrap' }}>
+        <div className={__si.s8tAX9R}>
+          <div className={__si.sxpXgey}>
             <YazarFoto size={64} />
-            <div style={{ flex: 1, minWidth: '240px' }}>
-              <div style={{ fontSize: '11px', fontWeight: 700, color: 'var(--orange)', letterSpacing: '1.5px', textTransform: 'uppercase', marginBottom: '6px' }}>{isEn ? 'ABOUT THE AUTHOR' : 'YAZAR HAKKINDA'}</div>
-              <div style={{ fontSize: '18px', fontWeight: 800, color: '#111', fontFamily: 'var(--font-display)', marginBottom: '4px' }}>Fatih Emin Çakıroğlu</div>
-              <div style={{ fontSize: '13px', color: '#aaa', marginBottom: '12px' }}>{isEn ? 'SEO & GEO Consultant · Istanbul' : 'SEO & GEO Danışmanı · İstanbul'}</div>
-              <p style={{ fontSize: '14px', color: '#666', lineHeight: 1.7, marginBottom: '14px' }}>
+            <div className={__si.sZxl1J0}>
+              <div className={__si.sD5JEXu}>{isEn ? 'ABOUT THE AUTHOR' : 'YAZAR HAKKINDA'}</div>
+              <div className={__si.sdYxmvP}>Fatih Emin Çakıroğlu</div>
+              <div className={__si.sHKRuva}>{isEn ? 'SEO & GEO Consultant · Istanbul' : 'SEO & GEO Danışmanı · İstanbul'}</div>
+              <p className={__si.sxkkNhe}>
                 {isEn
                   ? '8+ years of hands-on SEO and GEO experience across 150+ projects in e-commerce, SaaS, healthcare and local business sectors. Writes based on real client data, not theory.'
                   : '150+ projede e-ticaret, SaaS, sağlık ve yerel işletme sektörlerinde 8+ yıllık uygulamalı SEO ve GEO deneyimi. Teoriye değil, gerçek müşteri verilerine dayanarak yazıyor.'}
               </p>
-              <div style={{ display: 'flex', gap: '14px', flexWrap: 'wrap' }}>
-                <a href="https://www.linkedin.com/in/fatihemincakiroglu/" target="_blank" rel="noreferrer" style={{ fontSize: '13px', color: 'var(--orange)', fontWeight: 600 }}>LinkedIn →</a>
-                <Link href={isEn ? '/en/about' : '/hakkimda'} style={{ fontSize: '13px', color: 'var(--orange)', fontWeight: 600 }}>{isEn ? 'Full bio →' : 'Tüm özgeçmiş →'}</Link>
-                <Link href={isEn ? '/en/testimonials' : '/referanslar'} style={{ fontSize: '13px', color: 'var(--orange)', fontWeight: 600 }}>{isEn ? 'Client results →' : 'Müşteri sonuçları →'}</Link>
+              <div className={__si.sdvInvt}>
+                <a className={__si.s5x5BsS} href="https://www.linkedin.com/in/fatihemincakiroglu/" target="_blank" rel="noreferrer">LinkedIn →</a>
+                <Link className={__si.s5x5BsS} href={isEn ? '/en/about' : '/hakkimda'}>{isEn ? 'Full bio →' : 'Tüm özgeçmiş →'}</Link>
+                <Link className={__si.s5x5BsS} href={isEn ? '/en/testimonials' : '/referanslar'}>{isEn ? 'Client results →' : 'Müşteri sonuçları →'}</Link>
               </div>
             </div>
           </div>
@@ -477,26 +478,26 @@ export default function BlogPost(props) {
 
           {/* İlgili Yazılar */}
           {ilgiliYazilar.length > 0 && (
-            <div style={{ marginTop: '24px' }}>
-              <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '18px', fontWeight: 800, color: '#111', marginBottom: '16px' }}>
+            <div className={__si.seE5ZGZ}>
+              <h3 className={__si.s5x9ax3}>
                 {isEn ? 'Related Articles' : 'İlgili Yazılar'}
               </h3>
-              <div style={{ display: 'grid', gridTemplateColumns: isMobile ? '1fr' : 'repeat(3, 1fr)', gap: '14px' }}>
+              <div className={__si.sFx2w6u} style={{ display: 'grid', gridTemplateColumns: isMobile ? '1fr' : 'repeat(3, 1fr)' }}>
                 {ilgiliYazilar.map((y) => {
                   const yKapak = getBlogKapak(y.slug, isEn)
                   return (
-                  <Link key={y.slug} href={isEn ? enYol(y.slug) : `/${y.slug}`} style={{ textDecoration: 'none', background: '#fff', borderRadius: '12px', border: '1px solid #eee', display: 'flex', flexDirection: 'column', overflow: 'hidden', transition: 'transform 0.2s, box-shadow 0.2s' }}
+                  <Link className={__si.sxEHJvI} key={y.slug} href={isEn ? enYol(y.slug) : `/${y.slug}`}
                     onMouseEnter={e => { e.currentTarget.style.transform = 'translateY(-2px)'; e.currentTarget.style.boxShadow = '0 8px 20px rgba(0,0,0,0.06)' }}
                     onMouseLeave={e => { e.currentTarget.style.transform = 'none'; e.currentTarget.style.boxShadow = 'none' }}>
                     {yKapak && (
-                      <div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', background: '#f3f3f3' }}>
+                      <div className={__si.sFSFSad} style={{ position: 'relative' }}>
                         <Image src={yKapak} alt={isEn ? y.en.baslik : y.tr.baslik} fill sizes="(max-width: 768px) 100vw, 320px" style={{ objectFit: 'cover' }} />
                       </div>
                     )}
-                    <div style={{ padding: '16px 18px 18px', display: 'flex', flexDirection: 'column', flex: 1 }}>
-                      <div style={{ fontSize: '11px', color: '#aaa', marginBottom: '6px' }}>{y.sure} {isEn ? 'min read' : 'dk okuma'}</div>
-                      <div style={{ fontSize: '15px', fontWeight: 700, color: '#111', lineHeight: 1.4, marginBottom: '10px', flex: 1 }}>{isEn ? y.en.baslik : y.tr.baslik}</div>
-                      <span style={{ fontSize: '12px', color: 'var(--orange)', fontWeight: 600 }}>{isEn ? 'Read →' : 'Oku →'}</span>
+                    <div className={__si.s7ckxfZ}>
+                      <div className={__si.szWcztx}>{y.sure} {isEn ? 'min read' : 'dk okuma'}</div>
+                      <div className={__si.sWr5Lpb}>{isEn ? y.en.baslik : y.tr.baslik}</div>
+                      <span className={__si.sSJyDG6}>{isEn ? 'Read →' : 'Oku →'}</span>
                     </div>
                   </Link>
                   )

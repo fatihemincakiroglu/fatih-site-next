@@ -1,3 +1,4 @@
+import __si from '../styles/si/pages/blog.module.css'
 import { enYol } from '../lib/en-sluglar'
 import { YAYINDAKI_BLOG_SLUGS } from '../lib/content-index'
 import { getBlogKapak } from '../lib/blog-kapaklar'
@@ -509,11 +510,11 @@ const KAT_MAP = { technical: 'technical', geo: 'geo', content: 'content', backli
 function KartGorseli({ slug, kat, alt, sizes, priority = false, isEn = false }) {
   const kapak = getBlogKapak(slug, isEn)
   return (
-    <div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', background: kat.bg, overflow: 'hidden', flexShrink: 0 }}>
+    <div className={__si.s0gew51} style={{ position: 'relative', background: kat.bg }}>
       {kapak ? (
         <Image src={kapak} alt={alt} fill sizes={sizes} priority={priority} style={{ objectFit: 'cover' }} />
       ) : (
-        <div aria-hidden="true" style={{ position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '56px', opacity: 0.35, background: `linear-gradient(135deg, ${kat.bg}, ${kat.renk}22)` }}>
+        <div className={__si.sz0Y57s} aria-hidden="true" style={{ position: 'absolute', background: `linear-gradient(135deg, ${kat.bg}, ${kat.renk}22)` }}>
           {kat.emoji}
         </div>
       )}
@@ -583,49 +584,49 @@ export default function Page(props) {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context":"https://schema.org","@type":"Blog","name": isEn ? "Fatih Emin Çakıroğlu Blog" : "Fatih Emin Çakıroğlu Blog","url": isEn ? "https://fatihemincakiroglu.com/en/blog" : "https://fatihemincakiroglu.com/blog","author":{"@type":"Person","name":"Fatih Emin Çakıroğlu"} }) }} />
       </Head>
 
-      <div style={{ paddingTop: 'var(--nav-h)', minHeight: '100vh', background: '#f8f7f5' }}>
+      <div className={__si.s6XCpt9}>
 
         {/* Breadcrumb */}
-        <div style={{ background: '#faf9f7', borderBottom: '1px solid #ede8e0', padding: '10px 32px' }}>
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', display: 'flex', alignItems: 'center', gap: '6px' }}>
-            <Link href={isEn ? "/en" : "/"} style={{ color: '#aaa', fontSize: '13px' }}>{t.breadcrumb[0]}</Link>
-            <span style={{ color: '#ccc' }}>›</span>
-            <span style={{ color: '#555', fontSize: '13px' }}>{t.breadcrumb[1]}</span>
+        <div className={__si.swm5nIU}>
+          <div className={__si.s2Ax4pw}>
+            <Link className={__si.srq4xF1} href={isEn ? "/en" : "/"}>{t.breadcrumb[0]}</Link>
+            <span className={__si.swK1RP6}>›</span>
+            <span className={__si.sFmQd1T}>{t.breadcrumb[1]}</span>
           </div>
         </div>
 
         {/* Hero */}
-        <div style={{ background: '#111', padding: '64px 32px 0', overflow: 'hidden', position: 'relative' }}>
-          <div style={{ position: 'absolute', inset: 0, backgroundImage: 'radial-gradient(circle at 1px 1px, rgba(255,255,255,0.03) 1px, transparent 0)', backgroundSize: '32px 32px' }} />
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', position: 'relative' }}>
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', flexWrap: 'wrap', gap: '24px', paddingBottom: '40px' }}>
+        <div className={__si.sNqHYNi} style={{ position: 'relative' }}>
+          <div className={__si.s7KLYwR} style={{ position: 'absolute' }} />
+          <div className={__si.swj1Pn6} style={{ position: 'relative' }}>
+            <div className={__si.s2D4Ax8}>
               <div>
-                <span style={{ fontSize: '11px', color: 'var(--orange)', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', display: 'block', marginBottom: '12px' }}>{t.badge}</span>
-                <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(36px, 6vw, 72px)', fontWeight: 900, color: '#fff', lineHeight: 0.95, marginBottom: '0' }}>
+                <span className={__si.s35CxhV}>{t.badge}</span>
+                <h1 className={__si.sGzgHzW}>
                   {t.h1a}<br />
-                  <span style={{ color: 'var(--orange)', fontStyle: 'italic' }}>{t.h1b}</span>
+                  <span className={__si.sxZGVjx}>{t.h1b}</span>
                 </h1>
               </div>
-              <div style={{ maxWidth: '360px' }}>
-                <p style={{ color: '#6b7280', fontSize: '15px', lineHeight: 1.7, marginBottom: '20px' }}>{t.desc}</p>
+              <div className={__si.sUyDix7}>
+                <p className={__si.sTjEn0v}>{t.desc}</p>
                 {/* Arama */}
-                <div style={{ display: 'flex', alignItems: 'center', gap: '10px', background: 'rgba(255,255,255,0.08)', border: '1px solid rgba(255,255,255,0.12)', borderRadius: '10px', padding: '12px 16px' }}>
-                  <span style={{ color: '#6b7280', fontSize: '16px' }}>🔍</span>
-                  <input type="text" placeholder={t.placeholder} value={arama}
+                <div className={__si.sEkMSEe}>
+                  <span className={__si.srPECUt}>🔍</span>
+                  <input className={__si.swOsYpI} type="text" placeholder={t.placeholder} value={arama}
                     onChange={e => { setArama(e.target.value); setAktifKat('all'); setGosterilen(SAYFA_BOYU) }}
-                    style={{ border: 'none', outline: 'none', fontSize: '14px', background: 'transparent', fontFamily: 'var(--font-body)', width: '100%', color: '#fff', '::placeholder': { color: '#6b7280' } }} />
-                  {arama && <button onClick={() => setArama('')} style={{ background: 'none', border: 'none', cursor: 'pointer', color: '#6b7280', fontSize: '16px', padding: '0' }}>✕</button>}
+                    style={{ '::placeholder': { color: '#6b7280' } }} />
+                  {arama && <button className={__si.sxz5ACa} onClick={() => setArama('')}>✕</button>}
                 </div>
               </div>
             </div>
 
             {/* Kategori Pills */}
-            <div style={{ display: 'flex', gap: '8px', overflowX: 'auto', paddingBottom: '0', scrollbarWidth: 'none', borderTop: '1px solid rgba(255,255,255,0.08)', paddingTop: '16px' }}>
+            <div className={__si.sylUnxo}>
               {kategoriler.map(k => (
-                <button key={k.id} onClick={() => { setAktifKat(k.id); setArama(''); setGosterilen(SAYFA_BOYU) }}
-                  style={{ display: 'flex', alignItems: 'center', gap: '6px', padding: '10px 18px', borderRadius: '0', border: 'none', background: 'none', cursor: 'pointer', fontFamily: 'var(--font-body)', fontWeight: aktifKat === k.id ? 700 : 400, fontSize: '14px', color: aktifKat === k.id ? '#fff' : '#6b7280', borderBottom: aktifKat === k.id ? `3px solid ${k.renk === '#111' ? 'var(--orange)' : k.renk}` : '3px solid transparent', transition: 'all 0.15s', whiteSpace: 'nowrap', paddingBottom: '14px' }}>
+                <button className={__si.sDpffTH} key={k.id} onClick={() => { setAktifKat(k.id); setArama(''); setGosterilen(SAYFA_BOYU) }}
+                  style={{ fontWeight: aktifKat === k.id ? 700 : 400, color: aktifKat === k.id ? '#fff' : '#6b7280', borderBottom: aktifKat === k.id ? `3px solid ${k.renk === '#111' ? 'var(--orange)' : k.renk}` : '3px solid transparent' }}>
                   <span>{k.emoji}</span> {k.label}
-                  <span style={{ fontSize: '11px', background: aktifKat === k.id ? 'rgba(255,255,255,0.15)' : 'rgba(255,255,255,0.06)', padding: '2px 6px', borderRadius: '10px', marginLeft: '2px' }}>
+                  <span className={__si.sStoyVx} style={{ background: aktifKat === k.id ? 'rgba(255,255,255,0.15)' : 'rgba(255,255,255,0.06)' }}>
                     {k.id === 'all' ? YAZILAR.length : YAZILAR.filter(y => y.kategori === k.id).length}
                   </span>
                 </button>
@@ -635,68 +636,68 @@ export default function Page(props) {
         </div>
 
         {/* İçerik */}
-        <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', padding: '40px 32px 96px' }}>
+        <div className={__si.sxN2EtT}>
 
           {filtered.length === 0 ? (
-            <div style={{ textAlign: 'center', padding: '80px 20px' }}>
-              <div style={{ fontSize: '64px', marginBottom: '16px' }}>🔍</div>
-              <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '24px', color: '#111', marginBottom: '8px' }}>{t.noResult}</h3>
-              <p style={{ color: '#aaa' }}>{t.noResult_sub}</p>
+            <div className={__si.sCBLkR7}>
+              <div className={__si.sw9SlMy}>🔍</div>
+              <h3 className={__si.sN6xUhr}>{t.noResult}</h3>
+              <p className={__si.sFWNWj3}>{t.noResult_sub}</p>
             </div>
           ) : (
             <>
               {/* Featured Grid - sadece all ve kategori filtresinde göster, aramada gösterme */}
               {!arama && featured.length > 0 && (
-                <div style={{ marginBottom: '48px' }}>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '20px' }}>
-                    <span style={{ fontSize: '11px', fontWeight: 700, color: '#aaa', letterSpacing: '2px', textTransform: 'uppercase' }}>
+                <div className={__si.sbT6A9g}>
+                  <div className={__si.sx1wWnR}>
+                    <span className={__si.sBT7Apt}>
                       ★ {t.featured_label}
                     </span>
-                    <div style={{ flex: 1, height: '1px', background: '#eee' }} />
+                    <div className={__si.s9EcdOz} />
                   </div>
-                  <div className="blog-featured" style={{ display: 'grid', gridTemplateColumns: featured.length >= 2 ? '2fr 1fr' : '1fr', gap: '16px' }}>
+                  <div className={`blog-featured ${__si.sxzz4Rd}`} style={{ display: 'grid', gridTemplateColumns: featured.length >= 2 ? '2fr 1fr' : '1fr' }}>
                     {featured.slice(0, 1).map((y, i) => {
                       const kat = getKat(y.kategori)
                       const baslik = isEn ? y.en.baslik : y.tr.baslik
                       const ozet = isEn ? y.en.ozet : y.tr.ozet
                       return (
                         <Link key={i} href={isEn ? enYol(y.slug) : `/${y.slug}`}
-                          className={featured.length >= 2 ? undefined : 'blog-featured-card'}
-                          style={{ background: kat.bg, borderRadius: '20px', padding: 0, border: `1px solid ${kat.renk}20`, textDecoration: 'none', display: 'grid', gridTemplateColumns: featured.length >= 2 ? '1fr' : '1fr 1fr', alignItems: 'stretch', minHeight: '260px', transition: 'transform 0.2s, box-shadow 0.2s', position: 'relative', overflow: 'hidden' }}
+                          className={`${(featured.length >= 2 ? undefined : 'blog-featured-card') || ''} ${__si.s3CFJ2Y}`}
+                          style={{ background: kat.bg, borderRadius: '20px', border: `1px solid ${kat.renk}20`, display: 'grid', gridTemplateColumns: featured.length >= 2 ? '1fr' : '1fr 1fr', position: 'relative' }}
                           onMouseEnter={e => { e.currentTarget.style.transform = 'translateY(-4px)'; e.currentTarget.style.boxShadow = `0 16px 48px ${kat.renk}20` }}
                           onMouseLeave={e => { e.currentTarget.style.transform = 'none'; e.currentTarget.style.boxShadow = 'none' }}>
                           <KartGorseli slug={y.slug} kat={kat} alt={baslik} isEn={isEn} sizes="(max-width: 768px) 100vw, 760px" priority />
-                          <div style={{ padding: '32px 36px 36px', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', flex: 1 }}>
+                          <div className={__si.sxNxvNx}>
                           <div>
-                            <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '16px' }}>
-                              <span style={{ fontSize: '13px', fontWeight: 700, color: kat.renk, padding: '4px 12px', background: '#fff', borderRadius: '20px', border: `1px solid ${kat.renk}30` }}>{kat.emoji} {kat.label}</span>
-                              <span style={{ fontSize: '12px', color: kat.renk }}>{y.sure} {t.minRead}</span>
+                            <div className={__si.sibpD7l}>
+                              <span className={__si.sqeoszZ} style={{ color: kat.renk, borderRadius: '20px', border: `1px solid ${kat.renk}30` }}>{kat.emoji} {kat.label}</span>
+                              <span className={__si.sEfzcV2} style={{ color: kat.renk }}>{y.sure} {t.minRead}</span>
                             </div>
-                            <h2 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(18px, 2.5vw, 26px)', fontWeight: 800, color: '#111', marginBottom: '12px', lineHeight: 1.25 }}>{baslik}</h2>
-                            <p style={{ fontSize: '15px', color: '#666', lineHeight: 1.65 }}>{ozet}</p>
+                            <h2 className={__si.sf1kn71}>{baslik}</h2>
+                            <p className={__si.seaR1iq}>{ozet}</p>
                           </div>
-                          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginTop: '20px', color: kat.renk, fontWeight: 700, fontSize: '14px' }}>
-                            {t.read} <span style={{ fontSize: '18px' }}>→</span>
+                          <div className={__si.sOWzxgQ} style={{ color: kat.renk }}>
+                            {t.read} <span className={__si.s69LHMD}>→</span>
                           </div>
                           </div>
                         </Link>
                       )
                     })}
                     {featured.length >= 2 && (
-                      <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
+                      <div className={__si.spK6kjG}>
                         {featured.slice(1, 3).map((y, i) => {
                           const kat = getKat(y.kategori)
                           const baslik = isEn ? y.en.baslik : y.tr.baslik
                           return (
-                            <Link key={i} href={isEn ? enYol(y.slug) : `/${y.slug}`}
-                              style={{ background: kat.bg, borderRadius: '16px', padding: '24px', border: `1px solid ${kat.renk}20`, textDecoration: 'none', flex: 1, transition: 'transform 0.2s', display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}
+                            <Link className={__si.sUiA7YG} key={i} href={isEn ? enYol(y.slug) : `/${y.slug}`}
+                              style={{ background: kat.bg, borderRadius: '16px', border: `1px solid ${kat.renk}20` }}
                               onMouseEnter={e => { e.currentTarget.style.transform = 'translateY(-2px)' }}
                               onMouseLeave={e => { e.currentTarget.style.transform = 'none' }}>
                               <div>
-                                <span style={{ fontSize: '12px', fontWeight: 700, color: kat.renk, padding: '3px 10px', background: '#fff', borderRadius: '20px', border: `1px solid ${kat.renk}30`, display: 'inline-block', marginBottom: '10px' }}>{kat.emoji} {kat.label}</span>
-                                <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '16px', fontWeight: 800, color: '#111', lineHeight: 1.3 }}>{baslik}</h3>
+                                <span className={__si.shR1Ll7} style={{ color: kat.renk, borderRadius: '20px', border: `1px solid ${kat.renk}30` }}>{kat.emoji} {kat.label}</span>
+                                <h3 className={__si.s1wTmwd}>{baslik}</h3>
                               </div>
-                              <div style={{ color: kat.renk, fontWeight: 700, fontSize: '13px', marginTop: '12px' }}>{t.read} →</div>
+                              <div className={__si.sZMojk8} style={{ color: kat.renk }}>{t.read} →</div>
                             </Link>
                           )
                         })}
@@ -710,40 +711,40 @@ export default function Page(props) {
               {(arama ? filtered : rest).length > 0 && (
                 <div>
                   {!arama && rest.length > 0 && (
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '20px' }}>
-                      <span style={{ fontSize: '11px', fontWeight: 700, color: '#aaa', letterSpacing: '2px', textTransform: 'uppercase' }}>
+                    <div className={__si.sx1wWnR}>
+                      <span className={__si.sBT7Apt}>
                         {t.all_in} {aktifKat !== 'all' ? getKat(aktifKat).label : ''} ({(arama ? filtered : rest).length})
                       </span>
-                      <div style={{ flex: 1, height: '1px', background: '#eee' }} />
+                      <div className={__si.s9EcdOz} />
                     </div>
                   )}
-                  <div className="blog-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '12px' }}>
+                  <div className={`blog-grid ${__si.szmix9B}`} style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)' }}>
                     {gorunenRest.map((y, i) => {
                       const kat = getKat(y.kategori)
                       const baslik = isEn ? y.en.baslik : y.tr.baslik
                       const ozet = isEn ? y.en.ozet : y.tr.ozet
                       return (
-                        <Link key={i} href={isEn ? enYol(y.slug) : `/${y.slug}`}
-                          style={{ background: '#fff', borderRadius: '16px', padding: 0, border: '1px solid #eee', textDecoration: 'none', display: 'flex', flexDirection: 'column', transition: 'transform 0.2s, box-shadow 0.2s', borderTop: `3px solid ${kat.renk}`, overflow: 'hidden' }}
+                        <Link className={__si.sfekgmD} key={i} href={isEn ? enYol(y.slug) : `/${y.slug}`}
+                          style={{ borderTop: `3px solid ${kat.renk}` }}
                           onMouseEnter={e => { e.currentTarget.style.transform = 'translateY(-3px)'; e.currentTarget.style.boxShadow = '0 8px 24px rgba(0,0,0,0.08)' }}
                           onMouseLeave={e => { e.currentTarget.style.transform = 'none'; e.currentTarget.style.boxShadow = 'none' }}>
                           <KartGorseli slug={y.slug} kat={kat} alt={baslik} isEn={isEn} sizes="(max-width: 768px) 100vw, 400px" />
-                          <div style={{ padding: '20px 24px 24px', display: 'flex', flexDirection: 'column', flex: 1 }}>
-                          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '12px' }}>
-                            <span style={{ fontSize: '18px' }}>{kat.emoji}</span>
-                            <span style={{ fontSize: '11px', fontWeight: 700, color: kat.renk, letterSpacing: '0.5px' }}>{kat.label}</span>
-                            <span style={{ marginLeft: 'auto', fontSize: '11px', color: '#ccc' }}>{y.sure} {t.minRead}</span>
+                          <div className={__si.s4D4jeu}>
+                          <div className={__si.sxYavoF}>
+                            <span className={__si.s69LHMD}>{kat.emoji}</span>
+                            <span className={__si.sJavnjR} style={{ color: kat.renk }}>{kat.label}</span>
+                            <span className={__si.sEM213t}>{y.sure} {t.minRead}</span>
                           </div>
-                          <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '15px', fontWeight: 700, color: '#111', lineHeight: 1.35, marginBottom: '10px', flex: 1 }}>{baslik}</h3>
-                          <p style={{ fontSize: '13px', color: '#888', lineHeight: 1.6, marginBottom: '14px' }}>{ozet.slice(0, 80)}...</p>
-                          <div style={{ color: kat.renk, fontWeight: 700, fontSize: '13px' }}>{t.read} →</div>
+                          <h3 className={__si.sJdpEXL}>{baslik}</h3>
+                          <p className={__si.sDnQbJv}>{ozet.slice(0, 80)}...</p>
+                          <div className={__si.sb2vkVI} style={{ color: kat.renk }}>{t.read} →</div>
                           </div>
                         </Link>
                       )
                     })}
                   </div>
                   {rest.length > gorunenRest.length && (
-                    <div style={{ textAlign: 'center', marginTop: '28px' }}>
+                    <div className={__si.st297WC}>
                       <button type="button" onClick={() => setGosterilen(g => g + 24)} className="blog-daha-fazla">
                         {t.more} ({rest.length - gorunenRest.length})
                       </button>

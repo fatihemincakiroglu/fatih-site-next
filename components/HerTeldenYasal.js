@@ -1,3 +1,4 @@
+import __si from '../styles/si/components/HerTeldenYasal.module.css'
 import Head from 'next/head'
 
 // "Her Telden TV Yayın" uygulamasının YouTube API doğrulaması için gizlilik ve kullanım şartları sayfaları.
@@ -11,7 +12,7 @@ export const GIZLILIK_URL = '/her-telden-tv-gizlilik'
 export const SARTLAR_URL = '/her-telden-tv-kullanim-sartlari'
 
 const A = ({ href, children }) => (
-  <a href={href} target={href.startsWith('http') ? '_blank' : undefined} rel={href.startsWith('http') ? 'noopener noreferrer' : undefined} style={{ color: 'var(--orange)', textDecoration: 'underline' }}>{children}</a>
+  <a className={__si.svGxAoS} href={href} target={href.startsWith('http') ? '_blank' : undefined} rel={href.startsWith('http') ? 'noopener noreferrer' : undefined}>{children}</a>
 )
 
 export const Mail = () => <A href={`mailto:${EPOSTA}`}>{EPOSTA}</A>
@@ -49,10 +50,10 @@ export default function HerTeldenYasal({ title, description, path, children }) {
         <meta name="robots" content="noindex, follow" />
         <link rel="canonical" href={`https://fatihemincakiroglu.com${path}`} />
       </Head>
-      <div style={{ paddingTop: 'var(--nav-h)', minHeight: '100vh', background: '#faf9f7' }}>
-        <div style={{ maxWidth: '780px', margin: '0 auto', padding: '64px 24px 96px' }}>
+      <div className={__si.sBFQdb7}>
+        <div className={__si.sa8WZpn}>
           <p style={{ ...s.p, fontSize: '13px', marginBottom: '32px' }}>
-            <a href="#tr" style={{ color: 'var(--orange)' }}>Türkçe</a> · <a href="#en" style={{ color: 'var(--orange)' }}>English</a>
+            <a className={__si.s4TW1EX} href="#tr">Türkçe</a> · <a className={__si.s4TW1EX} href="#en">English</a>
           </p>
           {children}
         </div>

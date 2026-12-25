@@ -1,3 +1,4 @@
+import __si from '../styles/si/pages/geo-uzmani.module.css'
 import Link from 'next/link';
 import IlgiliRehberler from '../components/IlgiliRehberler';
 import SiralamaKaniti from '../components/SiralamaKaniti';
@@ -119,7 +120,7 @@ function SatirIci({ text }) {
         ? <Link key={key} href={m[2]} style={LINK_STIL}>{m[1]}</Link>
         : <a key={key} href={m[2]} target="_blank" rel="noopener noreferrer" style={LINK_STIL}>{m[1]}</a>)
     } else {
-      parcalar.push(<strong key={key} style={{ color: '#111' }}>{m[3]}</strong>)
+      parcalar.push(<strong className={__si.sxrjmQ0} key={key}>{m[3]}</strong>)
     }
     son = INLINE_RE.lastIndex
   }
@@ -132,7 +133,7 @@ function Bloklar({ bloklar }) {
     if (b.p) return <p key={i} style={P_STIL}><SatirIci text={b.p} /></p>
     if (b.ul) return (
       <ul key={i} style={UL_STIL}>
-        {b.ul.map((li, j) => <li key={j} style={{ marginBottom: '6px' }}><SatirIci text={li} /></li>)}
+        {b.ul.map((li, j) => <li className={__si.s57EwaZ} key={j}><SatirIci text={li} /></li>)}
       </ul>
     )
     if (b.h3) return (
@@ -148,8 +149,8 @@ function Bloklar({ bloklar }) {
 // Tek sütun, okunaklı metin bölümü (H2 + bloklar)
 function MetinBolumu({ h2, bloklar, arkaPlan = '#fff', children }) {
   return (
-    <section style={{ padding: '72px 32px', background: arkaPlan, borderTop: '1px solid #ede8e0' }}>
-      <div style={{ maxWidth: '820px', margin: '0 auto' }}>
+    <section className={__si.scP0Zsc} style={{ background: arkaPlan }}>
+      <div className={__si.sfRLvJV}>
         <h2 style={H2_STIL}>{h2}</h2>
         {bloklar && <Bloklar bloklar={bloklar} />}
         {children}
@@ -331,50 +332,50 @@ export default function Page(props) {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       </Head>
 
-      <div style={{ paddingTop: 'var(--nav-h)', minHeight: '100vh' }}>
+      <div className={__si.slfxj13}>
 
         {/* BREADCRUMB */}
-        <nav aria-label={isEn ? 'Breadcrumb' : 'Sayfa yolu'} style={{ background: '#faf9f7', borderBottom: '1px solid #ede8e0', padding: '10px 32px' }}>
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', display: 'flex', alignItems: 'center', gap: '6px' }}>
-            <Link href={isEn ? "/en" : "/"} style={{ color: '#aaa', fontSize: '13px' }}>{t.breadcrumb[0]}</Link>
-            <span style={{ color: '#ccc' }}>›</span>
-            <Link href={isEn ? '/en/services' : '/hizmetler'} style={{ color: '#aaa', fontSize: '13px' }}>{t.breadcrumb[1]}</Link>
-            <span style={{ color: '#ccc' }}>›</span>
-            <span style={{ color: '#555', fontSize: '13px' }} aria-current="page">{t.breadcrumb[2]}</span>
+        <nav className={__si.swm5nIU} aria-label={isEn ? 'Breadcrumb' : 'Sayfa yolu'}>
+          <div className={__si.s2Ax4pw}>
+            <Link className={__si.srq4xF1} href={isEn ? "/en" : "/"}>{t.breadcrumb[0]}</Link>
+            <span className={__si.swK1RP6}>›</span>
+            <Link className={__si.srq4xF1} href={isEn ? '/en/services' : '/hizmetler'}>{t.breadcrumb[1]}</Link>
+            <span className={__si.swK1RP6}>›</span>
+            <span className={__si.sFmQd1T} aria-current="page">{t.breadcrumb[2]}</span>
           </div>
         </nav>
 
         {/* ─── HERO ─── */}
-        <section style={{ background: 'linear-gradient(160deg, #0f0c29 0%, #1a1045 50%, #0f0c29 100%)', padding: '100px 32px 80px', overflow: 'hidden', position: 'relative' }}>
-          <div style={{ position: 'absolute', inset: 0, backgroundImage: 'radial-gradient(ellipse at 30% 50%, rgba(99,102,241,0.15) 0%, transparent 60%), radial-gradient(ellipse at 70% 30%, rgba(232,86,10,0.1) 0%, transparent 50%)' }} />
-          <div style={{ position: 'absolute', top: '20%', right: '8%', fontSize: '64px', opacity: 0.06, transform: 'rotate(15deg)' }} aria-hidden="true">🤖</div>
-          <div style={{ position: 'absolute', bottom: '20%', right: '20%', fontSize: '48px', opacity: 0.04, transform: 'rotate(-10deg)' }} aria-hidden="true">✦</div>
+        <section className={__si.spXWehd} style={{ position: 'relative' }}>
+          <div className={__si.suF9xQx} style={{ position: 'absolute' }} />
+          <div className={__si.sJrue8p} style={{ position: 'absolute', top: '20%' }} aria-hidden="true">🤖</div>
+          <div className={__si.s7KngmI} style={{ position: 'absolute' }} aria-hidden="true">✦</div>
 
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', position: 'relative', display: 'grid', gridTemplateColumns: '1fr 380px', gap: '60px', alignItems: 'center' }}>
+          <div className={__si.sGP8Nxh} style={{ position: 'relative', display: 'grid', gridTemplateColumns: '1fr 380px' }}>
             <div>
-              <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', padding: '6px 14px', borderRadius: '20px', background: 'rgba(99,102,241,0.2)', border: '1px solid rgba(99,102,241,0.4)', fontSize: '11px', fontWeight: 700, color: '#a5b4fc', letterSpacing: '2px', marginBottom: '24px' }}>
+              <div className={__si.sd330Kg}>
                 {t.badge}
               </div>
-              <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(28px, 4vw, 52px)', fontWeight: 900, color: '#fff', lineHeight: 1.1, marginBottom: '16px' }}>
-                {t.h1a && <><span style={{ display: 'block', marginBottom: '4px', color: '#a5b4fc' }}>{t.h1a}</span>{' '}</>}
-                <span style={{ display: 'block' }}>{t.h1b}</span>
+              <h1 className={__si.sxjIJuz}>
+                {t.h1a && <><span className={__si.sN3B6Rr}>{t.h1a}</span>{' '}</>}
+                <span className={__si.svSk8dm}>{t.h1b}</span>
               </h1>
               {/* Alt başlık: bölüm başlığı değil, bu yüzden <h2> yerine <p> */}
-              <p style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(18px, 2.5vw, 28px)', fontWeight: 700, color: 'var(--orange)', fontStyle: 'italic', marginBottom: '16px', lineHeight: 1.3 }}>{t.h1c}</p>
-              <p style={{ color: '#9ca3af', fontSize: '15px', fontWeight: 600, marginBottom: '12px' }}>{t.subtitle}</p>
-              <p style={{ color: '#9ca3af', fontSize: '15px', lineHeight: 1.8, marginBottom: '36px', maxWidth: '520px' }}>{t.desc}</p>
-              <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
-                <Link href={isEn ? '/en/contact' : '/iletisim'} style={{ padding: '15px 32px', background: 'var(--orange)', color: '#fff', borderRadius: '8px', fontWeight: 700, fontSize: '16px', fontFamily: 'var(--font-body)', display: 'inline-block', boxShadow: '0 4px 24px rgba(232,86,10,0.4)' }}>{t.btn1}</Link>
-                <Link href={isEn ? '/en/case-studies' : '/vakalar'} style={{ padding: '15px 32px', background: 'rgba(255,255,255,0.06)', color: '#fff', borderRadius: '8px', fontWeight: 600, fontSize: '16px', fontFamily: 'var(--font-body)', display: 'inline-block', border: '1px solid rgba(255,255,255,0.12)' }}>{t.btn2}</Link>
+              <p className={__si.sAFY9xs}>{t.h1c}</p>
+              <p className={__si.sJipUwE}>{t.subtitle}</p>
+              <p className={__si.sOFzv3x}>{t.desc}</p>
+              <div className={__si.sRpnaax}>
+                <Link className={__si.ssxqzZY} href={isEn ? '/en/contact' : '/iletisim'}>{t.btn1}</Link>
+                <Link className={__si.seEEGi3} href={isEn ? '/en/case-studies' : '/vakalar'}>{t.btn2}</Link>
               </div>
             </div>
 
             {/* Stats */}
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '12px' }}>
+            <div className={__si.szmix9B} style={{ display: 'grid', gridTemplateColumns: '1fr 1fr' }}>
               {ISTATISTIKLER.map((s, i) => (
-                <div key={i} style={{ background: 'rgba(255,255,255,0.04)', borderRadius: '14px', padding: '22px', border: '1px solid rgba(255,255,255,0.06)' }}>
-                  <div style={{ fontFamily: 'var(--font-body)', fontSize: '34px', fontWeight: 900, color: i % 2 === 0 ? '#a5b4fc' : 'var(--orange)', lineHeight: 1, marginBottom: '8px' }}>{s.rakam}</div>
-                  <div style={{ fontSize: '12px', color: '#9ca3af', lineHeight: 1.5 }}>{isEn ? s.en : s.tr}</div>
+                <div className={__si.s8cEh2U} key={i}>
+                  <div className={__si.s6Y3mkT} style={{ color: i % 2 === 0 ? '#a5b4fc' : 'var(--orange)' }}>{s.rakam}</div>
+                  <div className={__si.shTqZqL}>{isEn ? s.en : s.tr}</div>
                 </div>
               ))}
             </div>
@@ -383,9 +384,9 @@ export default function Page(props) {
 
         {/* ─── GİRİŞ (TR) - H1'in hemen altındaki tanım paragrafları ─── */}
         {!isEn && (
-          <section style={{ padding: '64px 32px 24px', background: '#fff' }}>
-            <div style={{ maxWidth: '820px', margin: '0 auto' }}>
-              <p style={{ fontSize: '13px', color: '#999', margin: '0 0 20px' }}>{GUNCELLEME}</p>
+          <section className={__si.sMhucpl}>
+            <div className={__si.sfRLvJV}>
+              <p className={__si.sBREJfR}>{GUNCELLEME}</p>
               <Bloklar bloklar={GIRIS} />
             </div>
           </section>
@@ -393,41 +394,41 @@ export default function Page(props) {
         {!isEn && <MetinBolumu h2={HIZMET_KAPSAMI.h2} bloklar={HIZMET_KAPSAMI.bloklar} arkaPlan="#faf9f7" />}
 
         {/* ─── GEO NEDİR ─── */}
-        <section style={{ padding: isEn ? '80px 32px' : '48px 32px 80px', background: '#fff' }}>
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto' }}>
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '60px', alignItems: isEn ? 'center' : 'start' }}>
+        <section className={__si.s39GL2A} style={{ padding: isEn ? '80px 32px' : '48px 32px 80px' }}>
+          <div className={__si.swj1Pn6}>
+            <div className={__si.swfn8fd} style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', alignItems: isEn ? 'center' : 'start' }}>
               <div>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '16px' }}>
-                  <div style={{ width: '28px', height: '2px', background: 'var(--orange)' }} />
-                  <span style={{ fontSize: '11px', color: '#aaa', fontWeight: 700, letterSpacing: '2px' }}>GEO</span>
+                <div className={__si.sX7QzrI}>
+                  <div className={__si.sARuLxF} />
+                  <span className={__si.suoKjFY}>GEO</span>
                 </div>
-                <h2 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(24px, 3vw, 38px)', fontWeight: 800, color: '#111', marginBottom: '20px', lineHeight: 1.2 }}>{t.what_h2}</h2>
+                <h2 className={__si.sxJ59Ho}>{t.what_h2}</h2>
                 {isEn ? (
                   <>
-                    <p style={{ fontSize: '15px', color: '#555', lineHeight: 1.85, marginBottom: '16px' }}>{t.what_p1}</p>
-                    <p style={{ fontSize: '15px', color: '#555', lineHeight: 1.85, marginBottom: '28px' }}>{t.what_p2}</p>
+                    <p className={__si.seQ68T1}>{t.what_p1}</p>
+                    <p className={__si.sfAimxH}>{t.what_p2}</p>
                   </>
                 ) : (
                   <Bloklar bloklar={NEDIR} />
                 )}
-                <div style={{ padding: '20px', background: 'rgba(99,102,241,0.06)', borderRadius: '12px', border: '1px solid rgba(99,102,241,0.15)', borderLeft: '4px solid #6366f1', marginTop: '8px' }}>
-                  <p style={{ fontSize: '15px', color: '#4338ca', fontWeight: 600, margin: 0, lineHeight: 1.6 }}>
+                <div className={__si.sMpYvUF}>
+                  <p className={__si.sV9kAcx}>
                     {isEn ? '"Traditional SEO gets you ranked. GEO gets you quoted."' : '"Geleneksel SEO sizi sıralar. GEO sizi alıntılar."'}
                   </p>
                 </div>
               </div>
 
               {/* AI sistemi görseli */}
-              <div style={{ background: '#0f0c29', borderRadius: '20px', padding: '28px', border: '1px solid rgba(99,102,241,0.2)', position: isEn ? 'static' : 'sticky', top: 'calc(var(--nav-h) + 24px)' }}>
-                <div style={{ fontSize: '12px', color: '#9ca3af', fontWeight: 700, letterSpacing: '1px', marginBottom: '16px', textTransform: 'uppercase' }}>
+              <div className={__si.smBiKY4} style={{ position: isEn ? 'static' : 'sticky', top: 'calc(var(--nav-h) + 24px)' }}>
+                <div className={__si.s3Jozlh}>
                   {isEn ? 'WHERE WE MEASURE' : 'ÖLÇTÜĞÜM PLATFORMLAR'}
                 </div>
                 {AI_SISTEMLER.map((ai, i) => (
-                  <div key={i} style={{ display: 'flex', alignItems: 'center', gap: '12px', padding: '14px', borderRadius: '10px', background: 'rgba(255,255,255,0.04)', border: '1px solid rgba(255,255,255,0.06)', marginBottom: '8px' }}>
-                    <div style={{ width: '40px', height: '40px', borderRadius: '10px', background: ai.renk + '22', border: `1px solid ${ai.renk}44`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '18px', fontWeight: 800, color: ai.renk, flexShrink: 0 }}>{ai.logo}</div>
-                    <div style={{ flex: 1 }}>
-                      <div style={{ fontSize: '14px', fontWeight: 700, color: '#e5e7eb' }}>{ai.isim}</div>
-                      <div style={{ fontSize: '12px', color: '#9ca3af', marginTop: '4px', lineHeight: 1.4 }}>{isEn ? ai.not_en : ai.not}</div>
+                  <div className={__si.sFdLDLK} key={i}>
+                    <div className={__si.s9r2Kdm} style={{ borderRadius: '10px', background: ai.renk + '22', border: `1px solid ${ai.renk}44`, color: ai.renk }}>{ai.logo}</div>
+                    <div className={__si.sY0oovq}>
+                      <div className={__si.sk92hcA}>{ai.isim}</div>
+                      <div className={__si.sSfkpNh}>{isEn ? ai.not_en : ai.not}</div>
                     </div>
                   </div>
                 ))}
@@ -437,21 +438,21 @@ export default function Page(props) {
         </section>
 
         {/* ─── NASIL ÇALIŞIR ─── */}
-        <section style={{ padding: '80px 32px', background: '#faf9f7', borderTop: '1px solid #ede8e0' }}>
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto' }}>
-            <h2 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(24px, 3vw, 38px)', fontWeight: 800, color: '#111', marginBottom: '16px', textAlign: 'center' }}>{t.how_h2}</h2>
-            <p style={{ fontSize: '15px', color: '#555', lineHeight: 1.8, textAlign: 'center', maxWidth: '600px', margin: '0 auto 36px' }}>{t.how_p}</p>
-            <div className="geo-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '20px', marginBottom: '48px' }}>
+        <section className={__si.sBmDvPW}>
+          <div className={__si.swj1Pn6}>
+            <h2 className={__si.sx9B8vB}>{t.how_h2}</h2>
+            <p className={__si.sxPJtDL}>{t.how_p}</p>
+            <div className={`geo-grid ${__si.snOLb7A}`} style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)' }}>
               {t.how_filters.map((f, i) => (
-                <div key={i} style={{ background: '#fff', borderRadius: '16px', padding: '28px', border: '1px solid #eee', textAlign: 'center' }}>
-                  <div style={{ width: '56px', height: '56px', borderRadius: '50%', background: 'rgba(99,102,241,0.1)', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 16px', fontSize: '22px', fontWeight: 900, color: '#6366f1', fontFamily: 'var(--font-body)' }}>{i + 1}</div>
-                  <p style={{ fontSize: '14px', color: '#555', lineHeight: 1.7, margin: 0 }}>{f}</p>
+                <div className={__si.sPXIfLm} key={i}>
+                  <div className={__si.sUUABj5}>{i + 1}</div>
+                  <p className={__si.skwYkxy}>{f}</p>
                 </div>
               ))}
             </div>
 
             {/* RAG Pipeline görseli */}
-            <div style={{ background: '#111', borderRadius: '16px', padding: '32px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '8px', flexWrap: 'wrap' }}>
+            <div className={__si.sS5ndlB}>
               {[
                 { label: isEn ? 'User Query' : 'Kullanıcı Sorgusu', color: '#6366f1' },
                 { label: '→', color: '#374151', arrow: true },
@@ -461,9 +462,9 @@ export default function Page(props) {
                 { label: '→', color: '#374151', arrow: true },
                 { label: isEn ? 'AI Answer + Sources' : 'AI Yanıt + Kaynaklar', color: '#10b981' },
               ].map((item, i) => item.arrow ? (
-                <span key={i} style={{ color: '#374151', fontSize: '20px', fontWeight: 700 }} aria-hidden="true">{item.label}</span>
+                <span className={__si.sajwnxG} key={i} aria-hidden="true">{item.label}</span>
               ) : (
-                <div key={i} style={{ padding: '10px 16px', borderRadius: '8px', background: item.color + '22', border: `1px solid ${item.color}44`, fontSize: '13px', fontWeight: 700, color: item.color, textAlign: 'center' }}>{item.label}</div>
+                <div className={__si.sXDEIBA} key={i} style={{ borderRadius: '8px', background: item.color + '22', border: `1px solid ${item.color}44`, color: item.color }}>{item.label}</div>
               ))}
             </div>
           </div>
@@ -476,17 +477,17 @@ export default function Page(props) {
         <SiralamaKaniti isEn={isEn} cta={false} arkaPlan="#fff" />
 
         {/* ─── HİZMETLER ─── */}
-        <section style={{ padding: '80px 32px', background: isEn ? '#fff' : '#faf9f7', borderTop: '1px solid #ede8e0' }}>
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto' }}>
-            <h2 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(24px, 3vw, 38px)', fontWeight: 800, color: '#111', marginBottom: '40px', textAlign: 'center' }}>{t.hizmetler_h2}</h2>
-            <div className="geo-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '16px' }}>
+        <section className={__si.sn9jwkp} style={{ background: isEn ? '#fff' : '#faf9f7' }}>
+          <div className={__si.swj1Pn6}>
+            <h2 className={__si.szojPKo}>{t.hizmetler_h2}</h2>
+            <div className={`geo-grid ${__si.sxzz4Rd}`} style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)' }}>
               {hizmetler.map((h, i) => (
-                <div key={i} style={{ background: isEn ? '#faf9f7' : '#fff', borderRadius: '16px', padding: '28px', border: '1px solid #ede8e0', transition: 'all 0.2s' }}
+                <div className={__si.sNNPmpG} key={i} style={{ background: isEn ? '#faf9f7' : '#fff' }}
                   onMouseEnter={e => { e.currentTarget.style.background = '#fff'; e.currentTarget.style.boxShadow = '0 8px 32px rgba(99,102,241,0.1)'; e.currentTarget.style.borderColor = 'rgba(99,102,241,0.3)'; e.currentTarget.style.transform = 'translateY(-3px)' }}
                   onMouseLeave={e => { e.currentTarget.style.background = isEn ? '#faf9f7' : '#fff'; e.currentTarget.style.boxShadow = 'none'; e.currentTarget.style.borderColor = '#ede8e0'; e.currentTarget.style.transform = 'none' }}>
-                  <div style={{ fontSize: '32px', marginBottom: '14px' }} aria-hidden="true">{h.ikon}</div>
-                  <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '16px', fontWeight: 800, color: '#111', marginBottom: '10px' }}>{h.baslik}</h3>
-                  <p style={{ fontSize: '14px', color: '#666', lineHeight: 1.65 }}>{h.aciklama}</p>
+                  <div className={__si.sc54qjx} aria-hidden="true">{h.ikon}</div>
+                  <h3 className={__si.stBqJnO}>{h.baslik}</h3>
+                  <p className={__si.sHsYuoc}>{h.aciklama}</p>
                 </div>
               ))}
             </div>
@@ -494,25 +495,25 @@ export default function Page(props) {
         </section>
 
         {/* ─── GEO vs SEO ─── */}
-        <section style={{ padding: '80px 32px', background: isEn ? '#faf9f7' : '#fff', borderTop: '1px solid #ede8e0' }}>
-          <div style={{ maxWidth: isEn ? 'var(--max-w)' : '900px', margin: '0 auto' }}>
-            <h2 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(24px, 3vw, 38px)', fontWeight: 800, color: '#111', marginBottom: isEn ? '32px' : '20px', textAlign: isEn ? 'center' : 'left' }}>{t.diff_h2}</h2>
+        <section className={__si.sn9jwkp} style={{ background: isEn ? '#faf9f7' : '#fff' }}>
+          <div className={__si.sLZL3fs} style={{ maxWidth: isEn ? 'var(--max-w)' : '900px' }}>
+            <h2 className={__si.siqYANk} style={{ marginBottom: isEn ? '32px' : '20px', textAlign: isEn ? 'center' : 'left' }}>{t.diff_h2}</h2>
             {!isEn && <Bloklar bloklar={FARK_GIRIS} />}
-            <div style={{ background: '#fff', borderRadius: '16px', border: '1px solid #eee', overflowX: 'auto', margin: isEn ? 0 : '8px 0 28px' }}>
-              <table style={{ width: '100%', borderCollapse: 'collapse', minWidth: '560px' }}>
+            <div className={__si.sBEkEjo} style={{ margin: isEn ? 0 : '8px 0 28px' }}>
+              <table className={__si.seZscLx}>
                 <thead>
                   <tr>
-                    <th scope="col" style={{ padding: '16px 24px', textAlign: 'left', fontSize: '12px', fontWeight: 700, color: '#aaa', letterSpacing: '1px', textTransform: 'uppercase', background: '#1a1612', width: '25%' }}>{t.kriter}</th>
-                    <th scope="col" style={{ padding: '16px 24px', textAlign: 'left', fontSize: '12px', fontWeight: 700, color: '#9ca3af', letterSpacing: '1px', textTransform: 'uppercase', background: '#1a1612', width: '37.5%' }}>{t.seo_col}</th>
-                    <th scope="col" style={{ padding: '16px 24px', textAlign: 'left', fontSize: '12px', fontWeight: 700, color: '#a5b4fc', letterSpacing: '1px', textTransform: 'uppercase', background: '#1a1612', width: '37.5%' }}>{t.geo_col}</th>
+                    <th className={__si.sfq3osN} scope="col">{t.kriter}</th>
+                    <th className={__si.sqpuvxk} scope="col">{t.seo_col}</th>
+                    <th className={__si.sIO9sC5} scope="col">{t.geo_col}</th>
                   </tr>
                 </thead>
                 <tbody>
                   {farklar.map((satir, i) => (
-                    <tr key={i} style={{ borderBottom: '1px solid #f0f0f0', background: i % 2 === 0 ? '#fff' : '#faf9f7' }}>
-                      <th scope="row" style={{ padding: '14px 24px', fontSize: '14px', fontWeight: 700, color: '#111', textAlign: 'left' }}>{satir.kriter}</th>
-                      <td style={{ padding: '14px 24px', fontSize: '14px', color: '#666' }}>{satir.seo}</td>
-                      <td style={{ padding: '14px 24px', fontSize: '14px', color: '#4338ca', fontWeight: 600 }}>{satir.geo}</td>
+                    <tr className={__si.saOtRYi} key={i} style={{ background: i % 2 === 0 ? '#fff' : '#faf9f7' }}>
+                      <th className={__si.sZKcycr} scope="row">{satir.kriter}</th>
+                      <td className={__si.sx9iPh9}>{satir.seo}</td>
+                      <td className={__si.sTnxksi}>{satir.geo}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -523,16 +524,16 @@ export default function Page(props) {
         </section>
 
         {/* ─── NEDEN GÖRÜNMÜYOR ─── */}
-        <section style={{ padding: '80px 32px', background: isEn ? '#fff' : '#faf9f7', borderTop: '1px solid #ede8e0' }}>
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto' }}>
-            <h2 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(24px, 3vw, 38px)', fontWeight: 800, color: '#111', marginBottom: '36px', textAlign: 'center' }}>{t.why_not_h2}</h2>
-            <div className="geo-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px' }}>
+        <section className={__si.sn9jwkp} style={{ background: isEn ? '#fff' : '#faf9f7' }}>
+          <div className={__si.swj1Pn6}>
+            <h2 className={__si.sCnq6NJ}>{t.why_not_h2}</h2>
+            <div className={`geo-grid ${__si.sxzz4Rd}`} style={{ display: 'grid', gridTemplateColumns: '1fr 1fr' }}>
               {t.why_not_points.map((p, i) => (
-                <div key={i} style={{ background: isEn ? '#faf9f7' : '#fff', borderRadius: '16px', padding: '28px', border: '1px solid #ede8e0', display: 'flex', gap: '16px', alignItems: 'flex-start' }}>
-                  <div style={{ fontSize: '28px', flexShrink: 0, marginTop: '2px' }} aria-hidden="true">{p.ikon}</div>
+                <div className={__si.sxFeqn3} key={i} style={{ background: isEn ? '#faf9f7' : '#fff' }}>
+                  <div className={__si.sLxQAxq} aria-hidden="true">{p.ikon}</div>
                   <div>
-                    <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '16px', fontWeight: 800, color: '#111', marginBottom: '8px' }}>{p.baslik}</h3>
-                    <p style={{ fontSize: '14px', color: '#666', lineHeight: 1.65, margin: 0 }}>{p.aciklama}</p>
+                    <h3 className={__si.sAcLdKF}>{p.baslik}</h3>
+                    <p className={__si.sS59Npt}>{p.aciklama}</p>
                   </div>
                 </div>
               ))}
@@ -544,39 +545,39 @@ export default function Page(props) {
         {!isEn && <MetinBolumu h2={ISTANBUL_NEDEN.h2} bloklar={ISTANBUL_NEDEN.bloklar} />}
 
         {/* ─── SÜREÇ ─── */}
-        <section style={{ padding: '80px 32px', background: 'linear-gradient(135deg, #0f0c29 0%, #1a1045 100%)', borderTop: '1px solid #1f2937' }}>
+        <section className={__si.sWwQu8M}>
           {isEn ? (
-            <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto' }}>
-              <h2 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(24px, 3vw, 38px)', fontWeight: 800, color: '#fff', marginBottom: '48px', textAlign: 'center' }}>{t.surec_h2}</h2>
-              <div className="geo-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '20px', position: 'relative' }}>
-                <div style={{ position: 'absolute', top: '44px', left: '12.5%', right: '12.5%', height: '1px', background: 'linear-gradient(to right, #6366f1, #8b5cf6, #6366f1)', zIndex: 0 }} />
+            <div className={__si.swj1Pn6}>
+              <h2 className={__si.s3NObDT}>{t.surec_h2}</h2>
+              <div className={`geo-grid ${__si.sZAcFvi}`} style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', position: 'relative' }}>
+                <div className={__si.sLOlkf6} style={{ position: 'absolute', top: '44px' }} />
                 {surec.map((s, i) => (
-                  <div key={i} style={{ textAlign: 'center', position: 'relative', zIndex: 1 }}>
-                    <div style={{ width: '88px', height: '88px', borderRadius: '50%', background: 'rgba(99,102,241,0.15)', border: '2px solid rgba(99,102,241,0.5)', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 20px', backdropFilter: 'blur(10px)' }}>
-                      <span style={{ fontFamily: 'var(--font-body)', fontSize: '20px', fontWeight: 900, color: '#a5b4fc' }}>{s.no}</span>
+                  <div className={__si.sBx1uxl} key={i} style={{ position: 'relative' }}>
+                    <div className={__si.sVLREfs}>
+                      <span className={__si.snOnLKH}>{s.no}</span>
                     </div>
-                    <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '15px', fontWeight: 800, color: '#e5e7eb', marginBottom: '8px' }}>{s.baslik}</h3>
-                    <p style={{ fontSize: '13px', color: '#9ca3af', lineHeight: 1.65 }}>{s.aciklama}</p>
+                    <h3 className={__si.sKopwb8}>{s.baslik}</h3>
+                    <p className={__si.s8tsV2Y}>{s.aciklama}</p>
                   </div>
                 ))}
               </div>
             </div>
           ) : (
-            <div style={{ maxWidth: '860px', margin: '0 auto' }}>
+            <div className={__si.sNExuVq}>
               <h2 style={{ ...H2_STIL, color: '#fff', textAlign: 'center' }}>{t.surec_h2}</h2>
               {SUREC_GIRIS.map((b, i) => (
                 <p key={i} style={{ ...P_STIL, color: '#cbd5e1', textAlign: 'center', marginBottom: '40px' }}>{b.p}</p>
               ))}
-              <ol style={{ listStyle: 'none', margin: 0, padding: 0, display: 'flex', flexDirection: 'column', gap: '16px' }}>
+              <ol className={__si.s2GBXBV}>
                 {SUREC_ADIMLARI.map((s, i) => (
-                  <li key={i} style={{ display: 'flex', gap: '20px', alignItems: 'flex-start', background: 'rgba(255,255,255,0.04)', border: '1px solid rgba(99,102,241,0.25)', borderRadius: '16px', padding: '24px' }}>
-                    <div style={{ width: '56px', height: '56px', flexShrink: 0, borderRadius: '50%', background: 'rgba(99,102,241,0.15)', border: '2px solid rgba(99,102,241,0.5)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                      <span style={{ fontFamily: 'var(--font-body)', fontSize: '17px', fontWeight: 900, color: '#a5b4fc' }}>{String(i + 1).padStart(2, '0')}</span>
+                  <li className={__si.s846jMd} key={i}>
+                    <div className={__si.sPTTO8x}>
+                      <span className={__si.srKStIf}>{String(i + 1).padStart(2, '0')}</span>
                     </div>
                     <div>
-                      <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '18px', fontWeight: 800, color: '#fff', margin: '4px 0 10px' }}>{s.baslik}</h3>
+                      <h3 className={__si.swC8B6Q}>{s.baslik}</h3>
                       {s.p.map((p, j) => (
-                        <p key={j} style={{ fontSize: '15px', color: '#cbd5e1', lineHeight: 1.75, margin: j === s.p.length - 1 ? 0 : '0 0 8px' }}>{p}</p>
+                        <p className={__si.s0tfAgk} key={j} style={{ margin: j === s.p.length - 1 ? 0 : '0 0 8px' }}>{p}</p>
                       ))}
                     </div>
                   </li>
@@ -587,44 +588,44 @@ export default function Page(props) {
         </section>
 
         {/* ─── AI SİSTEMLERİ / PLATFORM OPTİMİZASYONU ─── */}
-        <section style={{ padding: '80px 32px', background: '#fff', borderTop: '1px solid #ede8e0' }}>
-          <div style={{ maxWidth: isEn ? 'var(--max-w)' : '820px', margin: '0 auto' }}>
-            <h2 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(24px, 3vw, 38px)', fontWeight: 800, color: '#111', marginBottom: isEn ? '32px' : '20px', textAlign: isEn ? 'center' : 'left' }}>{t.ai_h2}</h2>
+        <section className={__si.ss46Qtk}>
+          <div className={__si.sLZL3fs} style={{ maxWidth: isEn ? 'var(--max-w)' : '820px' }}>
+            <h2 className={__si.siqYANk} style={{ marginBottom: isEn ? '32px' : '20px', textAlign: isEn ? 'center' : 'left' }}>{t.ai_h2}</h2>
             {!isEn && (
               <>
                 <Bloklar bloklar={PLATFORMLAR} />
-                <p style={{ fontSize: '13px', color: '#888', fontWeight: 700, letterSpacing: '1px', textTransform: 'uppercase', margin: '40px 0 16px' }}>Platform bazında teknik notlar</p>
+                <p className={__si.srbiR6x}>Platform bazında teknik notlar</p>
               </>
             )}
-            <div role="tablist" style={{ display: 'flex', gap: '8px', marginBottom: '24px', justifyContent: isEn ? 'center' : 'flex-start', flexWrap: 'wrap' }}>
+            <div className={__si.syHLyWA} role="tablist" style={{ justifyContent: isEn ? 'center' : 'flex-start' }}>
               {AI_SISTEMLER.map((ai, i) => (
-                <button key={i} role="tab" aria-selected={aktifAI === i} onClick={() => setAktifAI(i)} style={{ padding: '10px 20px', borderRadius: '8px', border: aktifAI === i ? 'none' : '1px solid #eee', background: aktifAI === i ? ai.renk : '#fff', color: aktifAI === i ? '#fff' : '#555', fontWeight: 600, fontSize: '13px', fontFamily: 'var(--font-body)', cursor: 'pointer', transition: 'all 0.15s' }}>
+                <button className={__si.sJw0kZR} key={i} role="tab" aria-selected={aktifAI === i} onClick={() => setAktifAI(i)} style={{ borderRadius: '8px', border: aktifAI === i ? 'none' : '1px solid #eee', background: aktifAI === i ? ai.renk : '#fff', color: aktifAI === i ? '#fff' : '#555' }}>
                   {ai.logo} {ai.isim}
                 </button>
               ))}
             </div>
-            <div role="tabpanel" style={{ background: '#faf9f7', borderRadius: '16px', padding: '36px', border: '1px solid #eee', borderLeft: `4px solid ${AI_SISTEMLER[aktifAI].renk}` }}>
+            <div className={__si.sQIpYBf} role="tabpanel" style={{ borderLeft: `4px solid ${AI_SISTEMLER[aktifAI].renk}` }}>
               {/* Sekme içeriği tıklamayla değiştiği için başlık hiyerarşisine dahil edilmedi */}
-              <div style={{ fontFamily: 'var(--font-display)', fontSize: '20px', fontWeight: 800, color: '#111', marginBottom: '16px', display: 'flex', alignItems: 'center', gap: '10px' }}>
+              <div className={__si.s31Kmkm}>
                 <span style={{ color: AI_SISTEMLER[aktifAI].renk }} aria-hidden="true">{AI_SISTEMLER[aktifAI].logo}</span> {AI_SISTEMLER[aktifAI].isim}
               </div>
-              <p style={{ fontSize: '15px', color: '#555', lineHeight: 1.85, margin: 0 }}>{AI_DETAY[aktifAI].p}</p>
+              <p className={__si.sUGkfYh}>{AI_DETAY[aktifAI].p}</p>
             </div>
           </div>
         </section>
 
         {/* ─── HANGİ İŞLETMELER (TR) ─── */}
         {!isEn && (
-          <section style={{ padding: '80px 32px', background: '#faf9f7', borderTop: '1px solid #ede8e0' }}>
-            <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto' }}>
+          <section className={__si.sBmDvPW}>
+            <div className={__si.swj1Pn6}>
               <h2 style={{ ...H2_STIL, textAlign: 'center' }}>{ISLETMELER.h2}</h2>
               <p style={{ ...P_STIL, textAlign: 'center', maxWidth: '720px', margin: '0 auto 40px' }}>{ISLETMELER.giris}</p>
-              <div className="geo-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '16px' }}>
+              <div className={`geo-grid ${__si.sxzz4Rd}`} style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)' }}>
                 {ISLETMELER.kartlar.map((k, i) => (
-                  <div key={i} style={{ background: '#fff', borderRadius: '16px', padding: '28px', border: '1px solid #ede8e0' }}>
-                    <div style={{ fontSize: '30px', marginBottom: '12px' }} aria-hidden="true">{k.ikon}</div>
-                    <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '17px', fontWeight: 800, color: '#111', marginBottom: '10px' }}>{k.baslik}</h3>
-                    <p style={{ fontSize: '14px', color: '#555', lineHeight: 1.7, margin: 0 }}>{k.aciklama}</p>
+                  <div className={__si.s6ZtxyV} key={i}>
+                    <div className={__si.sEVrmHA} aria-hidden="true">{k.ikon}</div>
+                    <h3 className={__si.sKFn5jn}>{k.baslik}</h3>
+                    <p className={__si.skwYkxy}>{k.aciklama}</p>
                   </div>
                 ))}
               </div>
@@ -640,35 +641,34 @@ export default function Page(props) {
             <MetinBolumu h2={OLCUM.h2} bloklar={OLCUM.bloklar} arkaPlan="#faf9f7" />
             <MetinBolumu h2={OTORITE.h2} bloklar={OTORITE.bloklar} arkaPlan="#faf9f7" />
             <MetinBolumu h2={KAPANIS.h2} bloklar={KAPANIS.bloklar}>
-              <div style={{ marginTop: '12px' }}>
-                <Link href="/iletisim" style={{ padding: '15px 32px', background: 'var(--orange)', color: '#fff', borderRadius: '8px', fontWeight: 700, fontSize: '16px', fontFamily: 'var(--font-body)', display: 'inline-block' }}>{t.btn1}</Link>
+              <div className={__si.sS7kANc}>
+                <Link className={__si.syhaV75} href="/iletisim">{t.btn1}</Link>
               </div>
             </MetinBolumu>
           </>
         )}
 
         {/* ─── SSS ─── */}
-        <section style={{ padding: '80px 32px', background: '#faf9f7', borderTop: '1px solid #ede8e0' }}>
-          <div style={{ maxWidth: '820px', margin: '0 auto' }}>
-            <h2 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(24px, 3vw, 36px)', fontWeight: 800, color: '#111', marginBottom: '32px', textAlign: 'center' }}>{t.faq_h2}</h2>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
+        <section className={__si.sBmDvPW}>
+          <div className={__si.sfRLvJV}>
+            <h2 className={__si.sxdZa6n}>{t.faq_h2}</h2>
+            <div className={__si.skFQ7HG}>
               {faqlar.map((f, i) => (
-                <div key={i} style={{ background: '#fff', borderRadius: '12px', border: '1px solid #eee', overflow: 'hidden' }}>
+                <div className={__si.sxxjbIJ} key={i}>
                   {/* Soru bir <h3>: SSS başlığının altındaki gerçek alt başlıklar */}
-                  <h3 style={{ margin: 0 }}>
-                    <button
+                  <h3 className={__si.sKgyoNQ}>
+                    <button className={__si.sV9bBq4}
                       onClick={() => setAktifFaq(aktifFaq === i ? null : i)}
                       aria-expanded={aktifFaq === i}
-                      aria-controls={`sss-cevap-${i}`}
-                      style={{ width: '100%', display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '20px 24px', background: 'none', border: 'none', cursor: 'pointer', fontFamily: 'var(--font-body)', textAlign: 'left' }}>
-                      <span style={{ fontSize: '16px', fontWeight: 700, color: '#111', flex: 1, lineHeight: 1.4, paddingRight: '16px' }}>{f.s}</span>
-                      <span style={{ color: '#6366f1', fontWeight: 700, fontSize: '20px', flexShrink: 0, transition: 'transform 0.2s', transform: aktifFaq === i ? 'rotate(45deg)' : 'none', display: 'inline-block' }} className="sss-ikon" aria-hidden="true" />
+                      aria-controls={`sss-cevap-${i}`}>
+                      <span className={__si.sh9ZZqv}>{f.s}</span>
+                      <span style={{ transform: aktifFaq === i ? 'rotate(45deg)' : 'none' }} className={`sss-ikon ${__si.sZ0mxlk}`} aria-hidden="true" />
                     </button>
                   </h3>
                   {/* Cevaplar kapalıyken de HTML'de duruyor (yalnızca gizleniyor):
                       böylece tarayıcılar ve FAQPage şeması aynı metni görüyor. */}
-                  <div id={`sss-cevap-${i}`} hidden={aktifFaq !== i} style={{ padding: '0 24px 20px', borderTop: '1px solid #f0f0f0' }}>
-                    <p style={{ fontSize: '15px', color: '#555', lineHeight: 1.8, paddingTop: '16px', margin: 0 }}>{f.c}</p>
+                  <div className={__si.sZg3iB6} id={`sss-cevap-${i}`} hidden={aktifFaq !== i}>
+                    <p className={__si.sZxTv1c}>{f.c}</p>
                   </div>
                 </div>
               ))}
@@ -679,19 +679,19 @@ export default function Page(props) {
         {/* İlgili rehberler (components/IlgiliRehberler.js) */}
         <IlgiliRehberler sluglar={['geo-uygulama', 'schema-yapisal-veri', 'backlink-dijital-pr', 'icerik-stratejisi']} isEn={isEn} stil={{ padding: '56px 16px 24px' }} />
         {/* ─── CTA ─── */}
-        <section style={{ padding: '96px 32px', background: 'linear-gradient(160deg, #0f0c29 0%, #1a1045 100%)', textAlign: 'center', position: 'relative', overflow: 'hidden' }}>
-          <div style={{ position: 'absolute', inset: 0, backgroundImage: 'radial-gradient(ellipse at 50% 100%, rgba(99,102,241,0.15) 0%, transparent 60%)' }} />
-          <div style={{ maxWidth: '600px', margin: '0 auto', position: 'relative' }}>
-            <div style={{ fontSize: '48px', marginBottom: '16px', color: '#a5b4fc' }} aria-hidden="true">✦</div>
-            <h2 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(28px, 4vw, 48px)', fontWeight: 800, color: '#fff', marginBottom: '16px', lineHeight: 1.2 }}>{t.cta_h2}</h2>
-            <p style={{ color: '#9ca3af', fontSize: '16px', lineHeight: 1.7, marginBottom: '36px' }}>{t.cta_desc}</p>
-            <div style={{ display: 'flex', gap: '12px', justifyContent: 'center', flexWrap: 'wrap' }}>
-              <Link href={isEn ? '/en/contact' : '/iletisim'} style={{ padding: '16px 36px', background: 'var(--orange)', color: '#fff', borderRadius: '8px', fontWeight: 700, fontSize: '16px', fontFamily: 'var(--font-body)', display: 'inline-block', boxShadow: '0 4px 24px rgba(232,86,10,0.4)' }}>{t.cta_btn}</Link>
-              <Link href={isEn ? '/en/case-studies' : '/vakalar'} style={{ padding: '16px 36px', background: 'rgba(255,255,255,0.06)', color: '#fff', borderRadius: '8px', fontWeight: 600, fontSize: '16px', fontFamily: 'var(--font-body)', display: 'inline-block', border: '1px solid rgba(255,255,255,0.1)' }}>
+        <section className={__si.sS6V2CX} style={{ position: 'relative' }}>
+          <div className={__si.sd9cw91} style={{ position: 'absolute' }} />
+          <div className={__si.sxxB5dc} style={{ position: 'relative' }}>
+            <div className={__si.saz8p9d} aria-hidden="true">✦</div>
+            <h2 className={__si.s0MuSuJ}>{t.cta_h2}</h2>
+            <p className={__si.s0cDylt}>{t.cta_desc}</p>
+            <div className={__si.svlngFU}>
+              <Link className={__si.sk9j5Gx} href={isEn ? '/en/contact' : '/iletisim'}>{t.cta_btn}</Link>
+              <Link className={__si.sGhTw55} href={isEn ? '/en/case-studies' : '/vakalar'}>
                 {isEn ? 'View Results →' : 'Sonuçları Gör →'}
               </Link>
             </div>
-            <p style={{ color: '#9ca3af', fontSize: '13px', marginTop: '20px' }}>
+            <p className={__si.sM5ExCZ}>
               {isEn ? '✓ Free audit · ✓ No commitment · ✓ Custom GEO roadmap' : '✓ Ücretsiz analiz · ✓ Yükümlülük yok · ✓ Özel GEO yol haritası'}
             </p>
           </div>

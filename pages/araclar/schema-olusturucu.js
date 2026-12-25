@@ -1,3 +1,4 @@
+import __si from '../../styles/si/pages/araclar/schema-olusturucu.module.css'
 import { useMemo, useState } from 'react'
 import Link from 'next/link'
 import { useRouter } from 'next/router'
@@ -21,7 +22,7 @@ function Alan({ id, etiket, deger, onChange, tip = 'text', yer, cok = false, ipu
       {cok
         ? <textarea id={id} rows={3} value={deger || ''} placeholder={yer} onChange={e => onChange(e.target.value)} style={{ ...F.girdi, resize: 'vertical' }} />
         : <input id={id} type={tip} value={deger || ''} placeholder={yer} onChange={e => onChange(e.target.value)} style={F.girdi} />}
-      {ipucu && <div style={{ fontSize: '12px', color: '#999', marginTop: '4px' }}>{ipucu}</div>}
+      {ipucu && <div className={__si.sPpFGE2}>{ipucu}</div>}
     </div>
   )
 }
@@ -97,15 +98,15 @@ export default function SchemaOlusturucu(props) {
       baslik={icerik.baslik} metaBaslik={icerik.metaBaslik} metaDesc={icerik.metaDesc} giris={icerik.giris}
       adimlar={icerik.adimlar} sss={icerik.sss} rehberler={['schema-yapisal-veri', 'yerel-seo', 'teknik-seo']}>
 
-      <div role="tablist" aria-label={t('Şema türü', 'Schema type')} style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', marginBottom: '20px' }}>
+      <div className={__si.spwdz5L} role="tablist" aria-label={t('Şema türü', 'Schema type')}>
         {TURLER.map(x => (
           <button key={x.id} role="tab" aria-selected={tur === x.id} onClick={() => setTur(x.id)}
             style={{ ...(tur === x.id ? F.buton : F.ikincil), padding: '8px 14px' }}>{isEn ? x.en : x.tr}</button>
         ))}
       </div>
 
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '24px', alignItems: 'start' }}>
-        <div style={{ display: 'grid', gap: '14px', minWidth: 0 }}>
+      <div className={__si.svmvwxC} style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))' }}>
+        <div className={__si.scCcpfS} style={{ display: 'grid' }}>
           {tur === 'LocalBusiness' && (<>
             <div>
               <label htmlFor="s-altTur" style={F.etiket}>{t('İşletme türü', 'Business type')}</label>
@@ -130,16 +131,16 @@ export default function SchemaOlusturucu(props) {
               <Alan id="s-enlem" etiket={t('Enlem', 'Latitude')} deger={d.enlem} onChange={set('enlem')} yer="40.9903" />
               <Alan id="s-boylam" etiket={t('Boylam', 'Longitude')} deger={d.boylam} onChange={set('boylam')} yer="29.0277" />
             </div>
-            <fieldset style={{ border: '1px solid #eee', borderRadius: '10px', padding: '12px 14px' }}>
+            <fieldset className={__si.sxE80ZT}>
               <legend style={{ ...F.etiket, padding: '0 6px', marginBottom: 0 }}>{t('Çalışma saatleri', 'Opening hours')}</legend>
               {(d.saatler || []).map((s, i) => (
-                <div key={i} style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', alignItems: 'center', margin: '8px 0' }}>
+                <div className={__si.sRytXC8} key={i}>
                   {GUNLER.map(g => {
                     const secili = s.gunler?.includes(g.id)
                     return (
-                      <button key={g.id} type="button" aria-pressed={secili}
+                      <button className={__si.sGtnr7r} key={g.id} type="button" aria-pressed={secili}
                         onClick={() => saatGuncelle(i, 'gunler', secili ? s.gunler.filter(x => x !== g.id) : [...(s.gunler || []), g.id])}
-                        style={{ padding: '5px 8px', borderRadius: '6px', fontSize: '12px', cursor: 'pointer', border: secili ? '1px solid var(--orange)' : '1px solid #ddd', background: secili ? '#fdf1ea' : '#fff', color: secili ? 'var(--orange)' : '#555', fontWeight: 600 }}>
+                        style={{ borderRadius: '6px', border: secili ? '1px solid var(--orange)' : '1px solid #ddd', background: secili ? '#fdf1ea' : '#fff', color: secili ? 'var(--orange)' : '#555' }}>
                         {isEn ? g.en : g.tr}
                       </button>
                     )
@@ -176,7 +177,7 @@ export default function SchemaOlusturucu(props) {
 
           {tur === 'FAQPage' && (<>
             {(d.sorular || []).map((q, i) => (
-              <div key={i} style={{ border: '1px solid #eee', borderRadius: '10px', padding: '12px 14px', display: 'grid', gap: '10px' }}>
+              <div className={__si.swnn7Vz} key={i} style={{ display: 'grid' }}>
                 <Alan id={`f-s-${i}`} etiket={`${t('Soru', 'Question')} ${i + 1}`} deger={q.s} onChange={v => soruGuncelle(i, 's', v)} />
                 <Alan id={`f-c-${i}`} etiket={t('Cevap', 'Answer')} deger={q.c} onChange={v => soruGuncelle(i, 'c', v)} cok />
                 {(d.sorular || []).length > 1 && (
@@ -211,22 +212,22 @@ export default function SchemaOlusturucu(props) {
           </>)}
         </div>
 
-        <div className="sticky-sidebar" style={{ minWidth: 0, position: 'sticky', top: 'calc(var(--nav-h) + 16px)' }}>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '10px', marginBottom: '10px', flexWrap: 'wrap' }}>
-            <strong style={{ fontSize: '14px', color: '#111' }}>{t('Oluşturulan kod', 'Generated code')}</strong>
+        <div className={`sticky-sidebar ${__si.sMxKmbZ}`} style={{ position: 'sticky', top: 'calc(var(--nav-h) + 16px)' }}>
+          <div className={__si.s69YNdt}>
+            <strong className={__si.suoEzqx}>{t('Oluşturulan kod', 'Generated code')}</strong>
             <button type="button" onClick={kopyala} style={F.buton}>{kopyalandi ? t('Kopyalandı ✓', 'Copied ✓') : t('Kodu kopyala', 'Copy code')}</button>
           </div>
           <pre style={F.kod} aria-live="polite"><code>{cikti}</code></pre>
           {notlar.length > 0 && (
-            <ul style={{ margin: '12px 0 0', padding: '12px 14px 12px 30px', background: '#fffbeb', border: '1px solid #fde68a', borderRadius: '10px', color: '#92400e', fontSize: '13px', lineHeight: 1.6 }}>
+            <ul className={__si.sP8HFR7}>
               {notlar.map((n, i) => <li key={i}>{n}</li>)}
             </ul>
           )}
-          <div style={{ display: 'flex', gap: '14px', flexWrap: 'wrap', marginTop: '12px', fontSize: '13px' }}>
+          <div className={__si.s68bxFS}>
             {/* Oluşturulan kod sessionStorage ile doğrulayıcıya taşınır; doğrulayıcı açılışta okur ve siler */}
-            <Link href={isEn ? '/en/schema-validator' : '/schema-dogrulayici'} onClick={() => { try { sessionStorage.setItem('schemaDogrula', cikti) } catch { /* gizli mod: kodsuz açılır */ } }} style={{ color: 'var(--orange)', fontWeight: 600 }}>{t('Schema doğrulayıcıda kontrol et →', 'Check in the schema validator →')}</Link>
-            <a href="https://search.google.com/test/rich-results" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--orange)', fontWeight: 600 }}>{t('Zengin Sonuçlar Testi ↗', 'Rich Results Test ↗')}</a>
-            <a href="https://validator.schema.org/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--orange)', fontWeight: 600 }}>Schema Markup Validator ↗</a>
+            <Link className={__si.sBf1nl6} href={isEn ? '/en/schema-validator' : '/schema-dogrulayici'} onClick={() => { try { sessionStorage.setItem('schemaDogrula', cikti) } catch { /* gizli mod: kodsuz açılır */ } }}>{t('Schema doğrulayıcıda kontrol et →', 'Check in the schema validator →')}</Link>
+            <a className={__si.sBf1nl6} href="https://search.google.com/test/rich-results" target="_blank" rel="noopener noreferrer">{t('Zengin Sonuçlar Testi ↗', 'Rich Results Test ↗')}</a>
+            <a className={__si.sBf1nl6} href="https://validator.schema.org/" target="_blank" rel="noopener noreferrer">Schema Markup Validator ↗</a>
           </div>
         </div>
       </div>

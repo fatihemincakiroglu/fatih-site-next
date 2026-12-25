@@ -1,0 +1,31 @@
+/* OTOMATİK ÜRETİLDİ (scripts/stil-tasi.js): components/GscVakalar.js içindeki sabit satır içi stiller.
+   Seçiciler 4 kez tekrar edilir ki eski satır içi stilin önceliği korunsun. */
+.shIaONG.shIaONG.shIaONG.shIaONG{background: #faf9f7; border: 1px solid #f0ece6; border-radius: 10px; padding: 10px 12px; min-width: 0}
+.sIqAL8A.sIqAL8A.sIqAL8A.sIqAL8A{font-size: 11px; font-weight: 700; color: #888; text-transform: uppercase; letter-spacing: .5px; margin-bottom: 4px}
+.ssPGgSJ.ssPGgSJ.ssPGgSJ.ssPGgSJ{font-size: 15px; color: #111; font-weight: 700; line-height: 1.35}
+.scKZmfP.scKZmfP.scKZmfP.scKZmfP{color: #bbb}
+.sLbS8s6.sLbS8s6.sLbS8s6.sLbS8s6{font-size: 13px; font-weight: 800; color: #15803d; margin-top: 2px}
+.sVlcxxL.sVlcxxL.sVlcxxL.sVlcxxL{background: #fff; border: 1px solid #eee; border-radius: 16px; padding: clamp(16px, 3vw, 24px); min-width: 0}
+.s9fhrxh.s9fhrxh.s9fhrxh.s9fhrxh{display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 12px}
+.slDxFqv.slDxFqv.slDxFqv.slDxFqv{font-size: 17px; font-weight: 800; color: #111; margin: 0}
+.sMkp8OO.sMkp8OO.sMkp8OO.sMkp8OO{font-size: 12px; font-weight: 700; color: var(--orange); background: #fff7ed; padding: 3px 8px; border-radius: 4px; margin-left: 8px; vertical-align: middle}
+.sxr1Q0x.sxr1Q0x.sxr1Q0x.sxr1Q0x{display: flex; gap: 6px}
+.s51d02I.s51d02I.s51d02I.s51d02I{padding: 5px 12px; font-weight: 600; font-size: 12.5px; cursor: pointer; font-family: var(--font-body)}
+.suuz8on.suuz8on.suuz8on.suuz8on{gap: 8px; margin-bottom: 12px}
+.sCenQyp.sCenQyp.sCenQyp.sCenQyp{display: block; border: 1px solid #eee; border-radius: 10px; overflow: hidden}
+.ssYtRnV.ssYtRnV.ssYtRnV.ssYtRnV{display: block; width: 100%; height: auto}
+.sFahw7g.sFahw7g.sFahw7g.sFahw7g{font-size: 12.5px; color: #888; line-height: 1.6; margin: 8px 0 0}
+.saBmj9b.saBmj9b.saBmj9b.saBmj9b{margin: 12px 0 0; padding-left: 18px; color: #555; font-size: 14px; line-height: 1.7}
+.siyx8Hl.siyx8Hl.siyx8Hl.siyx8Hl{font-size: 13.5px; color: #666; line-height: 1.7; margin: 0}
+.sE3LmlA.sE3LmlA.sE3LmlA.sE3LmlA{padding: 56px 16px 24px}
+.swj1Pn6.swj1Pn6.swj1Pn6.swj1Pn6{max-width: var(--max-w); margin: 0 auto}
+.sS9otlT.sS9otlT.sS9otlT.sS9otlT{font-size: 11px; color: var(--orange); font-weight: 800; letter-spacing: 2px; text-transform: uppercase; display: block; margin-bottom: 8px}
+.sERZIeY.sERZIeY.sERZIeY.sERZIeY{font-family: var(--font-display); font-size: clamp(24px, 3.6vw, 34px); font-weight: 800; color: #111; line-height: 1.2; margin: 0 0 10px}
+.sD0pWBf.sD0pWBf.sD0pWBf.sD0pWBf{color: #555; font-size: 15.5px; line-height: 1.75; max-width: 760px; margin: 0 0 12px}
+.sb358Uv.sb358Uv.sb358Uv.sb358Uv{max-width: 760px; margin-bottom: 24px}
+.sxzz4Rd.sxzz4Rd.sxzz4Rd.sxzz4Rd{gap: 16px}
+.s5KnkZV.s5KnkZV.s5KnkZV.s5KnkZV{max-width: 920px; margin: 0 auto; padding: 8px 16px 8px}
+.spxZMk6.spxZMk6.spxZMk6.spxZMk6{font-family: var(--font-display); font-size: clamp(20px, 3vw, 26px); font-weight: 800; color: #111; margin: 0 0 8px}
+.s5uJIl2.s5uJIl2.s5uJIl2.s5uJIl2{color: #666; font-size: 14.5px; line-height: 1.7; margin: 0 0 14px}
+.sxKep1q.sxKep1q.sxKep1q.sxKep1q{margin: 12px 0 0; font-size: 14px}
+.ssf8IK3.ssf8IK3.ssf8IK3.ssf8IK3{color: var(--orange); font-weight: 700}

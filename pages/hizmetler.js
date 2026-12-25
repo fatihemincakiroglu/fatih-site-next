@@ -1,3 +1,4 @@
+import __si from '../styles/si/pages/hizmetler.module.css'
 import Link from 'next/link';
 import { useRouter } from 'next/router';
 import Head from 'next/head';
@@ -37,40 +38,40 @@ export default function Page(props) {
         <meta name="description" content={isEn ? "SEO and GEO consulting, content strategy, backlink building and performance marketing services designed to accelerate your business's organic growth." : 'SEO ve GEO danışmanlığı, içerik stratejisi, backlink inşası ve performans pazarlama hizmetleriyle işletmenizin organik büyümesini hızlandırın.'} />
         <link rel="canonical" href={isEn ? 'https://fatihemincakiroglu.com/en/services' : 'https://fatihemincakiroglu.com/hizmetler'} />
       </Head>
-      <div style={{ paddingTop: 'var(--nav-h)', minHeight: '100vh', background: '#f8f7f5' }}>
-        <div style={{ background: '#faf9f7', borderBottom: '1px solid #ede8e0', padding: '10px 32px' }}>
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', display: 'flex', alignItems: 'center', gap: '6px' }}>
-            <Link href={isEn ? "/en" : "/"} style={{ color: '#aaa', fontSize: '13px' }}>{t.breadcrumb[0]}</Link>
-            <span style={{ color: '#ccc' }}>›</span>
-            <span style={{ color: '#555', fontSize: '13px' }}>{t.breadcrumb[1]}</span>
+      <div className={__si.s6XCpt9}>
+        <div className={__si.swm5nIU}>
+          <div className={__si.s2Ax4pw}>
+            <Link className={__si.srq4xF1} href={isEn ? "/en" : "/"}>{t.breadcrumb[0]}</Link>
+            <span className={__si.swK1RP6}>›</span>
+            <span className={__si.sFmQd1T}>{t.breadcrumb[1]}</span>
           </div>
         </div>
-        <div style={{ background: '#fff', borderBottom: '1px solid #eee', padding: '48px 32px 40px' }}>
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto' }}>
-            <span style={{ fontSize: '11px', color: 'var(--orange)', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', display: 'block', marginBottom: '12px' }}>{t.badge}</span>
-            <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(28px, 4vw, 44px)', fontWeight: 800, color: '#111', marginBottom: '12px' }}>
-              {t.h1a} <span style={{ color: 'var(--orange)', fontStyle: 'italic' }}>{t.h1b}</span>
+        <div className={__si.sQv4Rrr}>
+          <div className={__si.swj1Pn6}>
+            <span className={__si.s35CxhV}>{t.badge}</span>
+            <h1 className={__si.stjNlLH}>
+              {t.h1a} <span className={__si.sxZGVjx}>{t.h1b}</span>
             </h1>
-            <p style={{ color: '#777', fontSize: '16px', maxWidth: '560px' }}>{t.desc}</p>
+            <p className={__si.s41ekx6}>{t.desc}</p>
           </div>
         </div>
-        <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', padding: '48px 32px 96px' }}>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(300px, 1fr))', gap: '16px', marginBottom: '48px' }}>
+        <div className={__si.sv4vksh}>
+          <div className={__si.srS6G20} style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(300px, 1fr))' }}>
             {hizmetler.map((h, i) => (
-              <Link key={i} href={h.url} style={{ background: '#fff', borderRadius: '16px', padding: '28px', border: '1px solid #eee', display: 'block', transition: 'transform 0.2s, box-shadow 0.2s' }}
+              <Link className={__si.sjApi8O} key={i} href={h.url}
                 onMouseEnter={e => { e.currentTarget.style.transform='translateY(-3px)'; e.currentTarget.style.boxShadow='0 8px 24px rgba(0,0,0,0.07)'; }}
                 onMouseLeave={e => { e.currentTarget.style.transform='none'; e.currentTarget.style.boxShadow='none'; }}>
-                <div style={{ fontSize: '28px', marginBottom: '16px' }}>{h.ikon}</div>
-                <h3 style={{ fontSize: '17px', fontWeight: 700, color: '#111', marginBottom: '8px', fontFamily: 'var(--font-display)' }}>{h.baslik}</h3>
-                <p style={{ fontSize: '14px', color: '#777', lineHeight: 1.6, marginBottom: '16px' }}>{h.aciklama}</p>
-                <span style={{ color: 'var(--orange)', fontWeight: 600, fontSize: '13px' }}>{t.detay}</span>
+                <div className={__si.sJejPSi}>{h.ikon}</div>
+                <h3 className={__si.sMDZ12y}>{h.baslik}</h3>
+                <p className={__si.sysf00r}>{h.aciklama}</p>
+                <span className={__si.sLjdpNS}>{t.detay}</span>
               </Link>
             ))}
           </div>
-          <div style={{ background: '#1a1612', borderRadius: '16px', padding: '48px', textAlign: 'center' }}>
-            <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '28px', color: '#fff', marginBottom: '12px' }}>{t.ctaTitle}</h2>
-            <p style={{ color: '#6b6b6b', marginBottom: '24px' }}>{t.ctaDesc}</p>
-            <Link href={isEn?'/en/contact':'/iletisim'} style={{ display: 'inline-block', textAlign: 'center', padding: '14px 32px', borderRadius: '8px', background: 'var(--orange)', color: '#fff', fontWeight: 700, fontSize: '16px', fontFamily: 'var(--font-body)' }}>{t.ctaBtn}</Link>
+          <div className={__si.suOxTVk}>
+            <h2 className={__si.slPRB6r}>{t.ctaTitle}</h2>
+            <p className={__si.svHILDU}>{t.ctaDesc}</p>
+            <Link className={__si.sS8DWv6} href={isEn?'/en/contact':'/iletisim'}>{t.ctaBtn}</Link>
           </div>
         </div>
       </div>

@@ -1,3 +1,4 @@
+import __si from '../styles/si/components/Navbar.module.css'
 import { enYol, trSlug } from '../lib/en-sluglar'
 import { useState, useRef, useEffect } from 'react'
 import Image from 'next/image'
@@ -186,38 +187,37 @@ export default function Navbar({ onSearchOpen }) {
 
   return (
     <>
-      <nav ref={navRef} className="site-nav" style={{ position:'fixed', top:0, left:0, right:0, zIndex:1000, background:'var(--bg2)', height:'var(--nav-h)', display:'flex', alignItems:'center', padding:'0 24px', borderBottom:'1px solid #ede8e0', boxShadow:'0 1px 8px rgba(0,0,0,0.04)', boxSizing:'border-box', maxWidth:'100vw' }}>
-        <div style={{ maxWidth:'var(--max-w)', margin:'0 auto', width:'100%', display:'flex', alignItems:'center', minWidth:0 }}>
-          <Link href={u.home} className="nav-logo" onClick={() => { setAcik(null); setMobil(false) }} style={{ display:'flex', alignItems:'center', marginRight:'28px', flexShrink:0, minWidth:0 }}>
+      <nav ref={navRef} className={`site-nav ${__si.sb2kno0}`} style={{ position:'fixed', top:0 }}>
+        <div className={__si.s8qSbfE}>
+          <Link href={u.home} className={`nav-logo ${__si.sx98PtQ}`} onClick={() => { setAcik(null); setMobil(false) }}>
             <Image src="/logo.png" alt="Fatih Emin Çakıroğlu" width={129} height={32} priority style={{ height: '32px', width: 'auto' }} />
           </Link>
 
-          <div className="desktop-nav" style={{ display:'flex', alignItems:'center', gap:'2px', flex:1, minWidth:0 }}>
+          <div className={`desktop-nav ${__si.syakwhO}`}>
             {MENU.map(item => (
               <div key={item.label} style={{ position:'relative' }}>
                 {item.altlar.length > 0 ? (
-                  <button onClick={() => setAcik(acik===item.label?null:item.label)} style={{ padding:'7px 12px', borderRadius:'8px', border:'none', background:acik===item.label?'#f5f5f5':'transparent', color:acik===item.label?'#111':'#555', cursor:'pointer', fontSize:'14px', fontFamily:'var(--font-body)', display:'flex', alignItems:'center', gap:'4px', fontWeight:500 }}>
-                    {item.label} <span style={{ fontSize:'10px', transform:acik===item.label?'rotate(180deg)':'none', display:'inline-block', transition:'transform 0.2s' }}>▾</span>
+                  <button className={__si.sxexywZ} onClick={() => setAcik(acik===item.label?null:item.label)} style={{ background:acik===item.label?'#f5f5f5':'transparent', color:acik===item.label?'#111':'#555' }}>
+                    {item.label} <span className={__si.shcjP94} style={{ transform:acik===item.label?'rotate(180deg)':'none' }}>▾</span>
                   </button>
                 ) : (
-                  <Link href={item.url} onClick={() => setAcik(null)} style={{ padding:'7px 12px', borderRadius:'8px', color:'#555', fontSize:'14px', fontFamily:'var(--font-body)', display:'inline-block', fontWeight:500 }}>{item.label}</Link>
+                  <Link className={__si.so5XCjw} href={item.url} onClick={() => setAcik(null)}>{item.label}</Link>
                 )}
                 {item.altlar.length > 0 && acik===item.label && (
-                  <div style={{ position:'absolute', top:'calc(100% + 8px)', left:0, background:'#fff', borderRadius:'12px', minWidth:'240px', border:'1px solid #ede8e0', boxShadow:'0 12px 40px rgba(0,0,0,0.1)', overflow:'hidden', overflowY:'auto', maxHeight:'calc(100vh - var(--nav-h) - 24px)', zIndex:100 }}>
-                    <Link href={item.url} onClick={() => setAcik(null)} style={{ display:'block', padding:'12px 16px', fontSize:'11px', color:'#bbb', borderBottom:'1px solid #f0f0f0', fontWeight:700, letterSpacing:'1px', textTransform:'uppercase' }}>
+                  <div className={__si.sVCdQ5U} style={{ position:'absolute', top:'calc(100% + 8px)' }}>
+                    <Link className={__si.sG14ovx} href={item.url} onClick={() => setAcik(null)}>
                       {isEn ? `All ${item.label}` : `Tüm ${item.label}`} →
                     </Link>
                     {item.altlar.map(alt => alt.grup ? (
-                      <div key={`g-${alt.grup}`} role="presentation" style={{ padding:'12px 16px 4px', fontSize:'10.5px', color:'#b0a89c', fontWeight:700, letterSpacing:'1px', textTransform:'uppercase', borderTop:'1px solid #f3f0eb' }}>{alt.grup}</div>
+                      <div className={__si.sMeoTbW} key={`g-${alt.grup}`} role="presentation">{alt.grup}</div>
                     ) : (
-                      <Link key={alt.label} href={alt.url} onClick={() => setAcik(null)}
-                        style={{ display:'flex', alignItems:'flex-start', gap:'10px', padding:'12px 16px' }}
+                      <Link className={__si.sgoioue} key={alt.label} href={alt.url} onClick={() => setAcik(null)}
                         onMouseEnter={e => e.currentTarget.style.background='#faf9f7'}
                         onMouseLeave={e => e.currentTarget.style.background='transparent'}>
-                        <span style={{ fontSize:'16px', flexShrink:0 }}>{alt.ikon}</span>
+                        <span className={__si.s96m5pB}>{alt.ikon}</span>
                         <div>
-                          <div style={{ fontSize:'14px', fontWeight:600, color:'#111', marginBottom:'2px' }}>{alt.label}</div>
-                          <div style={{ fontSize:'12px', color:'#aaa' }}>{alt.alt}</div>
+                          <div className={__si.sV7Fil3}>{alt.label}</div>
+                          <div className={__si.svMI5sx}>{alt.alt}</div>
                         </div>
                       </Link>
                     ))}
@@ -227,59 +227,59 @@ export default function Navbar({ onSearchOpen }) {
             ))}
           </div>
 
-          <div className="desktop-nav" style={{ display:'flex', alignItems:'center', gap:'6px', flexShrink:0 }}>
+          <div className={`desktop-nav ${__si.sa2vdkg}`}>
             {/* Search */}
-            <button onClick={onSearchOpen} title="⌘K" style={{ padding:'7px 10px', borderRadius:'8px', border:'1px solid #eee', background:'transparent', cursor:'pointer', fontSize:'13px', color:'#aaa', fontFamily:'var(--font-body)', display:'flex', alignItems:'center', gap:'6px' }}>
-              🔍 <span style={{ fontSize:'11px', opacity:0.6 }}>⌘K</span>
+            <button className={__si.sSoWt8D} onClick={onSearchOpen} title="⌘K">
+              🔍 <span className={__si.sYxh5HB}>⌘K</span>
             </button>
-            <button onClick={() => { sessionStorage.setItem('scrollY', window.scrollY); router.push(trPath) }} style={{ padding:'5px 10px', borderRadius:'6px', fontSize:'12px', fontWeight:700, background:!isEn?'var(--orange)':'transparent', color:!isEn?'#fff':'#aaa', border:!isEn?'none':'1px solid #eee', fontFamily:'var(--font-body)', cursor:'pointer' }}>TR</button>
-            <button onClick={() => { sessionStorage.setItem('scrollY', window.scrollY); router.push(enPath) }} style={{ padding:'5px 10px', borderRadius:'6px', fontSize:'12px', fontWeight:700, background:isEn?'var(--orange)':'transparent', color:isEn?'#fff':'#aaa', border:isEn?'none':'1px solid #eee', fontFamily:'var(--font-body)', marginRight:'4px', cursor:'pointer' }}>EN</button>
-            <Link href={u.iletisim} onClick={() => setAcik(null)} style={{ padding:'9px 20px', borderRadius:'8px', background:'var(--orange)', color:'#fff', fontSize:'14px', fontWeight:600, fontFamily:'var(--font-body)' }}>
+            <button className={__si.sS9Gl6r} onClick={() => { sessionStorage.setItem('scrollY', window.scrollY); router.push(trPath) }} style={{ borderRadius:'6px', background:!isEn?'var(--orange)':'transparent', color:!isEn?'#fff':'#aaa', border:!isEn?'none':'1px solid #eee' }}>TR</button>
+            <button className={__si.syojime} onClick={() => { sessionStorage.setItem('scrollY', window.scrollY); router.push(enPath) }} style={{ borderRadius:'6px', background:isEn?'var(--orange)':'transparent', color:isEn?'#fff':'#aaa', border:isEn?'none':'1px solid #eee' }}>EN</button>
+            <Link className={__si.sXc1Jgz} href={u.iletisim} onClick={() => setAcik(null)}>
               {isEn ? 'Contact' : 'İletişim'}
             </Link>
           </div>
 
-          <div className="mobile-nav" style={{ display:'none', alignItems:'center', gap:'6px', marginLeft:'auto', flexShrink:0, minWidth:0 }}>
-            <button onClick={() => { sessionStorage.setItem('scrollY', window.scrollY); router.push(trPath); setMobil(false) }} style={{ padding:'4px 8px', borderRadius:'5px', fontSize:'11px', fontWeight:700, background:!isEn?'var(--orange)':'#f0f0f0', color:!isEn?'#fff':'#555', border:'none', cursor:'pointer', fontFamily:'var(--font-body)' }}>TR</button>
-            <button onClick={() => { sessionStorage.setItem('scrollY', window.scrollY); router.push(enPath); setMobil(false) }} style={{ padding:'4px 8px', borderRadius:'5px', fontSize:'11px', fontWeight:700, background:isEn?'var(--orange)':'#f0f0f0', color:isEn?'#fff':'#555', border:'none', cursor:'pointer', fontFamily:'var(--font-body)' }}>EN</button>
-            <button onClick={onSearchOpen} style={{ width:'36px', height:'36px', borderRadius:'8px', border:'1px solid #eee', background:'transparent', cursor:'pointer', fontSize:'15px', display:'flex', alignItems:'center', justifyContent:'center' }}>🔍</button>
-            <Link href={u.iletisim} className="nav-cta" onClick={() => setMobil(false)} style={{ padding:'7px 14px', borderRadius:'8px', background:'var(--orange)', color:'#fff', fontSize:'13px', fontWeight:600, whiteSpace:'nowrap' }}>{isEn?'Contact':'İletişim'}</Link>
-            <button onClick={() => setMobil(!mobil)} style={{ background:'none', border:'none', cursor:'pointer', padding:'6px', display:'flex', flexDirection:'column', gap:'5px' }}>
-              <span style={{ display:'block', width:'22px', height:'2px', background:'#333', borderRadius:'2px', transition:'all 0.2s', transform:mobil?'rotate(45deg) translate(5px, 5px)':'none' }} />
-              <span style={{ display:'block', width:'22px', height:'2px', background:'#333', borderRadius:'2px', transition:'all 0.2s', opacity:mobil?0:1 }} />
-              <span style={{ display:'block', width:'22px', height:'2px', background:'#333', borderRadius:'2px', transition:'all 0.2s', transform:mobil?'rotate(-45deg) translate(5px, -5px)':'none' }} />
+          <div className={`mobile-nav ${__si.szD2DqY}`}>
+            <button className={__si.szgWHSu} onClick={() => { sessionStorage.setItem('scrollY', window.scrollY); router.push(trPath); setMobil(false) }} style={{ background:!isEn?'var(--orange)':'#f0f0f0', color:!isEn?'#fff':'#555' }}>TR</button>
+            <button className={__si.szgWHSu} onClick={() => { sessionStorage.setItem('scrollY', window.scrollY); router.push(enPath); setMobil(false) }} style={{ background:isEn?'var(--orange)':'#f0f0f0', color:isEn?'#fff':'#555' }}>EN</button>
+            <button className={__si.spWsO1O} onClick={onSearchOpen}>🔍</button>
+            <Link href={u.iletisim} className={`nav-cta ${__si.sblJydS}`} onClick={() => setMobil(false)}>{isEn?'Contact':'İletişim'}</Link>
+            <button className={__si.sjlzn5R} onClick={() => setMobil(!mobil)}>
+              <span className={__si.s5nFIuH} style={{ transform:mobil?'rotate(45deg) translate(5px, 5px)':'none' }} />
+              <span className={__si.s5nFIuH} style={{ opacity:mobil?0:1 }} />
+              <span className={__si.s5nFIuH} style={{ transform:mobil?'rotate(-45deg) translate(5px, -5px)':'none' }} />
             </button>
           </div>
         </div>
       </nav>
 
       {mobil && (
-        <div style={{ position:'fixed', top:'var(--nav-h)', left:0, right:0, bottom:0, background:'#fff', zIndex:999, overflowY:'auto', padding:'16px 20px 40px', borderTop:'1px solid #ede8e0' }}>
+        <div className={__si.s7RYOlt} style={{ position:'fixed', top:'var(--nav-h)' }}>
           {MENU.map(item => (
             <div key={item.label}>
               {item.altlar.length > 0 ? (
                 <>
-                  <button onClick={() => setMobilAcik(mobilAcik===item.label?null:item.label)} style={{ width:'100%', background:'none', border:'none', display:'flex', justifyContent:'space-between', alignItems:'center', padding:'14px 0', color:'#111', fontSize:'16px', fontWeight:600, cursor:'pointer', fontFamily:'var(--font-body)', borderBottom:'1px solid #f0f0f0' }}>
-                    {item.label} <span style={{ transition:'transform 0.2s', transform:mobilAcik===item.label?'rotate(180deg)':'none', color:'#aaa' }}>▾</span>
+                  <button className={__si.s2NNKVG} onClick={() => setMobilAcik(mobilAcik===item.label?null:item.label)}>
+                    {item.label} <span className={__si.seAWIrG} style={{ transform:mobilAcik===item.label?'rotate(180deg)':'none' }}>▾</span>
                   </button>
                   {mobilAcik===item.label && (
-                    <div style={{ paddingLeft:'12px', paddingBottom:'8px' }}>
-                      <Link href={item.url} onClick={() => setMobil(false)} style={{ display:'block', padding:'10px 0', color:'var(--orange)', fontSize:'13px', fontWeight:700, borderBottom:'1px solid #f0f0f0' }}>
+                    <div className={__si.sUWIxKd}>
+                      <Link className={__si.sBzfJPm} href={item.url} onClick={() => setMobil(false)}>
                         {isEn ? `All ${item.label}` : `Tüm ${item.label}`} →
                       </Link>
                       {item.altlar.map(alt => alt.grup ? (
-                        <div key={`g-${alt.grup}`} role="presentation" style={{ padding:'12px 0 2px', fontSize:'10.5px', color:'#b0a89c', fontWeight:700, letterSpacing:'1px', textTransform:'uppercase' }}>{alt.grup}</div>
+                        <div className={__si.sNc9UeO} key={`g-${alt.grup}`} role="presentation">{alt.grup}</div>
                       ) : (
-                        <Link key={alt.label} href={alt.url} onClick={() => setMobil(false)} style={{ display:'flex', alignItems:'center', gap:'10px', padding:'10px 0', borderBottom:'1px solid #faf9f7' }}>
-                          <span style={{ fontSize:'18px' }}>{alt.ikon}</span>
-                          <span style={{ fontSize:'14px', color:'#444' }}>{alt.label}</span>
+                        <Link className={__si.seCBLw0} key={alt.label} href={alt.url} onClick={() => setMobil(false)}>
+                          <span className={__si.s69LHMD}>{alt.ikon}</span>
+                          <span className={__si.sYrbnIB}>{alt.label}</span>
                         </Link>
                       ))}
                     </div>
                   )}
                 </>
               ) : (
-                <Link href={item.url} onClick={() => setMobil(false)} style={{ display:'block', padding:'14px 0', color:'#111', fontSize:'16px', fontWeight:600, borderBottom:'1px solid #f0f0f0' }}>{item.label}</Link>
+                <Link className={__si.sOwVuBu} href={item.url} onClick={() => setMobil(false)}>{item.label}</Link>
               )}
             </div>
           ))}

@@ -1,0 +1,11 @@
+/* OTOMATİK ÜRETİLDİ (scripts/stil-tasi.js): components/YaziKartlari.js içindeki sabit satır içi stiller.
+   Seçiciler 4 kez tekrar edilir ki eski satır içi stilin önceliği korunsun. */
+.s0a0eCH.s0a0eCH.s0a0eCH.s0a0eCH{font-family: var(--font-display); font-size: clamp(20px, 3vw, 26px); font-weight: 800; color: #111}
+.sH2Q9M5.sH2Q9M5.sH2Q9M5.sH2Q9M5{color: #666; font-size: 15px; line-height: 1.7; margin: 0 0 16px}
+.sFx2w6u.sFx2w6u.sFx2w6u.sFx2w6u{gap: 14px}
+.sahxEM5.sahxEM5.sahxEM5.sahxEM5{display: flex; flex-direction: column; overflow: hidden; border-radius: 12px; border: 1px solid #eee; background: #fff; text-decoration: none}
+.sFSFSad.sFSFSad.sFSFSad.sFSFSad{width: 100%; aspect-ratio: 16 / 9; background: #f3f3f3}
+.smdvU5l.smdvU5l.smdvU5l.smdvU5l{padding: 14px 16px 16px; display: flex; flex-direction: column; flex: 1}
+.sHX4CGW.sHX4CGW.sHX4CGW.sHX4CGW{font-size: 15px; font-weight: 700; color: #111; line-height: 1.4; margin-bottom: 6px}
+.srumOx6.srumOx6.srumOx6.srumOx6{font-size: 13px; color: #777; line-height: 1.55; margin-bottom: 10px; flex: 1}
+.ssueTvi.ssueTvi.ssueTvi.ssueTvi{font-size: 12.5px; color: var(--orange); font-weight: 600}

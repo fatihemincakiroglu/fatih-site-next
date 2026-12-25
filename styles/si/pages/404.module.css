@@ -1,0 +1,15 @@
+/* OTOMATİK ÜRETİLDİ (scripts/stil-tasi.js): pages/404.js içindeki sabit satır içi stiller.
+   Seçiciler 4 kez tekrar edilir ki eski satır içi stilin önceliği korunsun. */
+.smLevIe.smLevIe.smLevIe.smLevIe{padding-top: var(--nav-h); min-height: 100vh; background: #faf9f7; display: flex; align-items: center; justify-content: center}
+.sO44EFR.sO44EFR.sO44EFR.sO44EFR{text-align: center; padding: 40px 20px}
+.smvM0Vu.smvM0Vu.smvM0Vu.smvM0Vu{font-family: var(--font-display); font-size: 120px; font-weight: 900; color: #f0ede8; line-height: 1; margin-bottom: 8px}
+.sfQOx74.sfQOx74.sfQOx74.sfQOx74{font-family: var(--font-display); font-size: clamp(24px, 4vw, 36px); font-weight: 800; color: #111; margin-bottom: 16px}
+.sH6GNqU.sH6GNqU.sH6GNqU.sH6GNqU{color: #777; font-size: 16px; margin-bottom: 36px; max-width: 400px; margin: 0 auto 36px}
+.sL0RtUa.sL0RtUa.sL0RtUa.sL0RtUa{display: flex; align-items: center; gap: 10px; width: 100%; max-width: 380px; margin: 0 auto 28px; padding: 13px 18px; border-radius: 10px; border: 1px solid #e2ddd5; background: #fff; color: #999; font-size: 15px; font-family: var(--font-body); cursor: pointer; text-align: left}
+.sY0oovq.sY0oovq.sY0oovq.sY0oovq{flex: 1}
+.sgFn2bV.sgFn2bV.sgFn2bV.sgFn2bV{font-size: 11px; color: #c4c4c4; border: 1px solid #eee; border-radius: 4px; padding: 2px 6px}
+.svlngFU.svlngFU.svlngFU.svlngFU{display: flex; gap: 12px; justify-content: center; flex-wrap: wrap}
+.svUG9OW.svUG9OW.svUG9OW.svUG9OW{padding: 12px 28px; background: var(--orange); color: #fff; border-radius: 8px; font-weight: 700; font-size: 15px; font-family: var(--font-body)}
+.sAVmhjA.sAVmhjA.sAVmhjA.sAVmhjA{padding: 12px 28px; background: #fff; color: #333; border: 1px solid #ddd; border-radius: 8px; font-weight: 600; font-size: 15px; font-family: var(--font-body)}
+.smLyo4c.smLyo4c.smLyo4c.smLyo4c{margin-top: 48px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap}
+.sKVbjH5.sKVbjH5.sKVbjH5.sKVbjH5{color: var(--orange); font-size: 14px; font-weight: 600}

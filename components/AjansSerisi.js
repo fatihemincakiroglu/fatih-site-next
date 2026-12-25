@@ -1,3 +1,4 @@
+import __si from '../styles/si/components/AjansSerisi.module.css'
 import { enYol } from '../lib/en-sluglar'
 import Link from 'next/link'
 
@@ -26,25 +27,25 @@ export default function AjansSerisi({ slug, isEn = false }) {
   const sonraki = AJANS_SERISI[(i + 1) % AJANS_SERISI.length]
   const ok = { flex: '1 1 220px', display: 'block', padding: '14px 16px', borderRadius: '12px', border: '1px solid #eee', background: '#fff', textDecoration: 'none' }
   return (
-    <nav aria-label={isEn ? 'Agency list series' : 'Ajans listeleri serisi'} style={{ marginTop: '36px', paddingTop: '24px', borderTop: '1px solid #f0ece6' }}>
-      <div style={{ fontSize: '11px', fontWeight: 800, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#999', marginBottom: '12px' }}>
+    <nav className={__si.srx2sY8} aria-label={isEn ? 'Agency list series' : 'Ajans listeleri serisi'}>
+      <div className={__si.s29MIGi}>
         {isEn ? `Series · Turkey's best agencies (${i + 1}/${AJANS_SERISI.length})` : `Seri · Türkiye'nin en iyi ajansları (${i + 1}/${AJANS_SERISI.length})`}
       </div>
-      <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap', marginBottom: '14px' }}>
+      <div className={__si.ssHbTQ5}>
         <Link href={yol(onceki.slug)} rel="prev" style={ok}>
-          <div style={{ fontSize: '11.5px', color: '#999', marginBottom: '4px' }}>{isEn ? '← Previous list' : '← Önceki liste'}</div>
-          <div style={{ fontSize: '14.5px', fontWeight: 700, color: '#111' }}>{ad(onceki)}</div>
+          <div className={__si.sI22faX}>{isEn ? '← Previous list' : '← Önceki liste'}</div>
+          <div className={__si.s62jFp7}>{ad(onceki)}</div>
         </Link>
         <Link href={yol(sonraki.slug)} rel="next" style={{ ...ok, textAlign: 'right' }}>
-          <div style={{ fontSize: '11.5px', color: '#999', marginBottom: '4px' }}>{isEn ? 'Next list →' : 'Sonraki liste →'}</div>
-          <div style={{ fontSize: '14.5px', fontWeight: 700, color: '#111' }}>{ad(sonraki)}</div>
+          <div className={__si.sI22faX}>{isEn ? 'Next list →' : 'Sonraki liste →'}</div>
+          <div className={__si.s62jFp7}>{ad(sonraki)}</div>
         </Link>
       </div>
-      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px 8px' }}>
+      <div className={__si.sOz7UQ3}>
         {AJANS_SERISI.map((x, j) => j === i ? (
-          <span key={x.slug} aria-current="page" style={{ fontSize: '12.5px', padding: '5px 10px', borderRadius: '999px', background: 'var(--orange)', color: '#fff', fontWeight: 700 }}>{ad(x)}</span>
+          <span className={__si.sOCcZj5} key={x.slug} aria-current="page">{ad(x)}</span>
         ) : (
-          <Link key={x.slug} href={yol(x.slug)} style={{ fontSize: '12.5px', padding: '5px 10px', borderRadius: '999px', background: '#f5f2ee', color: '#555', textDecoration: 'none' }}>{ad(x)}</Link>
+          <Link className={__si.s1LlSoa} key={x.slug} href={yol(x.slug)}>{ad(x)}</Link>
         ))}
       </div>
     </nav>

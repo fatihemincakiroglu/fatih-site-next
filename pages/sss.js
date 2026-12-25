@@ -1,3 +1,4 @@
+import __si from '../styles/si/pages/sss.module.css'
 import Link from 'next/link';
 import { useRouter } from 'next/router';
 import Head from 'next/head';
@@ -183,75 +184,74 @@ export default function Page(props) {
         <link rel="canonical" href={isEn ? 'https://fatihemincakiroglu.com/en/faq' : 'https://fatihemincakiroglu.com/sss'} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context":"https://schema.org","@type":"FAQPage","mainEntity": filtered.slice(0,10).map(s => ({"@type":"Question","name":s.soru,"acceptedAnswer":{"@type":"Answer","text":s.cevap}})) }) }} />
       </Head>
-      <div style={{ paddingTop: 'var(--nav-h)', minHeight: '100vh', background: '#faf9f7' }}>
+      <div className={__si.sBFQdb7}>
         {/* Breadcrumb */}
-        <div style={{ background: '#faf9f7', borderBottom: '1px solid #ede8e0', padding: '10px 32px' }}>
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', display: 'flex', alignItems: 'center', gap: '6px' }}>
-            <Link href={isEn ? "/en" : "/"} style={{ color: '#aaa', fontSize: '13px' }}>{t.breadcrumb[0]}</Link><span style={{ color: '#ccc' }}>›</span>
-            <Link href={isEn ? '/en/resources' : '/kaynaklar'} style={{ color: '#aaa', fontSize: '13px' }}>{t.breadcrumb[1]}</Link><span style={{ color: '#ccc' }}>›</span>
-            <span style={{ color: '#555', fontSize: '13px' }}>{t.breadcrumb[2]}</span>
+        <div className={__si.swm5nIU}>
+          <div className={__si.s2Ax4pw}>
+            <Link className={__si.srq4xF1} href={isEn ? "/en" : "/"}>{t.breadcrumb[0]}</Link><span className={__si.swK1RP6}>›</span>
+            <Link className={__si.srq4xF1} href={isEn ? '/en/resources' : '/kaynaklar'}>{t.breadcrumb[1]}</Link><span className={__si.swK1RP6}>›</span>
+            <span className={__si.sFmQd1T}>{t.breadcrumb[2]}</span>
           </div>
         </div>
 
         {/* Header */}
-        <div style={{ background: '#fff', borderBottom: '1px solid #eee', padding: '32px' }}>
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', flexWrap: 'wrap', gap: '16px' }}>
+        <div className={__si.sF5m4Y5}>
+          <div className={__si.sbNtrqb}>
             <div>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '8px' }}>
-                <span style={{ fontSize: '11px', fontWeight: 700, color: '#aaa', padding: '3px 10px', border: '1px solid #eee', borderRadius: '20px', letterSpacing: '1px' }}>{t.badge}</span>
-                <span style={{ fontSize: '12px', color: '#aaa' }}>{t.count}</span>
+              <div className={__si.ssB7Xvx}>
+                <span className={__si.sKn9NZS}>{t.badge}</span>
+                <span className={__si.svMI5sx}>{t.count}</span>
               </div>
-              <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(24px, 3vw, 36px)', fontWeight: 800, color: '#111', marginBottom: '8px' }}>{t.h1}</h1>
-              <p style={{ color: '#777', fontSize: '14px', maxWidth: '600px', lineHeight: 1.6 }}>{t.desc}</p>
+              <h1 className={__si.sqgJfnp}>{t.h1}</h1>
+              <p className={__si.szEj5yg}>{t.desc}</p>
             </div>
           </div>
         </div>
 
-        <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', padding: '24px 32px 96px' }}>
+        <div className={__si.sWyYJhJ}>
           {/* Filter box */}
-          <div style={{ background: '#fff', borderRadius: '16px', border: '1px solid #eee', padding: '20px 24px', marginBottom: '32px' }}>
+          <div className={__si.sPp0EbL}>
             {/* Kategori filtreleri */}
-            <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', marginBottom: '16px' }}>
+            <div className={__si.sIaXXgn}>
               {KATEGORILER.map(k => (
-                <button key={k} onClick={() => setAktifKat(k)} style={{ padding: '7px 16px', borderRadius: '20px', border: 'none', cursor: 'pointer', background: aktifKat === k ? 'var(--orange)' : '#f5f5f5', color: aktifKat === k ? '#fff' : '#555', fontSize: '13px', fontWeight: aktifKat === k ? 700 : 500, fontFamily: 'var(--font-body)', transition: 'all 0.15s' }}>{k}</button>
+                <button className={__si.szU4xlA} key={k} onClick={() => setAktifKat(k)} style={{ background: aktifKat === k ? 'var(--orange)' : '#f5f5f5', color: aktifKat === k ? '#fff' : '#555', fontWeight: aktifKat === k ? 700 : 500 }}>{k}</button>
               ))}
             </div>
             {/* Arama */}
-            <div style={{ display: 'flex', alignItems: 'center', gap: '10px', border: '1px solid #eee', borderRadius: '10px', padding: '11px 16px', background: '#faf9f7' }}>
-              <span style={{ color: '#bbb' }}>🔍</span>
-              <input type="text" placeholder={t.placeholder} value={arama} onChange={e => { setArama(e.target.value); setAktifKat(isEn ? 'All' : 'Tümü') }}
-                style={{ border: 'none', outline: 'none', fontSize: '14px', background: 'transparent', fontFamily: 'var(--font-body)', width: '100%', color: '#333' }} />
+            <div className={__si.sNSeSV1}>
+              <span className={__si.scKZmfP}>🔍</span>
+              <input className={__si.sr11esh} type="text" placeholder={t.placeholder} value={arama} onChange={e => { setArama(e.target.value); setAktifKat(isEn ? 'All' : 'Tümü') }} />
             </div>
           </div>
 
           {/* Sonuç */}
           {filtered.length === 0 ? (
-            <div style={{ textAlign: 'center', padding: '60px', color: '#aaa' }}>
-              <div style={{ fontSize: '48px', marginBottom: '16px' }}>🔍</div>
-              <div style={{ fontSize: '16px' }}>{t.noResult}</div>
+            <div className={__si.sllCNkX}>
+              <div className={__si.supj00m}>🔍</div>
+              <div className={__si.sfaToIf}>{t.noResult}</div>
             </div>
           ) : (
             Object.entries(gruplar).map(([kat, sorular]) => (
-              <div key={kat} style={{ marginBottom: '32px' }}>
+              <div className={__si.sVzEfv2} key={kat}>
                 {/* Kategori başlığı */}
-                <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '16px', paddingBottom: '10px', borderBottom: '2px solid var(--orange)' }}>
-                  <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '20px', fontWeight: 800, color: '#111', margin: 0 }}>{kat}</h2>
-                  <span style={{ fontSize: '12px', color: '#aaa', background: '#f5f5f5', padding: '2px 8px', borderRadius: '10px' }}>{sorular.length}</span>
+                <div className={__si.sESp9Rq}>
+                  <h2 className={__si.sF4jFkj}>{kat}</h2>
+                  <span className={__si.smsu35Q}>{sorular.length}</span>
                 </div>
-                <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
+                <div className={__si.sYg4ipO}>
                   {sorular.map((s, i) => {
                     const key = `${kat}-${i}`
                     return (
-                      <div key={key} style={{ background: '#fff', borderRadius: '12px', border: '1px solid #eee', overflow: 'hidden', transition: 'box-shadow 0.2s' }}
+                      <div className={__si.sxH192n} key={key}
                         onMouseEnter={e => e.currentTarget.style.boxShadow = '0 4px 16px rgba(0,0,0,0.06)'}
                         onMouseLeave={e => e.currentTarget.style.boxShadow = 'none'}>
-                        <button onClick={() => toggle(key)} style={{ width: '100%', display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '18px 24px', background: 'none', border: 'none', cursor: 'pointer', fontFamily: 'var(--font-body)', textAlign: 'left' }}>
-                          <span style={{ fontSize: '15px', fontWeight: 600, color: '#111', flex: 1, lineHeight: 1.4, paddingRight: '16px' }}>{s.soru}</span>
-                          <span style={{ color: 'var(--orange)', fontWeight: 700, fontSize: '20px', flexShrink: 0, transition: 'transform 0.2s', transform: aciklar[key] ? 'rotate(45deg)' : 'none', display: 'inline-block' }}>+</span>
+                        <button className={__si.sXYxu2l} onClick={() => toggle(key)}>
+                          <span className={__si.sgSOjNl}>{s.soru}</span>
+                          <span className={__si.saxKsKF} style={{ transform: aciklar[key] ? 'rotate(45deg)' : 'none' }}>+</span>
                         </button>
                         {aciklar[key] && (
-                          <div style={{ padding: '0 24px 20px', borderTop: '1px solid #f0f0f0' }}>
-                            <p style={{ fontSize: '15px', color: '#555', lineHeight: 1.8, paddingTop: '16px', margin: 0 }}>{s.cevap}</p>
+                          <div className={__si.sZg3iB6}>
+                            <p className={__si.sZxTv1c}>{s.cevap}</p>
                           </div>
                         )}
                       </div>
@@ -263,15 +263,15 @@ export default function Page(props) {
           )}
 
           {/* CTA */}
-          <div style={{ background: '#111', borderRadius: '16px', padding: '48px', textAlign: 'center', marginTop: '48px' }}>
-            <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '28px', color: '#fff', marginBottom: '12px' }}>
+          <div className={__si.sOHYnNC}>
+            <h2 className={__si.slPRB6r}>
               {isEn ? 'Have another question?' : 'Başka sorunuz mu var?'}
             </h2>
-            <p style={{ color: '#6b6b6b', marginBottom: '24px' }}>
+            <p className={__si.svHILDU}>
               {isEn ? 'Book a free call and ask directly.' : 'Ücretsiz görüşme ayarlayın ve doğrudan sorun.'}
             </p>
             <Link href={isEn ? '/en/contact' : '/iletisim'}>
-              <button style={{ padding: '14px 32px', borderRadius: '8px', background: 'var(--orange)', color: '#fff', border: 'none', fontWeight: 700, fontSize: '16px', cursor: 'pointer', fontFamily: 'var(--font-body)' }}>
+              <button className={__si.sytPfCC}>
                 {isEn ? 'Get in Touch →' : 'İletişime Geç →'}
               </button>
             </Link>

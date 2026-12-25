@@ -1,3 +1,4 @@
+import __si from '../../styles/si/pages/araclar/yonlendirme-olusturucu.module.css'
 import { useMemo, useState } from 'react'
 import { useRouter } from 'next/router'
 import AracSayfa, { formStil as F } from '../../components/AracSayfa'
@@ -90,17 +91,17 @@ export default function YonlendirmeOlusturucu(props) {
     <AracSayfa isEn={isEn} yol="/yonlendirme-olusturucu" yolEn="/en/redirect-generator"
       baslik={icerik.baslik} metaBaslik={icerik.metaBaslik} metaDesc={icerik.metaDesc} giris={icerik.giris}
       adimlar={icerik.adimlar} sss={icerik.sss} rehberler={['site-tasima-seo', 'teknik-seo', 'seo-raporlama']}>
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '24px', alignItems: 'start' }}>
-        <div style={{ display: 'grid', gap: '14px', minWidth: 0 }}>
+      <div className={__si.svmvwxC} style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))' }}>
+        <div className={__si.scCcpfS} style={{ display: 'grid' }}>
           <div>
             <label htmlFor="y-liste" style={F.etiket}>{t('Eski ve yeni adresler (her satıra bir çift)', 'Old and new URLs (one pair per line)')}</label>
             <textarea id="y-liste" rows={12} value={metin} onChange={e => setMetin(e.target.value)} spellCheck={false}
               style={{ ...F.girdi, fontFamily: 'ui-monospace, SFMono-Regular, Menlo, Consolas, monospace', fontSize: '13px', resize: 'vertical' }} />
-            <div style={{ fontSize: '12px', color: '#999', marginTop: '4px' }}>
+            <div className={__si.sPpFGE2}>
               {t('Ayırıcı olarak sekme, virgül, noktalı virgül veya boşluk kullanılabilir. # ile başlayan satırlar yok sayılır.', 'Tab, comma, semicolon or space can separate the URLs. Lines starting with # are ignored.')}
             </div>
           </div>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(180px, 1fr))', gap: '12px' }}>
+          <div className={__si.szmix9B} style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(180px, 1fr))' }}>
             <div>
               <label htmlFor="y-format" style={F.etiket}>{t('Sunucu / platform', 'Server / platform')}</label>
               <select id="y-format" value={format} onChange={e => setFormat(e.target.value)} style={F.girdi}>
@@ -115,29 +116,29 @@ export default function YonlendirmeOlusturucu(props) {
               </select>
             </div>
           </div>
-          <label style={{ display: 'flex', gap: '8px', alignItems: 'center', fontSize: '14px', color: '#444', cursor: 'pointer' }}>
+          <label className={__si.szsFD28}>
             <input type="checkbox" checked={zincirCoz} onChange={e => setZincirCoz(e.target.checked)} />
             {t('Zincirleri çöz (her eski adresi doğrudan nihai hedefe yönlendir)', 'Resolve chains (point every old URL to its final target)')}
           </label>
-          <div style={{ fontSize: '13px', color: '#666' }}>
+          <div className={__si.suGas8Y}>
             {t(`${kurallar.length} kural üretildi`, `${kurallar.length} rules generated`)}{tumUyarilar.length ? ` · ${tumUyarilar.length} ${t('uyarı', 'warnings')}` : ''}
           </div>
           {tumUyarilar.length > 0 && (
-            <ul style={{ margin: 0, padding: '12px 14px 12px 30px', background: '#fffbeb', border: '1px solid #fde68a', borderRadius: '10px', color: '#92400e', fontSize: '13px', lineHeight: 1.6, maxHeight: '220px', overflowY: 'auto' }}>
+            <ul className={__si.sxO9Yvi}>
               {tumUyarilar.map((u, i) => <li key={i}>{mesaj(u)}</li>)}
             </ul>
           )}
         </div>
-        <div style={{ minWidth: 0 }}>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '10px', marginBottom: '10px', flexWrap: 'wrap' }}>
-            <strong style={{ fontSize: '14px', color: '#111' }}>{dosyaAdi}</strong>
-            <div style={{ display: 'flex', gap: '8px' }}>
+        <div className={__si.sMxKmbZ}>
+          <div className={__si.s69YNdt}>
+            <strong className={__si.suoEzqx}>{dosyaAdi}</strong>
+            <div className={__si.sube1N6}>
               <button type="button" onClick={indir} style={F.ikincil} disabled={!kurallar.length}>{t('İndir', 'Download')}</button>
               <button type="button" onClick={kopyala} style={F.buton} disabled={!kurallar.length}>{kopyalandi ? t('Kopyalandı ✓', 'Copied ✓') : t('Kopyala', 'Copy')}</button>
             </div>
           </div>
           <pre style={F.kod} aria-live="polite"><code>{cikti}</code></pre>
-          <p style={{ fontSize: '12.5px', color: '#888', lineHeight: 1.6, marginTop: '10px' }}>
+          <p className={__si.sIGxyNW}>
             {t('Kuralları canlı sunucuya eklemeden önce test ortamında deneyin. Mevcut kurallarınızla çakışma olup olmadığını kontrol edin.', 'Test the rules on a staging environment before going live, and check for conflicts with your existing rules.')}
           </p>
         </div>

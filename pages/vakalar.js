@@ -1,3 +1,4 @@
+import __si from '../styles/si/pages/vakalar.module.css'
 import Link from 'next/link';
 import { useRouter } from 'next/router';
 import Head from 'next/head';
@@ -464,41 +465,41 @@ export default function Page(props) {
         }) }} />
       </Head>
 
-      <div style={{ paddingTop: 'var(--nav-h)', minHeight: '100vh', background: '#f8f7f5' }}>
+      <div className={__si.s6XCpt9}>
 
         {/* Breadcrumb */}
-        <div style={{ background: '#faf9f7', borderBottom: '1px solid #ede8e0', padding: '10px 32px' }}>
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', display: 'flex', alignItems: 'center', gap: '6px' }}>
-            <Link href={isEn ? "/en" : "/"} style={{ color: '#aaa', fontSize: '13px' }}>{t.breadcrumb[0]}</Link><span style={{ color: '#ccc' }}>›</span>
-            <Link href={isEn ? '/en/about' : '/hakkimda'} style={{ color: '#aaa', fontSize: '13px' }}>{t.breadcrumb[1]}</Link><span style={{ color: '#ccc' }}>›</span>
-            <span style={{ color: '#555', fontSize: '13px' }}>{t.breadcrumb[2]}</span>
+        <div className={__si.swm5nIU}>
+          <div className={__si.s2Ax4pw}>
+            <Link className={__si.srq4xF1} href={isEn ? "/en" : "/"}>{t.breadcrumb[0]}</Link><span className={__si.swK1RP6}>›</span>
+            <Link className={__si.srq4xF1} href={isEn ? '/en/about' : '/hakkimda'}>{t.breadcrumb[1]}</Link><span className={__si.swK1RP6}>›</span>
+            <span className={__si.sFmQd1T}>{t.breadcrumb[2]}</span>
           </div>
         </div>
 
         {/* Hero */}
-        <section style={{ background: '#111', padding: '80px 32px', textAlign: 'center', position: 'relative', overflow: 'hidden' }}>
-          <div style={{ position: 'absolute', inset: 0, backgroundImage: 'radial-gradient(circle at 1px 1px, rgba(232,86,10,0.08) 1px, transparent 0)', backgroundSize: '40px 40px' }} />
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', position: 'relative' }}>
-            <span style={{ fontSize: '11px', color: 'var(--orange)', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', display: 'block', marginBottom: '16px' }}>{t.badge}</span>
-            <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(32px, 5vw, 60px)', fontWeight: 900, color: '#fff', lineHeight: 1.05, marginBottom: '20px' }}>
-              <span style={{ display: 'block', marginBottom: '4px' }}>{t.h1}</span>{' '}
-              <span style={{ display: 'block', color: 'var(--orange)', fontStyle: 'italic' }}>{t.h1b}</span>
+        <section className={__si.sbCXNJz} style={{ position: 'relative' }}>
+          <div className={__si.sJy5fjn} style={{ position: 'absolute' }} />
+          <div className={__si.swj1Pn6} style={{ position: 'relative' }}>
+            <span className={__si.sOeVuWm}>{t.badge}</span>
+            <h1 className={__si.sLf2g9y}>
+              <span className={__si.sTXsyT9}>{t.h1}</span>{' '}
+              <span className={__si.s702a9c}>{t.h1b}</span>
             </h1>
-            <p style={{ color: '#6b7280', fontSize: '16px', marginBottom: '36px', maxWidth: '560px', margin: '0 auto 36px' }}>{t.desc}</p>
+            <p className={__si.sN2weI4}>{t.desc}</p>
             {/* Genel metrikler */}
-            <div style={{ display: 'flex', gap: '16px', justifyContent: 'center', flexWrap: 'wrap', marginBottom: '36px' }}>
+            <div className={__si.sdZHmQT}>
               {genelMetrikler.map((m, i) => (
                 <FadeInOnScroll key={i} delay={i * 100}>
-                  <div style={{ background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '14px', padding: '20px 28px', minWidth: '130px' }}>
-                    <div style={{ fontFamily: 'var(--font-body)', fontSize: '32px', fontWeight: 900, color: 'var(--orange)', lineHeight: 1, marginBottom: '4px' }}>
+                  <div className={__si.sMul0ck}>
+                    <div className={__si.sVlNOAP}>
                       <CountUp value={m.rakam} locale={isEn ? 'en-US' : 'tr-TR'} />
                     </div>
-                    <div style={{ fontSize: '12px', color: '#6b7280', lineHeight: 1.4 }}>{m.etiket}</div>
+                    <div className={__si.syr06W5}>{m.etiket}</div>
                   </div>
                 </FadeInOnScroll>
               ))}
             </div>
-            <Link href={isEn ? '/en/contact' : '/iletisim'} style={{ display: 'inline-block', padding: '14px 32px', background: 'var(--orange)', color: '#fff', borderRadius: '8px', fontWeight: 700, fontSize: '15px', fontFamily: 'var(--font-body)', boxShadow: '0 4px 20px rgba(232,86,10,0.4)' }}>{t.btn1}</Link>
+            <Link className={__si.sbwjJ17} href={isEn ? '/en/contact' : '/iletisim'}>{t.btn1}</Link>
           </div>
         </section>
 
@@ -506,11 +507,11 @@ export default function Page(props) {
         <GscVakalar isEn={isEn} />
 
         {/* Vaka Seçici */}
-        <section style={{ padding: '0 32px', background: '#fff', borderBottom: '1px solid #eee', position: 'sticky', top: 'var(--nav-h)', zIndex: 100 }}>
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', display: 'flex', gap: '0', overflowX: 'auto' }}>
+        <section className={__si.sH6FRtQ} style={{ position: 'sticky', top: 'var(--nav-h)' }}>
+          <div className={__si.sFekhjp}>
             {vakalar.map((v, i) => (
-              <button key={i} onClick={() => { setAktifVaka(i); setAktifTab('metrikler'); setAktifFaq(null) }}
-                style={{ padding: '16px 24px', border: 'none', background: 'none', cursor: 'pointer', fontFamily: 'var(--font-body)', fontWeight: aktifVaka === i ? 700 : 400, fontSize: '14px', color: aktifVaka === i ? vaka.renk : '#aaa', borderBottom: aktifVaka === i ? `3px solid ${v.renk}` : '3px solid transparent', whiteSpace: 'nowrap', transition: 'all 0.15s', display: 'flex', alignItems: 'center', gap: '8px' }}>
+              <button className={__si.sKEwiRy} key={i} onClick={() => { setAktifVaka(i); setAktifTab('metrikler'); setAktifFaq(null) }}
+                style={{ fontWeight: aktifVaka === i ? 700 : 400, color: aktifVaka === i ? vaka.renk : '#aaa', borderBottom: aktifVaka === i ? `3px solid ${v.renk}` : '3px solid transparent' }}>
                 <span>{v.emoji}</span> {v.no} -{v.sektor}
               </button>
             ))}
@@ -518,45 +519,45 @@ export default function Page(props) {
         </section>
 
         {/* Aktif Vaka */}
-        <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', padding: '40px 32px 96px' }}>
+        <div className={__si.sxN2EtT}>
 
           {/* Vaka Başlık */}
-          <div style={{ background: '#fff', borderRadius: '20px', padding: '40px', border: '1px solid #eee', marginBottom: '24px', borderLeft: `6px solid ${vaka.renk}` }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '16px', flexWrap: 'wrap' }}>
-              <span style={{ fontSize: '36px' }}>{vaka.emoji}</span>
-              <span style={{ fontSize: '12px', fontWeight: 700, color: vaka.renk, padding: '4px 12px', borderRadius: '20px', background: vaka.bg, border: `1px solid ${vaka.renk}30` }}>{vaka.sektor}</span>
-              <span style={{ fontSize: '12px', color: '#aaa', padding: '4px 12px', borderRadius: '20px', background: '#f8f7f5', border: '1px solid #eee' }}>⏱ {vaka.sure}</span>
+          <div className={__si.sZt23gx} style={{ borderLeft: `6px solid ${vaka.renk}` }}>
+            <div className={__si.sJyRoLx}>
+              <span className={__si.sFAP7KV}>{vaka.emoji}</span>
+              <span className={__si.s9P1HxS} style={{ color: vaka.renk, borderRadius: '20px', background: vaka.bg, border: `1px solid ${vaka.renk}30` }}>{vaka.sektor}</span>
+              <span className={__si.se5oraY}>⏱ {vaka.sure}</span>
             </div>
-            <h2 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(22px, 3vw, 36px)', fontWeight: 800, color: '#111', marginBottom: '12px', lineHeight: 1.2 }}>{vaka.baslik}</h2>
-            <p style={{ fontSize: '16px', color: '#777', lineHeight: 1.7 }}>{vaka.alt}</p>
+            <h2 className={__si.szUNnAW}>{vaka.baslik}</h2>
+            <p className={__si.sqMIkjx}>{vaka.alt}</p>
           </div>
 
           {/* Zorluk + Yorum */}
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px', marginBottom: '24px' }}>
+          <div className={__si.s555RbV} style={{ display: 'grid', gridTemplateColumns: '1fr 1fr' }}>
             <FadeInOnScroll direction="left">
-              <div style={{ background: '#faf9f7', borderRadius: '16px', padding: '28px', border: '1px solid #ede8e0', height: '100%' }}>
-                <div style={{ fontSize: '11px', fontWeight: 700, color: '#aaa', letterSpacing: '1.5px', textTransform: 'uppercase', marginBottom: '12px' }}>⚡ {t.zorluk_label}</div>
-                <p style={{ fontSize: '15px', color: '#555', lineHeight: 1.75 }}>{vaka.zorluk}</p>
+              <div className={__si.sQAJo9G}>
+                <div className={__si.s7wkc0Q}>⚡ {t.zorluk_label}</div>
+                <p className={__si.swl04ZB}>{vaka.zorluk}</p>
               </div>
             </FadeInOnScroll>
             <FadeInOnScroll direction="right" delay={100}>
-              <div style={{ background: '#111', borderRadius: '16px', padding: '28px', border: '1px solid #222', height: '100%' }}>
-                <div style={{ fontSize: '11px', fontWeight: 700, color: 'var(--orange)', letterSpacing: '1.5px', textTransform: 'uppercase', marginBottom: '12px' }}>💬 {t.yorum_label}</div>
-                <div style={{ fontSize: '32px', color: 'var(--orange)', fontFamily: 'Georgia', lineHeight: 1, marginBottom: '10px' }}>&quot;</div>
-                <p style={{ fontSize: '15px', color: '#c8b8a8', lineHeight: 1.75, fontStyle: 'italic', marginBottom: '16px' }}>{vaka.yorum}</p>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-                  <div style={{ width: '36px', height: '36px', borderRadius: '50%', background: vaka.renk, display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#fff', fontWeight: 800, fontSize: '14px', flexShrink: 0 }}>{vaka.yorum_kisi[0]}</div>
-                  <div style={{ fontSize: '13px', color: '#6b7280' }}>{vaka.yorum_kisi}</div>
+              <div className={__si.sJEYhSG}>
+                <div className={__si.sw7mX1j}>💬 {t.yorum_label}</div>
+                <div className={__si.svmgnWz}>&quot;</div>
+                <p className={__si.sSuibSF}>{vaka.yorum}</p>
+                <div className={__si.s8mXtN7}>
+                  <div className={__si.sRfFcxC} style={{ background: vaka.renk }}>{vaka.yorum_kisi[0]}</div>
+                  <div className={__si.sZSZxkT}>{vaka.yorum_kisi}</div>
                 </div>
               </div>
             </FadeInOnScroll>
           </div>
 
           {/* Tab Navigasyon */}
-          <div style={{ display: 'flex', gap: '8px', marginBottom: '20px', flexWrap: 'wrap' }}>
+          <div className={__si.s0mhdGl}>
             {Object.entries(t.tabs).map(([key, label]) => (
-              <button key={key} onClick={() => setAktifTab(key)}
-                style={{ padding: '9px 20px', borderRadius: '8px', border: aktifTab === key ? 'none' : '1px solid #eee', background: aktifTab === key ? vaka.renk : '#fff', color: aktifTab === key ? '#fff' : '#555', fontWeight: 600, fontSize: '13px', fontFamily: 'var(--font-body)', cursor: 'pointer', transition: 'all 0.15s' }}>
+              <button className={__si.snfI1FE} key={key} onClick={() => setAktifTab(key)}
+                style={{ borderRadius: '8px', border: aktifTab === key ? 'none' : '1px solid #eee', background: aktifTab === key ? vaka.renk : '#fff', color: aktifTab === key ? '#fff' : '#555' }}>
                 {label}
               </button>
             ))}
@@ -566,26 +567,26 @@ export default function Page(props) {
           {/* METRİKLER */}
           {aktifTab === 'metrikler' && (
             <div>
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '12px', marginBottom: '16px' }}>
+              <div className={__si.sWMQQxO} style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)' }}>
                 {vaka.metrikler.map((m, i) => (
                   <FadeInOnScroll key={i} delay={i * 80}>
-                    <div style={{ background: '#fff', borderRadius: '14px', padding: '24px', border: '1px solid #eee', position: 'relative', overflow: 'hidden' }}>
-                      <div style={{ position: 'absolute', top: 0, left: 0, right: 0, height: '3px', background: vaka.renk }} />
-                      <div style={{ fontSize: '22px', marginBottom: '8px' }}>{m.ikon}</div>
-                      <div style={{ fontSize: '11px', color: '#aaa', fontWeight: 700, letterSpacing: '1px', textTransform: 'uppercase', marginBottom: '12px' }}>{m.etiket}</div>
-                      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end' }}>
+                    <div className={__si.sQoFpin} style={{ position: 'relative' }}>
+                      <div className={__si.sheDq7y} style={{ position: 'absolute', top: 0, background: vaka.renk }} />
+                      <div className={__si.sHMJfIC}>{m.ikon}</div>
+                      <div className={__si.sGvx45q}>{m.etiket}</div>
+                      <div className={__si.sYGpPdJ}>
                         <div>
-                          <div style={{ fontSize: '12px', color: '#ccc', marginBottom: '2px' }}>{isEn ? 'Before' : 'Öncesi'}: <span style={{ color: '#999' }}>{m.eski}</span></div>
-                          <div style={{ fontFamily: 'var(--font-body)', fontSize: '22px', fontWeight: 800, color: '#111' }}>
+                          <div className={__si.sIiJFx5}>{isEn ? 'Before' : 'Öncesi'}: <span className={__si.skA91VY}>{m.eski}</span></div>
+                          <div className={__si.s9Vgoos}>
                             <CountUp value={m.yeni} locale={isEn ? 'en-US' : 'tr-TR'} />
                           </div>
                         </div>
-                        <div style={{ fontFamily: 'var(--font-body)', fontSize: '18px', fontWeight: 800, color: vaka.renk, padding: '4px 10px', background: vaka.bg, borderRadius: '8px' }}>
+                        <div className={__si.sngwu29} style={{ color: vaka.renk, background: vaka.bg }}>
                           <CountUp value={m.artis} locale={isEn ? 'en-US' : 'tr-TR'} />
                         </div>
                       </div>
                       {/* Mini progress bar */}
-                      <div style={{ marginTop: '12px' }}>
+                      <div className={__si.sS7kANc}>
                         <AnimatedBar percent={m.artis.includes('∞') ? 100 : Math.min(100, parseInt(m.artis) || 100)} color={vaka.renk} />
                       </div>
                     </div>
@@ -597,19 +598,19 @@ export default function Page(props) {
 
           {/* ZAMAN ÇİZELGESİ */}
           {aktifTab === 'zaman' && (
-            <div style={{ background: '#fff', borderRadius: '16px', padding: '36px', border: '1px solid #eee' }}>
+            <div className={__si.szx225b}>
               <div style={{ position: 'relative' }}>
-                <div style={{ position: 'absolute', left: '44px', top: '56px', bottom: '20px', width: '2px', background: `linear-gradient(to bottom, ${vaka.renk}, #eee)`, zIndex: 0 }} />
+                <div className={__si.sVTZfey} style={{ position: 'absolute', top: '56px', background: `linear-gradient(to bottom, ${vaka.renk}, #eee)` }} />
                 {vaka.zaman.map((z, i) => (
                   <FadeInOnScroll key={i} delay={i * 120} direction={i % 2 === 0 ? 'left' : 'right'}>
-                    <div style={{ display: 'flex', gap: '24px', marginBottom: '32px', position: 'relative', zIndex: 1 }}>
-                      <div style={{ width: '88px', flexShrink: 0, textAlign: 'center' }}>
-                        <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: vaka.renk, display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#fff', fontWeight: 800, fontSize: '14px', margin: '0 auto 6px', boxShadow: `0 4px 12px ${vaka.renk}50` }}>{i + 1}</div>
-                        <div style={{ fontSize: '11px', color: '#aaa', fontWeight: 700 }}>{z.ay}</div>
+                    <div className={__si.sqOjjXu} style={{ position: 'relative' }}>
+                      <div className={__si.sLHnCOx}>
+                        <div className={__si.snKRVnw} style={{ background: vaka.renk, boxShadow: `0 4px 12px ${vaka.renk}50` }}>{i + 1}</div>
+                        <div className={__si.swkEwx3}>{z.ay}</div>
                       </div>
-                      <div style={{ flex: 1, background: vaka.bg, borderRadius: '12px', padding: '20px', border: `1px solid ${vaka.renk}20` }}>
-                        <div style={{ fontFamily: 'var(--font-display)', fontSize: '16px', fontWeight: 800, color: '#111', marginBottom: '6px' }}>{z.baslik}</div>
-                        <div style={{ fontSize: '14px', color: '#666', lineHeight: 1.65 }}>{z.detay}</div>
+                      <div className={__si.sHL66dt} style={{ background: vaka.bg, borderRadius: '12px', border: `1px solid ${vaka.renk}20` }}>
+                        <div className={__si.sleoyhc}>{z.baslik}</div>
+                        <div className={__si.sHsYuoc}>{z.detay}</div>
                       </div>
                     </div>
                   </FadeInOnScroll>
@@ -620,26 +621,26 @@ export default function Page(props) {
 
           {/* VERİ TABLOSU */}
           {aktifTab === 'tablo' && (
-            <div style={{ background: '#fff', borderRadius: '16px', border: '1px solid #eee', overflow: 'hidden' }}>
-              <div style={{ padding: '20px 28px', borderBottom: '1px solid #f0f0f0' }}>
-                <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '18px', fontWeight: 800, color: '#111', margin: 0 }}>{vaka.tablo.baslik}</h3>
+            <div className={__si.sxxNVuY}>
+              <div className={__si.sD0qtni}>
+                <h3 className={__si.sre59tN}>{vaka.tablo.baslik}</h3>
               </div>
-              <div style={{ overflowX: 'auto' }}>
-                <table style={{ width: '100%', borderCollapse: 'collapse' }}>
+              <div className={__si.smH6yp4}>
+                <table className={__si.stGgHji}>
                   <thead>
-                    <tr style={{ background: '#1a1612' }}>
+                    <tr className={__si.sdwxShD}>
                       {vaka.tablo.cols.map((col, i) => (
-                        <th key={i} style={{ padding: '14px 20px', textAlign: 'left', fontSize: '11px', fontWeight: 700, color: i === 0 ? '#aaa' : 'var(--orange)', letterSpacing: '1px', textTransform: 'uppercase' }}>{col}</th>
+                        <th className={__si.sfYWWPK} key={i} style={{ color: i === 0 ? '#aaa' : 'var(--orange)' }}>{col}</th>
                       ))}
                     </tr>
                   </thead>
                   <tbody>
                     {vaka.tablo.rows.map((row, i) => (
-                      <tr key={i} style={{ borderBottom: '1px solid #f0f0f0', background: i % 2 === 0 ? '#fff' : '#faf9f7' }}
+                      <tr className={__si.saOtRYi} key={i} style={{ background: i % 2 === 0 ? '#fff' : '#faf9f7' }}
                         onMouseEnter={e => e.currentTarget.style.background = vaka.bg}
                         onMouseLeave={e => e.currentTarget.style.background = i % 2 === 0 ? '#fff' : '#faf9f7'}>
                         {row.map((cell, j) => (
-                          <td key={j} style={{ padding: '14px 20px', fontSize: '14px', color: j === 0 ? '#111' : '#555', fontWeight: j === 0 ? 700 : 400, transition: 'background 0.15s' }}>{cell}</td>
+                          <td className={__si.sxZLGqP} key={j} style={{ color: j === 0 ? '#111' : '#555', fontWeight: j === 0 ? 700 : 400 }}>{cell}</td>
                         ))}
                       </tr>
                     ))}
@@ -651,17 +652,17 @@ export default function Page(props) {
 
           {/* ÇÖZÜM */}
           {aktifTab === 'cozum' && (
-            <div style={{ background: '#fff', borderRadius: '16px', padding: '36px', border: '1px solid #eee' }}>
-              <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '20px', fontWeight: 800, color: '#111', marginBottom: '24px', display: 'flex', alignItems: 'center', gap: '10px' }}>
-                <span style={{ width: '4px', height: '20px', background: vaka.renk, borderRadius: '2px', display: 'inline-block' }}></span>
+            <div className={__si.szx225b}>
+              <h3 className={__si.slgKquG}>
+                <span className={__si.s7r5cFC} style={{ background: vaka.renk }}></span>
                 {t.cozum_label}
               </h3>
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
+              <div className={__si.spK6kjG}>
                 {vaka.cozum.map((c, i) => (
                   <FadeInOnScroll key={i} delay={i * 70}>
-                    <div style={{ display: 'flex', alignItems: 'flex-start', gap: '14px', padding: '16px 20px', background: vaka.bg, borderRadius: '10px', border: `1px solid ${vaka.renk}15` }}>
-                      <div style={{ width: '28px', height: '28px', borderRadius: '50%', background: vaka.renk, display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#fff', fontWeight: 800, fontSize: '12px', flexShrink: 0, marginTop: '1px' }}>{i + 1}</div>
-                      <span style={{ fontSize: '15px', color: '#444', lineHeight: 1.65 }}>{c}</span>
+                    <div className={__si.sngEgWx} style={{ background: vaka.bg, borderRadius: '10px', border: `1px solid ${vaka.renk}15` }}>
+                      <div className={__si.sMWSBbX} style={{ background: vaka.renk }}>{i + 1}</div>
+                      <span className={__si.sEH6EAf}>{c}</span>
                     </div>
                   </FadeInOnScroll>
                 ))}
@@ -671,16 +672,16 @@ export default function Page(props) {
 
           {/* SSS */}
           {aktifTab === 'faqs' && (
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
+            <div className={__si.skFQ7HG}>
               {vaka.faqs.map((f, i) => (
-                <div key={i} style={{ background: '#fff', borderRadius: '12px', border: '1px solid #eee', overflow: 'hidden' }}>
-                  <button onClick={() => setAktifFaq(aktifFaq === i ? null : i)} style={{ width: '100%', display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '20px 24px', background: 'none', border: 'none', cursor: 'pointer', fontFamily: 'var(--font-body)', textAlign: 'left' }}>
-                    <span style={{ fontSize: '16px', fontWeight: 700, color: '#111', flex: 1, lineHeight: 1.4, paddingRight: '16px' }}>{f.s}</span>
-                    <span style={{ color: vaka.renk, fontWeight: 700, fontSize: '20px', flexShrink: 0, transition: 'transform 0.2s', transform: aktifFaq === i ? 'rotate(45deg)' : 'none', display: 'inline-block' }}>+</span>
+                <div className={__si.sxxjbIJ} key={i}>
+                  <button className={__si.sV9bBq4} onClick={() => setAktifFaq(aktifFaq === i ? null : i)}>
+                    <span className={__si.sh9ZZqv}>{f.s}</span>
+                    <span className={__si.sXNm0IO} style={{ color: vaka.renk, transform: aktifFaq === i ? 'rotate(45deg)' : 'none' }}>+</span>
                   </button>
                   {aktifFaq === i && (
-                    <div style={{ padding: '0 24px 20px', borderTop: '1px solid #f0f0f0' }}>
-                      <p style={{ fontSize: '15px', color: '#555', lineHeight: 1.8, paddingTop: '16px', margin: 0 }}>{f.c}</p>
+                    <div className={__si.sZg3iB6}>
+                      <p className={__si.sZxTv1c}>{f.c}</p>
                     </div>
                   )}
                 </div>
@@ -689,18 +690,18 @@ export default function Page(props) {
           )}
 
           {/* Video placeholder */}
-          <div style={{ background: '#111', borderRadius: '16px', marginTop: '24px', aspectRatio: '16/9', display: 'flex', alignItems: 'center', justifyContent: 'center', position: 'relative', overflow: 'hidden', border: '1px solid #222', maxHeight: '380px' }}>
-            <div style={{ position: 'absolute', inset: 0, backgroundImage: 'radial-gradient(ellipse at 50% 50%, rgba(232,86,10,0.08) 0%, transparent 70%)' }} />
-            <div style={{ textAlign: 'center', position: 'relative' }}>
-              <div style={{ width: '72px', height: '72px', borderRadius: '50%', background: 'rgba(255,255,255,0.1)', border: '2px solid rgba(255,255,255,0.2)', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 16px', cursor: 'pointer', transition: 'all 0.2s' }}
+          <div className={__si.sPQe9sr} style={{ position: 'relative' }}>
+            <div className={__si.sxxmnw3} style={{ position: 'absolute' }} />
+            <div className={__si.sZfnVo9} style={{ position: 'relative' }}>
+              <div className={__si.slGxBay}
                 onMouseEnter={e => e.currentTarget.style.background = 'rgba(232,86,10,0.3)'}
                 onMouseLeave={e => e.currentTarget.style.background = 'rgba(255,255,255,0.1)'}>
-                <span style={{ fontSize: '28px', marginLeft: '4px' }}>▶</span>
+                <span className={__si.sSUj2hM}>▶</span>
               </div>
-              <div style={{ fontFamily: 'var(--font-display)', fontSize: '16px', color: '#e5e7eb', fontWeight: 700, marginBottom: '8px' }}>
+              <div className={__si.s2PdtLx}>
                 {isEn ? 'Case Study Walkthrough' : 'Vaka Analizi Videosu'}
               </div>
-              <div style={{ fontSize: '13px', color: '#4b5563' }}>
+              <div className={__si.sux62N5}>
                 {isEn ? `${vaka.sektor} · ${vaka.sure}` : `${vaka.sektor} · ${vaka.sure}`}
               </div>
             </div>
@@ -709,20 +710,20 @@ export default function Page(props) {
         </div>
 
         {/* Tüm Vakalar Mini Listesi */}
-        <section style={{ padding: '48px 32px', background: '#fff', borderTop: '1px solid #eee' }}>
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto' }}>
-            <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '28px', fontWeight: 800, color: '#111', marginBottom: '24px', textAlign: 'center' }}>
+        <section className={__si.s1UbW2K}>
+          <div className={__si.swj1Pn6}>
+            <h2 className={__si.sTxeyOx}>
               {isEn ? 'All Case Studies' : 'Tüm Vaka Çalışmaları'}
             </h2>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '12px' }}>
+            <div className={__si.szmix9B} style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)' }}>
               {vakalar.map((v, i) => (
                 <FadeInOnScroll key={i} delay={i * 60}>
-                  <button onClick={() => { setAktifVaka(i); setAktifTab('metrikler'); setAktifFaq(null); window.scrollTo({ top: 280, behavior: 'smooth' }) }}
-                    style={{ width: '100%', background: aktifVaka === i ? v.bg : '#faf9f7', borderRadius: '14px', padding: '20px', border: aktifVaka === i ? `2px solid ${v.renk}` : '1px solid #eee', cursor: 'pointer', textAlign: 'left', transition: 'all 0.2s', fontFamily: 'var(--font-body)' }}>
-                    <div style={{ fontSize: '28px', marginBottom: '10px' }}>{v.emoji}</div>
-                    <div style={{ fontSize: '11px', fontWeight: 700, color: v.renk, marginBottom: '6px', textTransform: 'uppercase' }}>{v.sektor}</div>
-                    <div style={{ fontSize: '14px', fontWeight: 700, color: '#111', lineHeight: 1.3 }}>{v.baslik.split(':')[0]}</div>
-                    <div style={{ fontSize: '12px', color: '#aaa', marginTop: '6px' }}>⏱ {v.sure}</div>
+                  <button className={__si.svxM2ll} onClick={() => { setAktifVaka(i); setAktifTab('metrikler'); setAktifFaq(null); window.scrollTo({ top: 280, behavior: 'smooth' }) }}
+                    style={{ background: aktifVaka === i ? v.bg : '#faf9f7', borderRadius: '14px', border: aktifVaka === i ? `2px solid ${v.renk}` : '1px solid #eee' }}>
+                    <div className={__si.skxa6uS}>{v.emoji}</div>
+                    <div className={__si.sELTzsz} style={{ color: v.renk }}>{v.sektor}</div>
+                    <div className={__si.s7kvOci}>{v.baslik.split(':')[0]}</div>
+                    <div className={__si.ssPp2pt}>⏱ {v.sure}</div>
                   </button>
                 </FadeInOnScroll>
               ))}
@@ -731,15 +732,15 @@ export default function Page(props) {
         </section>
 
         {/* CTA */}
-        <section style={{ padding: '96px 32px', background: '#111', textAlign: 'center', position: 'relative', overflow: 'hidden' }}>
-          <div style={{ position: 'absolute', inset: 0, backgroundImage: 'radial-gradient(circle at 1px 1px, rgba(232,86,10,0.08) 1px, transparent 0)', backgroundSize: '40px 40px' }} />
-          <div style={{ maxWidth: '600px', margin: '0 auto', position: 'relative' }}>
-            <div style={{ fontSize: '48px', marginBottom: '16px' }}>🚀</div>
-            <h2 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(28px, 4vw, 44px)', fontWeight: 800, color: '#fff', marginBottom: '16px', lineHeight: 1.2 }}>{t.cta_h2}</h2>
-            <p style={{ color: '#6b7280', fontSize: '16px', lineHeight: 1.7, marginBottom: '36px' }}>{t.cta_desc}</p>
-            <div style={{ display: 'flex', gap: '12px', justifyContent: 'center', flexWrap: 'wrap' }}>
-              <Link href={isEn ? '/en/contact' : '/iletisim'} style={{ padding: '16px 36px', background: 'var(--orange)', color: '#fff', borderRadius: '8px', fontWeight: 700, fontSize: '16px', fontFamily: 'var(--font-body)', display: 'inline-block', boxShadow: '0 4px 24px rgba(232,86,10,0.4)' }}>{t.cta_btn}</Link>
-              <Link href={isEn ? '/en/services' : '/hizmetler'} style={{ padding: '16px 36px', background: 'rgba(255,255,255,0.06)', color: '#fff', borderRadius: '8px', fontWeight: 600, fontSize: '16px', fontFamily: 'var(--font-body)', display: 'inline-block', border: '1px solid rgba(255,255,255,0.1)' }}>
+        <section className={__si.sBdYxU1} style={{ position: 'relative' }}>
+          <div className={__si.sJy5fjn} style={{ position: 'absolute' }} />
+          <div className={__si.sxxB5dc} style={{ position: 'relative' }}>
+            <div className={__si.supj00m}>🚀</div>
+            <h2 className={__si.s2cCPeK}>{t.cta_h2}</h2>
+            <p className={__si.sRtuBcH}>{t.cta_desc}</p>
+            <div className={__si.svlngFU}>
+              <Link className={__si.sk9j5Gx} href={isEn ? '/en/contact' : '/iletisim'}>{t.cta_btn}</Link>
+              <Link className={__si.sGhTw55} href={isEn ? '/en/services' : '/hizmetler'}>
                 {isEn ? 'View Services →' : 'Hizmetleri İncele →'}
               </Link>
             </div>

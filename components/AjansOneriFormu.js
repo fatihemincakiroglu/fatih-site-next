@@ -1,3 +1,4 @@
+import __si from '../styles/si/components/AjansOneriFormu.module.css'
 import { useState } from 'react'
 import Link from 'next/link'
 
@@ -35,13 +36,13 @@ export default function AjansOneriFormu({ isEn = false, isMobile = false, sayfa 
   }
   const girdi = { width: '100%', padding: '11px 12px', border: '1px solid #e5e0da', borderRadius: '10px', fontSize: '14px', fontFamily: 'inherit', background: '#fff', boxSizing: 'border-box' }
   return (
-    <section aria-labelledby="ajans-oneri-baslik" style={{ margin: '36px 0 8px', background: '#faf9f7', border: '1px solid #f0ece6', borderRadius: '16px', padding: isMobile ? '18px' : '24px 26px' }}>
-      <h2 id="ajans-oneri-baslik" style={{ fontFamily: 'var(--font-display)', fontSize: isMobile ? '18px' : '20px', fontWeight: 800, color: '#111', margin: '0 0 6px' }}>{t.baslik}</h2>
-      <p style={{ fontSize: '14px', color: '#666', lineHeight: 1.7, margin: '0 0 16px' }}>{t.aciklama}</p>
+    <section className={__si.sCfg033} aria-labelledby="ajans-oneri-baslik" style={{ padding: isMobile ? '18px' : '24px 26px' }}>
+      <h2 className={__si.soyggyr} id="ajans-oneri-baslik" style={{ fontSize: isMobile ? '18px' : '20px' }}>{t.baslik}</h2>
+      <p className={__si.s322l5k}>{t.aciklama}</p>
       {durum === 'tamam' ? (
-        <p role="status" style={{ fontSize: '14.5px', color: '#15803d', fontWeight: 600, margin: 0 }}>{t.tamam}</p>
+        <p className={__si.s6tN401} role="status">{t.tamam}</p>
       ) : (
-        <form onSubmit={gonder} style={{ display: 'grid', gridTemplateColumns: isMobile ? 'minmax(0, 1fr)' : 'repeat(2, minmax(0, 1fr))', gap: '10px' }}>
+        <form className={__si.sHmiQOe} onSubmit={gonder} style={{ display: 'grid', gridTemplateColumns: isMobile ? 'minmax(0, 1fr)' : 'repeat(2, minmax(0, 1fr))' }}>
           <input aria-label={t.ajans} placeholder={t.ajans} value={f.ajans} onChange={degis('ajans')} required maxLength={120} style={girdi} />
           <input aria-label={t.site} placeholder={t.site} value={f.siteUrl} onChange={degis('siteUrl')} type="url" maxLength={300} style={girdi} />
           <textarea aria-label={t.neden} placeholder={t.neden} value={f.neden} onChange={degis('neden')} rows={3} maxLength={1500} style={{ ...girdi, gridColumn: '1 / -1', resize: 'vertical' }} />
@@ -49,15 +50,15 @@ export default function AjansOneriFormu({ isEn = false, isMobile = false, sayfa 
           <select aria-label={t.iliski} value={f.iliski} onChange={degis('iliski')} style={girdi}>
             {t.iliskiler.map(([v, l]) => <option key={v} value={v}>{v ? l : `${t.iliski}: ${l}`}</option>)}
           </select>
-          <input tabIndex={-1} autoComplete="off" aria-hidden="true" value={f.website} onChange={degis('website')} style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px' }} />
-          <div style={{ gridColumn: '1 / -1', display: 'flex', alignItems: 'center', gap: '14px', flexWrap: 'wrap' }}>
-            <button type="submit" disabled={durum === 'gonderiliyor'} style={{ background: 'var(--orange)', color: '#fff', border: 0, borderRadius: '10px', padding: '11px 18px', fontWeight: 700, fontSize: '14px', cursor: 'pointer' }}>
+          <input className={__si.sI8UGvB} tabIndex={-1} autoComplete="off" aria-hidden="true" value={f.website} onChange={degis('website')} style={{ position: 'absolute' }} />
+          <div className={__si.s4q7HE7}>
+            <button className={__si.smDVxqB} type="submit" disabled={durum === 'gonderiliyor'}>
               {durum === 'gonderiliyor' ? t.gonderiliyor : t.gonder}
             </button>
-            <span style={{ fontSize: '12px', color: '#999' }}>{t.not} <Link href={t.gizlilikHref} style={{ color: '#999' }}>{t.gizlilik}</Link></span>
+            <span className={__si.s0vdF6G}>{t.not} <Link className={__si.skA91VY} href={t.gizlilikHref}>{t.gizlilik}</Link></span>
           </div>
           {durum === 'hata' && (
-            <p role="alert" style={{ gridColumn: '1 / -1', fontSize: '13.5px', color: '#b91c1c', margin: 0 }}>{t.hata} <Link href={t.iletisimHref} style={{ color: '#b91c1c', fontWeight: 600 }}>{t.iletisim}</Link>{isEn ? '.' : ' yazın.'}</p>
+            <p className={__si.s1cYH8C} role="alert">{t.hata} <Link className={__si.sAbyGIx} href={t.iletisimHref}>{t.iletisim}</Link>{isEn ? '.' : ' yazın.'}</p>
           )}
         </form>
       )}

@@ -1,3 +1,4 @@
+import __si from '../../styles/si/pages/araclar/indekslenebilirlik-kontrolu.module.css'
 import { useMemo, useState } from 'react'
 import Link from 'next/link'
 import { useRouter } from 'next/router'
@@ -284,29 +285,29 @@ export default function IndekslenebilirlikKontrolu(props) {
   return (
     <AracSayfa isEn={isEn} yol="/indekslenebilirlik-kontrolu" yolEn="/en/indexability-checker" baslik={icerik.baslik} metaBaslik={icerik.metaBaslik} metaDesc={icerik.metaDesc}
       giris={icerik.giris} adimlar={icerik.adimlar} sss={icerik.sss} rehberler={['teknik-seo', 'site-tasima-seo', 'seo-raporlama']}>
-      <div style={{ display: 'grid', gap: '18px' }}>
+      <div className={__si.sXcGvY7} style={{ display: 'grid' }}>
         <div>
           <label htmlFor="ik-url" style={F.etiket}>{t('Sayfa adresi', 'Page URL')}</label>
-          <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
+          <div className={__si.srqgLcr}>
             <input id="ik-url" value={url} onChange={ev => setUrl(ev.target.value)} onKeyDown={ev => { if (ev.key === 'Enter' && !yukleniyor) kontrolEt() }}
               placeholder={t('https://www.ornek.com/sayfa', 'https://www.example.com/page')} inputMode="url" style={{ ...F.girdi, flex: '1 1 260px', width: 'auto' }} />
             <button type="button" onClick={kontrolEt} style={F.buton} disabled={yukleniyor}>{yukleniyor ? t('Kontrol ediliyor…', 'Checking…') : t('Kontrol et', 'Check')}</button>
           </div>
         </div>
-        {durum?.hata && <p role="alert" style={{ color: '#b91c1c', fontSize: '13px', margin: 0 }}>{durum.hata}</p>}
-        <p style={{ color: '#888', fontSize: '12.5px', margin: 0 }}>{t('İstekler sunucumuzdan bot kimliğiyle, çerezsiz ve JavaScript çalıştırılmadan gönderilir. Özel ve iç ağ adresleri kontrol edilmez.', 'Requests are sent from our server with a bot user agent, without cookies and without running JavaScript. Private and internal network addresses are not checked.')}</p>
+        {durum?.hata && <p className={__si.suwhS62} role="alert">{durum.hata}</p>}
+        <p className={__si.sWkxgA2}>{t('İstekler sunucumuzdan bot kimliğiyle, çerezsiz ve JavaScript çalıştırılmadan gönderilir. Özel ve iç ağ adresleri kontrol edilmez.', 'Requests are sent from our server with a bot user agent, without cookies and without running JavaScript. Private and internal network addresses are not checked.')}</p>
 
-        <div aria-live="polite" style={{ display: 'grid', gap: '16px' }}>
-          <h2 style={{ fontSize: '16px', fontWeight: 800, color: '#111', margin: 0 }}>{t('Sonuç', 'Result')}{ornekMi ? t(' (örnek)', ' (sample)') : ''}</h2>
-          {ornekMi && <p style={{ color: '#888', fontSize: '13px', margin: 0 }}>{t('Aşağıda örnek bir sayfanın sonucu gösteriliyor. Kendi adresinizi yazıp Kontrol et\'e basın.', 'Below is the result for a sample page. Enter your own address and press Check.')}</p>}
+        <div className={__si.sxzz4Rd} aria-live="polite" style={{ display: 'grid' }}>
+          <h2 className={__si.sxsE1IR}>{t('Sonuç', 'Result')}{ornekMi ? t(' (örnek)', ' (sample)') : ''}</h2>
+          {ornekMi && <p className={__si.sY4nXpD}>{t('Aşağıda örnek bir sayfanın sonucu gösteriliyor. Kendi adresinizi yazıp Kontrol et\'e basın.', 'Below is the result for a sample page. Enter your own address and press Check.')}</p>}
 
           {/* Karar */}
-          <div style={{ display: 'flex', gap: '14px', alignItems: 'flex-start', background: kr.zemin, border: `1px solid ${kr.renk}33`, borderRadius: '12px', padding: '16px 18px' }}>
-            <span aria-hidden="true" style={{ flexShrink: 0, width: '36px', height: '36px', borderRadius: '50%', background: kr.renk, color: '#fff', fontSize: '18px', fontWeight: 800, display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}>{kr.isaret}</span>
-            <div style={{ minWidth: 0 }}>
-              <div style={{ fontFamily: 'var(--font-display)', fontSize: '20px', fontWeight: 800, color: kr.renk, lineHeight: 1.3 }}>{kararMetni[a.karar][0]}</div>
-              <p style={{ margin: '4px 0 0', fontSize: '14px', color: '#333', lineHeight: 1.6 }}>{kararMetni[a.karar][1]}</p>
-              <p style={{ margin: '6px 0 0', fontSize: '12.5px', color: '#555', overflowWrap: 'anywhere' }}>
+          <div className={__si.sa2mxf7} style={{ background: kr.zemin, border: `1px solid ${kr.renk}33`, borderRadius: '12px' }}>
+            <span className={__si.sHotLmG} aria-hidden="true" style={{ background: kr.renk }}>{kr.isaret}</span>
+            <div className={__si.sMxKmbZ}>
+              <div className={__si.shQN5Nx} style={{ color: kr.renk }}>{kararMetni[a.karar][0]}</div>
+              <p className={__si.syBrjJD}>{kararMetni[a.karar][1]}</p>
+              <p className={__si.sqLS5vi}>
                 {a.sonUrl ? <>{t('Kontrol edilen adres', 'Checked address')}: <span style={{ fontFamily: MONO }}>{a.sonUrl}</span></> : <span style={{ fontFamily: MONO }}>{h.istenenUrl}</span>}
                 {(sayac.hata || sayac.uyari) ? ` · ${t(`${sayac.hata} hata, ${sayac.uyari} uyarı`, `${sayac.hata} error${sayac.hata === 1 ? '' : 's'}, ${sayac.uyari} warning${sayac.uyari === 1 ? '' : 's'}`)}` : ''}
               </p>
@@ -315,25 +316,25 @@ export default function IndekslenebilirlikKontrolu(props) {
 
           {/* Kontrol listesi */}
           <div>
-            <h3 style={{ fontSize: '15px', fontWeight: 800, color: '#111', margin: '0 0 10px' }}>{t('Kontrol listesi', 'Checklist')}</h3>
-            <div style={{ display: 'grid', gap: '10px' }}>
+            <h3 className={__si.sx3SvE8}>{t('Kontrol listesi', 'Checklist')}</h3>
+            <div className={__si.sHmiQOe} style={{ display: 'grid' }}>
               {gruplar.map(([g, liste]) => (
-                <div key={g} style={{ border: '1px solid #eee', borderRadius: '12px', padding: '12px 14px', background: '#fff' }}>
-                  <div style={{ fontSize: '12px', fontWeight: 800, color: '#777', letterSpacing: '1px', textTransform: 'uppercase', marginBottom: '8px' }}>{grupAdi(g)}</div>
-                  <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: '6px' }}>
+                <div className={__si.skqVxpt} key={g}>
+                  <div className={__si.sorNIMk}>{grupAdi(g)}</div>
+                  <ul className={__si.sGyM0gx} style={{ display: 'grid' }}>
                     {liste.map((k, i) => {
                       const c = SEVIYE_RENK[k.seviye]
                       const [mesaj, nasil] = metin(k)
                       return (
-                        <li key={i} style={{ display: 'flex', gap: '10px', alignItems: 'flex-start', background: c.zemin, borderRadius: '8px', padding: '8px 12px', fontSize: '13.5px', color: '#333', lineHeight: 1.6, overflowWrap: 'anywhere' }}>
-                          <span aria-hidden="true" style={{ flexShrink: 0, width: '20px', height: '20px', borderRadius: '50%', background: c.renk, color: '#fff', fontSize: '12px', fontWeight: 800, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', marginTop: '1px' }}>{c.isaret}</span>
-                          <div style={{ minWidth: 0, flex: 1 }}>
-                            <span style={{ position: 'absolute', width: '1px', height: '1px', overflow: 'hidden', clip: 'rect(0 0 0 0)' }}>{seviyeEtiketi(k.seviye)}. </span>
+                        <li className={__si.sS3K8aF} key={i} style={{ background: c.zemin }}>
+                          <span className={__si.shb3vWP} aria-hidden="true" style={{ background: c.renk }}>{c.isaret}</span>
+                          <div className={__si.safjlrl}>
+                            <span className={__si.sfeFxwh} style={{ position: 'absolute' }}>{seviyeEtiketi(k.seviye)}. </span>
                             <span>{renderInline(mesaj)}</span>
                             {nasil && (
-                              <details style={{ marginTop: '4px' }} open={!ornekMi && (k.seviye === 'hata')}>
-                                <summary style={{ cursor: 'pointer', fontSize: '12.5px', color: c.renk, fontWeight: 600 }}>{t('Ne anlama gelir, nasıl düzeltilir?', 'What it means and how to fix it')}</summary>
-                                <p style={{ margin: '4px 0 0', fontSize: '13px', color: '#444', lineHeight: 1.7 }}>{renderInline(nasil)}</p>
+                              <details className={__si.sax8Nl5} open={!ornekMi && (k.seviye === 'hata')}>
+                                <summary className={__si.sCP1f7a} style={{ color: c.renk }}>{t('Ne anlama gelir, nasıl düzeltilir?', 'What it means and how to fix it')}</summary>
+                                <p className={__si.sEexz7l}>{renderInline(nasil)}</p>
                               </details>
                             )}
                           </div>
@@ -349,21 +350,21 @@ export default function IndekslenebilirlikKontrolu(props) {
           {/* robots.txt bot tablosu */}
           {a.robots?.botlar?.length > 0 && (
             <div>
-              <h3 style={{ fontSize: '15px', fontWeight: 800, color: '#111', margin: '0 0 8px' }}>{t('robots.txt erişimi', 'robots.txt access')}</h3>
-              <div style={{ overflowX: 'auto', border: '1px solid #eee', borderRadius: '10px' }}>
-                <table style={{ borderCollapse: 'collapse', width: '100%', fontSize: '13px', minWidth: '520px' }}>
+              <h3 className={__si.sw0rPpH}>{t('robots.txt erişimi', 'robots.txt access')}</h3>
+              <div className={__si.s5hELWM}>
+                <table className={__si.svpmHlB}>
                   <thead>
-                    <tr style={{ background: '#faf9f7' }}>
-                      {[t('Bot', 'Bot'), t('Tarama', 'Crawling'), t('Kararı veren kural', 'Deciding rule'), t('Ne için', 'Used for')].map(x => <th key={x} scope="col" style={{ textAlign: 'left', padding: '8px 10px', borderBottom: '1px solid #eee' }}>{x}</th>)}
+                    <tr className={__si.syWYwmZ}>
+                      {[t('Bot', 'Bot'), t('Tarama', 'Crawling'), t('Kararı veren kural', 'Deciding rule'), t('Ne için', 'Used for')].map(x => <th className={__si.sF2i0by} key={x} scope="col">{x}</th>)}
                     </tr>
                   </thead>
                   <tbody>
                     {a.robots.botlar.map(bt => (
                       <tr key={bt.id}>
-                        <td style={{ padding: '8px 10px', borderBottom: '1px solid #f0ece6', fontWeight: bt.ana ? 700 : 500 }}>{bt.ad}</td>
-                        <td style={{ padding: '8px 10px', borderBottom: '1px solid #f0ece6', color: bt.izin ? '#15803d' : '#b91c1c', fontWeight: 700 }}>{bt.izin == null ? '?' : bt.izin ? t('İzinli', 'Allowed') : t('Engelli', 'Blocked')}</td>
-                        <td style={{ padding: '8px 10px', borderBottom: '1px solid #f0ece6', fontFamily: MONO, fontSize: '12.5px' }}>{bt.kural ? `${kuralMetni(bt.kural)}${bt.ajan ? ` (UA ${bt.ajan})` : ''}` : (a.robots.durumTuru === 'var' ? t('eşleşen kural yok', 'no matching rule') : a.robots.durumTuru === 'yok' ? t('robots.txt yok', 'no robots.txt') : t('sunucu hatası', 'server error'))}</td>
-                        <td style={{ padding: '8px 10px', borderBottom: '1px solid #f0ece6', color: '#666' }}>{botNotu(bt.id)}</td>
+                        <td className={__si.sq8i0p2} style={{ fontWeight: bt.ana ? 700 : 500 }}>{bt.ad}</td>
+                        <td className={__si.suigHni} style={{ color: bt.izin ? '#15803d' : '#b91c1c' }}>{bt.izin == null ? '?' : bt.izin ? t('İzinli', 'Allowed') : t('Engelli', 'Blocked')}</td>
+                        <td className={__si.sHeBKkh} style={{ fontFamily: MONO }}>{bt.kural ? `${kuralMetni(bt.kural)}${bt.ajan ? ` (UA ${bt.ajan})` : ''}` : (a.robots.durumTuru === 'var' ? t('eşleşen kural yok', 'no matching rule') : a.robots.durumTuru === 'yok' ? t('robots.txt yok', 'no robots.txt') : t('sunucu hatası', 'server error'))}</td>
+                        <td className={__si.sCitBVt}>{botNotu(bt.id)}</td>
                       </tr>
                     ))}
                   </tbody>
@@ -374,14 +375,14 @@ export default function IndekslenebilirlikKontrolu(props) {
 
           {/* Ham değerler */}
           <div>
-            <h3 style={{ fontSize: '15px', fontWeight: 800, color: '#111', margin: '0 0 8px' }}>{t('Ham değerler', 'Raw values')}</h3>
-            <div style={{ overflowX: 'auto', border: '1px solid #eee', borderRadius: '10px' }}>
-              <table style={{ borderCollapse: 'collapse', width: '100%', fontSize: '13px' }}>
+            <h3 className={__si.sw0rPpH}>{t('Ham değerler', 'Raw values')}</h3>
+            <div className={__si.s5hELWM}>
+              <table className={__si.sFiaURG}>
                 <tbody>
                   {hamSatirlar.map(([ad, deger], i) => (
                     <tr key={i}>
-                      <th scope="row" style={{ textAlign: 'left', verticalAlign: 'top', padding: '7px 10px', borderBottom: '1px solid #f0ece6', background: '#faf9f7', fontWeight: 600, whiteSpace: 'nowrap', fontFamily: ad.startsWith('<') ? MONO : 'inherit', fontSize: ad.startsWith('<') ? '12px' : '13px' }}>{ad}</th>
-                      <td style={{ padding: '7px 10px', borderBottom: '1px solid #f0ece6', fontFamily: MONO, fontSize: '12.5px', overflowWrap: 'anywhere', whiteSpace: 'pre-wrap' }}>{String(deger)}</td>
+                      <th className={__si.s6ybpGQ} scope="row" style={{ fontFamily: ad.startsWith('<') ? MONO : 'inherit', fontSize: ad.startsWith('<') ? '12px' : '13px' }}>{ad}</th>
+                      <td className={__si.smwncoi} style={{ fontFamily: MONO }}>{String(deger)}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -390,9 +391,9 @@ export default function IndekslenebilirlikKontrolu(props) {
           </div>
         </div>
 
-        <div style={{ background: '#faf9f7', border: '1px solid #f0ece6', borderRadius: '12px', padding: '14px 16px' }}>
-          <h3 style={{ fontSize: '14px', fontWeight: 800, color: '#111', margin: '0 0 6px' }}>{t('Bu araç neyi göremez?', 'What this tool cannot see')}</h3>
-          <p style={{ margin: 0, fontSize: '13.5px', color: '#444', lineHeight: 1.7 }}>
+        <div className={__si.sWx0lXt}>
+          <h3 className={__si.sBsX3SS}>{t('Bu araç neyi göremez?', 'What this tool cannot see')}</h3>
+          <p className={__si.smvbSxu}>
             {renderInline(t(
               'Google\'ın kendi kararını. Teknik olarak uygun bir sayfayı da Google içerik kalitesi, kopya içerik ya da tarama önceliği nedeniyle dizine eklemeyebilir. Kesin durumu yalnızca Search Console\'daki **URL Denetimi** aracı gösterir: "URL Google\'da" ya da "Tarandı, şu anda dizine eklenmiş değil" gibi sonuçlar oradadır. Araç JavaScript çalıştırmaz; etiketler sonradan JavaScript ile ekleniyorsa URL Denetimi\'ndeki işlenmiş HTML\'e bakın. Ayrıntılar [tarandı ama dizine eklenmedi](/tarandi-dizine-eklenmemis) yazısında ve [Search Console rehberinde](/search-console-rehberi).',
               'Google\'s own decision. Google may skip a technically indexable page because of content quality, duplication or crawl priority. Only the **URL Inspection** tool in Search Console shows the actual status, such as "URL is on Google" or "Crawled, currently not indexed". The tool does not run JavaScript; if tags are added later by JavaScript, check the rendered HTML in URL Inspection. More in [crawled, currently not indexed](/en/crawled-currently-not-indexed) and the [Search Console guide](/en/google-search-console-guide).'
@@ -401,10 +402,10 @@ export default function IndekslenebilirlikKontrolu(props) {
         </div>
 
         <div>
-          <h3 style={{ fontSize: '14px', fontWeight: 800, color: '#111', margin: '0 0 8px' }}>{t('İlgili araçlar ve yazılar', 'Related tools and articles')}</h3>
-          <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
+          <h3 className={__si.sttxDiR}>{t('İlgili araçlar ve yazılar', 'Related tools and articles')}</h3>
+          <div className={__si.srqgLcr}>
             {ilgili.map(([href, ad]) => (
-              <Link key={href} href={href} style={{ fontSize: '13px', fontWeight: 600, color: 'var(--orange)', border: '1px solid #f3d9c9', background: '#fff', borderRadius: '999px', padding: '6px 12px' }}>{ad} →</Link>
+              <Link className={__si.s2WcH8p} key={href} href={href}>{ad} →</Link>
             ))}
           </div>
         </div>

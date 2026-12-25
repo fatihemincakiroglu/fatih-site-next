@@ -1,3 +1,4 @@
+import __si from '../styles/si/components/GscVakalar.module.css'
 import { useState } from 'react'
 import Link from 'next/link'
 import { GSC_PROJELER, kisaSayi, artisMetni } from '../lib/gsc-vakalar'
@@ -11,12 +12,12 @@ const donemMetni = (ay, isEn) => (isEn ? `last ${ay} months` : `son ${ay} ay`)
 
 function Metrik({ etiket, deger, isEn, kismi }) {
   return (
-    <div style={{ background: '#faf9f7', border: '1px solid #f0ece6', borderRadius: '10px', padding: '10px 12px', minWidth: 0 }}>
-      <div style={{ fontSize: '11px', fontWeight: 700, color: '#888', textTransform: 'uppercase', letterSpacing: '.5px', marginBottom: '4px' }}>{etiket}</div>
-      <div style={{ fontSize: '15px', color: '#111', fontWeight: 700, lineHeight: 1.35 }}>
-        {kisaSayi(deger[0], isEn)} <span style={{ color: '#bbb' }}>→</span> {kisaSayi(deger[1], isEn)}
+    <div className={__si.shIaONG}>
+      <div className={__si.sIqAL8A}>{etiket}</div>
+      <div className={__si.ssPGgSJ}>
+        {kisaSayi(deger[0], isEn)} <span className={__si.scKZmfP}>→</span> {kisaSayi(deger[1], isEn)}
       </div>
-      {!kismi && <div style={{ fontSize: '13px', fontWeight: 800, color: '#15803d', marginTop: '2px' }}>{artisMetni(deger, isEn)}</div>}
+      {!kismi && <div className={__si.sLbS8s6}>{artisMetni(deger, isEn)}</div>}
     </div>
   )
 }
@@ -32,17 +33,17 @@ export function GscVakaKart({ proje, isEn, sektorGoster = true }) {
     : `Google Search Console performans grafiği, proje ${no}, ${donemMetni(g.donem, false)}: tıklama ${kisaSayi(g.tik[0], false)} → ${kisaSayi(g.tik[1], false)}, gösterim ${kisaSayi(g.gos[0], false)} → ${kisaSayi(g.gos[1], false)}`
 
   return (
-    <article style={{ background: '#fff', border: '1px solid #eee', borderRadius: '16px', padding: 'clamp(16px, 3vw, 24px)', minWidth: 0 }}>
-      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '10px', flexWrap: 'wrap', marginBottom: '12px' }}>
-        <h3 style={{ fontSize: '17px', fontWeight: 800, color: '#111', margin: 0 }}>
+    <article className={__si.sVlcxxL}>
+      <div className={__si.s9fhrxh}>
+        <h3 className={__si.slDxFqv}>
           {isEn ? `Project ${no}` : `Proje ${no}`}
-          {sektorGoster && sektor && <span style={{ fontSize: '12px', fontWeight: 700, color: 'var(--orange)', background: '#fff7ed', padding: '3px 8px', borderRadius: '4px', marginLeft: '8px', verticalAlign: 'middle' }}>{sektor}</span>}
+          {sektorGoster && sektor && <span className={__si.sMkp8OO}>{sektor}</span>}
         </h3>
         {proje.gorunumler.length > 1 && (
-          <div role="group" aria-label={isEn ? 'Date range' : 'Tarih aralığı'} style={{ display: 'flex', gap: '6px' }}>
+          <div className={__si.sxr1Q0x} role="group" aria-label={isEn ? 'Date range' : 'Tarih aralığı'}>
             {proje.gorunumler.map((x, i) => (
-              <button key={i} type="button" aria-pressed={secili === i} onClick={() => setSecili(i)}
-                style={{ padding: '5px 12px', borderRadius: '16px', border: secili === i ? '1px solid var(--orange)' : '1px solid #e5e5e5', background: secili === i ? 'var(--orange)' : '#fff', color: secili === i ? '#fff' : '#444', fontWeight: 600, fontSize: '12.5px', cursor: 'pointer', fontFamily: 'var(--font-body)' }}>
+              <button className={__si.s51d02I} key={i} type="button" aria-pressed={secili === i} onClick={() => setSecili(i)}
+                style={{ borderRadius: '16px', border: secili === i ? '1px solid var(--orange)' : '1px solid #e5e5e5', background: secili === i ? 'var(--orange)' : '#fff', color: secili === i ? '#fff' : '#444' }}>
                 {isEn ? `${x.donem} months` : `${x.donem} ay`}
               </button>
             ))}
@@ -50,19 +51,19 @@ export function GscVakaKart({ proje, isEn, sektorGoster = true }) {
         )}
       </div>
 
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: '8px', marginBottom: '12px' }}>
+      <div className={__si.suuz8on} style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))' }}>
         <Metrik etiket={isEn ? 'Clicks' : 'Tıklama'} deger={g.tik} isEn={isEn} kismi={g.kismi} />
         <Metrik etiket={isEn ? 'Impressions' : 'Gösterim'} deger={g.gos} isEn={isEn} kismi={g.kismi} />
       </div>
 
-      <a href={g.gorsel} target="_blank" rel="noopener" style={{ display: 'block', border: '1px solid #eee', borderRadius: '10px', overflow: 'hidden' }}
+      <a className={__si.sCenQyp} href={g.gorsel} target="_blank" rel="noopener"
         aria-label={isEn ? 'Open full-size screenshot' : 'Ekran görüntüsünü tam boyutta aç'}>
         {/* Görseller zaten WebP ve küçük; next/image optimizasyon kotası harcamamak için düz img. */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={g.gorsel} alt={alt} width={g.w} height={g.h} loading="lazy" decoding="async" style={{ display: 'block', width: '100%', height: 'auto' }} />
+        <img className={__si.ssYtRnV} src={g.gorsel} alt={alt} width={g.w} height={g.h} loading="lazy" decoding="async" />
       </a>
 
-      <p style={{ fontSize: '12.5px', color: '#888', lineHeight: 1.6, margin: '8px 0 0' }}>
+      <p className={__si.sFahw7g}>
         {g.karsilastirma === 'yoy'
           ? (isEn
             ? `Google Search Console, ${donemMetni(g.donem, true)} vs. the same period last year.`
@@ -76,7 +77,7 @@ export function GscVakaKart({ proje, isEn, sektorGoster = true }) {
       </p>
 
       {yapilan.length > 0 && (
-        <ul style={{ margin: '12px 0 0', paddingLeft: '18px', color: '#555', fontSize: '14px', lineHeight: 1.7 }}>
+        <ul className={__si.saBmj9b}>
           {yapilan.map((m, i) => <li key={i}>{m}</li>)}
         </ul>
       )}
@@ -86,7 +87,7 @@ export function GscVakaKart({ proje, isEn, sektorGoster = true }) {
 
 export function GscNotu({ isEn }) {
   return (
-    <p style={{ fontSize: '13.5px', color: '#666', lineHeight: 1.7, margin: 0 }}>
+    <p className={__si.siyx8Hl}>
       {isEn
         ? 'Why do average CTR and position sometimes look worse? When impressions grow sharply, the site starts appearing for many new, lower-ranked queries. Those new impressions pull the averages down even while clicks rise. Clicks and impressions are the metrics that show growth.'
         : 'Ortalama TO ve konum neden bazen kötüleşmiş görünüyor? Gösterimler hızla artınca site, henüz alt sıralarda olduğu çok sayıda yeni sorguda da görünmeye başlar. Bu yeni gösterimler, tıklamalar artarken bile ortalamaları aşağı çeker. Büyümeyi asıl gösteren ölçüler tıklama ve gösterimdir.'}
@@ -97,21 +98,21 @@ export function GscNotu({ isEn }) {
 // /vakalar için tüm projeler
 export default function GscVakalar({ isEn }) {
   return (
-    <section id="search-console" aria-labelledby="gsc-baslik" style={{ padding: '56px 16px 24px' }}>
-      <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto' }}>
-        <span style={{ fontSize: '11px', color: 'var(--orange)', fontWeight: 800, letterSpacing: '2px', textTransform: 'uppercase', display: 'block', marginBottom: '8px' }}>
+    <section className={__si.sE3LmlA} id="search-console" aria-labelledby="gsc-baslik">
+      <div className={__si.swj1Pn6}>
+        <span className={__si.sS9otlT}>
           GOOGLE SEARCH CONSOLE
         </span>
-        <h2 id="gsc-baslik" style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(24px, 3.6vw, 34px)', fontWeight: 800, color: '#111', lineHeight: 1.2, margin: '0 0 10px' }}>
+        <h2 className={__si.sERZIeY} id="gsc-baslik">
           {isEn ? 'Real Results from Search Console' : "Search Console'dan Gerçek Sonuçlar"}
         </h2>
-        <p style={{ color: '#555', fontSize: '15.5px', lineHeight: 1.75, maxWidth: '760px', margin: '0 0 12px' }}>
+        <p className={__si.sD0pWBf}>
           {isEn
             ? 'Unedited Google Search Console screenshots from projects I work on. Client names are withheld for confidentiality; each card compares a period with the previous period or the same period last year.'
             : 'Çalıştığım projelerin düzenlenmemiş Google Search Console ekran görüntüleri. Gizlilik gereği müşteri adları paylaşılmıyor; her kart bir dönemi ya bir önceki dönemle ya da geçen yılın aynı dönemiyle karşılaştırıyor.'}
         </p>
-        <div style={{ maxWidth: '760px', marginBottom: '24px' }}><GscNotu isEn={isEn} /></div>
-        <div className="gsc-izgara" style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: '16px' }}>
+        <div className={__si.sb358Uv}><GscNotu isEn={isEn} /></div>
+        <div className={`gsc-izgara ${__si.sxzz4Rd}`} style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))' }}>
           {GSC_PROJELER.map(p => <GscVakaKart key={p.id} proje={p} isEn={isEn} />)}
         </div>
       </div>
@@ -124,18 +125,18 @@ export default function GscVakalar({ isEn }) {
 export function SektorGscVakalari({ projeler, isEn, sektorAd }) {
   if (!projeler?.length) return null
   return (
-    <section aria-labelledby="sektor-gsc" style={{ maxWidth: '920px', margin: '0 auto', padding: '8px 16px 8px' }}>
-      <h2 id="sektor-gsc" style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(20px, 3vw, 26px)', fontWeight: 800, color: '#111', margin: '0 0 8px' }}>
+    <section className={__si.s5KnkZV} aria-labelledby="sektor-gsc">
+      <h2 className={__si.spxZMk6} id="sektor-gsc">
         {isEn ? `Real results: ${sektorAd}` : `Gerçek sonuçlar: ${sektorAd}`}
       </h2>
-      <p style={{ color: '#666', fontSize: '14.5px', lineHeight: 1.7, margin: '0 0 14px' }}>
+      <p className={__si.s5uJIl2}>
         {isEn ? 'Google Search Console data from a project in this industry.' : 'Bu sektörden bir projenin Google Search Console verileri.'}
       </p>
-      <div style={{ display: 'grid', gap: '16px' }}>
+      <div className={__si.sxzz4Rd} style={{ display: 'grid' }}>
         {projeler.map(p => <GscVakaKart key={p.id} proje={p} isEn={isEn} sektorGoster={false} />)}
       </div>
-      <p style={{ margin: '12px 0 0', fontSize: '14px' }}>
-        <Link href={isEn ? '/en/case-studies#search-console' : '/vakalar#search-console'} style={{ color: 'var(--orange)', fontWeight: 700 }}>
+      <p className={__si.sxKep1q}>
+        <Link className={__si.ssf8IK3} href={isEn ? '/en/case-studies#search-console' : '/vakalar#search-console'}>
           {isEn ? 'See all case studies →' : 'Tüm vaka çalışmaları →'}
         </Link>
       </p>

@@ -1,3 +1,4 @@
+import __si from '../styles/si/pages/randevu.module.css'
 import Link from 'next/link';
 import { useRouter } from 'next/router';
 import Head from 'next/head';
@@ -24,30 +25,30 @@ export default function Page(props) {
         <meta name="description" content={isEn ? "Book a free SEO discovery call. I'll analyze your website and create a custom roadmap that reveals your organic growth opportunities and next steps." : 'Ücretsiz SEO keşif görüşmesi için randevu alın. Sitenizi analiz edip organik büyüme fırsatlarını gösteren size özel bir yol haritası hazırlıyorum.'} />
         <link rel="canonical" href={isEn ? 'https://fatihemincakiroglu.com/en/book-a-call' : 'https://fatihemincakiroglu.com/randevu'} />
       </Head>
-      <div style={{ paddingTop: 'var(--nav-h)', minHeight: '100vh', background: '#f8f7f5' }}>
-        <div style={{ background: '#faf9f7', borderBottom: '1px solid #ede8e0', padding: '10px 32px' }}>
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', display: 'flex', alignItems: 'center', gap: '6px' }}>
-            <Link href={isEn ? "/en" : "/"} style={{ color: '#aaa', fontSize: '13px' }}>{t.breadcrumb[0]}</Link>
-            <span style={{ color: '#ccc' }}>›</span>
-            <span style={{ color: '#555', fontSize: '13px' }}>{t.breadcrumb[1]}</span>
+      <div className={__si.s6XCpt9}>
+        <div className={__si.swm5nIU}>
+          <div className={__si.s2Ax4pw}>
+            <Link className={__si.srq4xF1} href={isEn ? "/en" : "/"}>{t.breadcrumb[0]}</Link>
+            <span className={__si.swK1RP6}>›</span>
+            <span className={__si.sFmQd1T}>{t.breadcrumb[1]}</span>
           </div>
         </div>
-        <div style={{ maxWidth: '640px', margin: '0 auto', padding: '72px 32px 96px', textAlign: 'center' }}>
-          <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(32px, 5vw, 52px)', fontWeight: 800, color: '#111', marginBottom: '16px' }}>{t.h1}</h1>
-          <p style={{ fontSize: '17px', color: '#666', lineHeight: 1.7, marginBottom: '48px' }}>{t.desc}</p>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '16px', marginBottom: '48px', textAlign: 'left' }}>
+        <div className={__si.spaumrj}>
+          <h1 className={__si.syc3ZP3}>{t.h1}</h1>
+          <p className={__si.siivPRx}>{t.desc}</p>
+          <div className={__si.s0woPDH}>
             {t.steps.map((s, i) => (
-              <div key={i} style={{ display: 'flex', gap: '16px', background: '#fff', borderRadius: '12px', padding: '20px', border: '1px solid #eee' }}>
-                <span style={{ fontSize: '20px', fontWeight: 800, color: 'var(--orange)', fontFamily: 'var(--font-display)', flexShrink: 0 }}>{s.n}</span>
+              <div className={__si.sxOILSr} key={i}>
+                <span className={__si.sRhhIQU}>{s.n}</span>
                 <div>
-                  <h3 style={{ fontSize: '15px', fontWeight: 700, color: '#111', marginBottom: '4px' }}>{s.t}</h3>
-                  <p style={{ fontSize: '13px', color: '#777' }}>{s.d}</p>
+                  <h3 className={__si.sTOk47Q}>{s.t}</h3>
+                  <p className={__si.seXsDz4}>{s.d}</p>
                 </div>
               </div>
             ))}
           </div>
-          <Link href={isEn ? "/en/contact" : "/iletisim"} style={{ display: 'block', textAlign: 'center', padding: '16px 36px', borderRadius: '8px', background: 'var(--orange)', color: '#fff', fontWeight: 700, fontSize: '16px', fontFamily: 'var(--font-body)', marginBottom: '16px', display: 'block', width: '100%' }}>{t.btn}</Link>
-          <p style={{ fontSize: '13px', color: '#aaa' }}>{t.free}</p>
+          <Link className={__si.svolxY5} href={isEn ? "/en/contact" : "/iletisim"}>{t.btn}</Link>
+          <p className={__si.sOTAvm5}>{t.free}</p>
         </div>
       </div>
     </>

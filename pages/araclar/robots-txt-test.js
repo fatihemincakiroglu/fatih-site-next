@@ -1,3 +1,4 @@
+import __si from '../../styles/si/pages/araclar/robots-txt-test.module.css'
 import { useMemo, useState } from 'react'
 import { useRouter } from 'next/router'
 import AracSayfa, { formStil as F } from '../../components/AracSayfa'
@@ -110,19 +111,19 @@ export default function RobotsTxtTest(props) {
   return (
     <AracSayfa isEn={isEn} yol="/robots-txt-test" yolEn="/en/robots-txt-tester" baslik={icerik.baslik} metaBaslik={icerik.metaBaslik} metaDesc={icerik.metaDesc}
       giris={icerik.giris} adimlar={icerik.adimlar} sss={icerik.sss} rehberler={['teknik-seo', 'site-tasima-seo', 'geo-uygulama']}>
-      <div style={{ display: 'grid', gap: '18px' }}>
+      <div className={__si.sXcGvY7} style={{ display: 'grid' }}>
         <div>
           <label htmlFor="rb-site" style={F.etiket}>{t('Siteden getir (isteğe bağlı)', 'Fetch from a site (optional)')}</label>
-          <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
+          <div className={__si.srqgLcr}>
             <input id="rb-site" value={site} onChange={e => setSite(e.target.value)} onKeyDown={e => { if (e.key === 'Enter') getir() }}
               placeholder="ornek.com" style={{ ...F.girdi, flex: '1 1 220px', width: 'auto' }} />
             <button type="button" onClick={getir} style={F.buton} disabled={getirDurum?.yukleniyor}>{getirDurum?.yukleniyor ? t('Getiriliyor…', 'Fetching…') : t('Getir', 'Fetch')}</button>
           </div>
-          {getirDurum?.hata && <p role="alert" style={{ color: '#b91c1c', fontSize: '13px', margin: '6px 0 0' }}>{getirDurum.hata}</p>}
-          {getirDurum?.bilgi && <p role="status" style={{ color: '#15803d', fontSize: '13px', margin: '6px 0 0' }}>{getirDurum.bilgi}</p>}
+          {getirDurum?.hata && <p className={__si.sgBlQyc} role="alert">{getirDurum.hata}</p>}
+          {getirDurum?.bilgi && <p className={__si.szw3Y3C} role="status">{getirDurum.bilgi}</p>}
         </div>
 
-        <div className="rb-izgara" style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1.2fr) minmax(0, 1fr)', gap: '16px' }}>
+        <div className={`rb-izgara ${__si.sxzz4Rd}`} style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1.2fr) minmax(0, 1fr)' }}>
           <div>
             <label htmlFor="rb-metin" style={F.etiket}>robots.txt</label>
             <textarea id="rb-metin" value={robots} onChange={e => setRobots(e.target.value)} spellCheck={false} rows={14}
@@ -135,45 +136,45 @@ export default function RobotsTxtTest(props) {
           </div>
         </div>
 
-        <fieldset style={{ border: '1px solid #eee', borderRadius: '10px', padding: '12px 14px', margin: 0 }}>
+        <fieldset className={__si.s0dO28F}>
           <legend style={{ ...F.etiket, padding: '0 6px', marginBottom: 0 }}>{t('Tarayıcılar', 'Crawlers')}</legend>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px 14px' }}>
+          <div className={__si.smFMXaI}>
             {BOTLAR.map(b => (
-              <label key={b.id} style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', fontSize: '13.5px', color: '#333', cursor: 'pointer' }}>
+              <label className={__si.snJvCuJ} key={b.id}>
                 <input type="checkbox" checked={secili.includes(b.id)} onChange={e => setSecili(s => e.target.checked ? [...s, b.id] : s.filter(x => x !== b.id))} />
-                {b.ad} <span style={{ color: '#aaa', fontSize: '12px' }}>{b.grup}</span>
+                {b.ad} <span className={__si.skGXvyi}>{b.grup}</span>
               </label>
             ))}
           </div>
-          <div style={{ marginTop: '10px', maxWidth: '320px' }}>
+          <div className={__si.sD1vohQ}>
             <label htmlFor="rb-ozel" style={{ ...F.etiket, fontWeight: 500 }}>{t('Özel user-agent', 'Custom user-agent')}</label>
             <input id="rb-ozel" value={ozel} onChange={e => setOzel(e.target.value)} placeholder="ör. SemrushBot" style={F.girdi} />
           </div>
         </fieldset>
 
         <div aria-live="polite">
-          <h2 style={{ fontSize: '16px', fontWeight: 800, color: '#111', margin: '0 0 10px' }}>{t('Sonuç', 'Result')}</h2>
+          <h2 className={__si.sCUJa7n}>{t('Sonuç', 'Result')}</h2>
           {satirlar.length === 0 || botlar.length === 0 ? (
-            <p style={{ color: '#888', fontSize: '14px' }}>{t('En az bir URL ve bir tarayıcı seçin.', 'Add at least one URL and pick a crawler.')}</p>
+            <p className={__si.sep4z0L}>{t('En az bir URL ve bir tarayıcı seçin.', 'Add at least one URL and pick a crawler.')}</p>
           ) : (
-            <div style={{ overflowX: 'auto', border: '1px solid #eee', borderRadius: '10px' }}>
-              <table style={{ borderCollapse: 'collapse', width: '100%', minWidth: `${220 + botlar.length * 110}px` }}>
+            <div className={__si.s5hELWM}>
+              <table className={__si.szHyuhe} style={{ minWidth: `${220 + botlar.length * 110}px` }}>
                 <thead>
-                  <tr style={{ background: '#faf9f7' }}>
-                    <th scope="col" style={{ textAlign: 'left', padding: '10px', fontSize: '13px', borderBottom: '1px solid #eee' }}>URL</th>
-                    {botlar.map(b => <th key={b.id} scope="col" title={botNotu(b) || ''} style={{ padding: '10px 8px', fontSize: '12.5px', borderBottom: '1px solid #eee', whiteSpace: 'nowrap' }}>{b.ad}{botNotu(b) ? ' *' : ''}</th>)}
+                  <tr className={__si.syWYwmZ}>
+                    <th className={__si.sxxxBQ0} scope="col">URL</th>
+                    {botlar.map(b => <th className={__si.sY5Y89a} key={b.id} scope="col" title={botNotu(b) || ''}>{b.ad}{botNotu(b) ? ' *' : ''}</th>)}
                   </tr>
                 </thead>
                 <tbody>
                   {sonuc.map((r, i) => (
                     <tr key={i}>
-                      <th scope="row" style={{ textAlign: 'left', padding: '8px 10px', fontSize: '13px', fontWeight: 500, color: '#333', borderBottom: '1px solid #f0ece6', fontFamily: 'ui-monospace, Menlo, Consolas, monospace', wordBreak: 'break-all', minWidth: '180px' }}>{r.url}</th>
+                      <th className={__si.saEHH01} scope="row">{r.url}</th>
                       {r.hucre.map((h, j) => h.gecersiz ? (
                         <td key={j} style={{ ...hucreStil(true), color: '#888', background: '#fff' }}>{t('geçersiz', 'invalid')}</td>
                       ) : (
                         <td key={j} style={hucreStil(h.izin)} title={h.kural ? `${h.kural.tip}: ${h.kural.yol}` : ''}>
                           {h.izin ? t('✓ İzin', '✓ Allowed') : t('✗ Engelli', '✗ Blocked')}
-                          <div style={{ fontSize: '11px', fontWeight: 500, color: '#777', marginTop: '2px' }}>
+                          <div className={__si.sHCnwVk}>
                             {h.kural ? `${t('satır', 'line')} ${h.kural.satir}` : h.sebep === 'robots' ? 'robots.txt' : h.secim?.yildizYok ? t('* yok sayılır', '* ignored') : t('kural yok', 'no rule')}
                           </div>
                         </td>
@@ -185,24 +186,24 @@ export default function RobotsTxtTest(props) {
             </div>
           )}
           {botlar.some(botNotu) && (
-            <ul style={{ margin: '10px 0 0', paddingLeft: '18px', fontSize: '12.5px', color: '#666', lineHeight: 1.6 }}>
+            <ul className={__si.sPuNRkq}>
               {botlar.filter(botNotu).map(b => <li key={b.id}><strong>{b.ad} *</strong> {botNotu(b)}</li>)}
             </ul>
           )}
         </div>
 
         {(ayrik.uyarilar.length > 0 || ayrik.siteHaritalari.length > 0) && (
-          <div style={{ display: 'grid', gap: '10px' }}>
+          <div className={__si.sHmiQOe} style={{ display: 'grid' }}>
             {ayrik.uyarilar.length > 0 && (
-              <div style={{ background: '#fffbeb', border: '1px solid #fde68a', borderRadius: '10px', padding: '12px 14px' }}>
-                <div style={{ fontWeight: 800, color: '#b45309', fontSize: '14px', marginBottom: '6px' }}>{t('Uyarılar', 'Warnings')} ({ayrik.uyarilar.length})</div>
-                <ul style={{ margin: 0, paddingLeft: '18px', fontSize: '13.5px', color: '#444', lineHeight: 1.7 }}>
+              <div className={__si.sBGdHHr}>
+                <div className={__si.sXvu6AT}>{t('Uyarılar', 'Warnings')} ({ayrik.uyarilar.length})</div>
+                <ul className={__si.sxDxo7d}>
                   {ayrik.uyarilar.map((u, i) => <li key={i}>{uyariMetni(u)}</li>)}
                 </ul>
               </div>
             )}
             {ayrik.siteHaritalari.length > 0 && (
-              <p style={{ fontSize: '13.5px', color: '#555', margin: 0 }}>
+              <p className={__si.sIvxXC7}>
                 <strong>{t('Site haritaları:', 'Sitemaps:')}</strong> {ayrik.siteHaritalari.map(s => s.url).join(', ')}
               </p>
             )}

@@ -1,3 +1,4 @@
+import __si from '../styles/si/components/SiralamaKaniti.module.css'
 import Image from 'next/image'
 import Link from 'next/link'
 
@@ -44,20 +45,20 @@ export default function SiralamaKaniti({ isEn = false, id = 'kanit', arkaPlan = 
   const nokta = { width: '8px', height: '8px', borderRadius: '50%', background: 'var(--orange)', flexShrink: 0 }
 
   return (
-    <section id={id} style={{ padding: '72px 24px', background: arkaPlan, borderTop: '1px solid var(--border)', scrollMarginTop: 'var(--nav-h)' }}>
-      <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto' }}>
-        <div style={{ maxWidth: '760px', marginBottom: '36px' }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '16px' }}>
-            <div style={{ width: '24px', height: '2px', background: 'var(--orange)' }} />
-            <span style={{ fontSize: '11px', color: 'var(--orange)', fontWeight: 700, letterSpacing: '2px' }}>{t.etiket}</span>
+    <section className={__si.ssiP8gx} id={id} style={{ background: arkaPlan }}>
+      <div className={__si.swj1Pn6}>
+        <div className={__si.slYnq0P}>
+          <div className={__si.sX7QzrI}>
+            <div className={__si.sNnfgC7} />
+            <span className={__si.sjPd3x6}>{t.etiket}</span>
           </div>
-          <h2 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(26px, 3.2vw, 40px)', fontWeight: 800, color: 'var(--text)', lineHeight: 1.2, marginBottom: '16px' }}>
-            {t.h2a}{' '}<span style={{ color: 'var(--orange)', fontStyle: 'italic' }}>{t.h2b}</span>
+          <h2 className={__si.srzbMGf}>
+            {t.h2a}{' '}<span className={__si.sxZGVjx}>{t.h2b}</span>
           </h2>
-          <p style={{ fontSize: '15px', color: 'var(--text2)', lineHeight: 1.8 }}>{t.p}</p>
+          <p className={__si.sRccKa4}>{t.p}</p>
         </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: '1.65fr 1fr', gap: '20px', alignItems: 'start' }}>
+        <div className={__si.sBxMlqM} style={{ display: 'grid', gridTemplateColumns: '1.65fr 1fr' }}>
           <figure style={{ ...kart, margin: 0 }}>
             <div style={kartBaslik}><span style={nokta} />{t.k1}</div>
             <a href="/images/kanit/geo-uzmani-google-3-sira.webp" target="_blank" rel="noopener" aria-label={t.alt1}>
@@ -74,10 +75,10 @@ export default function SiralamaKaniti({ isEn = false, id = 'kanit', arkaPlan = 
           </figure>
         </div>
 
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '16px', flexWrap: 'wrap', marginTop: '24px' }}>
-          <p style={{ fontSize: '12px', color: 'var(--text3)', lineHeight: 1.6, maxWidth: '560px' }}>{t.not}</p>
+        <div className={__si.sIaWLxi}>
+          <p className={__si.sjXnxxt}>{t.not}</p>
           {cta && (
-            <Link href={t.ctaHref} style={{ display: 'inline-flex', alignItems: 'center', padding: '12px 24px', borderRadius: '8px', background: 'var(--orange)', color: '#fff', fontWeight: 700, fontSize: '14px', fontFamily: 'var(--font-body)' }}>
+            <Link className={__si.sCifxUJ} href={t.ctaHref}>
               {t.cta}
             </Link>
           )}

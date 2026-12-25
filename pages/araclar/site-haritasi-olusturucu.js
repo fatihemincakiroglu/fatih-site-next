@@ -1,3 +1,4 @@
+import __si from '../../styles/si/pages/araclar/site-haritasi-olusturucu.module.css'
 import { useDeferredValue, useMemo, useState } from 'react'
 import Link from 'next/link'
 import { useRouter } from 'next/router'
@@ -149,20 +150,20 @@ export default function SiteHaritasiOlusturucu(props) {
   const onizleme = gosterilen ? (gosterilen.xml.length > ONIZLEME_KARAKTER ? gosterilen.xml.slice(0, ONIZLEME_KARAKTER) + `\n<!-- ${t('önizleme kısaltıldı; indirilen dosya tamdır', 'preview truncated; the downloaded file is complete')} -->` : gosterilen.xml) : ''
 
   const liste = (ogeler, metinFn, renk, zemin, baslik) => ogeler.length ? (
-    <div style={{ background: zemin, borderRadius: '10px', padding: '10px 14px' }}>
-      <div style={{ fontSize: '13px', fontWeight: 800, color: renk, marginBottom: '4px' }}>{baslik} ({sayi(ogeler.length)})</div>
-      <ul style={{ margin: 0, paddingLeft: '18px', fontSize: '13px', color: '#333', lineHeight: 1.6, overflowWrap: 'anywhere' }}>
+    <div className={__si.sZ5eEG7} style={{ background: zemin }}>
+      <div className={__si.s9KO27j} style={{ color: renk }}>{baslik} ({sayi(ogeler.length)})</div>
+      <ul className={__si.s7z9vj0}>
         {ogeler.slice(0, LISTE_SINIRI).map((x, i) => <li key={i}>{metinFn(x)}</li>)}
       </ul>
-      {ogeler.length > LISTE_SINIRI && <div style={{ fontSize: '12.5px', color: '#666', marginTop: '4px' }}>{t(`ve ${sayi(ogeler.length - LISTE_SINIRI)} tane daha`, `and ${sayi(ogeler.length - LISTE_SINIRI)} more`)}</div>}
+      {ogeler.length > LISTE_SINIRI && <div className={__si.sGO9lTJ}>{t(`ve ${sayi(ogeler.length - LISTE_SINIRI)} tane daha`, `and ${sayi(ogeler.length - LISTE_SINIRI)} more`)}</div>}
     </div>
   ) : null
 
   return (
     <AracSayfa isEn={isEn} yol="/site-haritasi-olusturucu" yolEn="/en/sitemap-generator" baslik={icerik.baslik} metaBaslik={icerik.metaBaslik} metaDesc={icerik.metaDesc}
       giris={icerik.giris} adimlar={icerik.adimlar} sss={icerik.sss} rehberler={['teknik-seo', 'site-tasima-seo', 'e-ticaret-seo']}>
-      <div style={{ display: 'grid', gap: '18px' }}>
-        <div role="radiogroup" aria-label={t('Giriş biçimi', 'Input format')} style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
+      <div className={__si.sXcGvY7} style={{ display: 'grid' }}>
+        <div className={__si.srqgLcr} role="radiogroup" aria-label={t('Giriş biçimi', 'Input format')}>
           {[['basit', t('Adres listesi', 'URL list')], ['hreflang', t('hreflang grupları', 'hreflang groups')]].map(([id, ad]) => (
             <button key={id} type="button" role="radio" aria-checked={mod === id} onClick={() => modDegistir(id)}
               style={{ ...F.ikincil, ...(mod === id ? { background: 'var(--orange)', color: '#fff', borderColor: 'var(--orange)' } : {}) }}>{ad}</button>
@@ -177,25 +178,25 @@ export default function SiteHaritasiOlusturucu(props) {
           </label>
           <textarea id="sh-metin" value={metin} onChange={ev => { setMetin(ev.target.value); setSecili(0) }} rows={10} spellCheck={false}
             style={{ ...F.girdi, fontFamily: MONO, fontSize: '13px', lineHeight: 1.6, resize: 'vertical', whiteSpace: 'pre', overflowWrap: 'normal', overflowX: 'auto' }} />
-          <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap', marginTop: '8px' }}>
+          <div className={__si.sABp5DP}>
             <button type="button" style={F.ikincil} onClick={() => setMetin('')}>{t('Temizle', 'Clear')}</button>
             <button type="button" style={F.ikincil} onClick={() => setMetin(mod === 'basit' ? ORNEK_BASIT : ORNEK_HREFLANG)}>{t('Örneği yükle', 'Load sample')}</button>
           </div>
         </div>
 
-        <div className="sh-ayar" style={{ display: 'grid', gridTemplateColumns: mod === 'hreflang' ? 'repeat(3, minmax(0, 1fr))' : 'repeat(2, minmax(0, 1fr))', gap: '14px 18px' }}>
+        <div className={`sh-ayar ${__si.sJlyLTr}`} style={{ display: 'grid', gridTemplateColumns: mod === 'hreflang' ? 'repeat(3, minmax(0, 1fr))' : 'repeat(2, minmax(0, 1fr))' }}>
           <div>
             <label htmlFor="sh-lastmod" style={F.etiket}>{t('Varsayılan lastmod (isteğe bağlı)', 'Default lastmod (optional)')}</label>
-            <div style={{ display: 'flex', gap: '6px' }}>
+            <div className={__si.sxr1Q0x}>
               <input id="sh-lastmod" type="date" value={lastmod} onChange={ev => setLastmod(ev.target.value)} style={{ ...F.girdi, flex: 1 }} />
               <button type="button" style={{ ...F.ikincil, padding: '10px 12px' }} onClick={() => setLastmod(lastmod ? '' : bugunTarih())}>{lastmod ? t('Kaldır', 'Clear') : t('Bugün', 'Today')}</button>
             </div>
-            <div style={{ fontSize: '12px', color: '#888', marginTop: '4px' }}>{t('Satırda tarih olmayan adreslere uygulanır. Yalnızca içerik gerçekten o gün değiştiyse kullanın.', 'Applied to lines without their own date. Use it only if the content really changed on that day.')}</div>
+            <div className={__si.s9WQ0f2}>{t('Satırda tarih olmayan adreslere uygulanır. Yalnızca içerik gerçekten o gün değiştiyse kullanın.', 'Applied to lines without their own date. Use it only if the content really changed on that day.')}</div>
           </div>
           <div>
             <label htmlFor="sh-taban" style={F.etiket}>{t('Dosyaların yayınlanacağı adres', 'Address where files will be published')}</label>
             <input id="sh-taban" value={taban} onChange={ev => setTaban(ev.target.value)} placeholder={tabanDuzelt('', sonuc.girdiler[0]?.url || 'https://www.ornek.com/')} inputMode="url" style={F.girdi} />
-            <div style={{ fontSize: '12px', color: '#888', marginTop: '4px' }}>{t(`Yalnızca ${sayi(EN_FAZLA_URL)} adresten fazlası bölündüğünde site haritası dizininde kullanılır.`, `Used in the sitemap index only when more than ${sayi(EN_FAZLA_URL)} URLs are split.`)}</div>
+            <div className={__si.s9WQ0f2}>{t(`Yalnızca ${sayi(EN_FAZLA_URL)} adresten fazlası bölündüğünde site haritası dizininde kullanılır.`, `Used in the sitemap index only when more than ${sayi(EN_FAZLA_URL)} URLs are split.`)}</div>
           </div>
           {mod === 'hreflang' && (
             <div>
@@ -204,17 +205,17 @@ export default function SiteHaritasiOlusturucu(props) {
                 <option value="">{t('Ekleme (yalnızca satırda yazılanlar)', 'Do not add (only those in the lines)')}</option>
                 {diller.map(d => <option key={d} value={d}>{t(`Grupta yoksa ${d} sürümünü kullan`, `If missing, use the ${d} version`)}</option>)}
               </select>
-              <div style={{ fontSize: '12px', color: '#888', marginTop: '4px' }}>{t('Dili eşleşmeyen kullanıcılara gösterilecek sürüm.', 'The version shown to users whose language matches none.')}</div>
+              <div className={__si.s9WQ0f2}>{t('Dili eşleşmeyen kullanıcılara gösterilecek sürüm.', 'The version shown to users whose language matches none.')}</div>
             </div>
           )}
         </div>
 
-        <div aria-live="polite" aria-busy={hesaplaniyor} style={{ display: 'grid', gap: '12px', opacity: hesaplaniyor ? 0.6 : 1 }}>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(150px, 1fr))', gap: '10px' }}>
+        <div className={__si.szmix9B} aria-live="polite" aria-busy={hesaplaniyor} style={{ display: 'grid', opacity: hesaplaniyor ? 0.6 : 1 }}>
+          <div className={__si.sHmiQOe} style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(150px, 1fr))' }}>
             {ozet.map(k => (
-              <div key={k.ad} style={{ border: '1px solid #eee', borderRadius: '10px', padding: '12px 14px', background: k.vurgu ? '#faf9f7' : '#fff' }}>
-                <div style={{ fontSize: '12px', color: '#777', marginBottom: '4px' }}>{k.ad}</div>
-                <div style={{ fontSize: k.vurgu ? '22px' : '18px', fontWeight: 800, color: k.renk || '#111', fontVariantNumeric: 'tabular-nums' }}>{k.deger}</div>
+              <div className={__si.sxE80ZT} key={k.ad} style={{ background: k.vurgu ? '#faf9f7' : '#fff' }}>
+                <div className={__si.sCd1NnA}>{k.ad}</div>
+                <div className={__si.sKmvUmm} style={{ fontSize: k.vurgu ? '22px' : '18px', color: k.renk || '#111' }}>{k.deger}</div>
               </div>
             ))}
           </div>
@@ -223,17 +224,17 @@ export default function SiteHaritasiOlusturucu(props) {
         </div>
 
         {tumDosyalar.length > 0 ? (
-          <div style={{ display: 'grid', gap: '10px' }}>
-            <h2 style={{ fontSize: '16px', fontWeight: 800, color: '#111', margin: 0 }}>{t('Dosyalar', 'Files')}</h2>
-            {cikti.dizin && <p style={{ margin: 0, fontSize: '13px', color: '#555', lineHeight: 1.6 }}>{t(`${sayi(EN_FAZLA_URL)} adres sınırı nedeniyle liste ${cikti.dosyalar.length} dosyaya bölündü. Tüm dosyaları ${tabanDuzelt(taban, sonuc.girdiler[0]?.url)} adresine yükleyin ve Search Console'a yalnızca ${cikti.dizin.ad} dizinini gönderin.`, `Because of the ${sayi(EN_FAZLA_URL)} URL limit, the list was split into ${cikti.dosyalar.length} files. Upload all files to ${tabanDuzelt(taban, sonuc.girdiler[0]?.url)} and submit only the ${cikti.dizin.ad} index in Search Console.`)}</p>}
-            <div style={{ overflowX: 'auto', border: '1px solid #eee', borderRadius: '10px' }}>
-              <table style={{ borderCollapse: 'collapse', width: '100%', fontSize: '13px', minWidth: '520px' }}>
+          <div className={__si.sHmiQOe} style={{ display: 'grid' }}>
+            <h2 className={__si.sxsE1IR}>{t('Dosyalar', 'Files')}</h2>
+            {cikti.dizin && <p className={__si.sgJOLhR}>{t(`${sayi(EN_FAZLA_URL)} adres sınırı nedeniyle liste ${cikti.dosyalar.length} dosyaya bölündü. Tüm dosyaları ${tabanDuzelt(taban, sonuc.girdiler[0]?.url)} adresine yükleyin ve Search Console'a yalnızca ${cikti.dizin.ad} dizinini gönderin.`, `Because of the ${sayi(EN_FAZLA_URL)} URL limit, the list was split into ${cikti.dosyalar.length} files. Upload all files to ${tabanDuzelt(taban, sonuc.girdiler[0]?.url)} and submit only the ${cikti.dizin.ad} index in Search Console.`)}</p>}
+            <div className={__si.s5hELWM}>
+              <table className={__si.svpmHlB}>
                 <tbody>
                   {tumDosyalar.map((d, i) => (
                     <tr key={d.ad} style={i === Math.min(secili, tumDosyalar.length - 1) ? { background: '#faf9f7' } : undefined}>
-                      <th scope="row" style={{ textAlign: 'left', padding: '8px 10px', borderBottom: '1px solid #f0ece6', fontFamily: MONO, fontWeight: 600 }}>{d.ad}{cikti.dizin && i === 0 ? <span style={{ fontFamily: 'var(--font-body)', fontWeight: 500, color: '#888' }}> · {t('dizin', 'index')}</span> : null}</th>
-                      <td style={{ padding: '8px 10px', borderBottom: '1px solid #f0ece6', color: '#555', whiteSpace: 'nowrap' }}>{cikti.dizin && i === 0 ? t(`${d.adet} dosya`, `${d.adet} files`) : t(`${sayi(d.adet)} adres`, `${sayi(d.adet)} URLs`)} · {boyut(d.bayt)}</td>
-                      <td style={{ padding: '6px 10px', borderBottom: '1px solid #f0ece6', textAlign: 'right', whiteSpace: 'nowrap' }}>
+                      <th className={__si.sClSheU} scope="row" style={{ fontFamily: MONO }}>{d.ad}{cikti.dizin && i === 0 ? <span className={__si.s65WCxe}> · {t('dizin', 'index')}</span> : null}</th>
+                      <td className={__si.si6tBxU}>{cikti.dizin && i === 0 ? t(`${d.adet} dosya`, `${d.adet} files`) : t(`${sayi(d.adet)} adres`, `${sayi(d.adet)} URLs`)} · {boyut(d.bayt)}</td>
+                      <td className={__si.sZddDyc}>
                         <button type="button" style={{ ...F.ikincil, padding: '6px 10px', fontSize: '13px', marginRight: '6px' }} onClick={() => setSecili(i)}>{t('Önizle', 'Preview')}</button>
                         <button type="button" style={{ ...F.ikincil, padding: '6px 10px', fontSize: '13px', marginRight: '6px' }} onClick={() => kopyala(d)}>{kopyalandi === d.ad ? t('Kopyalandı ✓', 'Copied ✓') : t('Kopyala', 'Copy')}</button>
                         <button type="button" style={{ ...F.buton, padding: '6px 12px', fontSize: '13px' }} onClick={() => indir(d)}>{t('İndir', 'Download')}</button>
@@ -244,20 +245,20 @@ export default function SiteHaritasiOlusturucu(props) {
               </table>
             </div>
             {gosterilen && (
-              <figure style={{ margin: 0 }}>
-                <figcaption style={{ fontSize: '12.5px', color: '#888', marginBottom: '6px' }}>{t('Önizleme', 'Preview')}: {gosterilen.ad}</figcaption>
+              <figure className={__si.sKgyoNQ}>
+                <figcaption className={__si.sPIxKhD}>{t('Önizleme', 'Preview')}: {gosterilen.ad}</figcaption>
                 <pre style={F.kod}>{onizleme}</pre>
               </figure>
             )}
           </div>
         ) : (
-          <p style={{ margin: 0, fontSize: '13.5px', color: '#555' }}>{t('Geçerli adres olmadığı için dosya oluşturulmadı.', 'No valid URLs, so no file was created.')}</p>
+          <p className={__si.sO9xAxk}>{t('Geçerli adres olmadığı için dosya oluşturulmadı.', 'No valid URLs, so no file was created.')}</p>
         )}
 
-        <div role="note" style={{ background: '#faf9f7', border: '1px solid #f0ece6', borderRadius: '10px', padding: '12px 14px', fontSize: '13px', color: '#444', lineHeight: 1.7 }}>
-          <strong style={{ color: '#111' }}>{t('priority ve changefreq yok, bilerek.', 'No priority or changefreq, on purpose.')}</strong>{' '}
+        <div className={__si.slFlHFl} role="note">
+          <strong className={__si.sxrjmQ0}>{t('priority ve changefreq yok, bilerek.', 'No priority or changefreq, on purpose.')}</strong>{' '}
           {t('Google bu iki değeri yok sayar; lastmod\'u ise yalnızca tutarlı biçimde doğruysa kullanır. Dosyayı yükledikten sonra robots.txt\'ye Sitemap satırını ekleyin (', 'Google ignores both values and uses lastmod only when it is consistently accurate. After uploading the file, add the Sitemap line to robots.txt (check it with the ')}
-          <Link href={isEn ? '/en/robots-txt-tester' : '/robots-txt-test'} style={{ color: 'var(--orange)', fontWeight: 600 }}>{t('robots.txt test aracıyla kontrol edin', 'robots.txt tester')}</Link>
+          <Link className={__si.sBf1nl6} href={isEn ? '/en/robots-txt-tester' : '/robots-txt-test'}>{t('robots.txt test aracıyla kontrol edin', 'robots.txt tester')}</Link>
           {t(') ve Search Console\'dan gönderin.', ') and submit it in Search Console.')}
         </div>
       </div>

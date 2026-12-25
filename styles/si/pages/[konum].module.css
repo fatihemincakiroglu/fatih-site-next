@@ -1,0 +1,40 @@
+/* OTOMATİK ÜRETİLDİ (scripts/stil-tasi.js): pages/[konum].js içindeki sabit satır içi stiller.
+   Seçiciler 4 kez tekrar edilir ki eski satır içi stilin önceliği korunsun. */
+.seJaR2l.seJaR2l.seJaR2l.seJaR2l{color: #222}
+.sBLtpFg.sBLtpFg.sBLtpFg.sBLtpFg{font-family: var(--font-display); font-size: clamp(20px, 3vw, 26px); font-weight: 800; color: #111; line-height: 1.3; margin: 44px 0 16px; display: flex; align-items: center; gap: 10px}
+.sWeTl9S.sWeTl9S.sWeTl9S.sWeTl9S{width: 4px; height: 22px; background: var(--orange); border-radius: 2px; flex-shrink: 0; display: inline-block}
+.snvhGUz.snvhGUz.snvhGUz.snvhGUz{font-size: 17px; font-weight: 700; color: #111; margin: 24px 0 8px}
+.sdomW39.sdomW39.sdomW39.sdomW39{margin: 12px 0; padding: 12px 18px; border-left: 3px solid var(--orange); background: #faf9f7; border-radius: 0 10px 10px 0; color: #333; font-size: 15px; line-height: 1.7; font-style: italic}
+.sON65S5.sON65S5.sON65S5.sON65S5{margin: 4px 0 18px; padding-left: 22px; color: #555; font-size: 15px; line-height: 1.8}
+.s57EwaZ.s57EwaZ.s57EwaZ.s57EwaZ{margin-bottom: 6px}
+.shi9lco.shi9lco.shi9lco.shi9lco{overflow-x: auto; margin: 6px 0 18px; border: 1px solid #eee; border-radius: 10px}
+.s5OWvRU.s5OWvRU.s5OWvRU.s5OWvRU{width: 100%; border-collapse: collapse; min-width: 520px}
+.syWYwmZ.syWYwmZ.syWYwmZ.syWYwmZ{background: #faf9f7}
+.sc4PxVs.sc4PxVs.sc4PxVs.sc4PxVs{margin-bottom: 4px}
+.sg9mIrx.sg9mIrx.sg9mIrx.sg9mIrx{color: #555; font-size: 15.5px; line-height: 1.85; margin: 0 0 14px}
+.s6XCpt9.s6XCpt9.s6XCpt9.s6XCpt9{padding-top: var(--nav-h); min-height: 100vh; background: #f8f7f5}
+.s41ibU1.s41ibU1.s41ibU1.s41ibU1{background: #faf9f7; border-bottom: 1px solid #ede8e0; padding: 10px 16px}
+.s65RIwg.s65RIwg.s65RIwg.s65RIwg{max-width: 900px; margin: 0 auto; display: flex; align-items: center; gap: 6px; flex-wrap: wrap}
+.srq4xF1.srq4xF1.srq4xF1.srq4xF1{color: #aaa; font-size: 13px}
+.swK1RP6.swK1RP6.swK1RP6.swK1RP6{color: #ccc}
+.sFmQd1T.sFmQd1T.sFmQd1T.sFmQd1T{color: #555; font-size: 13px}
+.sdnOtvz.sdnOtvz.sdnOtvz.sdnOtvz{background: #fff; border-bottom: 1px solid #eee; padding: 40px 16px 36px}
+.slLBRgi.slLBRgi.slLBRgi.slLBRgi{max-width: 900px; margin: 0 auto}
+.sfPQh7P.sfPQh7P.sfPQh7P.sfPQh7P{display: inline-block; font-size: 11px; font-weight: 800; color: var(--orange); letter-spacing: 1.5px; padding: 4px 10px; border: 1px solid rgba(232,86,10,0.3); border-radius: 4px; margin-bottom: 14px}
+.sZ5M81J.sZ5M81J.sZ5M81J.sZ5M81J{font-family: var(--font-display); font-size: clamp(28px, 5vw, 46px); font-weight: 800; color: #111; line-height: 1.15; margin-bottom: 18px}
+.sGlYSJr.sGlYSJr.sGlYSJr.sGlYSJr{font-size: 17px; color: #555; line-height: 1.6; margin: -6px 0 20px; max-width: 680px}
+.s9JdZlH.s9JdZlH.s9JdZlH.s9JdZlH{display: flex; gap: 10px; flex-wrap: wrap}
+.sGY17Ax.sGY17Ax.sGY17Ax.sGY17Ax{padding: 12px 20px; border-radius: 8px; background: var(--orange); color: #fff; font-weight: 700; font-size: 14px}
+.sQeQAlN.sQeQAlN.sQeQAlN.sQeQAlN{padding: 12px 20px; border-radius: 8px; border: 1px solid #ddd; color: #333; font-weight: 600; font-size: 14px; background: #fff}
+.sHdZjx4.sHdZjx4.sHdZjx4.sHdZjx4{max-width: 900px; margin: 0 auto; padding: 32px 16px 24px}
+.sCSqhYc.sCSqhYc.sCSqhYc.sCSqhYc{background: #fff; border-radius: 16px; padding: clamp(22px, 4vw, 44px); border: 1px solid #eee}
+.s7fFxl0.s7fFxl0.s7fFxl0.s7fFxl0{border-top: 1px solid #f0ece6; padding: 16px 0}
+.sJzMV1G.sJzMV1G.sJzMV1G.sJzMV1G{font-size: 16px; font-weight: 700; color: #111; margin-bottom: 6px}
+.sd7ZTSZ.sd7ZTSZ.sd7ZTSZ.sd7ZTSZ{color: #555; font-size: 15px; line-height: 1.8; margin: 0}
+.s22dxJz.s22dxJz.s22dxJz.s22dxJz{color: #555; font-size: 15px; line-height: 1.8; margin: 8px 0 0}
+.skk8LmY.skk8LmY.skk8LmY.skk8LmY{max-width: 900px; margin: 0 auto; padding: 0 16px 80px}
+.sxDWgg4.sxDWgg4.sxDWgg4.sxDWgg4{background: #111; border-radius: 16px; padding: 32px; text-align: center}
+.s2lkaT6.s2lkaT6.s2lkaT6.s2lkaT6{font-size: 11px; color: var(--orange); font-weight: 800; letter-spacing: 2px; margin-bottom: 10px}
+.sRK4nVB.sRK4nVB.sRK4nVB.sRK4nVB{font-family: var(--font-display); font-size: clamp(20px, 3vw, 26px); color: #fff; margin-bottom: 12px; line-height: 1.3}
+.s6yZjhd.s6yZjhd.s6yZjhd.s6yZjhd{color: #bbb; font-size: 14px; line-height: 1.7; max-width: 560px; margin: 0 auto 20px}
+.sFSxxTr.sFSxxTr.sFSxxTr.sFSxxTr{display: inline-block; padding: 13px 24px; border-radius: 8px; background: var(--orange); color: #fff; font-weight: 700; font-size: 14px}

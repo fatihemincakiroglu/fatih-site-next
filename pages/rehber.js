@@ -1,3 +1,4 @@
+import __si from '../styles/si/pages/rehber.module.css'
 import { enYol } from '../lib/en-sluglar'
 import Link from 'next/link';
 import { useRouter } from 'next/router';
@@ -68,51 +69,43 @@ export default function Page(props) {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": t.breadcrumbHome, "item": "https://fatihemincakiroglu.com"}, {"@type": "ListItem", "position": 2, "name": t.breadcrumbSelf, "item": isEn ? "https://fatihemincakiroglu.com/en/guides" : "https://fatihemincakiroglu.com/rehber"}]}) }} />
       </Head>
 
-      <div style={{ paddingTop: 'var(--nav-h)', minHeight: '100vh', background: '#f8f7f5' }}>
+      <div className={__si.s6XCpt9}>
         {/* Breadcrumb */}
-        <div style={{ background: '#faf9f7', borderBottom: '1px solid #ede8e0', padding: '10px 32px' }}>
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', display: 'flex', alignItems: 'center', gap: '6px' }}>
-            <Link href={isEn ? '/en' : '/'} style={{ color: '#aaa', fontSize: '13px' }}>{t.breadcrumbHome}</Link>
-            <span style={{ color: '#ccc' }}>›</span>
-            <span style={{ color: '#555', fontSize: '13px' }}>{t.breadcrumbSelf}</span>
+        <div className={__si.swm5nIU}>
+          <div className={__si.s2Ax4pw}>
+            <Link className={__si.srq4xF1} href={isEn ? '/en' : '/'}>{t.breadcrumbHome}</Link>
+            <span className={__si.swK1RP6}>›</span>
+            <span className={__si.sFmQd1T}>{t.breadcrumbSelf}</span>
           </div>
         </div>
 
-        <div style={{ background: '#fff', borderBottom: '1px solid #eee', padding: '48px 32px 32px' }}>
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto' }}>
-            <span style={{ fontSize: '11px', color: 'var(--orange)', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', display: 'block', marginBottom: '12px' }}>{t.eyebrow}</span>
-            <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(28px, 4vw, 48px)', fontWeight: 800, color: '#111', marginBottom: '12px' }}>
-              {t.h1a} <span style={{ color: 'var(--orange)', fontStyle: 'italic' }}>{t.h1b}</span>
+        <div className={__si.s2p2fCK}>
+          <div className={__si.swj1Pn6}>
+            <span className={__si.s35CxhV}>{t.eyebrow}</span>
+            <h1 className={__si.snGY7yR}>
+              {t.h1a} <span className={__si.sxZGVjx}>{t.h1b}</span>
             </h1>
-            <p style={{ color: '#777', fontSize: '16px', maxWidth: '520px' }}>{t.intro}</p>
+            <p className={__si.sJj8rOK}>{t.intro}</p>
           </div>
         </div>
 
-        <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', padding: '32px 32px 96px' }}>
+        <div className={__si.sI0e29P}>
           {/* Kontroller */}
-          <div style={{ display: 'flex', gap: '12px', marginBottom: '28px', flexWrap: 'wrap', alignItems: 'center' }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '8px', background: '#fff', border: '1px solid #eee', borderRadius: '8px', padding: '8px 14px' }}>
-              <span style={{ color: '#aaa' }}>🔍</span>
-              <input type="text" placeholder={t.searchPh} value={arama} onChange={e => setArama(e.target.value)}
-                style={{ border: 'none', outline: 'none', fontSize: '14px', color: '#333', background: 'transparent', fontFamily: 'var(--font-body)', width: '180px' }} />
+          <div className={__si.sU8AWx9}>
+            <div className={__si.sr9tdLx}>
+              <span className={__si.sFWNWj3}>🔍</span>
+              <input className={__si.sjxCW9K} type="text" placeholder={t.searchPh} value={arama} onChange={e => setArama(e.target.value)} />
             </div>
-            <div style={{ display: 'flex', gap: '6px', flexWrap: 'wrap' }}>
+            <div className={__si.sRUwiHs}>
               {kategoriler.map(k => (
-                <button key={k} onClick={() => setAktifKat(k)} style={{
-                  padding: '7px 14px', borderRadius: '20px',
-                  background: aktifKat === k ? 'var(--orange)' : '#fff',
-                  color: aktifKat === k ? '#fff' : '#555',
-                  border: aktifKat === k ? 'none' : '1px solid #eee',
-                  fontSize: '13px', fontWeight: aktifKat === k ? 700 : 400,
-                  cursor: 'pointer', fontFamily: 'var(--font-body)',
-                }}>{k}</button>
+                <button className={__si.sIlVnfl} key={k} onClick={() => setAktifKat(k)} style={{ borderRadius: '20px', background: aktifKat === k ? 'var(--orange)' : '#fff', color: aktifKat === k ? '#fff' : '#555', border: aktifKat === k ? 'none' : '1px solid #eee', fontWeight: aktifKat === k ? 700 : 400 }}>{k}</button>
               ))}
             </div>
-            <span style={{ marginLeft: 'auto', fontSize: '13px', color: '#aaa' }}>{filtered.length} {t.countSuffix}</span>
+            <span className={__si.sQbtRtK}>{filtered.length} {t.countSuffix}</span>
           </div>
 
           {/* Grid - tıklandığında ayrı sayfaya */}
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(300px, 1fr))', gap: '16px' }}>
+          <div className={__si.sxzz4Rd} style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(300px, 1fr))' }}>
             {filtered.map((r, i) => {
               const renk = KAT_RENK[r.kategori] || { bg: '#f5f5f5', color: '#555' };
               const l = isEn ? r.en : r.tr
@@ -120,29 +113,25 @@ export default function Page(props) {
                 ? (Object.keys(KAT_EN_TO_TR).find(k => KAT_EN_TO_TR[k] === r.kategori) || r.kategori)
                 : r.kategori
               return (
-                <Link key={i} href={isEn ? enYol(r.slug) : `/${r.slug}`} style={{ textDecoration: 'none' }}>
-                  <div style={{
-                    background: '#fff', borderRadius: '14px', padding: '24px',
-                    border: '1px solid #eee', transition: 'transform 0.2s, box-shadow 0.2s',
-                    display: 'flex', flexDirection: 'column', height: '100%',
-                  }}
+                <Link className={__si.sGQ8JzO} key={i} href={isEn ? enYol(r.slug) : `/${r.slug}`}>
+                  <div className={__si.sbQcVMy}
                     onMouseEnter={e => { e.currentTarget.style.transform = 'translateY(-3px)'; e.currentTarget.style.boxShadow = '0 8px 24px rgba(0,0,0,0.07)'; }}
                     onMouseLeave={e => { e.currentTarget.style.transform = 'none'; e.currentTarget.style.boxShadow = 'none'; }}
                   >
-                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '12px' }}>
-                      <span style={{ fontSize: '22px' }}>{r.ikon}</span>
-                      <span style={{ padding: '3px 8px', borderRadius: '4px', background: renk.bg, color: renk.color, fontSize: '10px', fontWeight: 700 }}>{kategoriLabel}</span>
+                    <div className={__si.ss5yLb4}>
+                      <span className={__si.szOBEH2}>{r.ikon}</span>
+                      <span className={__si.szxk59D} style={{ background: renk.bg, color: renk.color }}>{kategoriLabel}</span>
                     </div>
-                    <div style={{ fontSize: '12px', color: '#ccc', fontWeight: 700, marginBottom: '6px' }}>{r.no}</div>
-                    <h3 style={{ fontSize: '16px', fontWeight: 700, color: '#111', marginBottom: '8px', lineHeight: 1.3 }}>{l.baslik}</h3>
-                    <p style={{ fontSize: '13px', color: '#888', lineHeight: 1.6, flex: 1, marginBottom: '16px' }}>{l.ozet}</p>
-                    <span style={{ color: 'var(--orange)', fontSize: '13px', fontWeight: 600 }}>{t.cta}</span>
+                    <div className={__si.sdGYoLx}>{r.no}</div>
+                    <h3 className={__si.s8QxkDi}>{l.baslik}</h3>
+                    <p className={__si.sg6oS0s}>{l.ozet}</p>
+                    <span className={__si.s4N30YY}>{t.cta}</span>
                   </div>
                 </Link>
               );
             })}
           </div>
-          <div style={{ marginTop: '32px' }}>
+          <div className={__si.sH0do1r}>
             <LeadMagnet isEn={isEn} />
           </div>
         </div>

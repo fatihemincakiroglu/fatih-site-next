@@ -1,3 +1,4 @@
+import __si from '../../styles/si/pages/rehber/[slug].module.css'
 import { enYol } from '../../lib/en-sluglar'
 import Link from 'next/link';
 import Head from 'next/head';
@@ -123,23 +124,23 @@ export default function Page(props) {
   const sssBaslik = isEn ? 'Frequently Asked Questions' : 'Sıkça Sorulan Sorular'
 
   const TOC = (
-    <div style={{ background: '#fff', borderRadius: '14px', padding: '20px', border: '1px solid #eee', marginBottom: '16px' }}>
-      <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '14px' }}>
-        <span style={{ width: '12px', height: '12px', background: renk.accent || 'var(--orange)', borderRadius: '3px', display: 'inline-block' }}></span>
-        <span style={{ fontSize: '11px', color: '#111', fontWeight: 800, letterSpacing: '1.5px', textTransform: 'uppercase' }}>
+    <div className={__si.sLupjMx}>
+      <div className={__si.sgRQ1FJ}>
+        <span className={__si.sxY4vlZ} style={{ background: renk.accent || 'var(--orange)' }}></span>
+        <span className={__si.sS8aB6q}>
           {isEn ? 'CONTENTS' : 'İÇİNDEKİLER'}
         </span>
       </div>
       {bolumler.map((b, i) => (
-        <a key={i} href={`#bolum-${i}`} style={{ display: 'flex', alignItems: 'flex-start', gap: '10px', padding: '8px 10px', borderRadius: '8px', marginBottom: '2px', textDecoration: 'none', background: !isMobile && aktifBolum === i ? `${renk.accent}12` : 'transparent', transition: 'all 0.2s' }}>
-          <span style={{ fontSize: '12px', fontWeight: 700, flexShrink: 0, minWidth: '20px', color: !isMobile && aktifBolum === i ? renk.accent : '#ccc' }}>{String(i + 1).padStart(2, '0')}</span>
-          <span style={{ fontSize: '13px', lineHeight: 1.4, color: !isMobile && aktifBolum === i ? renk.accent : '#555', fontWeight: !isMobile && aktifBolum === i ? 600 : 400 }}>{b.baslik || (isEn ? 'Introduction' : 'Giriş')}</span>
+        <a className={__si.s8COwMv} key={i} href={`#bolum-${i}`} style={{ background: !isMobile && aktifBolum === i ? `${renk.accent}12` : 'transparent' }}>
+          <span className={__si.s6dx1nX} style={{ color: !isMobile && aktifBolum === i ? renk.accent : '#ccc' }}>{String(i + 1).padStart(2, '0')}</span>
+          <span className={__si.sA2lhvG} style={{ color: !isMobile && aktifBolum === i ? renk.accent : '#555', fontWeight: !isMobile && aktifBolum === i ? 600 : 400 }}>{b.baslik || (isEn ? 'Introduction' : 'Giriş')}</span>
         </a>
       ))}
       {sss.length > 0 && (
-        <a href="#sss" style={{ display: 'flex', alignItems: 'flex-start', gap: '10px', padding: '8px 10px', borderRadius: '8px', textDecoration: 'none' }}>
-          <span style={{ fontSize: '12px', fontWeight: 700, flexShrink: 0, minWidth: '20px', color: '#ccc' }}>{String(bolumler.length + 1).padStart(2, '0')}</span>
-          <span style={{ fontSize: '13px', lineHeight: 1.4, color: '#555' }}>{sssBaslik}</span>
+        <a className={__si.sksL4rG} href="#sss">
+          <span className={__si.s9xT4lk}>{String(bolumler.length + 1).padStart(2, '0')}</span>
+          <span className={__si.saHwNxx}>{sssBaslik}</span>
         </a>
       )}
     </div>
@@ -148,40 +149,40 @@ export default function Page(props) {
   // SSS + ilgili rehberler: makalenin sonunda (mobil ve masaüstü ortak)
   const SonBolum = (
     <>
-      <div style={{ marginTop: '44px' }}>
+      <div className={__si.s202QCf}>
         <LeadMagnet isEn={isEn} compact liste={sayfaninListesi(slug).id} />
       </div>
       {sss.length > 0 && (
-        <section id="sss" style={{ marginTop: '44px', scrollMarginTop: '90px' }}>
-          <h2 style={{ fontFamily: 'var(--font-display)', fontSize: isMobile ? '17px' : '20px', fontWeight: 800, color: '#111', marginBottom: '8px', display: 'flex', alignItems: 'flex-start', gap: '10px' }}>
-            <span style={{ width: '4px', minHeight: '20px', background: renk.accent || 'var(--orange)', borderRadius: '2px', flexShrink: 0, display: 'inline-block', marginTop: '3px' }}></span>
+        <section className={__si.sgOTl3o} id="sss">
+          <h2 className={__si.sNXdLlx} style={{ fontSize: isMobile ? '17px' : '20px' }}>
+            <span className={__si.sZjxjMY} style={{ background: renk.accent || 'var(--orange)' }}></span>
             {sssBaslik}
           </h2>
           {sss.map((f, i) => (
-            <div key={i} style={{ borderTop: '1px solid #f0ece6', padding: '16px 0' }}>
-              <h3 style={{ fontSize: '16px', fontWeight: 700, color: '#111', marginBottom: '6px', lineHeight: 1.45 }}>{f.s}</h3>
-              <p style={{ color: '#555', fontSize: '15px', lineHeight: 1.8, margin: 0 }}>{renderInline(f.c)}</p>
+            <div className={__si.s7fFxl0} key={i}>
+              <h3 className={__si.s8Jxo1z}>{f.s}</h3>
+              <p className={__si.sd7ZTSZ}>{renderInline(f.c)}</p>
             </div>
           ))}
         </section>
       )}
       {ilgiliRehberler.length > 0 && (
-        <section style={{ marginTop: '36px' }}>
-          <h2 style={{ fontFamily: 'var(--font-display)', fontSize: isMobile ? '17px' : '20px', fontWeight: 800, color: '#111', marginBottom: '14px' }}>
+        <section className={__si.sY0t835}>
+          <h2 className={__si.sfdnrd6} style={{ fontSize: isMobile ? '17px' : '20px' }}>
             {isEn ? 'Related guides' : 'İlgili rehberler'}
           </h2>
-          <div style={{ display: 'grid', gridTemplateColumns: isMobile ? '1fr' : 'repeat(3, minmax(0, 1fr))', gap: '12px' }}>
+          <div className={__si.szmix9B} style={{ display: 'grid', gridTemplateColumns: isMobile ? '1fr' : 'repeat(3, minmax(0, 1fr))' }}>
             {ilgiliRehberler.map(r => {
               const l = isEn ? r.en : r.tr
               return (
-                <Link key={r.slug} href={isEn ? enYol(r.slug) : `/${r.slug}`} style={{ display: 'flex', flexDirection: 'column', overflow: 'hidden', borderRadius: '12px', border: '1px solid #eee', background: '#fff', textDecoration: 'none' }}>
-                  <div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', background: '#f3f3f3' }}>
+                <Link className={__si.sahxEM5} key={r.slug} href={isEn ? enYol(r.slug) : `/${r.slug}`}>
+                  <div className={__si.sFSFSad} style={{ position: 'relative' }}>
                     <Image src={getRehberKapak(r.slug, isEn)} alt={l.baslik} fill sizes="(max-width: 768px) 100vw, 300px" style={{ objectFit: 'cover' }} />
                   </div>
-                  <div style={{ padding: '14px 16px 16px', display: 'flex', flexDirection: 'column', flex: 1 }}>
-                    <div style={{ fontSize: '14px', fontWeight: 700, color: '#111', lineHeight: 1.4, marginBottom: '6px' }}>{l.baslik}</div>
-                    <div style={{ fontSize: '12.5px', color: '#777', lineHeight: 1.55, marginBottom: '8px', flex: 1 }}>{l.ozet}</div>
-                    <span style={{ fontSize: '12px', color: 'var(--orange)', fontWeight: 600 }}>{isEn ? 'Read the guide →' : 'Rehberi oku →'}</span>
+                  <div className={__si.smdvU5l}>
+                    <div className={__si.sxUiA1X}>{l.baslik}</div>
+                    <div className={__si.sqmkycY}>{l.ozet}</div>
+                    <span className={__si.sSJyDG6}>{isEn ? 'Read the guide →' : 'Rehberi oku →'}</span>
                   </div>
                 </Link>
               )
@@ -193,30 +194,30 @@ export default function Page(props) {
   )
 
   const AuthorCard = (
-    <div style={{ background: '#fff', borderRadius: '14px', padding: '20px', border: '1px solid #eee', marginBottom: '12px' }}>
-      <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '10px' }}>
+    <div className={__si.svz4x6Z}>
+      <div className={__si.svVkcBH}>
         <YazarFoto size={44} />
         <div>
-          <div style={{ fontSize: '14px', fontWeight: 700, color: '#111' }}>Fatih Emin Çakıroğlu</div>
-          <div style={{ fontSize: '12px', color: '#aaa' }}>{isEn ? 'SEO Expert · Istanbul' : 'SEO Uzmanı · İstanbul'}</div>
+          <div className={__si.sG9bqgr}>Fatih Emin Çakıroğlu</div>
+          <div className={__si.svMI5sx}>{isEn ? 'SEO Expert · Istanbul' : 'SEO Uzmanı · İstanbul'}</div>
         </div>
       </div>
-      <p style={{ fontSize: '13px', color: '#666', lineHeight: 1.65, marginBottom: '12px' }}>
+      <p className={__si.sQAvgwy}>
         {isEn ? '8+ years of SEO and digital marketing expertise.' : '8+ yıl deneyimli SEO ve dijital pazarlama danışmanı.'}
       </p>
-      <a href="https://www.linkedin.com/in/fatihemincakiroglu/" target="_blank" rel="noreferrer" style={{ fontSize: '13px', color: 'var(--orange)', fontWeight: 600 }}>LinkedIn →</a>
+      <a className={__si.s5x5BsS} href="https://www.linkedin.com/in/fatihemincakiroglu/" target="_blank" rel="noreferrer">LinkedIn →</a>
     </div>
   )
 
   const CTACard = (
-    <div style={{ background: '#111', borderRadius: '14px', padding: '22px', textAlign: 'center' }}>
-      <div style={{ fontSize: '10px', color: 'var(--orange)', fontWeight: 800, letterSpacing: '2px', textTransform: 'uppercase', marginBottom: '10px' }}>
+    <div className={__si.s3gLR8h}>
+      <div className={__si.spSXtyR}>
         {isEn ? 'FREE CONSULTING' : 'ÜCRETSİZ DANIŞMA'}
       </div>
-      <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '16px', color: '#fff', marginBottom: '16px', lineHeight: 1.4 }}>
+      <h3 className={__si.sFjQOHI}>
         {isEn ? 'Want help applying this?' : 'Bu konuda yardım almak ister misiniz?'}
       </h3>
-      <Link href={isEn ? '/en/contact' : '/iletisim'} style={{ display: 'block', padding: '12px', borderRadius: '8px', background: 'var(--orange)', color: '#fff', fontWeight: 700, fontSize: '14px', fontFamily: 'var(--font-body)' }}>
+      <Link className={__si.sCxIodf} href={isEn ? '/en/contact' : '/iletisim'}>
         {isEn ? 'Get in Touch →' : 'İletişime Geç →'}
       </Link>
     </div>
@@ -245,36 +246,36 @@ export default function Page(props) {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":isEn?"Home":"Ana Sayfa","item":"https://fatihemincakiroglu.com"},{"@type":"ListItem","position":2,"name":isEn?"Guides":"Rehber","item":`https://fatihemincakiroglu.com/${isEn?'en/guides':'rehber'}`},{"@type":"ListItem","position":3,"name":baslik,"item":canonicalUrl}] }) }} />
       </Head>
 
-      <div style={{ paddingTop: 'var(--nav-h)', minHeight: '100vh', background: '#f8f7f5', overflowX: 'clip' }}>
+      <div className={__si.ss0dkAY}>
 
         {/* Breadcrumb */}
-        <div style={{ background: '#faf9f7', borderBottom: '1px solid #ede8e0', padding: '10px 16px' }}>
-          <div style={{ maxWidth: '1100px', margin: '0 auto', display: 'flex', alignItems: 'center', gap: '6px', flexWrap: 'wrap', fontSize: '13px', color: '#aaa' }}>
-            <Link href={isEn ? '/en' : '/'} style={{ color: '#aaa' }}>{isEn ? 'Home' : 'Ana Sayfa'}</Link>
+        <div className={__si.s41ibU1}>
+          <div className={__si.skQvbdN}>
+            <Link className={__si.sFWNWj3} href={isEn ? '/en' : '/'}>{isEn ? 'Home' : 'Ana Sayfa'}</Link>
             <span>›</span>
-            <Link href={isEn ? '/en/guides' : '/rehber'} style={{ color: '#aaa' }}>{isEn ? 'Guides' : 'Rehber'}</Link>
+            <Link className={__si.sFWNWj3} href={isEn ? '/en/guides' : '/rehber'}>{isEn ? 'Guides' : 'Rehber'}</Link>
             <span>›</span>
-            <span style={{ color: '#555', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', maxWidth: '180px' }}>{baslik}</span>
+            <span className={__si.sN4H98x}>{baslik}</span>
           </div>
         </div>
 
         {/* Hero */}
-        <div style={{ background: '#fff', borderBottom: '1px solid #eee', padding: '32px 16px' }}>
-          <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
-            <Link href={isEn ? '/en/guides' : '/rehber'} style={{ fontSize: '13px', color: '#aaa', display: 'inline-block', marginBottom: '16px' }}>
+        <div className={__si.sxG0DxA}>
+          <div className={__si.sxxZpJA}>
+            <Link className={__si.sUCnfRg} href={isEn ? '/en/guides' : '/rehber'}>
               ← {isEn ? 'All Guides' : 'Tüm Rehberler'}
             </Link>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '12px', flexWrap: 'wrap' }}>
-              <span style={{ padding: '4px 10px', borderRadius: '4px', background: renk.bg, color: renk.color, fontSize: '11px', fontWeight: 700 }}>{veri.kategori}</span>
-              <span style={{ fontSize: '12px', color: '#bbb' }}>· {isEn ? 'SEO Guide' : 'SEO Rehberi'}</span>
-              {meta && <span style={{ fontSize: '12px', color: '#bbb' }}>· {isEn ? 'Updated' : 'Son güncelleme'}: {ayYil(meta.guncelleme || meta.yayin, isEn)}</span>}
+            <div className={__si.sawaz8B}>
+              <span className={__si.s9MVYXx} style={{ background: renk.bg, color: renk.color }}>{veri.kategori}</span>
+              <span className={__si.sZqa8O0}>· {isEn ? 'SEO Guide' : 'SEO Rehberi'}</span>
+              {meta && <span className={__si.sZqa8O0}>· {isEn ? 'Updated' : 'Son güncelleme'}: {ayYil(meta.guncelleme || meta.yayin, isEn)}</span>}
             </div>
-            <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(22px, 4vw, 40px)', fontWeight: 800, color: '#111', lineHeight: 1.2, marginBottom: '16px' }}>{baslik}</h1>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+            <h1 className={__si.sgxPeDK}>{baslik}</h1>
+            <div className={__si.s8mXtN7}>
               <YazarFoto size={36} />
               <div>
-                <div style={{ fontSize: '13px', fontWeight: 700, color: '#111' }}>Fatih Emin Çakıroğlu</div>
-                <div style={{ fontSize: '12px', color: '#aaa' }}>{isEn ? 'SEO & Digital Marketing Expert' : 'SEO & Dijital Pazarlama Uzmanı'}</div>
+                <div className={__si.sPxCzi4}>Fatih Emin Çakıroğlu</div>
+                <div className={__si.svMI5sx}>{isEn ? 'SEO & Digital Marketing Expert' : 'SEO & Dijital Pazarlama Uzmanı'}</div>
               </div>
             </div>
           </div>
@@ -282,16 +283,16 @@ export default function Page(props) {
 
         {/* MOBILE: TOC → Article → Author → CTA */}
         {isMobile ? (
-          <div style={{ padding: '20px 16px 64px', maxWidth: '1100px', margin: '0 auto' }}>
+          <div className={__si.s4Feri1}>
             {TOC}
-            <div style={{ background: '#fff', borderRadius: '14px', padding: '24px', border: '1px solid #eee', marginBottom: '16px' }}>
+            <div className={__si.scHlmo0}>
               {KapakGorseli}
               <AiOzetle url={canonicalUrl} baslik={baslik} isEn={isEn} isMobile={isMobile} tur="rehber" />
               {bolumler.map((b, bi) => (
-                <div key={bi} id={`bolum-${bi}`} style={{ marginBottom: bi < bolumler.length - 1 ? '36px' : '0', scrollMarginTop: '80px' }}>
+                <div className={__si.slkMuoK} key={bi} id={`bolum-${bi}`} style={{ marginBottom: bi < bolumler.length - 1 ? '36px' : '0' }}>
                   {b.baslik && (
-                    <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '17px', fontWeight: 800, color: '#111', marginBottom: '14px', display: 'flex', alignItems: 'flex-start', gap: '8px' }}>
-                      <span style={{ width: '3px', minHeight: '18px', background: renk.accent || 'var(--orange)', borderRadius: '2px', flexShrink: 0, display: 'inline-block', marginTop: '3px' }}></span>
+                    <h2 className={__si.snUTbT2}>
+                      <span className={__si.say2rin} style={{ background: renk.accent || 'var(--orange)' }}></span>
                       {b.baslik}
                     </h2>
                   )}
@@ -305,22 +306,22 @@ export default function Page(props) {
           </div>
         ) : (
           /* DESKTOP: Sidebar left, article right */
-          <div style={{ maxWidth: '1100px', margin: '0 auto', padding: '32px 16px 96px', display: 'grid', gridTemplateColumns: '260px minmax(0, 1fr)', gap: '32px', alignItems: 'start' }}>
+          <div className={__si.sUsAS5t} style={{ display: 'grid', gridTemplateColumns: '260px minmax(0, 1fr)' }}>
             {/* Sidebar */}
-            <div className="sticky-sidebar" style={{ position: 'sticky', top: 'calc(var(--nav-h) + 24px)', display: 'flex', flexDirection: 'column', gap: '12px', maxHeight: 'calc(100vh - var(--nav-h) - 48px)', overflowY: 'auto' }}>
+            <div className={`sticky-sidebar ${__si.sFPdKXQ}`} style={{ position: 'sticky', top: 'calc(var(--nav-h) + 24px)' }}>
               {TOC}
               {AuthorCard}
               {CTACard}
             </div>
             {/* Article */}
-            <div style={{ background: '#fff', borderRadius: '16px', padding: '40px', border: '1px solid #eee' }}>
+            <div className={__si.sDUfmfC}>
               {KapakGorseli}
               <AiOzetle url={canonicalUrl} baslik={baslik} isEn={isEn} isMobile={isMobile} tur="rehber" />
               {bolumler.map((b, bi) => (
-                <div key={bi} id={`bolum-${bi}`} style={{ marginBottom: bi < bolumler.length - 1 ? '44px' : '0', scrollMarginTop: '90px' }}>
+                <div className={__si.s1sJk8R} key={bi} id={`bolum-${bi}`} style={{ marginBottom: bi < bolumler.length - 1 ? '44px' : '0' }}>
                   {b.baslik && (
-                    <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '20px', fontWeight: 800, color: '#111', marginBottom: '16px', display: 'flex', alignItems: 'flex-start', gap: '10px' }}>
-                      <span style={{ width: '4px', minHeight: '20px', background: renk.accent || 'var(--orange)', borderRadius: '2px', flexShrink: 0, display: 'inline-block', marginTop: '3px' }}></span>
+                    <h2 className={__si.s2hc4VY}>
+                      <span className={__si.sZjxjMY} style={{ background: renk.accent || 'var(--orange)' }}></span>
                       {b.baslik}
                     </h2>
                   )}

@@ -1,3 +1,4 @@
+import __si from '../styles/si/components/LeadMagnet.module.css'
 import { useState } from 'react'
 import Link from 'next/link'
 import { useRouter } from 'next/router'
@@ -76,57 +77,50 @@ export default function LeadMagnet({ isEn = false, compact = false, liste = 'tek
   }
 
   return (
-    <div style={{
-      background: 'linear-gradient(135deg, #1a1612 0%, #262019 100%)',
-      borderRadius: '18px',
-      padding: compact ? '24px' : '36px',
-      border: '1px solid #2a241d',
-      position: 'relative',
-      overflow: 'hidden',
-    }}>
-      <div style={{ position: 'absolute', top: 0, right: 0, width: '180px', height: '180px', background: 'radial-gradient(circle, rgba(232,86,10,0.18) 0%, transparent 70%)' }} />
+    <div className={__si.sMXhxmE} style={{ padding: compact ? '24px' : '36px', position: 'relative' }}>
+      <div className={__si.seTv2K5} style={{ position: 'absolute', top: 0 }} />
       <div style={{ position: 'relative' }}>
-        <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '14px' }}>
-          <span style={{ fontSize: '22px' }}>📄</span>
-          <span style={{ fontSize: '11px', fontWeight: 800, color: 'var(--orange)', letterSpacing: '1.5px', textTransform: 'uppercase' }}>{t.badge}</span>
+        <div className={__si.sZtuPE5}>
+          <span className={__si.szOBEH2}>📄</span>
+          <span className={__si.sddcHZW}>{t.badge}</span>
         </div>
-        <h3 style={{ fontFamily: 'var(--font-display)', fontSize: compact ? '18px' : '24px', fontWeight: 800, color: '#fff', marginBottom: '8px', lineHeight: 1.3 }}>{t.title}</h3>
-        <p style={{ fontSize: '14px', color: '#a8a29a', lineHeight: 1.6, marginBottom: '20px' }}>{t.desc}</p>
+        <h3 className={__si.sEhrOyF} style={{ fontSize: compact ? '18px' : '24px' }}>{t.title}</h3>
+        <p className={__si.sYXVM1v}>{t.desc}</p>
 
         {status === 'done' ? (
-          <div style={{ padding: '14px 16px', background: 'rgba(34,197,94,0.12)', border: '1px solid rgba(34,197,94,0.3)', borderRadius: '10px', color: '#4ade80', fontSize: '14px', fontWeight: 600 }}>
+          <div className={__si.s3Mi1pp}>
             {t.done}
           </div>
         ) : (
-          <form onSubmit={handleSubmit} style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', position: 'relative' }}>
-            <input type="text" name="website" value={website} onChange={e => setWebsite(e.target.value)}
+          <form className={__si.srqgLcr} onSubmit={handleSubmit} style={{ position: 'relative' }}>
+            <input className={__si.s9mVvve} type="text" name="website" value={website} onChange={e => setWebsite(e.target.value)}
               tabIndex={-1} autoComplete="off" aria-hidden="true"
-              style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px', opacity: 0 }} />
-            <input
+              style={{ position: 'absolute' }} />
+            <input className={__si.s1xgqdW}
               type="email"
               aria-label={t.placeholder}
               required
               value={email}
               onChange={e => { setEmail(e.target.value); if (status === 'error') setStatus('idle') }}
               placeholder={t.placeholder}
-              style={{ flex: '1 1 200px', padding: '13px 16px', borderRadius: '8px', border: status === 'error' ? '1px solid #ef4444' : '1px solid #3a332a', background: 'rgba(255,255,255,0.04)', color: '#fff', fontSize: '14px', fontFamily: 'var(--font-body)', outline: 'none' }}
+              style={{ borderRadius: '8px', border: status === 'error' ? '1px solid #ef4444' : '1px solid #3a332a' }}
             />
-            <button type="submit" disabled={status === 'sending'} style={{ padding: '13px 22px', borderRadius: '8px', background: 'var(--orange)', color: '#fff', border: 'none', fontWeight: 700, fontSize: '14px', fontFamily: 'var(--font-body)', cursor: 'pointer', whiteSpace: 'nowrap', opacity: status === 'sending' ? 0.7 : 1 }}>
+            <button className={__si.sZVMGKs} type="submit" disabled={status === 'sending'} style={{ opacity: status === 'sending' ? 0.7 : 1 }}>
               {status === 'sending' ? t.sending : t.btn}
             </button>
           </form>
         )}
-        {status === 'error' && <p style={{ color: '#f87171', fontSize: '12px', marginTop: '8px' }}>{t.error}</p>}
+        {status === 'error' && <p className={__si.sq5a7ZF}>{t.error}</p>}
         {status === 'failed' && (
-          <p style={{ color: '#fbbf24', fontSize: '13px', marginTop: '10px' }}>
+          <p className={__si.sfR8IEx}>
             {t.failed}{' '}
-            <a href={PDF_URL} download style={{ color: 'var(--orange)', fontWeight: 700 }}>{t.download}</a>
+            <a className={__si.ssf8IK3} href={PDF_URL} download>{t.download}</a>
           </p>
         )}
         {status !== 'done' && (
-          <p style={{ fontSize: '11px', color: '#6b6459', marginTop: '10px' }}>
+          <p className={__si.smvEDx3}>
             {t.note}{' '}
-            <Link href={t.privacyHref} style={{ color: '#8a8278', textDecoration: 'underline' }}>{t.privacy}</Link>
+            <Link className={__si.s9psWiE} href={t.privacyHref}>{t.privacy}</Link>
           </p>
         )}
       </div>

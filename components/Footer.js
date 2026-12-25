@@ -1,3 +1,4 @@
+import __si from '../styles/si/components/Footer.module.css'
 import Link from 'next/link'
 import BrandMark, { BRANDS } from './BrandMark'
 import { useRouter } from 'next/router'
@@ -70,16 +71,16 @@ export default function Footer() {
   const year = new Date().getFullYear()
 
   return (
-    <footer style={{ background: '#0f0f0f', color: '#fff', overflowX: 'hidden' }}>
+    <footer className={__si.s6Ma1rp}>
 
       {/* ── AI & Veri Araçları Şeridi ──
            Eskiden her araç iki satırlık (isim + açıklama) bir kutuydu;
            footer'da bu kadar detay gereksiz yer kaplıyor ve mobilde
            dokuz kutu alt alta uzuyordu. Artık tek satırlık kompakt bir
            şerit: simge + isim, açıklama yok. */}
-      <div style={{ borderBottom: '1px solid #1f1f1f', padding: '22px 24px' }}>
-        <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', display: 'flex', alignItems: 'center', gap: '20px', flexWrap: 'wrap', justifyContent: 'center' }}>
-          <p style={{ fontSize: '10px', color: '#3d3d3d', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', margin: 0, whiteSpace: 'nowrap' }}>
+      <div className={__si.sVGmrdi}>
+        <div className={__si.s1qtBYI}>
+          <p className={__si.spwbbuU}>
             {isEn ? 'AI SEARCH & DATA TOOLS' : 'AI ARAMA & VERİ ARAÇLARI'}
           </p>
           <div className="footer-marka-serit">
@@ -94,26 +95,24 @@ export default function Footer() {
       </div>
 
       {/* Main Footer */}
-      <div style={{ padding: '48px 24px 32px', maxWidth: 'var(--max-w)', margin: '0 auto' }}>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: '32px 24px', marginBottom: '40px' }}>
+      <div className={__si.sazPPkg}>
+        <div className={__si.sxWStPP} style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))' }}>
 
           {/* Brand */}
-          <div style={{ gridColumn: 'span 1' }}>
-            <div style={{ fontFamily: 'var(--font-display)', fontSize: '18px', fontWeight: 800, color: '#fff', marginBottom: '12px', letterSpacing: '-0.5px' }}>
-              Fatih Emin<br /><span style={{ color: 'var(--orange)' }}>Çakıroğlu</span>
+          <div className={__si.sxHL6Vy}>
+            <div className={__si.sBrP4u9}>
+              Fatih Emin<br /><span className={__si.s4TW1EX}>Çakıroğlu</span>
             </div>
-            <p style={{ fontSize: '13px', color: '#555', lineHeight: 1.7, marginBottom: '16px' }}>
+            <p className={__si.sSOmm8B}>
               {isEn ? 'SEO & GEO Consultant. Helping businesses grow organically in search and AI systems.' : 'SEO & GEO Danışmanı. İşletmelerin arama ve AI sistemlerinde organik büyümesine yardım ediyorum.'}
             </p>
-            <div style={{ display: 'flex', gap: '8px' }}>
-              <a href="https://www.linkedin.com/in/fatihemincakiroglu/" target="_blank" rel="noreferrer"
-                style={{ width: '34px', height: '34px', borderRadius: '8px', background: '#1a1a1a', border: '1px solid #2a2a2a', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '14px', transition: 'border-color 0.2s' }}
+            <div className={__si.sube1N6}>
+              <a className={__si.s4pF4VM} href="https://www.linkedin.com/in/fatihemincakiroglu/" target="_blank" rel="noreferrer"
                 onMouseEnter={e => e.currentTarget.style.borderColor = '#0077b5'}
                 onMouseLeave={e => e.currentTarget.style.borderColor = '#2a2a2a'}>
                 in
               </a>
-              <a href="https://twitter.com/" target="_blank" rel="noreferrer"
-                style={{ width: '34px', height: '34px', borderRadius: '8px', background: '#1a1a1a', border: '1px solid #2a2a2a', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '14px', transition: 'border-color 0.2s' }}
+              <a className={__si.s4pF4VM} href="https://twitter.com/" target="_blank" rel="noreferrer"
                 onMouseEnter={e => e.currentTarget.style.borderColor = '#1da1f2'}
                 onMouseLeave={e => e.currentTarget.style.borderColor = '#2a2a2a'}>
                 𝕏
@@ -124,11 +123,11 @@ export default function Footer() {
           {/* Link columns */}
           {Object.values(links).map((col, ci) => (
             <div key={ci}>
-              <h3 style={{ fontSize: '11px', fontWeight: 800, color: '#444', letterSpacing: '2px', textTransform: 'uppercase', marginBottom: '14px' }}>{col.baslik}</h3>
-              <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '8px' }}>
+              <h3 className={__si.sRoED1k}>{col.baslik}</h3>
+              <ul className={__si.snHgw5w}>
                 {col.items.map((item, ii) => (
                   <li key={ii}>
-                    <Link href={item.href} style={{ fontSize: '14px', color: '#666', transition: 'color 0.15s' }}
+                    <Link className={__si.sCAbM9z} href={item.href}
                       onMouseEnter={e => e.currentTarget.style.color = '#fff'}
                       onMouseLeave={e => e.currentTarget.style.color = '#666'}>
                       {item.label}
@@ -141,14 +140,13 @@ export default function Footer() {
 
           {/* Newsletter / CTA */}
           <div>
-            <h3 style={{ fontSize: '11px', fontWeight: 800, color: '#444', letterSpacing: '2px', textTransform: 'uppercase', marginBottom: '14px' }}>
+            <h3 className={__si.sRoED1k}>
               {isEn ? 'FREE AUDIT' : 'ÜCRETSİZ ANALİZ'}
             </h3>
-            <p style={{ fontSize: '13px', color: '#555', lineHeight: 1.6, marginBottom: '14px' }}>
+            <p className={__si.sCmxTgO}>
               {isEn ? 'Get a free SEO & GEO audit for your site. No commitment.' : 'Siteniz için ücretsiz SEO & GEO analizi alın. Yükümlülük yok.'}
             </p>
-            <Link href={isEn ? '/en/contact' : '/iletisim'}
-              style={{ display: 'inline-block', padding: '11px 20px', background: 'var(--orange)', color: '#fff', borderRadius: '8px', fontWeight: 700, fontSize: '13px', fontFamily: 'var(--font-body)', transition: 'opacity 0.15s' }}
+            <Link className={__si.sXCQLqF} href={isEn ? '/en/contact' : '/iletisim'}
               onMouseEnter={e => e.currentTarget.style.opacity = '0.85'}
               onMouseLeave={e => e.currentTarget.style.opacity = '1'}>
               {isEn ? 'Get Free Audit →' : 'Analiz Al →'}
@@ -157,27 +155,27 @@ export default function Footer() {
         </div>
 
         {/* Bottom bar */}
-        <div style={{ borderTop: '1px solid #1a1a1a', paddingTop: '20px', display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: '12px' }}>
-          <div style={{ fontSize: '13px', color: '#444', display: 'flex', alignItems: 'center', gap: '10px', flexWrap: 'wrap' }}>
+        <div className={__si.s57BcIV}>
+          <div className={__si.sasCEEx}>
             <span>© {year} Fatih Emin Çakıroğlu</span>
-            <span style={{ color: '#2a2a2a' }}>•</span>
-            <span style={{ display: 'inline-flex', alignItems: 'center', gap: '5px' }}>
-              <span style={{ width: '6px', height: '6px', borderRadius: '50%', background: '#4ade80', display: 'inline-block', flexShrink: 0 }} />
+            <span className={__si.sJeu2UE}>•</span>
+            <span className={__si.skx27P8}>
+              <span className={__si.sigREo8} />
               {isEn ? `Last updated: ${LAST_UPDATED.en}` : `Son güncelleme: ${LAST_UPDATED.tr}`}
             </span>
           </div>
-          <div style={{ display: 'flex', gap: '16px', flexWrap: 'wrap' }}>
-            <Link href={isEn ? '/en/privacy' : '/gizlilik'} style={{ fontSize: '12px', color: '#444', transition: 'color 0.15s' }}
+          <div className={__si.sSmYr8Q}>
+            <Link className={__si.sUeqmTy} href={isEn ? '/en/privacy' : '/gizlilik'}
               onMouseEnter={e => e.currentTarget.style.color = '#fff'}
               onMouseLeave={e => e.currentTarget.style.color = '#444'}>
               {isEn ? 'Privacy Policy' : 'Gizlilik Politikası'}
             </Link>
-            <Link href={isEn ? '/en/terms' : '/kullanim-kosullari'} style={{ fontSize: '12px', color: '#444', transition: 'color 0.15s' }}
+            <Link className={__si.sUeqmTy} href={isEn ? '/en/terms' : '/kullanim-kosullari'}
               onMouseEnter={e => e.currentTarget.style.color = '#fff'}
               onMouseLeave={e => e.currentTarget.style.color = '#444'}>
               {isEn ? 'Terms of Service' : 'Kullanım Koşulları'}
             </Link>
-            <Link href="/sitemap.xml" style={{ fontSize: '12px', color: '#444', transition: 'color 0.15s' }}
+            <Link className={__si.sUeqmTy} href="/sitemap.xml"
               onMouseEnter={e => e.currentTarget.style.color = '#fff'}
               onMouseLeave={e => e.currentTarget.style.color = '#444'}>
               Sitemap

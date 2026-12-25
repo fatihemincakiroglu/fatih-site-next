@@ -1,3 +1,4 @@
+import __si from '../styles/si/pages/araclar.module.css'
 import Link from 'next/link';
 import { useRouter } from 'next/router';
 import Head from 'next/head';
@@ -59,55 +60,54 @@ function MetaChecker({ isEn }) {
   };
 
   return (
-    <div ref={kutuRef} style={{ scrollMarginTop: 'calc(var(--nav-h) + 16px)' }}>
-      <div style={{ display: 'flex', gap: '8px', marginBottom: '8px' }}>
-        <input type="text" aria-label={isEn ? 'Website address' : 'Site adresi'} placeholder={isEn ? 'example.com' : 'ornek.com'} value={url} onChange={e => setUrl(e.target.value)}
-          onKeyDown={e => e.key === 'Enter' && analiz()}
-          style={{ flex: 1, minWidth: 0, padding: '12px 16px', borderRadius: '8px', border: '1px solid #eee', fontSize: '14px', fontFamily: 'var(--font-body)', outline: 'none' }} />
-        <button onClick={() => analiz()} disabled={yukleniyor} style={{ padding: '12px 24px', borderRadius: '8px', background: 'var(--orange)', color: '#fff', border: 'none', fontWeight: 700, cursor: 'pointer', fontSize: '14px', fontFamily: 'var(--font-body)', opacity: yukleniyor ? 0.7 : 1 }}>
+    <div className={__si.sj7AdUX} ref={kutuRef}>
+      <div className={__si.sQIk8vR}>
+        <input className={__si.sHfQ0If} type="text" aria-label={isEn ? 'Website address' : 'Site adresi'} placeholder={isEn ? 'example.com' : 'ornek.com'} value={url} onChange={e => setUrl(e.target.value)}
+          onKeyDown={e => e.key === 'Enter' && analiz()} />
+        <button className={__si.snNqfrm} onClick={() => analiz()} disabled={yukleniyor} style={{ opacity: yukleniyor ? 0.7 : 1 }}>
           {yukleniyor ? (isEn ? 'Analyzing...' : 'Analiz ediliyor...') : (isEn ? 'Analyze' : 'Analiz Et')}
         </button>
       </div>
-      <p style={{ fontSize: '12px', color: '#aaa', marginBottom: '20px' }}>
+      <p className={__si.s2ZRdHw}>
         {isEn ? 'This tool fetches the page you enter server-side in real time and checks core on-page SEO signals; it is not a simulation.' : 'Bu araç girdiğiniz sayfayı gerçek zamanlı olarak sunucu tarafında çeker ve temel on-page SEO sinyallerini kontrol eder, simülasyon değildir.'}
       </p>
 
       {hata && (
-        <div style={{ padding: '14px 16px', background: '#fee2e2', border: '1px solid #fecaca', borderRadius: '10px', color: '#991b1b', fontSize: '14px', marginBottom: '16px' }}>
+        <div className={__si.syQHcTD}>
           ⚠ {hata}
         </div>
       )}
 
       {sonuc && (
-        <div style={{ background: '#f8f7f5', borderRadius: '12px', padding: '24px', border: '1px solid #eee' }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '16px', marginBottom: '20px', paddingBottom: '20px', borderBottom: '1px solid #eee' }}>
-            <div style={{ width: '72px', height: '72px', borderRadius: '50%', background: '#fff', border: `4px solid ${sonuc.score >= 70 ? '#15803d' : sonuc.score >= 40 ? '#d97706' : '#dc2626'}`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'var(--font-display)', fontSize: '22px', fontWeight: 800, color: sonuc.score >= 70 ? '#15803d' : sonuc.score >= 40 ? '#d97706' : '#dc2626', flexShrink: 0 }}>
+        <div className={__si.sdcRufz}>
+          <div className={__si.sl3hRt4}>
+            <div className={__si.slqOxJv} style={{ borderRadius: '50%', border: `4px solid ${sonuc.score >= 70 ? '#15803d' : sonuc.score >= 40 ? '#d97706' : '#dc2626'}`, color: sonuc.score >= 70 ? '#15803d' : sonuc.score >= 40 ? '#d97706' : '#dc2626' }}>
               {sonuc.score}
             </div>
             <div>
-              <div style={{ fontSize: '13px', color: '#999', wordBreak: 'break-all' }}>{sonuc.url}</div>
-              <div style={{ fontSize: '15px', fontWeight: 700, color: '#111' }}>{isEn ? `Overall SEO Score: ${sonuc.score}/100` : `Genel SEO Skoru: ${sonuc.score}/100`}</div>
+              <div className={__si.suJxJ3K}>{sonuc.url}</div>
+              <div className={__si.sqlbxZF}>{isEn ? `Overall SEO Score: ${sonuc.score}/100` : `Genel SEO Skoru: ${sonuc.score}/100`}</div>
             </div>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '12px' }}>
+          <div className={__si.szmix9B} style={{ display: 'grid', gridTemplateColumns: '1fr 1fr' }}>
             {Object.entries(sonuc.checks).map(([key, item]) => (
-              <div key={key} style={{ background: '#fff', borderRadius: '8px', padding: '14px 16px', border: '1px solid #eee' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '6px' }}>
-                  <span style={{ fontSize: '12px', color: '#999', fontWeight: 600 }}>{CHECK_LABELS[key] || key}</span>
-                  <span style={{ padding: '2px 8px', borderRadius: '4px', background: skorBg(item.ok), color: skorRenk(item.ok), fontSize: '11px', fontWeight: 700 }}>{skorEtiket(item.ok)}</span>
+              <div className={__si.sse01mk} key={key}>
+                <div className={__si.s4irMTz}>
+                  <span className={__si.swPW9Uj}>{CHECK_LABELS[key] || key}</span>
+                  <span className={__si.siSyJsx} style={{ background: skorBg(item.ok), color: skorRenk(item.ok) }}>{skorEtiket(item.ok)}</span>
                 </div>
-                <div style={{ fontSize: '13px', fontWeight: 700, color: '#111', marginBottom: '2px' }}>{item.label}</div>
-                <div style={{ fontSize: '11px', color: '#aaa', lineHeight: 1.4 }}>{item.detail}</div>
+                <div className={__si.sYGxwXY}>{item.label}</div>
+                <div className={__si.sNpdbmO}>{item.detail}</div>
               </div>
             ))}
           </div>
 
-          <div style={{ padding: '12px 16px', background: 'rgba(232,86,10,0.06)', borderRadius: '8px', border: '1px solid rgba(232,86,10,0.15)', fontSize: '13px', color: '#555', marginTop: '16px' }}>
-            💡 <strong style={{ color: '#111' }}>{isEn ? 'Tip:' : 'Öneri:'}</strong> {isEn ? (
-              <>This is a quick preliminary analysis. For a comprehensive technical SEO audit, get a <Link href="/en/book-a-call" style={{ color: 'var(--orange)', fontWeight: 600 }}>free consultation</Link>.</>
+          <div className={__si.sYxqDqn}>
+            💡 <strong className={__si.sxrjmQ0}>{isEn ? 'Tip:' : 'Öneri:'}</strong> {isEn ? (
+              <>This is a quick preliminary analysis. For a comprehensive technical SEO audit, get a <Link className={__si.sBf1nl6} href="/en/book-a-call">free consultation</Link>.</>
             ) : (
-              <>Bu, hızlı bir ön analizdir. Kapsamlı bir teknik SEO denetimi için <Link href="/randevu" style={{ color: 'var(--orange)', fontWeight: 600 }}>ücretsiz danışma</Link> alın.</>
+              <>Bu, hızlı bir ön analizdir. Kapsamlı bir teknik SEO denetimi için <Link className={__si.sBf1nl6} href="/randevu">ücretsiz danışma</Link> alın.</>
             )}
           </div>
         </div>
@@ -152,29 +152,28 @@ function KeywordAnaliz({ isEn }) {
 
   return (
     <div>
-      <div style={{ display: 'flex', gap: '8px', marginBottom: '20px' }}>
-        <input type="text" placeholder={isEn ? 'SEO consulting...' : 'SEO danışmanlığı...'} value={kelime} onChange={e => setKelime(e.target.value)}
-          onKeyDown={e => e.key === 'Enter' && ara()}
-          style={{ flex: 1, padding: '12px 16px', borderRadius: '8px', border: '1px solid #eee', fontSize: '14px', fontFamily: 'var(--font-body)', outline: 'none' }} />
-        <button onClick={ara} style={{ padding: '12px 24px', borderRadius: '8px', background: 'var(--orange)', color: '#fff', border: 'none', fontWeight: 700, cursor: 'pointer', fontSize: '14px', fontFamily: 'var(--font-body)' }}>{isEn ? 'Research' : 'Araştır'}</button>
+      <div className={__si.sgkoHmw}>
+        <input className={__si.s8ZbNkm} type="text" placeholder={isEn ? 'SEO consulting...' : 'SEO danışmanlığı...'} value={kelime} onChange={e => setKelime(e.target.value)}
+          onKeyDown={e => e.key === 'Enter' && ara()} />
+        <button className={__si.snNqfrm} onClick={ara}>{isEn ? 'Research' : 'Araştır'}</button>
       </div>
 
       {sonuclar && (
-        <div style={{ background: '#f8f7f5', borderRadius: '12px', overflow: 'hidden', border: '1px solid #eee' }}>
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 120px 100px 120px', padding: '12px 16px', borderBottom: '2px solid var(--orange)', background: '#fff' }}>
+        <div className={__si.smHdD6W}>
+          <div className={__si.sln4pEZ} style={{ display: 'grid', gridTemplateColumns: '1fr 120px 100px 120px' }}>
             {(isEn ? ['Keyword', 'Monthly Volume', 'Difficulty', 'Intent'] : ['Anahtar Kelime', 'Aylık Hacim', 'Zorluk', 'Niyet']).map((h, i) => (
-              <div key={i} style={{ fontSize: '11px', fontWeight: 700, color: '#aaa', textTransform: 'uppercase', letterSpacing: '1px' }}>{h}</div>
+              <div className={__si.sjn7DxF} key={i}>{h}</div>
             ))}
           </div>
           {sonuclar.map((s, i) => (
-            <div key={i} style={{ display: 'grid', gridTemplateColumns: '1fr 120px 100px 120px', padding: '14px 16px', borderBottom: '1px solid #f0f0f0', background: i % 2 === 0 ? '#fff' : '#fafafa', alignItems: 'center' }}>
-              <div style={{ fontSize: '14px', fontWeight: 500, color: '#111' }}>{s.kelime}</div>
-              <div style={{ fontSize: '14px', color: '#555', fontWeight: 600 }}>{s.hacim.toLocaleString()}</div>
-              <div style={{ display: 'inline-block', padding: '3px 8px', borderRadius: '4px', background: zorBg(s.zorluk), color: zorRenk(s.zorluk), fontSize: '12px', fontWeight: 700 }}>{s.zorluk}/100</div>
-              <div style={{ fontSize: '13px', color: '#777' }}>{s.niyet}</div>
+            <div className={__si.shwenD1} key={i} style={{ display: 'grid', gridTemplateColumns: '1fr 120px 100px 120px', background: i % 2 === 0 ? '#fff' : '#fafafa' }}>
+              <div className={__si.sGjkwLA}>{s.kelime}</div>
+              <div className={__si.sxP9wx8}>{s.hacim.toLocaleString()}</div>
+              <div className={__si.sAO9y2o} style={{ background: zorBg(s.zorluk), color: zorRenk(s.zorluk) }}>{s.zorluk}/100</div>
+              <div className={__si.seXsDz4}>{s.niyet}</div>
             </div>
           ))}
-          <div style={{ padding: '12px 16px', fontSize: '12px', color: '#aaa', background: '#fff' }}>{isEn ? '* Estimated data. Use Ahrefs or SEMrush for real data.' : '* Tahmini veriler. Gerçek veriler için Ahrefs veya SEMrush kullanın.'}</div>
+          <div className={__si.sM1Cozb}>{isEn ? '* Estimated data. Use Ahrefs or SEMrush for real data.' : '* Tahmini veriler. Gerçek veriler için Ahrefs veya SEMrush kullanın.'}</div>
         </div>
       )}
     </div>
@@ -250,52 +249,51 @@ function SkorHesap({ isEn }) {
   ];
 
   return (
-    <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '24px' }}>
+    <div className={__si.sw450ii} style={{ display: 'grid', gridTemplateColumns: '1fr 1fr' }}>
       <div>
-        <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
+        <div className={__si.spK6kjG}>
           {fields.map(f => (
             <div key={f.id}>
-              <label style={{ display: 'block', fontSize: '13px', fontWeight: 600, color: '#555', marginBottom: '6px' }}>{f.label}</label>
-              <input type={f.type || 'text'} placeholder={f.placeholder} value={form[f.id]} onChange={e => setForm({ ...form, [f.id]: e.target.value })}
-                style={{ width: '100%', padding: '10px 14px', borderRadius: '8px', border: '1px solid #eee', fontSize: '14px', fontFamily: 'var(--font-body)', outline: 'none' }} />
+              <label className={__si.sThKOV3}>{f.label}</label>
+              <input className={__si.sS929XC} type={f.type || 'text'} placeholder={f.placeholder} value={form[f.id]} onChange={e => setForm({ ...form, [f.id]: e.target.value })} />
             </div>
           ))}
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+          <div className={__si.syo365Y}>
             <input type="checkbox" id="https" checked={form.https} onChange={e => setForm({ ...form, https: e.target.checked })} />
-            <label htmlFor="https" style={{ fontSize: '14px', color: '#555', cursor: 'pointer' }}>{isEn ? 'I use HTTPS' : 'HTTPS kullanıyorum'}</label>
+            <label className={__si.sBWYBuO} htmlFor="https">{isEn ? 'I use HTTPS' : 'HTTPS kullanıyorum'}</label>
           </div>
-          <button onClick={hesapla} style={{ padding: '12px', borderRadius: '8px', background: 'var(--orange)', color: '#fff', border: 'none', fontWeight: 700, cursor: 'pointer', fontSize: '14px', fontFamily: 'var(--font-body)' }}>{isEn ? 'Calculate Score' : 'Skoru Hesapla'}</button>
+          <button className={__si.srsrkRx} onClick={hesapla}>{isEn ? 'Calculate Score' : 'Skoru Hesapla'}</button>
         </div>
       </div>
 
       <div>
         {skor ? (
           <div>
-            <div style={{ textAlign: 'center', padding: '24px', background: '#fff', borderRadius: '12px', border: '1px solid #eee', marginBottom: '16px' }}>
-              <div style={{ fontSize: '64px', fontWeight: 800, color: skor.puan >= 80 ? '#15803d' : skor.puan >= 50 ? '#d97706' : '#dc2626', fontFamily: 'var(--font-display)', lineHeight: 1 }}>{skor.puan}</div>
-              <div style={{ fontSize: '14px', color: '#aaa', marginTop: '4px' }}>{isEn ? '/ 100 SEO Score' : '/ 100 SEO Skoru'}</div>
-              <div style={{ marginTop: '12px', fontSize: '14px', fontWeight: 600, color: skor.puan >= 80 ? '#15803d' : skor.puan >= 50 ? '#d97706' : '#dc2626' }}>
+            <div className={__si.sh2vAPK}>
+              <div className={__si.syYr5eg} style={{ color: skor.puan >= 80 ? '#15803d' : skor.puan >= 50 ? '#d97706' : '#dc2626' }}>{skor.puan}</div>
+              <div className={__si.sxkEwxG}>{isEn ? '/ 100 SEO Score' : '/ 100 SEO Skoru'}</div>
+              <div className={__si.s8X1rhb} style={{ color: skor.puan >= 80 ? '#15803d' : skor.puan >= 50 ? '#d97706' : '#dc2626' }}>
                 {isEn
                   ? (skor.puan >= 80 ? 'Good' : skor.puan >= 50 ? 'Needs Improvement' : 'Critical Issues')
                   : (skor.puan >= 80 ? 'İyi' : skor.puan >= 50 ? 'Geliştirme Gerekli' : 'Kritik Sorunlar Var')}
               </div>
             </div>
             {skor.detaylar.map((d, i) => (
-              <div key={i} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '12px 16px', background: '#fff', borderRadius: '8px', marginBottom: '8px', border: '1px solid #eee' }}>
+              <div className={__si.sjxuz9g} key={i}>
                 <div>
-                  <div style={{ fontSize: '13px', fontWeight: 600, color: '#111' }}>{d.konu}</div>
-                  <div style={{ fontSize: '12px', color: '#aaa' }}>{d.not}</div>
+                  <div className={__si.sldIAKx}>{d.konu}</div>
+                  <div className={__si.svMI5sx}>{d.not}</div>
                 </div>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                  <span style={{ padding: '3px 8px', borderRadius: '4px', background: durumBg(d.durum), color: durumRenk(d.durum), fontSize: '12px', fontWeight: 700 }}>{d.puan}/{d.max}</span>
+                <div className={__si.syo365Y}>
+                  <span className={__si.syFGH2x} style={{ background: durumBg(d.durum), color: durumRenk(d.durum) }}>{d.puan}/{d.max}</span>
                 </div>
               </div>
             ))}
           </div>
         ) : (
-          <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', height: '100%', color: '#ccc', textAlign: 'center', padding: '40px' }}>
-            <div style={{ fontSize: '48px', marginBottom: '12px' }}>📊</div>
-            <div style={{ fontSize: '14px' }}>{isEn ? 'Fill in the form and click "Calculate Score"' : 'Formu doldurup "Skoru Hesapla" butonuna tıklayın'}</div>
+          <div className={__si.sgX5Zcy}>
+            <div className={__si.s0RtMrn}>📊</div>
+            <div className={__si.sBYVOUV}>{isEn ? 'Fill in the form and click "Calculate Score"' : 'Formu doldurup "Skoru Hesapla" butonuna tıklayın'}</div>
           </div>
         )}
       </div>
@@ -311,32 +309,32 @@ function MetaUzunlukHesap({ isEn }) {
   const bRenk = baslik.length > maxBaslik ? '#dc2626' : baslik.length >= 40 ? '#15803d' : '#d97706';
   const mRenk = meta.length > maxMeta ? '#dc2626' : meta.length >= 120 ? '#15803d' : '#d97706';
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
+    <div className={__si.sN8Zyj1}>
       <div>
-        <label style={{ fontSize: '13px', fontWeight: 600, color: '#555', display: 'block', marginBottom: '8px' }}>
-          Title Tag <span style={{ color: bRenk, fontWeight: 700 }}>{baslik.length}/{maxBaslik}</span>
+        <label className={__si.szKR0p0}>
+          Title Tag <span className={__si.sXbddTU} style={{ color: bRenk }}>{baslik.length}/{maxBaslik}</span>
         </label>
-        <input value={baslik} onChange={e => setBaslik(e.target.value)} placeholder={isEn ? 'Enter your page title...' : 'Sayfa başlığınızı girin...'}
-          style={{ width: '100%', padding: '12px', borderRadius: '8px', border: `2px solid ${bRenk}`, fontSize: '14px', fontFamily: 'var(--font-body)', outline: 'none' }} />
-        <div style={{ height: '6px', background: '#eee', borderRadius: '3px', marginTop: '8px', overflow: 'hidden' }}>
-          <div style={{ height: '100%', width: `${Math.min(100, (baslik.length / maxBaslik) * 100)}%`, background: bRenk, borderRadius: '3px', transition: 'all 0.2s' }} />
+        <input className={__si.segupsn} value={baslik} onChange={e => setBaslik(e.target.value)} placeholder={isEn ? 'Enter your page title...' : 'Sayfa başlığınızı girin...'}
+          style={{ borderRadius: '8px', border: `2px solid ${bRenk}` }} />
+        <div className={__si.sWETNKU}>
+          <div className={__si.sxlKbS8} style={{ width: `${Math.min(100, (baslik.length / maxBaslik) * 100)}%`, background: bRenk }} />
         </div>
-        {baslik && <div style={{ marginTop: '12px', padding: '12px', background: '#f8f7f5', borderRadius: '8px', border: '1px solid #eee' }}>
-          <div style={{ fontSize: '12px', color: '#aaa', marginBottom: '6px', fontWeight: 600 }}>{isEn ? 'SERP PREVIEW' : 'SERP ÖNİZLEME'}</div>
-          <div style={{ fontSize: '16px', color: '#1a0dab', fontWeight: 500, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{baslik.slice(0, maxBaslik)}{baslik.length > maxBaslik ? '...' : ''}</div>
+        {baslik && <div className={__si.s4x2raq}>
+          <div className={__si.sxchiOk}>{isEn ? 'SERP PREVIEW' : 'SERP ÖNİZLEME'}</div>
+          <div className={__si.sLf36Ds}>{baslik.slice(0, maxBaslik)}{baslik.length > maxBaslik ? '...' : ''}</div>
         </div>}
       </div>
       <div>
-        <label style={{ fontSize: '13px', fontWeight: 600, color: '#555', display: 'block', marginBottom: '8px' }}>
-          Meta Description <span style={{ color: mRenk, fontWeight: 700 }}>{meta.length}/{maxMeta}</span>
+        <label className={__si.szKR0p0}>
+          Meta Description <span className={__si.sXbddTU} style={{ color: mRenk }}>{meta.length}/{maxMeta}</span>
         </label>
-        <textarea value={meta} onChange={e => setMeta(e.target.value)} placeholder={isEn ? 'Enter your meta description...' : 'Meta açıklamanızı girin...'} rows={3}
-          style={{ width: '100%', padding: '12px', borderRadius: '8px', border: `2px solid ${mRenk}`, fontSize: '14px', fontFamily: 'var(--font-body)', outline: 'none', resize: 'vertical' }} />
-        <div style={{ height: '6px', background: '#eee', borderRadius: '3px', marginTop: '8px', overflow: 'hidden' }}>
-          <div style={{ height: '100%', width: `${Math.min(100, (meta.length / maxMeta) * 100)}%`, background: mRenk, borderRadius: '3px', transition: 'all 0.2s' }} />
+        <textarea className={__si.sbpljuF} value={meta} onChange={e => setMeta(e.target.value)} placeholder={isEn ? 'Enter your meta description...' : 'Meta açıklamanızı girin...'} rows={3}
+          style={{ borderRadius: '8px', border: `2px solid ${mRenk}` }} />
+        <div className={__si.sWETNKU}>
+          <div className={__si.sxlKbS8} style={{ width: `${Math.min(100, (meta.length / maxMeta) * 100)}%`, background: mRenk }} />
         </div>
       </div>
-      <div style={{ padding: '14px', background: 'rgba(232,86,10,0.05)', borderRadius: '8px', border: '1px solid rgba(232,86,10,0.15)', fontSize: '13px', color: '#666', lineHeight: 1.6 }}>
+      <div className={__si.sPIdsAv}>
         💡 <strong>{isEn ? 'Ideal lengths:' : 'İdeal uzunluklar:'}</strong> {isEn ? 'Title: 40-60 characters · Meta: 120-160 characters' : 'Title: 40-60 karakter · Meta: 120-160 karakter'}
       </div>
     </div>
@@ -352,34 +350,32 @@ function RobotsTxtOlustur({ isEn }) {
     setRobots(`User-agent: *\nAllow: /\n${yasakliSatirlar}\n\nSitemap: ${sitemap}`);
   };
   return (
-    <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '24px' }}>
-      <div style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
+    <div className={__si.sw450ii} style={{ display: 'grid', gridTemplateColumns: '1fr 1fr' }}>
+      <div className={__si.sZL1i1A}>
         <div>
-          <label style={{ fontSize: '13px', fontWeight: 600, color: '#555', display: 'block', marginBottom: '6px' }}>{isEn ? 'Sitemap URL' : "Sitemap URL'si"}</label>
-          <input value={sitemap} onChange={e => setSitemap(e.target.value)}
-            style={{ width: '100%', padding: '10px 14px', borderRadius: '8px', border: '1px solid #eee', fontSize: '14px', fontFamily: 'var(--font-body)', outline: 'none' }} />
+          <label className={__si.s7ouV3Y}>{isEn ? 'Sitemap URL' : "Sitemap URL'si"}</label>
+          <input className={__si.sS929XC} value={sitemap} onChange={e => setSitemap(e.target.value)} />
         </div>
         <div>
-          <label style={{ fontSize: '13px', fontWeight: 600, color: '#555', display: 'block', marginBottom: '6px' }}>{isEn ? 'Disallowed Paths (one per line)' : 'Yasaklı Yollar (her satıra bir tane)'}</label>
-          <textarea value={yasakli} onChange={e => setYasakli(e.target.value)} rows={5}
-            style={{ width: '100%', padding: '10px 14px', borderRadius: '8px', border: '1px solid #eee', fontSize: '14px', fontFamily: 'var(--font-body)', outline: 'none', resize: 'vertical' }} />
+          <label className={__si.s7ouV3Y}>{isEn ? 'Disallowed Paths (one per line)' : 'Yasaklı Yollar (her satıra bir tane)'}</label>
+          <textarea className={__si.sHS7wsl} value={yasakli} onChange={e => setYasakli(e.target.value)} rows={5} />
         </div>
-        <button onClick={olustur} style={{ padding: '12px', borderRadius: '8px', background: 'var(--orange)', color: '#fff', border: 'none', fontWeight: 700, cursor: 'pointer', fontSize: '14px', fontFamily: 'var(--font-body)' }}>
+        <button className={__si.srsrkRx} onClick={olustur}>
           {isEn ? 'Generate Robots.txt' : 'Robots.txt Oluştur'}
         </button>
       </div>
       <div>
         {robots ? (
-          <div style={{ background: '#111', borderRadius: '12px', padding: '20px', height: '100%' }}>
-            <div style={{ fontSize: '11px', color: '#555', fontWeight: 700, letterSpacing: '1px', marginBottom: '12px' }}>robots.txt</div>
-            <pre style={{ color: '#e2e8f0', fontSize: '13px', lineHeight: 1.7, whiteSpace: 'pre-wrap', fontFamily: 'monospace', margin: 0 }}>{robots}</pre>
-            <button onClick={() => navigator.clipboard.writeText(robots)} style={{ marginTop: '14px', padding: '8px 16px', borderRadius: '6px', background: 'rgba(255,255,255,0.1)', color: '#fff', border: '1px solid rgba(255,255,255,0.2)', cursor: 'pointer', fontSize: '12px', fontFamily: 'var(--font-body)' }}>
+          <div className={__si.sESwZdU}>
+            <div className={__si.skgGgHb}>robots.txt</div>
+            <pre className={__si.sWONaBo}>{robots}</pre>
+            <button className={__si.s2JbL8F} onClick={() => navigator.clipboard.writeText(robots)}>
               {isEn ? 'Copy' : 'Kopyala'}
             </button>
           </div>
         ) : (
-          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', height: '100%', color: '#ccc', textAlign: 'center', padding: '40px' }}>
-            <div><div style={{ fontSize: '40px', marginBottom: '10px' }}>🤖</div><div style={{ fontSize: '14px' }}>{isEn ? 'Fill in the form to generate a robots.txt' : 'Robots.txt oluşturmak için formu doldurun'}</div></div>
+          <div className={__si.sdP7kRj}>
+            <div><div className={__si.sV38Na3}>🤖</div><div className={__si.sBYVOUV}>{isEn ? 'Fill in the form to generate a robots.txt' : 'Robots.txt oluşturmak için formu doldurun'}</div></div>
           </div>
         )}
       </div>
@@ -394,25 +390,24 @@ function SlugOlustur({ isEn }) {
     .replace(/[^a-z0-9\s-]/g,'').replace(/\s+/g,'-').replace(/-+/g,'-').replace(/^-|-$/g,'');
   const slug = slugify(metin);
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
+    <div className={__si.sidu2wp}>
       <div>
-        <label style={{ fontSize: '13px', fontWeight: 600, color: '#555', display: 'block', marginBottom: '8px' }}>{isEn ? 'Page Title or Text' : 'Sayfa Başlığı veya Metni'}</label>
-        <input value={metin} onChange={e => setMetin(e.target.value)} placeholder={isEn ? 'What is SEO Consulting and How Does It Work?' : 'SEO Danışmanlığı Nedir ve Nasıl Çalışır?'}
-          style={{ width: '100%', padding: '12px 16px', borderRadius: '8px', border: '1px solid #eee', fontSize: '14px', fontFamily: 'var(--font-body)', outline: 'none' }} />
+        <label className={__si.szKR0p0}>{isEn ? 'Page Title or Text' : 'Sayfa Başlığı veya Metni'}</label>
+        <input className={__si.sWqjIzt} value={metin} onChange={e => setMetin(e.target.value)} placeholder={isEn ? 'What is SEO Consulting and How Does It Work?' : 'SEO Danışmanlığı Nedir ve Nasıl Çalışır?'} />
       </div>
       {slug && (
-        <div style={{ background: '#f8f7f5', borderRadius: '12px', padding: '20px', border: '1px solid #eee' }}>
-          <div style={{ fontSize: '12px', color: '#aaa', fontWeight: 700, marginBottom: '10px', textTransform: 'uppercase', letterSpacing: '1px' }}>{isEn ? 'Generated Slug' : 'Oluşturulan Slug'}</div>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-            <code style={{ flex: 1, padding: '10px 14px', background: '#fff', borderRadius: '6px', border: '1px solid #eee', fontSize: '15px', color: 'var(--orange)', fontFamily: 'monospace' }}>{slug}</code>
-            <button onClick={() => navigator.clipboard.writeText(slug)} style={{ padding: '10px 16px', borderRadius: '6px', background: 'var(--orange)', color: '#fff', border: 'none', cursor: 'pointer', fontSize: '13px', fontFamily: 'var(--font-body)', fontWeight: 700, whiteSpace: 'nowrap' }}>{isEn ? 'Copy' : 'Kopyala'}</button>
+        <div className={__si.s1tEdJs}>
+          <div className={__si.sdHIaCJ}>{isEn ? 'Generated Slug' : 'Oluşturulan Slug'}</div>
+          <div className={__si.s8mXtN7}>
+            <code className={__si.sj6uaVO}>{slug}</code>
+            <button className={__si.sC67dYQ} onClick={() => navigator.clipboard.writeText(slug)}>{isEn ? 'Copy' : 'Kopyala'}</button>
           </div>
-          <div style={{ marginTop: '12px', fontSize: '13px', color: '#888' }}>
-            {isEn ? 'Example URL: ' : 'Örnek URL: '}<span style={{ color: '#555' }}>https://{isEn ? 'yoursite.com' : 'siteniz.com'}/<strong>{slug}</strong></span>
+          <div className={__si.s8w7xGu}>
+            {isEn ? 'Example URL: ' : 'Örnek URL: '}<span className={__si.sVra9rT}>https://{isEn ? 'yoursite.com' : 'siteniz.com'}/<strong>{slug}</strong></span>
           </div>
         </div>
       )}
-      <div style={{ padding: '14px', background: 'rgba(232,86,10,0.05)', borderRadius: '8px', border: '1px solid rgba(232,86,10,0.15)', fontSize: '13px', color: '#666', lineHeight: 1.6 }}>
+      <div className={__si.sPIdsAv}>
         💡 {isEn ? 'Special characters are automatically converted. Spaces are replaced with hyphens (-).' : 'Türkçe karakterler otomatik dönüştürülür. Boşluklar tire (-) ile değiştirilir.'}
       </div>
     </div>
@@ -433,18 +428,17 @@ function ReadabilityAnaliz({ isEn }) {
   };
   const sonuc = analiz();
   return (
-    <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '24px' }}>
+    <div className={__si.sw450ii} style={{ display: 'grid', gridTemplateColumns: '1fr 1fr' }}>
       <div>
-        <label style={{ fontSize: '13px', fontWeight: 600, color: '#555', display: 'block', marginBottom: '8px' }}>{isEn ? 'Paste Your Content' : 'İçeriğinizi Yapıştırın'}</label>
-        <textarea value={icerik} onChange={e => setIcerik(e.target.value)} rows={12} placeholder={isEn ? 'Paste the content you want to analyze here...' : 'Analiz etmek istediğiniz içeriği buraya yapıştırın...'}
-          style={{ width: '100%', padding: '12px', borderRadius: '8px', border: '1px solid #eee', fontSize: '14px', fontFamily: 'var(--font-body)', outline: 'none', resize: 'vertical' }} />
+        <label className={__si.szKR0p0}>{isEn ? 'Paste Your Content' : 'İçeriğinizi Yapıştırın'}</label>
+        <textarea className={__si.sSqcWw8} value={icerik} onChange={e => setIcerik(e.target.value)} rows={12} placeholder={isEn ? 'Paste the content you want to analyze here...' : 'Analiz etmek istediğiniz içeriği buraya yapıştırın...'} />
       </div>
       <div>
         {sonuc ? (
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
-            <div style={{ textAlign: 'center', padding: '20px', background: '#fff', borderRadius: '12px', border: '1px solid #eee' }}>
-              <div style={{ fontSize: '56px', fontWeight: 800, color: sonuc.skor >= 70 ? '#15803d' : sonuc.skor >= 40 ? '#d97706' : '#dc2626', fontFamily: 'var(--font-display)', lineHeight: 1 }}>{sonuc.skor}</div>
-              <div style={{ fontSize: '13px', color: '#aaa', marginTop: '4px' }}>{isEn ? 'Readability Score' : 'Okunabilirlik Skoru'}</div>
+          <div className={__si.spK6kjG}>
+            <div className={__si.sGFx3ei}>
+              <div className={__si.sR7dmIj} style={{ color: sonuc.skor >= 70 ? '#15803d' : sonuc.skor >= 40 ? '#d97706' : '#dc2626' }}>{sonuc.skor}</div>
+              <div className={__si.s8JDJE5}>{isEn ? 'Readability Score' : 'Okunabilirlik Skoru'}</div>
             </div>
             {(isEn ? [
               { etiket: 'Total Words', deger: sonuc.kelimeler.toLocaleString() },
@@ -457,15 +451,15 @@ function ReadabilityAnaliz({ isEn }) {
               { etiket: 'Ortalama Kelime/Cümle', deger: sonuc.ortKelime },
               { etiket: 'Tahmini Okuma Süresi', deger: `${sonuc.okumaSure} dk` },
             ]).map((item, i) => (
-              <div key={i} style={{ display: 'flex', justifyContent: 'space-between', padding: '12px 16px', background: '#fff', borderRadius: '8px', border: '1px solid #eee' }}>
-                <span style={{ fontSize: '13px', color: '#666' }}>{item.etiket}</span>
-                <span style={{ fontSize: '13px', fontWeight: 700, color: '#111' }}>{item.deger}</span>
+              <div className={__si.skJXh1u} key={i}>
+                <span className={__si.suGas8Y}>{item.etiket}</span>
+                <span className={__si.sPxCzi4}>{item.deger}</span>
               </div>
             ))}
           </div>
         ) : (
-          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', height: '100%', color: '#ccc', textAlign: 'center', padding: '40px' }}>
-            <div><div style={{ fontSize: '40px', marginBottom: '10px' }}>📝</div><div style={{ fontSize: '14px' }}>{isEn ? 'Paste your content on the left' : 'İçeriğinizi sol alana yapıştırın'}</div></div>
+          <div className={__si.sdP7kRj}>
+            <div><div className={__si.sV38Na3}>📝</div><div className={__si.sBYVOUV}>{isEn ? 'Paste your content on the left' : 'İçeriğinizi sol alana yapıştırın'}</div></div>
           </div>
         )}
       </div>
@@ -550,46 +544,46 @@ export default function Page(props) {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": t.breadcrumbHome, "item": "https://fatihemincakiroglu.com"}, {"@type": "ListItem", "position": 2, "name": t.breadcrumbSelf, "item": isEn ? "https://fatihemincakiroglu.com/en/tools" : "https://fatihemincakiroglu.com/araclar"}]}) }} />
       </Head>
 
-      <div style={{ paddingTop: 'var(--nav-h)', minHeight: '100vh', background: '#f8f7f5' }}>
+      <div className={__si.s6XCpt9}>
         {/* Breadcrumb */}
-        <div style={{ background: '#faf9f7', borderBottom: '1px solid #ede8e0', padding: '10px 32px' }}>
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', display: 'flex', alignItems: 'center', gap: '6px' }}>
-            <Link href={isEn ? '/en' : '/'} style={{ color: '#aaa', fontSize: '13px' }}>{t.breadcrumbHome}</Link>
-            <span style={{ color: '#ccc' }}>›</span>
-            <span style={{ color: '#555', fontSize: '13px' }}>{t.breadcrumbSelf}</span>
+        <div className={__si.swm5nIU}>
+          <div className={__si.s2Ax4pw}>
+            <Link className={__si.srq4xF1} href={isEn ? '/en' : '/'}>{t.breadcrumbHome}</Link>
+            <span className={__si.swK1RP6}>›</span>
+            <span className={__si.sFmQd1T}>{t.breadcrumbSelf}</span>
           </div>
         </div>
 
-        <div style={{ background: '#fff', borderBottom: '1px solid #eee', padding: '48px 32px 32px' }}>
-          <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto' }}>
-            <span style={{ fontSize: '11px', color: 'var(--orange)', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', display: 'block', marginBottom: '12px' }}>{t.eyebrow}</span>
-            <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(28px, 4vw, 44px)', fontWeight: 800, color: '#111', lineHeight: 1.15, marginBottom: '12px' }}>
-              {t.h1a} <span style={{ color: 'var(--orange)', fontStyle: 'italic' }}>{t.h1b}</span>
+        <div className={__si.s2p2fCK}>
+          <div className={__si.swj1Pn6}>
+            <span className={__si.s35CxhV}>{t.eyebrow}</span>
+            <h1 className={__si.snetDtY}>
+              {t.h1a} <span className={__si.sxZGVjx}>{t.h1b}</span>
             </h1>
-            <p style={{ color: '#777', fontSize: '15px' }}>{t.intro}</p>
+            <p className={__si.sh6XJZK}>{t.intro}</p>
           </div>
         </div>
 
-        <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', padding: '32px 32px 96px' }}>
+        <div className={__si.sI0e29P}>
           {/* Gruplara atlama menüsü */}
-          <nav aria-label={isEn ? 'Tool groups' : 'Araç grupları'} style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', marginBottom: '28px' }}>
+          <nav className={__si.svzbxx5} aria-label={isEn ? 'Tool groups' : 'Araç grupları'}>
             {[...ARAC_GRUPLARI.map(g => [g.id, isEn ? g.en : g.tr]), ['hizli-araclar', isEn ? 'Quick in-page tools' : 'Sayfa içi hızlı araçlar']].map(([id, ad]) => (
-              <a key={id} href={`#${id}`} style={{ fontSize: '13px', fontWeight: 600, color: '#333', background: '#fff', border: '1px solid #e7e2da', borderRadius: '999px', padding: '7px 14px', textDecoration: 'none' }}>{ad}</a>
+              <a className={__si.saieeZl} key={id} href={`#${id}`}>{ad}</a>
             ))}
           </nav>
 
           {/* Ayrı sayfalı araçlar, gruplu */}
           {ARAC_GRUPLARI.map(g => (
-            <section key={g.id} id={g.id} aria-labelledby={`${g.id}-baslik`} style={{ marginBottom: '32px', scrollMarginTop: 'calc(var(--nav-h) + 16px)' }}>
-              <h2 id={`${g.id}-baslik`} style={{ fontFamily: 'var(--font-display)', fontSize: '20px', fontWeight: 800, color: '#111', margin: '0 0 4px' }}>{isEn ? g.en : g.tr}</h2>
-              <p style={{ color: '#777', fontSize: '14px', margin: '0 0 14px' }}>{isEn ? g.aciklamaEn : g.aciklamaTr}</p>
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: '12px' }}>
+            <section className={__si.s2NvYzv} key={g.id} id={g.id} aria-labelledby={`${g.id}-baslik`}>
+              <h2 className={__si.spJ0pFS} id={`${g.id}-baslik`}>{isEn ? g.en : g.tr}</h2>
+              <p className={__si.syiG4v4}>{isEn ? g.aciklamaEn : g.aciklamaTr}</p>
+              <div className={__si.szmix9B} style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))' }}>
                 {g.araclar(isEn).map(a => (
-                  <Link key={a.href} href={a.href} style={{ display: 'flex', gap: '14px', alignItems: 'flex-start', padding: '18px 20px', borderRadius: '12px', background: '#111', color: '#fff', textDecoration: 'none' }}>
-                    <span aria-hidden="true" style={{ fontSize: '20px', fontWeight: 800, color: 'var(--orange)', minWidth: '34px' }}>{a.ikon}</span>
+                  <Link className={__si.sphKtSf} key={a.href} href={a.href}>
+                    <span className={__si.suDhyxF} aria-hidden="true">{a.ikon}</span>
                     <span>
-                      <span style={{ display: 'block', fontSize: '15px', fontWeight: 700, marginBottom: '4px' }}>{a.ad} →</span>
-                      <span style={{ display: 'block', fontSize: '13px', color: '#aaa', lineHeight: 1.5 }}>{a.aciklama}</span>
+                      <span className={__si.sMDNCba}>{a.ad} →</span>
+                      <span className={__si.slHmzVP}>{a.aciklama}</span>
                     </span>
                   </Link>
                 ))}
@@ -598,31 +592,26 @@ export default function Page(props) {
           ))}
 
           {/* Sayfa içi hızlı araçlar */}
-          <section id="hizli-araclar" aria-labelledby="hizli-araclar-baslik" style={{ scrollMarginTop: 'calc(var(--nav-h) + 16px)' }}>
-            <h2 id="hizli-araclar-baslik" style={{ fontFamily: 'var(--font-display)', fontSize: '20px', fontWeight: 800, color: '#111', margin: '0 0 4px' }}>{isEn ? 'Quick in-page tools' : 'Sayfa içi hızlı araçlar'}</h2>
-            <p style={{ color: '#777', fontSize: '14px', margin: '0 0 14px' }}>{isEn ? 'Small checks that run right on this page, from a live SEO audit and keyword ideas to title length, slugs, robots.txt and readability.' : 'Bu sayfada çalışan küçük kontroller; canlı SEO denetimi, anahtar kelime fikirleri, başlık uzunluğu, slug, robots.txt ve okunabilirlik.'}</p>
+          <section className={__si.sj7AdUX} id="hizli-araclar" aria-labelledby="hizli-araclar-baslik">
+            <h2 className={__si.spJ0pFS} id="hizli-araclar-baslik">{isEn ? 'Quick in-page tools' : 'Sayfa içi hızlı araçlar'}</h2>
+            <p className={__si.syiG4v4}>{isEn ? 'Small checks that run right on this page, from a live SEO audit and keyword ideas to title length, slugs, robots.txt and readability.' : 'Bu sayfada çalışan küçük kontroller; canlı SEO denetimi, anahtar kelime fikirleri, başlık uzunluğu, slug, robots.txt ve okunabilirlik.'}</p>
             {/* Araç seçici */}
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(220px, 1fr))', gap: '12px', marginBottom: '32px' }}>
+            <div className={__si.sMAZtNJ} style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(220px, 1fr))' }}>
               {ARACLAR.map(a => {
                 const l = isEn ? a.en : a.tr
                 return (
-                  <button key={a.id} onClick={() => setAktif(a.id)} style={{
-                    padding: '20px', borderRadius: '12px', border: aktif === a.id ? '2px solid var(--orange)' : '2px solid #eee',
-                    background: aktif === a.id ? 'rgba(232,86,10,0.04)' : '#fff',
-                    cursor: 'pointer', textAlign: 'left', fontFamily: 'var(--font-body)',
-                    transition: 'all 0.15s',
-                  }}>
-                    <div style={{ fontSize: '24px', marginBottom: '8px' }}>{a.ikon}</div>
-                    <div style={{ fontSize: '14px', fontWeight: 700, color: aktif === a.id ? 'var(--orange)' : '#111', marginBottom: '4px' }}>{l.isim}</div>
-                    <div style={{ fontSize: '12px', color: '#888', lineHeight: 1.5 }}>{l.aciklama}</div>
+                  <button className={__si.sqdkG6U} key={a.id} onClick={() => setAktif(a.id)} style={{ borderRadius: '12px', border: aktif === a.id ? '2px solid var(--orange)' : '2px solid #eee', background: aktif === a.id ? 'rgba(232,86,10,0.04)' : '#fff' }}>
+                    <div className={__si.skq0xEC}>{a.ikon}</div>
+                    <div className={__si.sUg9Byi} style={{ color: aktif === a.id ? 'var(--orange)' : '#111' }}>{l.isim}</div>
+                    <div className={__si.seaGCfD}>{l.aciklama}</div>
                   </button>
                 )
               })}
             </div>
 
             {/* Araç içeriği */}
-            <div style={{ background: '#fff', borderRadius: '16px', padding: '32px', border: '1px solid #eee' }}>
-              <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '20px', fontWeight: 800, color: '#111', marginBottom: '20px' }}>
+            <div className={__si.sfnGohL}>
+              <h3 className={__si.seuMcm1}>
                 {(isEn ? aktifArac?.en : aktifArac?.tr)?.isim}
               </h3>
               {AktifComponent && <AktifComponent isEn={isEn} />}

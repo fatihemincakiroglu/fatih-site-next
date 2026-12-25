@@ -1,3 +1,4 @@
+import __si from '../styles/si/pages/geo-rehberi.module.css'
 import Link from 'next/link';
 import IlgiliRehberler from '../components/IlgiliRehberler';
 import { useRouter } from 'next/router';
@@ -379,61 +380,61 @@ export default function Page(props) {
         }) }} />
       </Head>
 
-      <div style={{ paddingTop: 'var(--nav-h)', minHeight: '100vh', background: '#faf9f7' }}>
+      <div className={__si.sBFQdb7}>
         {/* Breadcrumb */}
-        <div style={{ background: '#faf9f7', borderBottom: '1px solid #ede8e0', padding: '10px 32px' }}>
-          <div style={{ maxWidth: '1100px', margin: '0 auto', display: 'flex', alignItems: 'center', gap: '6px' }}>
-            <Link href={isEn ? "/en" : "/"} style={{ color: '#aaa', fontSize: '13px' }}>{t.breadcrumb[0]}</Link>
-            <span style={{ color: '#ccc' }}>›</span>
-            <Link href={isEn ? '/en/resources' : '/kaynaklar'} style={{ color: '#aaa', fontSize: '13px' }}>{t.breadcrumb[1]}</Link>
-            <span style={{ color: '#ccc' }}>›</span>
-            <span style={{ color: '#555', fontSize: '13px' }}>{t.breadcrumb[2]}</span>
+        <div className={__si.swm5nIU}>
+          <div className={__si.sUa0Mdm}>
+            <Link className={__si.srq4xF1} href={isEn ? "/en" : "/"}>{t.breadcrumb[0]}</Link>
+            <span className={__si.swK1RP6}>›</span>
+            <Link className={__si.srq4xF1} href={isEn ? '/en/resources' : '/kaynaklar'}>{t.breadcrumb[1]}</Link>
+            <span className={__si.swK1RP6}>›</span>
+            <span className={__si.sFmQd1T}>{t.breadcrumb[2]}</span>
           </div>
         </div>
 
         {/* Hero */}
-        <div style={{ background: 'linear-gradient(135deg, #0f0c29 0%, #1a1045 100%)', borderBottom: '1px solid #1f2937', padding: '48px 32px' }}>
-          <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '16px' }}>
-              <span style={{ fontSize: '11px', fontWeight: 700, color: '#a5b4fc', padding: '3px 10px', border: '1px solid rgba(165,180,252,0.3)', borderRadius: '20px', letterSpacing: '1px' }}>{t.badge}</span>
-              <span style={{ fontSize: '12px', color: '#4b5563' }}>{isEn ? '8 sections · 2026 · ~45 min read' : '8 bölüm · 2026 · ~45 dk okuma'}</span>
+        <div className={__si.sU1mshh}>
+          <div className={__si.sxxZpJA}>
+            <div className={__si.sX7QzrI}>
+              <span className={__si.sx0xm12}>{t.badge}</span>
+              <span className={__si.sMXHy7x}>{isEn ? '8 sections · 2026 · ~45 min read' : '8 bölüm · 2026 · ~45 dk okuma'}</span>
             </div>
-            <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(22px, 3.2vw, 38px)', fontWeight: 800, color: '#fff', marginBottom: '8px', lineHeight: 1.2 }}>{t.h1}</h1>
-            <p style={{ fontSize: '14px', color: 'var(--orange)', fontStyle: 'italic', marginBottom: '12px' }}>{t.h1alt}</p>
-            <p style={{ color: '#6b7280', fontSize: '15px', lineHeight: 1.65, maxWidth: '680px', marginBottom: '20px' }}>{t.desc}</p>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+            <h1 className={__si.sU2d88z}>{t.h1}</h1>
+            <p className={__si.sYfrG1u}>{t.h1alt}</p>
+            <p className={__si.sCx7hFs}>{t.desc}</p>
+            <div className={__si.ssmTp0V}>
               <YazarFoto size={40} />
               <div>
-                <div style={{ fontSize: '14px', fontWeight: 700, color: '#e5e7eb' }}>Fatih Emin Çakıroğlu</div>
-                <div style={{ fontSize: '12px', color: '#6b7280' }}>{isEn ? 'SEO & GEO Expert · Istanbul' : 'SEO & GEO Uzmanı · İstanbul'}</div>
+                <div className={__si.sk92hcA}>Fatih Emin Çakıroğlu</div>
+                <div className={__si.sA33Aio}>{isEn ? 'SEO & GEO Expert · Istanbul' : 'SEO & GEO Uzmanı · İstanbul'}</div>
               </div>
             </div>
           </div>
         </div>
 
         {/* Content Grid */}
-        <div className="rehber-grid" style={{ maxWidth: '1100px', margin: '0 auto', padding: '32px 16px 96px', display: 'grid', gridTemplateColumns: '260px 1fr', gap: '32px', alignItems: 'start' }}>
+        <div className={`rehber-grid ${__si.sUsAS5t}`} style={{ display: 'grid', gridTemplateColumns: '260px 1fr' }}>
 
           {/* Sticky Sidebar */}
-          <div className="rehber-sidebar sticky-sidebar" style={{ position: 'sticky', top: 'calc(var(--nav-h) + 24px)', display: 'flex', flexDirection: 'column', gap: '16px', maxHeight: 'calc(100vh - var(--nav-h) - 48px)', overflowY: 'auto' }}>
-            <div className="toc-box" style={{ background: '#fff', borderRadius: '16px', padding: '20px', border: '1px solid #eee' }}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '16px' }}>
-                <span style={{ width: '12px', height: '12px', background: '#6366f1', borderRadius: '3px', display: 'inline-block' }}></span>
-                <span style={{ fontSize: '11px', color: '#111', fontWeight: 800, letterSpacing: '1.5px', textTransform: 'uppercase' }}>{t.toc}</span>
+          <div className={`rehber-sidebar sticky-sidebar ${__si.sxx80ow}`} style={{ position: 'sticky', top: 'calc(var(--nav-h) + 24px)' }}>
+            <div className={`toc-box ${__si.sdfw33U}`}>
+              <div className={__si.sibpD7l}>
+                <span className={__si.saB2oSh}></span>
+                <span className={__si.sS8aB6q}>{t.toc}</span>
               </div>
               {BOLUMLER.map((b, i) => (
-                <a key={i} href={`#${b.id}`} style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '8px 10px', borderRadius: '8px', marginBottom: '2px', textDecoration: 'none', background: aktifBolum === i ? 'rgba(99,102,241,0.08)' : 'transparent', transition: 'all 0.2s' }}>
-                  <span style={{ fontSize: '11px', fontWeight: 700, flexShrink: 0, color: aktifBolum === i ? '#6366f1' : '#ccc', minWidth: '24px' }}>{b.no}</span>
-                  <span style={{ fontSize: '13px', color: aktifBolum === i ? '#6366f1' : '#555', fontWeight: aktifBolum === i ? 600 : 400, lineHeight: 1.3 }}>{b.baslik}</span>
+                <a className={__si.sssPhs2} key={i} href={`#${b.id}`} style={{ background: aktifBolum === i ? 'rgba(99,102,241,0.08)' : 'transparent' }}>
+                  <span className={__si.snK9DL0} style={{ color: aktifBolum === i ? '#6366f1' : '#ccc' }}>{b.no}</span>
+                  <span className={__si.sIKbZcv} style={{ color: aktifBolum === i ? '#6366f1' : '#555', fontWeight: aktifBolum === i ? 600 : 400 }}>{b.baslik}</span>
                 </a>
               ))}
             </div>
-            <div style={{ background: '#0f0c29', borderRadius: '16px', padding: '20px', textAlign: 'center', border: '1px solid rgba(99,102,241,0.2)' }}>
-              <div style={{ fontSize: '10px', color: 'var(--orange)', fontWeight: 800, letterSpacing: '2px', textTransform: 'uppercase', marginBottom: '10px' }}>{isEn ? 'FREE GEO AUDIT' : 'ÜCRETSİZ GEO ANALİZİ'}</div>
-              <p style={{ fontFamily: 'var(--font-display)', fontSize: '14px', color: '#e5e7eb', marginBottom: '16px', lineHeight: 1.4 }}>
+            <div className={__si.sgfXWLd}>
+              <div className={__si.spSXtyR}>{isEn ? 'FREE GEO AUDIT' : 'ÜCRETSİZ GEO ANALİZİ'}</div>
+              <p className={__si.sCJtjxV}>
                 {isEn ? 'See how your brand appears in AI search' : 'Markanızın AI aramalarındaki görünürlüğünü görmek ister misiniz?'}
               </p>
-              <Link href={isEn ? '/en/contact' : '/iletisim'} style={{ display: 'block', padding: '11px', borderRadius: '8px', background: 'var(--orange)', color: '#fff', fontWeight: 700, fontSize: '13px', fontFamily: 'var(--font-body)' }}>
+              <Link className={__si.sI20m5e} href={isEn ? '/en/contact' : '/iletisim'}>
                 {isEn ? 'Get Free GEO Audit →' : 'Ücretsiz GEO Analizi →'}
               </Link>
             </div>
@@ -442,24 +443,24 @@ export default function Page(props) {
           {/* Main Content */}
           <div>
             {BOLUMLER.map((bolum, bi) => (
-              <div key={bi} id={bolum.id} style={{ scrollMarginTop: '90px', marginBottom: '64px' }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '32px', paddingBottom: '16px', borderBottom: '2px solid #6366f1' }}>
-                  <span style={{ fontFamily: 'var(--font-body)', fontSize: '36px', fontWeight: 900, color: '#ede8e0', lineHeight: 1 }}>{bolum.no}</span>
-                  <h2 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(20px, 2.5vw, 28px)', fontWeight: 800, color: '#111', margin: 0 }}>{bolum.baslik}</h2>
+              <div className={__si.sEp9EJ0} key={bi} id={bolum.id}>
+                <div className={__si.sVHP4ha}>
+                  <span className={__si.s42WDNa}>{bolum.no}</span>
+                  <h2 className={__si.sGJoYx5}>{bolum.baslik}</h2>
                 </div>
 
                 {bolum.id === 'sss' ? (
-                  <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
+                  <div className={__si.skFQ7HG}>
                     {bolum.alt.map((soru, si) => (
-                      <div key={si} style={{ background: '#fff', borderRadius: '12px', border: '1px solid #eee', overflow: 'hidden' }}>
-                        <button onClick={() => setAktifFaq(aktifFaq === si ? null : si)} style={{ width: '100%', display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '18px 24px', background: 'none', border: 'none', cursor: 'pointer', fontFamily: 'var(--font-body)', textAlign: 'left' }}>
-                          <span style={{ fontFamily: 'var(--font-display)', fontSize: '16px', fontWeight: 700, color: '#111', flex: 1, lineHeight: 1.4, paddingRight: '16px' }}>{soru.h}</span>
-                          <span style={{ color: '#6366f1', fontWeight: 700, fontSize: '20px', flexShrink: 0, transition: 'transform 0.2s', transform: aktifFaq === si ? 'rotate(45deg)' : 'none', display: 'inline-block' }}>+</span>
+                      <div className={__si.sxxjbIJ} key={si}>
+                        <button className={__si.sXYxu2l} onClick={() => setAktifFaq(aktifFaq === si ? null : si)}>
+                          <span className={__si.sZxZIoX}>{soru.h}</span>
+                          <span className={__si.sZ0mxlk} style={{ transform: aktifFaq === si ? 'rotate(45deg)' : 'none' }}>+</span>
                         </button>
                         {aktifFaq === si && (
-                          <div style={{ padding: '0 24px 20px', borderTop: '1px solid #f0f0f0' }}>
+                          <div className={__si.sZg3iB6}>
                             {soru.p.map((p, pi) => (
-                              <p key={pi} style={{ fontSize: '15px', color: '#555', lineHeight: 1.8, marginTop: '16px', marginBottom: 0 }}>{p}</p>
+                              <p className={__si.sxqoAxA} key={pi}>{p}</p>
                             ))}
                           </div>
                         )}
@@ -468,13 +469,13 @@ export default function Page(props) {
                   </div>
                 ) : (
                   bolum.alt.map((alt, ai) => (
-                    <div key={ai} style={{ background: '#fff', borderRadius: '16px', padding: '32px', border: '1px solid #eee', marginBottom: '16px' }}>
-                      <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '18px', fontWeight: 800, color: '#111', marginBottom: '18px', display: 'flex', alignItems: 'flex-start', gap: '10px' }}>
-                        <span style={{ width: '4px', minHeight: '18px', background: '#6366f1', borderRadius: '2px', flexShrink: 0, display: 'inline-block', marginTop: '3px' }}></span>
+                    <div className={__si.skTbppj} key={ai}>
+                      <h3 className={__si.s1VbdTR}>
+                        <span className={__si.sUPJbvK}></span>
                         {alt.h}
                       </h3>
                       {alt.p.map((p, pi) => (
-                        <p key={pi} style={{ color: '#555', fontSize: '15px', lineHeight: 1.85, marginBottom: pi < alt.p.length - 1 ? '14px' : '0' }}>{p}</p>
+                        <p className={__si.sA2koe0} key={pi} style={{ marginBottom: pi < alt.p.length - 1 ? '14px' : '0' }}>{p}</p>
                       ))}
                     </div>
                   ))
@@ -482,11 +483,11 @@ export default function Page(props) {
               </div>
             ))}
 
-            <div style={{ background: 'linear-gradient(135deg, #0f0c29 0%, #1a1045 100%)', borderRadius: '20px', padding: '48px', textAlign: 'center', border: '1px solid rgba(99,102,241,0.3)' }}>
-              <div style={{ fontSize: '40px', marginBottom: '12px' }}>✦</div>
-              <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '28px', color: '#fff', marginBottom: '12px' }}>{t.cta_h2}</h2>
-              <p style={{ color: '#6b7280', marginBottom: '24px', maxWidth: '480px', margin: '0 auto 24px' }}>{t.cta_desc}</p>
-              <Link href={isEn ? '/en/contact' : '/iletisim'} style={{ display: 'inline-block', padding: '15px 36px', background: 'var(--orange)', color: '#fff', borderRadius: '8px', fontWeight: 700, fontSize: '16px', fontFamily: 'var(--font-body)', boxShadow: '0 4px 20px rgba(232,86,10,0.4)' }}>{t.cta_btn}</Link>
+            <div className={__si.ss6xtKM}>
+              <div className={__si.sKRaW9x}>✦</div>
+              <h2 className={__si.slPRB6r}>{t.cta_h2}</h2>
+              <p className={__si.sTLlx9f}>{t.cta_desc}</p>
+              <Link className={__si.sVMfjj7} href={isEn ? '/en/contact' : '/iletisim'}>{t.cta_btn}</Link>
             </div>
           </div>
         </div>
