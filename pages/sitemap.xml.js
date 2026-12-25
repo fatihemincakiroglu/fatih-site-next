@@ -1,10 +1,27 @@
 import { enYol } from '../lib/en-sluglar'
+import { getBlogMeta, getRehberMeta } from '../lib/blog-meta'
+import SAYFA_TARIHLERI from '../lib/sayfa-tarihleri.json'
 import { YAYINDAKI_BLOG_SLUGS, YAYINDAKI_REHBER_SLUGS } from '../lib/content-index'
 import { KONUM_SAYFA_SLUGLARI } from '../lib/geo-konum/ilceler'
 import { SEO_KONUM_SLUGLARI } from '../lib/seo-konum'
 
 const BASE = 'https://fatihemincakiroglu.com'
-const TODAY = new Date().toISOString().split('T')[0] + 'T00:00:00Z'
+// lastmod: sayfanın gerçek son içerik güncellemesi (her gün "bugün" yazılırsa Google lastmod'u yok sayar).
+// Yazı ve rehberler: lib/blog-meta.js (guncelleme). Diğer sayfalar: lib/sayfa-tarihleri.json
+// (git geçmişinden, scripts/sayfa-tarihleri.py ile üretilir).
+const _blogSet = new Set(YAYINDAKI_BLOG_SLUGS)
+const _rehberSet = new Set(YAYINDAKI_REHBER_SLUGS)
+const _konumSet = new Set([...KONUM_SAYFA_SLUGLARI, ...SEO_KONUM_SLUGLARI])
+const _tumTarihler = []
+function sonGuncelleme(trUrl) {
+  const s = trUrl.replace(/^\//, '')
+  let d = SAYFA_TARIHLERI[trUrl]
+  if (!d && _blogSet.has(s)) { const m = getBlogMeta(s); d = m?.guncelleme || m?.yayin }
+  if (!d && _rehberSet.has(s)) { const m = getRehberMeta(s); d = m?.guncelleme || m?.yayin }
+  if (!d && _konumSet.has(s)) d = SAYFA_TARIHLERI.__konum__
+  if (!d) d = '2026-12-01'
+  return `${d}T09:00:00+03:00`
+}
 
 // ── TR PAGES ──────────────────────────────────────────────
 const TR_PAGES = [
@@ -113,7 +130,7 @@ function buildUrlEntry(url, priority, changefreq, trUrl, enUrl) {
   return `
   <url>
     <loc>${BASE}${url}</loc>
-    <lastmod>${TODAY}</lastmod>
+    <lastmod>${sonGuncelleme(trUrl)}</lastmod>
     <changefreq>${changefreq}</changefreq>
     <priority>${priority}</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="${BASE}${trUrl}"/>
@@ -127,7 +144,7 @@ function buildUrlEntryTR(url, priority, changefreq) {
   return `
   <url>
     <loc>${BASE}${url}</loc>
-    <lastmod>${TODAY}</lastmod>
+    <lastmod>${sonGuncelleme(url)}</lastmod>
     <changefreq>${changefreq}</changefreq>
     <priority>${priority}</priority>
   </url>`
@@ -239,6 +256,11 @@ ${rehberUrls}
 </urlset>`
 }
 
+function enYeniTarih() {
+  const hepsi = [...Object.values(SAYFA_TARIHLERI), ...YAYINDAKI_BLOG_SLUGS.map(s => getBlogMeta(s)?.guncelleme || ''), ...YAYINDAKI_REHBER_SLUGS.map(s => getRehberMeta(s)?.guncelleme || '')]
+  return `${hepsi.filter(Boolean).sort().pop()}T09:00:00+03:00`
+}
+
 function buildSitemapIndex() {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="/sitemap.css"?>
@@ -246,11 +268,11 @@ function buildSitemapIndex() {
   <script xmlns="http://www.w3.org/1999/xhtml" src="/sitemap.js"></script>
   <sitemap>
     <loc>${BASE}/sitemap-tr.xml</loc>
-    <lastmod>${TODAY}</lastmod>
+    <lastmod>${enYeniTarih()}</lastmod>
   </sitemap>
   <sitemap>
     <loc>${BASE}/sitemap-en.xml</loc>
-    <lastmod>${TODAY}</lastmod>
+    <lastmod>${enYeniTarih()}</lastmod>
   </sitemap>
 </sitemapindex>`
 }
