@@ -167,17 +167,17 @@ export default function Footer() {
           <div className={__si.sSmYr8Q}>
             <Link className={__si.sUeqmTy} href={isEn ? '/en/privacy' : '/gizlilik'}
               onMouseEnter={e => e.currentTarget.style.color = '#fff'}
-              onMouseLeave={e => e.currentTarget.style.color = '#444'}>
+              onMouseLeave={e => e.currentTarget.style.color = '#8a8a8a'}>
               {isEn ? 'Privacy Policy' : 'Gizlilik Politikası'}
             </Link>
             <Link className={__si.sUeqmTy} href={isEn ? '/en/terms' : '/kullanim-kosullari'}
               onMouseEnter={e => e.currentTarget.style.color = '#fff'}
-              onMouseLeave={e => e.currentTarget.style.color = '#444'}>
+              onMouseLeave={e => e.currentTarget.style.color = '#8a8a8a'}>
               {isEn ? 'Terms of Service' : 'Kullanım Koşulları'}
             </Link>
             <Link className={__si.sUeqmTy} href="/sitemap.xml"
               onMouseEnter={e => e.currentTarget.style.color = '#fff'}
-              onMouseLeave={e => e.currentTarget.style.color = '#444'}>
+              onMouseLeave={e => e.currentTarget.style.color = '#8a8a8a'}>
               Sitemap
             </Link>
           </div>

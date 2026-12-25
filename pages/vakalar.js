@@ -17,7 +17,7 @@ const VAKALAR = {
       slug: 'tekstil-marka',
       baslik: 'Tekstil Markası: 6 Ayda %280 Organik Trafik Artışı',
       alt: 'Kapsamlı teknik SEO denetimi ve içerik mimarisi yeniden yapılandırmasıyla organik trafiği 3 kat büyüttük.',
-      renk: '#16a34a',
+      renk: '#15803d',
       bg: '#f0fdf4',
       emoji: '🛍️',
       zorluk: 'Rakip markaların yıllardır ezici şekilde domine ettiği tekstil segmentinde sıfırdan organik büyüme sağlamak.',
@@ -67,7 +67,7 @@ const VAKALAR = {
       slug: 'saas-platform',
       baslik: 'SaaS Platformu: Sıfırdan 50K Aylık Organik Ziyaretçi',
       alt: 'Programatik SEO ve topical authority stratejisiyle 8 ayda 50.000+ aylık organik ziyaretçiye ulaştık.',
-      renk: '#6366f1',
+      renk: '#4f46e5',
       bg: '#eff6ff',
       emoji: '💻',
       zorluk: 'Hiç organik trafiği olmayan yeni bir SaaS ürünü için kalabalık bir pazarda rekabetçi organik görünürlük oluşturmak.',
@@ -117,7 +117,7 @@ const VAKALAR = {
       slug: 'saglik-klinigi',
       baslik: 'Sağlık Kliniği: E-E-A-T Stratejisiyle %200 Randevu Artışı',
       alt: 'YMYL kategori kurallarına tam uyumlu medikal içerik stratejisi ve yerel SEO ile randevu oranı 3 katına çıktı.',
-      renk: '#0ea5e9',
+      renk: '#0369a1',
       bg: '#f0f9ff',
       emoji: '🏥',
       zorluk: 'Google\'ın en katı E-E-A-T standartlarını uyguladığı sağlık sektöründe yerel sıralamalar ve randevu dönüşümleri.',
@@ -167,7 +167,7 @@ const VAKALAR = {
       slug: 'hukuk-burosu',
       baslik: 'Hukuk Bürosu: Yerel SEO ile Müvekkil Sayısını 3\'e Katladık',
       alt: 'Google Business Profile ve şehir bazlı hukuk içerikleriyle yerel 3-pack\'te yer aldık, müvekkil trafiği 3x büyüdü.',
-      renk: '#f59e0b',
+      renk: '#b45309',
       bg: '#fffbeb',
       emoji: '⚖️',
       zorluk: 'Rekabetçi bir hukuk pazarında sıfır dijital varlıktan başlayarak bölgesel liderlik konumu oluşturmak.',
@@ -216,7 +216,7 @@ const VAKALAR = {
       no: '01', sektor: 'E-Commerce', sure: '6 months', slug: 'textile-brand',
       baslik: 'Textile Brand: 280% Organic Traffic Growth in 6 Months',
       alt: 'We tripled organic traffic through comprehensive technical SEO audit and content architecture restructuring.',
-      renk: '#16a34a', bg: '#f0fdf4', emoji: '🛍️',
+      renk: '#15803d', bg: '#f0fdf4', emoji: '🛍️',
       zorluk: 'Achieving organic growth from scratch in a textile segment dominated by competitor brands for years.',
       cozum: [
         'Comprehensive technical SEO audit conducted at 100+ checkpoints',
@@ -260,7 +260,7 @@ const VAKALAR = {
       no: '02', sektor: 'SaaS', sure: '8 months', slug: 'saas-platform',
       baslik: 'SaaS Platform: From Zero to 50K Monthly Organic Visitors',
       alt: 'We reached 50,000+ monthly organic visitors in 8 months through programmatic SEO and topical authority strategy.',
-      renk: '#6366f1', bg: '#eff6ff', emoji: '💻',
+      renk: '#4f46e5', bg: '#eff6ff', emoji: '💻',
       zorluk: 'Building competitive organic visibility in a crowded market from scratch for a brand new SaaS product with zero organic traffic.',
       cozum: [
         'Comprehensive keyword map built around product category (800+ keywords)',
@@ -304,7 +304,7 @@ const VAKALAR = {
       no: '03', sektor: 'Healthcare', sure: '5 months', slug: 'health-clinic',
       baslik: 'Health Clinic: 200% Appointment Growth with E-E-A-T Strategy',
       alt: 'With fully YMYL-compliant medical content strategy and local SEO, appointment rates tripled.',
-      renk: '#0ea5e9', bg: '#f0f9ff', emoji: '🏥',
+      renk: '#0369a1', bg: '#f0f9ff', emoji: '🏥',
       zorluk: 'Local rankings and appointment conversions in the healthcare sector where Google applies its strictest E-E-A-T standards.',
       cozum: [
         'YMYL-compliant medical content strategy (doctor-signed, sourced articles)',
@@ -348,7 +348,7 @@ const VAKALAR = {
       no: '04', sektor: 'Legal', sure: '7 months', slug: 'law-firm',
       baslik: 'Law Firm: Tripled Client Base with Local SEO',
       alt: 'We appeared in the local 3-pack with city-based legal content and Google Business Profile, tripling client traffic.',
-      renk: '#f59e0b', bg: '#fffbeb', emoji: '⚖️',
+      renk: '#b45309', bg: '#fffbeb', emoji: '⚖️',
       zorluk: 'Building regional market leadership from zero digital presence in a competitive legal market.',
       cozum: [
         '45 landing pages produced for city + legal service combinations',
@@ -511,7 +511,7 @@ export default function Page(props) {
           <div className={__si.sFekhjp}>
             {vakalar.map((v, i) => (
               <button className={__si.sKEwiRy} key={i} onClick={() => { setAktifVaka(i); setAktifTab('metrikler'); setAktifFaq(null) }}
-                style={{ fontWeight: aktifVaka === i ? 700 : 400, color: aktifVaka === i ? vaka.renk : '#aaa', borderBottom: aktifVaka === i ? `3px solid ${v.renk}` : '3px solid transparent' }}>
+                style={{ fontWeight: aktifVaka === i ? 700 : 400, color: aktifVaka === i ? vaka.renk : '#6b6b6b', borderBottom: aktifVaka === i ? `3px solid ${v.renk}` : '3px solid transparent' }}>
                 <span>{v.emoji}</span> {v.no} -{v.sektor}
               </button>
             ))}

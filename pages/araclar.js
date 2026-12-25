@@ -602,7 +602,7 @@ export default function Page(props) {
                 return (
                   <button className={__si.sqdkG6U} key={a.id} onClick={() => setAktif(a.id)} style={{ borderRadius: '12px', border: aktif === a.id ? '2px solid var(--orange)' : '2px solid #eee', background: aktif === a.id ? 'rgba(232,86,10,0.04)' : '#fff' }}>
                     <div className={__si.skq0xEC}>{a.ikon}</div>
-                    <div className={__si.sUg9Byi} style={{ color: aktif === a.id ? 'var(--orange)' : '#111' }}>{l.isim}</div>
+                    <div className={__si.sUg9Byi} style={{ color: aktif === a.id ? 'var(--orange-koyu)' : '#111' }}>{l.isim}</div>
                     <div className={__si.seaGCfD}>{l.aciklama}</div>
                   </button>
                 )

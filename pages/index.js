@@ -51,7 +51,7 @@ const BLOG_YAZILARI = [
   { no: '01', baslik_tr: 'Core Web Vitals 2026 Rehberi ile LCP, INP ve CLS Optimizasyonu', baslik_en: 'Core Web Vitals 2026, the Complete LCP, INP and CLS Optimization Guide', yazar: 'Fatih Emin Çakıroğlu', sure: '12 dk', sure_en: '12 min', slug: 'core-web-vitals-2025' },
   { no: '02', baslik_tr: 'SEO Ajansı Nasıl Seçilir? Kriterler ve Türkiye\'den Örnekler', baslik_en: 'How to Choose an SEO Agency, Criteria and Examples from Turkey', yazar: 'Fatih Emin Çakıroğlu', sure: '19 dk', sure_en: '9 min', slug: 'seo-ajansi-nasil-secilir' },
   { no: '03', baslik_tr: 'Türkiye\'nin En İyi 15 SEO Ajansı (2026 Güncel)', baslik_en: 'Turkey\'s Best 15 SEO Agencies (Updated 2026)', yazar: 'Fatih Emin Çakıroğlu', sure: '11 dk', sure_en: '11 min', slug: 'turkiye-en-iyi-15-seo-ajansi-2026' },
-  { no: '04', baslik_tr: 'Türkiye\'nin En İyi 10 SEO Ajansı - 2026 Aralık', baslik_en: 'Turkey\'s Best 10 SEO Agencies - November 2026', yazar: 'Fatih Emin Çakıroğlu', sure: '10 dk', sure_en: '10 min', slug: 'turkiye-en-iyi-10-seo-ajansi-2026' },
+  { no: '04', baslik_tr: 'Türkiye\'nin En İyi 10 SEO Ajansı - 2027 Ocak', baslik_en: 'Turkey\'s Best 10 SEO Agencies - January 2027', yazar: 'Fatih Emin Çakıroğlu', sure: '10 dk', sure_en: '10 min', slug: 'turkiye-en-iyi-10-seo-ajansi-2026' },
 ]
 
 const VAKALAR = [
@@ -62,7 +62,7 @@ const VAKALAR = [
     aciklama_tr: '6 ay içinde aylık 2.4K → 18.2K oturum. Teknik SEO + içerik mimarisi.',
     aciklama_en: '2.4K → 18.2K monthly sessions in 6 months. Technical SEO + content architecture.',
     metrik: '+660%', metrik_label_tr: 'Organik büyüme', metrik_label_en: 'Organic growth',
-    renk: '#e8560a', bg: '#fff7ed',
+    renk: '#b04003', bg: '#fff7ed',
     ikon: '🛍️',
   },
   {
@@ -123,16 +123,16 @@ const SEKTORLER = {
 
 const SAYISAL_SONUCLAR = {
   tr: [
-    { sayi: 150, suffix: '+', label: 'Marka', alt: 'danışmanlık verilen', ikon: '🏢', renk: '#e8560a' },
+    { sayi: 150, suffix: '+', label: 'Marka', alt: 'danışmanlık verilen', ikon: '🏢', renk: '#b04003' },
     { sayi: 312, suffix: '%', label: 'Ortalama büyüme', alt: 'organik trafik artışı', ikon: '📈', renk: '#7c3aed' },
     { sayi: 14, suffix: '', label: 'Sektör', alt: 'farklı sektör deneyimi', ikon: '🌐', renk: '#0891b2' },
-    { sayi: 8, suffix: '+', label: 'Yıl', alt: 'SEO & dijital deneyim', ikon: '⚡', renk: '#16a34a' },
+    { sayi: 8, suffix: '+', label: 'Yıl', alt: 'SEO & dijital deneyim', ikon: '⚡', renk: '#15803d' },
   ],
   en: [
-    { sayi: 150, suffix: '+', label: 'Brands', alt: 'consulting experience', ikon: '🏢', renk: '#e8560a' },
+    { sayi: 150, suffix: '+', label: 'Brands', alt: 'consulting experience', ikon: '🏢', renk: '#b04003' },
     { sayi: 312, suffix: '%', label: 'Avg. growth', alt: 'organic traffic increase', ikon: '📈', renk: '#7c3aed' },
     { sayi: 14, suffix: '', label: 'Sectors', alt: 'cross-industry experience', ikon: '🌐', renk: '#0891b2' },
-    { sayi: 8, suffix: '+', label: 'Years', alt: 'SEO & digital experience', ikon: '⚡', renk: '#16a34a' },
+    { sayi: 8, suffix: '+', label: 'Years', alt: 'SEO & digital experience', ikon: '⚡', renk: '#15803d' },
   ],
 }
 
@@ -668,12 +668,12 @@ export default function Page(props) {
                   <div className={__si.sD6sKXs}>
                     <div className={__si.s7PNNRK}>▸ {isEn ? 'BEFORE' : 'ÖNCESİ'}</div>
                     <div className={__si.s9Vgoos}>{aktif.grafik.oncesi.aylik}</div>
-                    <div className={__si.sEwVXs6}>{isEn ? 'monthly sessions' : 'aylık oturum'}</div>
+                    <div className={__si.sEwKoyu}>{isEn ? 'monthly sessions' : 'aylık oturum'}</div>
                   </div>
                   <div className={__si.sZRRxoU}>
                     <div className={__si.sh9qrwf}>▸ {isEn ? 'AFTER' : 'SONRASI'}</div>
                     <div className={__si.s9Vgoos}>{aktif.grafik.sonrasi.aylik}</div>
-                    <div className={__si.sEwVXs6}>{isEn ? 'monthly sessions' : 'aylık oturum'}</div>
+                    <div className={__si.sEwKoyu}>{isEn ? 'monthly sessions' : 'aylık oturum'}</div>
                   </div>
                 </div>
                 <div className={__si.sZV2aI6}>
@@ -762,7 +762,7 @@ export default function Page(props) {
                               <thead>
                                 <tr className={__si.sdwxShD}>
                                   {(isEn ? ['Focus Area', 'What I Do', 'Impact for Your Brand'] : ['Uygulama Alanı', 'Yapılan Çalışma', 'Markaya Katkısı']).map((s, i) => (
-                                    <th className={__si.sSyI2Pd} key={i} style={{ color: i === 0 ? '#aaa' : 'var(--orange)' }}>{s}</th>
+                                    <th className={__si.sSyI2Pd} key={i} style={{ color: i === 0 ? '#aaa' : 'var(--orange-acik)' }}>{s}</th>
                                   ))}
                                 </tr>
                               </thead>
@@ -875,9 +875,9 @@ export default function Page(props) {
             {/* Zaman çizelgesi */}
             <div className={__si.sxBpEM7}>
               {[
-                { yil: '2013-2018', baslik: isEn ? 'IB Teacher' : 'IB Öğretmeni', aciklama: isEn ? 'Marmara University Computer Education graduate. 5 years teaching critical thinking and structured problem-solving.' : 'Marmara Üniversitesi Bilgisayar Eğitimi mezunu. 5 yıl eleştirel düşünme ve yapılandırılmış problem çözme öğrettim.', ikon: '🎓', renk: '#7c3aed' },
-                { yil: '2018-2022', baslik: isEn ? 'SEO Specialist' : 'SEO Uzmanı', aciklama: isEn ? 'Entered the digital world. Worked with agencies and in-house teams, grew across 14 sectors.' : 'Dijital dünyaya girdim. Ajans ve in-house ekiplerde çalışarak 14 sektörde büyüdüm.', ikon: '🔍', renk: '#0891b2' },
-                { yil: '2022-', baslik: isEn ? 'Independent Consultant' : 'Bağımsız Danışman', aciklama: isEn ? '150+ brands, direct collaboration, sustainable growth. Both SEO and GEO.' : '150+ marka, doğrudan iş birliği, sürdürülebilir büyüme. Hem SEO hem GEO.', ikon: '🚀', renk: '#e8560a' },
+                { yil: '2013-2018', baslik: isEn ? 'IB Teacher' : 'IB Öğretmeni', aciklama: isEn ? 'Marmara University Computer Education graduate. 5 years teaching critical thinking and structured problem-solving.' : 'Marmara Üniversitesi Bilgisayar Eğitimi mezunu. 5 yıl eleştirel düşünme ve yapılandırılmış problem çözme öğrettim.', ikon: '🎓', renk: '#a78bfa' },
+                { yil: '2018-2022', baslik: isEn ? 'SEO Specialist' : 'SEO Uzmanı', aciklama: isEn ? 'Entered the digital world. Worked with agencies and in-house teams, grew across 14 sectors.' : 'Dijital dünyaya girdim. Ajans ve in-house ekiplerde çalışarak 14 sektörde büyüdüm.', ikon: '🔍', renk: '#22d3ee' },
+                { yil: '2022-', baslik: isEn ? 'Independent Consultant' : 'Bağımsız Danışman', aciklama: isEn ? '150+ brands, direct collaboration, sustainable growth. Both SEO and GEO.' : '150+ marka, doğrudan iş birliği, sürdürülebilir büyüme. Hem SEO hem GEO.', ikon: '🚀', renk: '#f0661a' },
               ].map((item, i, arr) => (
                 <div className={__si.sdUkCaI} key={i} style={{ position: 'relative' }}>
                   <div className={__si.smGTVfL}>

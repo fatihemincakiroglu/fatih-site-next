@@ -33,18 +33,18 @@ const HIZMETLER = {
 
 const FUNNEL = {
   tr: [
-    { asama: 'Farkındalık', ing: 'Awareness', metric: 'CPM, Reach, Impression', renk: '#6366f1', aciklama: 'Hedef kitleyi tanımla. Google Display, Meta ve programatik kanallarla markanızı doğru insanlara gösterin. İçerik pazarlama ve SEO bu aşamanın organik kanadını oluşturur.' },
-    { asama: 'Değerlendirme', ing: 'Consideration', metric: 'CTR, CPC, Session Quality', renk: '#0ea5e9', aciklama: 'İlgili ziyaretçiyi eğit. Arama ağı kampanyaları, retargeting ve açılış sayfası optimizasyonuyla nitelikli trafik çekin. Bu aşamada kalite skoru ve beklenti yönetimi kritiktir.' },
-    { asama: 'Dönüşüm', ing: 'Conversion', metric: 'CVR, CPA, ROAS', renk: '#f59e0b', aciklama: 'Ziyaretçiyi müşteriye çevir. CRO, A/B testleri, checkout optimizasyonu ve teklif mekanikleriyle dönüşüm oranını maksimize edin.' },
-    { asama: 'Elde Tutma', ing: 'Retention', metric: 'LTV, Churn Rate, NPS', renk: '#16a34a', aciklama: 'Müşteriyi sadık kullanıcıya dönüştür. E-posta otomasyonu, segmentasyon ve upsell/cross-sell stratejileriyle LTV\'yi artırın.' },
-    { asama: 'Yönlendirme', ing: 'Referral', metric: 'Referral Rate, Virality K', renk: '#e8560a', aciklama: 'Müşteriyi büyüme motoruna çevir. Referral programları ve viral mekaniklerle düşük maliyetli yeni müşteri edinimi sağlayın.' },
+    { asama: 'Farkındalık', ing: 'Awareness', metric: 'CPM, Reach, Impression', renk: '#4f46e5', aciklama: 'Hedef kitleyi tanımla. Google Display, Meta ve programatik kanallarla markanızı doğru insanlara gösterin. İçerik pazarlama ve SEO bu aşamanın organik kanadını oluşturur.' },
+    { asama: 'Değerlendirme', ing: 'Consideration', metric: 'CTR, CPC, Session Quality', renk: '#0369a1', aciklama: 'İlgili ziyaretçiyi eğit. Arama ağı kampanyaları, retargeting ve açılış sayfası optimizasyonuyla nitelikli trafik çekin. Bu aşamada kalite skoru ve beklenti yönetimi kritiktir.' },
+    { asama: 'Dönüşüm', ing: 'Conversion', metric: 'CVR, CPA, ROAS', renk: '#b45309', aciklama: 'Ziyaretçiyi müşteriye çevir. CRO, A/B testleri, checkout optimizasyonu ve teklif mekanikleriyle dönüşüm oranını maksimize edin.' },
+    { asama: 'Elde Tutma', ing: 'Retention', metric: 'LTV, Churn Rate, NPS', renk: '#15803d', aciklama: 'Müşteriyi sadık kullanıcıya dönüştür. E-posta otomasyonu, segmentasyon ve upsell/cross-sell stratejileriyle LTV\'yi artırın.' },
+    { asama: 'Yönlendirme', ing: 'Referral', metric: 'Referral Rate, Virality K', renk: '#b04003', aciklama: 'Müşteriyi büyüme motoruna çevir. Referral programları ve viral mekaniklerle düşük maliyetli yeni müşteri edinimi sağlayın.' },
   ],
   en: [
-    { asama: 'Awareness', ing: 'Awareness', metric: 'CPM, Reach, Impression', renk: '#6366f1', aciklama: 'Define the target audience. Show your brand to the right people through Google Display, Meta and programmatic channels. Content marketing and SEO form the organic wing of this stage.' },
-    { asama: 'Consideration', ing: 'Consideration', metric: 'CTR, CPC, Session Quality', renk: '#0ea5e9', aciklama: 'Educate the interested visitor. Drive qualified traffic with search network campaigns, retargeting and landing page optimization. Quality score and expectation management are critical at this stage.' },
-    { asama: 'Conversion', ing: 'Conversion', metric: 'CVR, CPA, ROAS', renk: '#f59e0b', aciklama: 'Convert visitors into customers. Maximize conversion rates with CRO, A/B testing, checkout optimization and offer mechanics.' },
-    { asama: 'Retention', ing: 'Retention', metric: 'LTV, Churn Rate, NPS', renk: '#16a34a', aciklama: 'Turn customers into loyal users. Increase LTV with email automation, segmentation and upsell/cross-sell strategies.' },
-    { asama: 'Referral', ing: 'Referral', metric: 'Referral Rate, Virality K', renk: '#e8560a', aciklama: 'Turn customers into growth engines. Enable low-cost new customer acquisition through referral programs and viral mechanics.' },
+    { asama: 'Awareness', ing: 'Awareness', metric: 'CPM, Reach, Impression', renk: '#4f46e5', aciklama: 'Define the target audience. Show your brand to the right people through Google Display, Meta and programmatic channels. Content marketing and SEO form the organic wing of this stage.' },
+    { asama: 'Consideration', ing: 'Consideration', metric: 'CTR, CPC, Session Quality', renk: '#0369a1', aciklama: 'Educate the interested visitor. Drive qualified traffic with search network campaigns, retargeting and landing page optimization. Quality score and expectation management are critical at this stage.' },
+    { asama: 'Conversion', ing: 'Conversion', metric: 'CVR, CPA, ROAS', renk: '#b45309', aciklama: 'Convert visitors into customers. Maximize conversion rates with CRO, A/B testing, checkout optimization and offer mechanics.' },
+    { asama: 'Retention', ing: 'Retention', metric: 'LTV, Churn Rate, NPS', renk: '#15803d', aciklama: 'Turn customers into loyal users. Increase LTV with email automation, segmentation and upsell/cross-sell strategies.' },
+    { asama: 'Referral', ing: 'Referral', metric: 'Referral Rate, Virality K', renk: '#b04003', aciklama: 'Turn customers into growth engines. Enable low-cost new customer acquisition through referral programs and viral mechanics.' },
   ],
 }
 
@@ -101,14 +101,14 @@ const SEKTORLER = {
 
 const PAKETLER = {
   tr: [
-    { isim: 'Starter', fiyat: 'Teklif Al', aciklama: 'Tek kanal odaklı başlangıç paketi', ozellikler: ['1 reklam kanalı yönetimi', 'Aylık performans raporu', 'GA4 kurulumu & hedef takibi', 'Temel CRO denetimi', 'E-posta desteği'], renk: '#0ea5e9', popular: false },
-    { isim: 'Growth', fiyat: 'Teklif Al', aciklama: 'Çok kanallı performans ve dönüşüm', ozellikler: ['2-3 kanal yönetimi (Google + Meta)', 'Haftalık optimizasyon & rapor', 'A/B test kurulumu', 'Landing page CRO', 'Marketing automation kurulumu', 'Haftalık görüşme'], renk: '#e8560a', popular: true },
-    { isim: 'Scale', fiyat: 'Teklif Al', aciklama: 'Tam kapsamlı growth & performans', ozellikler: ['Sınırsız kanal yönetimi', 'Günlük optimizasyon', 'Canlı performans dashboard', 'Tam funnel CRO & A/B test', 'Growth sprint metodolojisi', 'Dedicated büyüme danışmanı'], renk: '#16a34a', popular: false },
+    { isim: 'Starter', fiyat: 'Teklif Al', aciklama: 'Tek kanal odaklı başlangıç paketi', ozellikler: ['1 reklam kanalı yönetimi', 'Aylık performans raporu', 'GA4 kurulumu & hedef takibi', 'Temel CRO denetimi', 'E-posta desteği'], renk: '#0369a1', popular: false },
+    { isim: 'Growth', fiyat: 'Teklif Al', aciklama: 'Çok kanallı performans ve dönüşüm', ozellikler: ['2-3 kanal yönetimi (Google + Meta)', 'Haftalık optimizasyon & rapor', 'A/B test kurulumu', 'Landing page CRO', 'Marketing automation kurulumu', 'Haftalık görüşme'], renk: '#b04003', popular: true },
+    { isim: 'Scale', fiyat: 'Teklif Al', aciklama: 'Tam kapsamlı growth & performans', ozellikler: ['Sınırsız kanal yönetimi', 'Günlük optimizasyon', 'Canlı performans dashboard', 'Tam funnel CRO & A/B test', 'Growth sprint metodolojisi', 'Dedicated büyüme danışmanı'], renk: '#15803d', popular: false },
   ],
   en: [
-    { isim: 'Starter', fiyat: 'Get a Quote', aciklama: 'Single-channel focused starter package', ozellikler: ['1 ad channel management', 'Monthly performance report', 'GA4 setup & goal tracking', 'Basic CRO audit', 'Email support'], renk: '#0ea5e9', popular: false },
-    { isim: 'Growth', fiyat: 'Get a Quote', aciklama: 'Multi-channel performance and conversion', ozellikler: ['2-3 channel management (Google + Meta)', 'Weekly optimization & reporting', 'A/B test setup', 'Landing page CRO', 'Marketing automation setup', 'Weekly meeting'], renk: '#e8560a', popular: true },
-    { isim: 'Scale', fiyat: 'Get a Quote', aciklama: 'Full-scope growth & performance', ozellikler: ['Unlimited channel management', 'Daily optimization', 'Live performance dashboard', 'Full funnel CRO & A/B test', 'Growth sprint methodology', 'Dedicated growth advisor'], renk: '#16a34a', popular: false },
+    { isim: 'Starter', fiyat: 'Get a Quote', aciklama: 'Single-channel focused starter package', ozellikler: ['1 ad channel management', 'Monthly performance report', 'GA4 setup & goal tracking', 'Basic CRO audit', 'Email support'], renk: '#0369a1', popular: false },
+    { isim: 'Growth', fiyat: 'Get a Quote', aciklama: 'Multi-channel performance and conversion', ozellikler: ['2-3 channel management (Google + Meta)', 'Weekly optimization & reporting', 'A/B test setup', 'Landing page CRO', 'Marketing automation setup', 'Weekly meeting'], renk: '#b04003', popular: true },
+    { isim: 'Scale', fiyat: 'Get a Quote', aciklama: 'Full-scope growth & performance', ozellikler: ['Unlimited channel management', 'Daily optimization', 'Live performance dashboard', 'Full funnel CRO & A/B test', 'Growth sprint methodology', 'Dedicated growth advisor'], renk: '#15803d', popular: false },
   ],
 }
 
@@ -305,7 +305,7 @@ export default function Page(props) {
                     <thead>
                       <tr className={__si.s8VZrsn}>
                         {t.diff_cols.map((col, i) => (
-                          <th className={__si.sqoEclN} key={i} style={{ color: i === 2 ? 'var(--orange)' : '#6b7280' }}>{col}</th>
+                          <th className={__si.sqoEclN} key={i} style={{ color: i === 2 ? 'var(--orange-acik)' : '#9ca3af' }}>{col}</th>
                         ))}
                       </tr>
                     </thead>
@@ -376,7 +376,7 @@ export default function Page(props) {
             <h2 className={__si.sFrC3S5}>{t.surec_h2}</h2>
             <div className={__si.sbFhwj8}>
               {surec.map((s, i) => (
-                <button className={__si.sFM1M0v} key={i} onClick={() => setAktifSurec(i)} style={{ background: aktifSurec === i ? 'var(--orange)' : 'rgba(255,255,255,0.06)', color: aktifSurec === i ? '#fff' : '#6b7280' }}>
+                <button className={__si.sFM1M0v} key={i} onClick={() => setAktifSurec(i)} style={{ background: aktifSurec === i ? 'var(--orange)' : 'rgba(255,255,255,0.06)', color: aktifSurec === i ? '#fff' : '#9ca3af' }}>
                   {s.no}
                 </button>
               ))}

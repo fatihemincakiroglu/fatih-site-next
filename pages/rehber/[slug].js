@@ -133,7 +133,7 @@ export default function Page(props) {
       </div>
       {bolumler.map((b, i) => (
         <a className={__si.s8COwMv} key={i} href={`#bolum-${i}`} style={{ background: !isMobile && aktifBolum === i ? `${renk.accent}12` : 'transparent' }}>
-          <span className={__si.s6dx1nX} style={{ color: !isMobile && aktifBolum === i ? renk.accent : '#ccc' }}>{String(i + 1).padStart(2, '0')}</span>
+          <span className={__si.s6dx1nX} style={{ color: !isMobile && aktifBolum === i ? renk.accent : '#767676' }}>{String(i + 1).padStart(2, '0')}</span>
           <span className={__si.sA2lhvG} style={{ color: !isMobile && aktifBolum === i ? renk.accent : '#555', fontWeight: !isMobile && aktifBolum === i ? 600 : 400 }}>{b.baslik || (isEn ? 'Introduction' : 'Giriş')}</span>
         </a>
       ))}

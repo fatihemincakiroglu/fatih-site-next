@@ -28,7 +28,7 @@ export default function IlgiliRehberler({ sluglar = [], isEn = false, baslik, ko
               </div>
               <div className={__si.s7ckxfZ}>
                 <div className={__si.s14nrpx} style={{ color: koyu ? '#fff' : '#111' }}>{l.baslik}</div>
-                <div className={__si.sXJrQbj} style={{ color: koyu ? '#aaa' : '#777' }}>{l.ozet}</div>
+                <div className={__si.sXJrQbj} style={{ color: koyu ? '#aaa' : '#666' }}>{l.ozet}</div>
                 <span className={__si.ssueTvi}>{isEn ? 'Read the guide →' : 'Rehberi oku →'}</span>
               </div>
             </Link>

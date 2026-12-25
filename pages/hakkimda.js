@@ -13,18 +13,18 @@ import SiralamaKaniti from '../components/SiralamaKaniti';
 
 const TIMELINE = {
   tr: [
-    { yil: '2009-2013', ikon: '🎓', renk: '#6366f1', baslik: 'Marmara Üniversitesi', alt: 'Bilgisayar ve Öğretim Teknolojileri Eğitimi', detay: 'Eğitim teknolojileri, pedagoji ve bilgisayar bilimleri üzerine lisans eğitimi. Teknoloji ile öğrenmeyi birleştirme tutkusu bu dönemde filizlendi.' },
-    { yil: '2013-2018', ikon: '📚', renk: '#0ea5e9', baslik: 'IB Öğretmeni', alt: 'Uluslararası Bakalorya Programı · Özel Okul', detay: '5 yıl boyunca IB eğitimi veren özel bir okulda görev yaptım. Teknoloji destekli öğrenme metodolojileri geliştirdim. Analitik düşünme ve veri odaklı karar alma süreçleri bu dönemde şekillendi.' },
-    { yil: '2018-2020', ikon: '📈', renk: '#f59e0b', baslik: 'SEO Uzmanı - Ajans', alt: 'Dijital Pazarlama Ajansı', detay: 'Dijital pazarlamaya geçişin ilk yılları. Teknik SEO, içerik stratejisi ve e-ticaret optimizasyonu alanlarında hızla büyüdüm. İlk büyük ölçekli projelerde liderlik üstlendim.' },
-    { yil: '2020-2022', ikon: '🚀', renk: '#16a34a', baslik: 'Kıdemli SEO Uzmanı', alt: 'E-Ticaret & Büyük Ölçekli Projeler', detay: 'Türkiye\'nin lider markalarının SEO stratejilerinde aktif rol. Programatik SEO, Core Web Vitals optimizasyonu ve yapay zekâ destekli içerik süreçlerinde öncü çalışmalar.' },
-    { yil: '2022-Günümüz', ikon: '🌐', renk: '#e8560a', baslik: 'Bağımsız SEO & GEO Danışmanı', alt: 'fatihemincakiroglu.com', detay: 'Bağımsız danışmanlık döneminde 150+ marka, 14 sektör. SEO\'nun ötesinde GEO (Generative Engine Optimization) ve yapay zekâ arama sistemlerinde görünürlük konusunda öncü çalışmalar.' },
+    { yil: '2009-2013', ikon: '🎓', renk: '#4f46e5', baslik: 'Marmara Üniversitesi', alt: 'Bilgisayar ve Öğretim Teknolojileri Eğitimi', detay: 'Eğitim teknolojileri, pedagoji ve bilgisayar bilimleri üzerine lisans eğitimi. Teknoloji ile öğrenmeyi birleştirme tutkusu bu dönemde filizlendi.' },
+    { yil: '2013-2018', ikon: '📚', renk: '#0369a1', baslik: 'IB Öğretmeni', alt: 'Uluslararası Bakalorya Programı · Özel Okul', detay: '5 yıl boyunca IB eğitimi veren özel bir okulda görev yaptım. Teknoloji destekli öğrenme metodolojileri geliştirdim. Analitik düşünme ve veri odaklı karar alma süreçleri bu dönemde şekillendi.' },
+    { yil: '2018-2020', ikon: '📈', renk: '#b45309', baslik: 'SEO Uzmanı - Ajans', alt: 'Dijital Pazarlama Ajansı', detay: 'Dijital pazarlamaya geçişin ilk yılları. Teknik SEO, içerik stratejisi ve e-ticaret optimizasyonu alanlarında hızla büyüdüm. İlk büyük ölçekli projelerde liderlik üstlendim.' },
+    { yil: '2020-2022', ikon: '🚀', renk: '#15803d', baslik: 'Kıdemli SEO Uzmanı', alt: 'E-Ticaret & Büyük Ölçekli Projeler', detay: 'Türkiye\'nin lider markalarının SEO stratejilerinde aktif rol. Programatik SEO, Core Web Vitals optimizasyonu ve yapay zekâ destekli içerik süreçlerinde öncü çalışmalar.' },
+    { yil: '2022-Günümüz', ikon: '🌐', renk: '#b04003', baslik: 'Bağımsız SEO & GEO Danışmanı', alt: 'fatihemincakiroglu.com', detay: 'Bağımsız danışmanlık döneminde 150+ marka, 14 sektör. SEO\'nun ötesinde GEO (Generative Engine Optimization) ve yapay zekâ arama sistemlerinde görünürlük konusunda öncü çalışmalar.' },
   ],
   en: [
-    { yil: '2009-2013', ikon: '🎓', renk: '#6366f1', baslik: 'Marmara University', alt: 'Computer Education & Instructional Technology', detay: 'Bachelor\'s studies combining educational technology, pedagogy and computer science. Passion for merging technology with learning took root during this period.' },
-    { yil: '2013-2018', ikon: '📚', renk: '#0ea5e9', baslik: 'IB Teacher', alt: 'International Baccalaureate Program · Private School', detay: '5 years at an IB-certified private school developing technology-assisted learning methodologies. Analytical thinking and data-driven decision-making were deeply internalized.' },
-    { yil: '2018-2020', ikon: '📈', renk: '#f59e0b', baslik: 'SEO Specialist (Agency)', alt: 'Digital Marketing Agency', detay: 'First years transitioning to digital marketing. Rapid growth in technical SEO, content strategy and e-commerce optimization. Led first large-scale projects.' },
-    { yil: '2020-2022', ikon: '🚀', renk: '#16a34a', baslik: 'Senior SEO Specialist', alt: 'E-Commerce & Large-Scale Projects', detay: 'Active role in SEO strategies for Turkey\'s leading brands. Pioneering work in programmatic SEO, Core Web Vitals optimization and AI-assisted content workflows.' },
-    { yil: '2022-Present', ikon: '🌐', renk: '#e8560a', baslik: 'Independent SEO & GEO Consultant', alt: 'fatihemincakiroglu.com', detay: 'Independent consulting across 150+ brands in 14 sectors. Pioneering GEO (Generative Engine Optimization) for visibility in AI search systems like ChatGPT, Perplexity and Google AI Overview.' },
+    { yil: '2009-2013', ikon: '🎓', renk: '#4f46e5', baslik: 'Marmara University', alt: 'Computer Education & Instructional Technology', detay: 'Bachelor\'s studies combining educational technology, pedagogy and computer science. Passion for merging technology with learning took root during this period.' },
+    { yil: '2013-2018', ikon: '📚', renk: '#0369a1', baslik: 'IB Teacher', alt: 'International Baccalaureate Program · Private School', detay: '5 years at an IB-certified private school developing technology-assisted learning methodologies. Analytical thinking and data-driven decision-making were deeply internalized.' },
+    { yil: '2018-2020', ikon: '📈', renk: '#b45309', baslik: 'SEO Specialist (Agency)', alt: 'Digital Marketing Agency', detay: 'First years transitioning to digital marketing. Rapid growth in technical SEO, content strategy and e-commerce optimization. Led first large-scale projects.' },
+    { yil: '2020-2022', ikon: '🚀', renk: '#15803d', baslik: 'Senior SEO Specialist', alt: 'E-Commerce & Large-Scale Projects', detay: 'Active role in SEO strategies for Turkey\'s leading brands. Pioneering work in programmatic SEO, Core Web Vitals optimization and AI-assisted content workflows.' },
+    { yil: '2022-Present', ikon: '🌐', renk: '#b04003', baslik: 'Independent SEO & GEO Consultant', alt: 'fatihemincakiroglu.com', detay: 'Independent consulting across 150+ brands in 14 sectors. Pioneering GEO (Generative Engine Optimization) for visibility in AI search systems like ChatGPT, Perplexity and Google AI Overview.' },
   ],
 }
 
@@ -33,25 +33,25 @@ const KANIT_LOGOLAR = ['akallar-otel', 'alagoz-ecza', 'doga-eczanesi', 'hekimogl
 
 const BECERILER = [
   {
-    ikon: '⚙️', renk: '#e8560a',
+    ikon: '⚙️', renk: '#b04003',
     tr: 'Teknik SEO', en: 'Technical SEO', seviye: 98,
     liste: { tr: ['Core Web Vitals (LCP, INP, CLS) optimizasyonu', 'Crawl bütçesi & indexleme yönetimi', 'Schema markup & yapısal veri (JSON-LD)', 'JavaScript SEO & SSR/SSG mimarileri', 'Log dosyası analizi', 'Teknik SEO denetimi (100+ checkpoint)', 'Site migrasyonu & URL yeniden yapılandırma'],
              en: ['Core Web Vitals (LCP, INP, CLS) optimization', 'Crawl budget & indexing management', 'Schema markup & structured data (JSON-LD)', 'JavaScript SEO & SSR/SSG architectures', 'Log file analysis', 'Technical SEO audit (100+ checkpoints)', 'Site migration & URL restructuring'] },
   },
   {
-    ikon: '🤖', renk: '#6366f1',
+    ikon: '🤖', renk: '#4f46e5',
     tr: 'GEO & AI SEO', en: 'GEO & AI SEO', seviye: 94,
     liste: { tr: ['Google AI Overview kaynak optimizasyonu', 'LLMs.txt implementasyonu', 'Entity & Knowledge Graph stratejisi', 'Perplexity ve ChatGPT Search görünürlüğü', 'RAG mimarisi ve grounding anlayışı', 'Citation mimarisi inşası', 'AI içerik kalite filtresi'],
              en: ['Google AI Overview source optimization', 'LLMs.txt implementation', 'Entity & Knowledge Graph strategy', 'Perplexity & ChatGPT Search visibility', 'RAG architecture & grounding understanding', 'Citation architecture building', 'AI content quality filtering'] },
   },
   {
-    ikon: '✍️', renk: '#0ea5e9',
+    ikon: '✍️', renk: '#0369a1',
     tr: 'İçerik Stratejisi', en: 'Content Strategy', seviye: 92,
     liste: { tr: ['Topical authority inşa metodolojisi', 'Pillar-cluster içerik mimarisi', 'E-E-A-T optimizasyonu', 'Anahtar kelime araştırması & niyet analizi', 'Programatik SEO şablonları', 'İçerik denetimi & güncelleme süreçleri', 'Editoryal takvimleme'],
              en: ['Topical authority building methodology', 'Pillar-cluster content architecture', 'E-E-A-T optimization', 'Keyword research & intent analysis', 'Programmatic SEO templates', 'Content audit & refresh workflows', 'Editorial calendar management'] },
   },
   {
-    ikon: '📊', renk: '#16a34a',
+    ikon: '📊', renk: '#15803d',
     tr: 'Analitik & Araçlar', en: 'Analytics & Tools', seviye: 90,
     liste: { tr: ['Google Search Console ileri düzey kullanım', 'GA4 & Looker Studio dashboard\'ları', 'Ahrefs & SEMrush (uzman seviye)', 'Screaming Frog & log analizörler', 'A/B test metodolojisi', 'Python ile temel veri analizi', 'SEO ROI raporlama'],
              en: ['Google Search Console advanced usage', 'GA4 & Looker Studio dashboards', 'Ahrefs & SEMrush (expert level)', 'Screaming Frog & log analyzers', 'A/B testing methodology', 'Basic data analysis with Python', 'SEO ROI reporting'] },
@@ -59,12 +59,12 @@ const BECERILER = [
 ]
 
 const ISTATISTIKLER = [
-  { rakam: '8+', tr: 'Yıl toplam deneyim', en: 'Years total experience', renk: '#6366f1' },
-  { rakam: '5',   tr: 'Yıl öğretmenlik', en: 'Years teaching', renk: '#0ea5e9' },
-  { rakam: '5',   tr: 'Yıl SEO uzmanlığı', en: 'Years SEO expertise', renk: '#e8560a' },
-  { rakam: '150+',tr: 'Marka', en: 'Brands served', renk: '#16a34a' },
-  { rakam: '14',  tr: 'Sektör', en: 'Sectors', renk: '#f59e0b' },
-  { rakam: '%312',tr: 'Ort. trafik artışı', en: 'Avg. traffic growth', renk: '#ec4899' },
+  { rakam: '8+', tr: 'Yıl toplam deneyim', en: 'Years total experience', renk: '#4f46e5' },
+  { rakam: '5',   tr: 'Yıl öğretmenlik', en: 'Years teaching', renk: '#0369a1' },
+  { rakam: '5',   tr: 'Yıl SEO uzmanlığı', en: 'Years SEO expertise', renk: '#b04003' },
+  { rakam: '150+',tr: 'Marka', en: 'Brands served', renk: '#15803d' },
+  { rakam: '14',  tr: 'Sektör', en: 'Sectors', renk: '#b45309' },
+  { rakam: '%312',tr: 'Ort. trafik artışı', en: 'Avg. traffic growth', renk: '#be185d' },
 ]
 
 const KARSILASTIRMA = {
@@ -322,8 +322,8 @@ export default function Page(props) {
 
               {/* 2 kariyer kartı */}
               {[
-                { ikon:'📚', renk:'#0ea5e9', tr:{ title:'IB Öğretmeni', sub:'5 yıl · Teknoloji Destekli Öğrenme', tag:'Eğitim' }, en:{ title:'IB Teacher', sub:'5 years · Technology-Assisted Learning', tag:'Education' } },
-                { ikon:'🌐', renk:'#e8560a', tr:{ title:'SEO & GEO Danışmanı', sub:'5 yıl · 150+ Marka · 14 Sektör', tag:'Günümüz' }, en:{ title:'SEO & GEO Consultant', sub:'5 years · 150+ Brands · 14 Sectors', tag:'Present' } },
+                { ikon:'📚', renk:'#0369a1', tr:{ title:'IB Öğretmeni', sub:'5 yıl · Teknoloji Destekli Öğrenme', tag:'Eğitim' }, en:{ title:'IB Teacher', sub:'5 years · Technology-Assisted Learning', tag:'Education' } },
+                { ikon:'🌐', renk:'#b04003', tr:{ title:'SEO & GEO Danışmanı', sub:'5 yıl · 150+ Marka · 14 Sektör', tag:'Günümüz' }, en:{ title:'SEO & GEO Consultant', sub:'5 years · 150+ Brands · 14 Sectors', tag:'Present' } },
               ].map((k,i) => {
                 const d = isEn ? k.en : k.tr
                 return (
@@ -511,7 +511,7 @@ export default function Page(props) {
                 <thead>
                   <tr className={__si.sZRVFcY}>
                     {karsilastirma.cols.map((col,i) => (
-                      <th className={__si.sfYWWPK} key={i} style={{ color: i===2 ? 'var(--orange)' : '#555', width: i===0 ? '25%' : '37.5%' }}>{col}</th>
+                      <th className={__si.sfYWWPK} key={i} style={{ color: i===2 ? 'var(--orange-acik)' : '#9a9a9a', width: i===0 ? '25%' : '37.5%' }}>{col}</th>
                     ))}
                   </tr>
                 </thead>
@@ -560,7 +560,7 @@ export default function Page(props) {
               <button className={__si.scwmRfo} onClick={() => setSlideIdx(i => (i-1+TESTIMONIALS.length)%TESTIMONIALS.length)}>‹</button>
               <div className={__si.sxr1Q0x}>
                 {TESTIMONIALS.map((_,i) => (
-                  <button className={__si.sSQDAa1} key={i} onClick={() => setSlideIdx(i)}
+                  <button className={__si.sSQDAa1} key={i} onClick={() => setSlideIdx(i)} aria-label={`${isEn ? 'Slide' : 'Slayt'} ${i + 1}`}
                     style={{ width:slideIdx===i?'24px':'8px', background:slideIdx===i?'var(--orange)':'var(--border)' }} />
                 ))}
               </div>

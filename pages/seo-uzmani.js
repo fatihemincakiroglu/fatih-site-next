@@ -324,10 +324,10 @@ export default function Page(props) {
                   {isEn ? 'SEARCH FUNNEL' : 'ARAMA HUNISI'}
                 </div>
                 {[
-                  { label: isEn ? 'Awareness' : 'Farkındalık', sublabel: isEn ? 'Informational queries' : 'Bilgilendirici sorgular', pct: '100%', color: '#fef3c7', textColor: '#d97706', w: '100%' },
-                  { label: isEn ? 'Consideration' : 'Değerlendirme', sublabel: isEn ? 'Commercial queries' : 'Ticari sorgular', pct: '45%', color: '#fed7aa', textColor: '#ea580c', w: '80%' },
-                  { label: isEn ? 'Decision' : 'Karar', sublabel: isEn ? 'Transactional queries' : 'İşlemsel sorgular', pct: '15%', color: '#fca5a5', textColor: '#dc2626', w: '55%' },
-                  { label: isEn ? 'Conversion' : 'Dönüşüm', sublabel: isEn ? 'Purchase / Contact' : 'Satın alma / İletişim', pct: '3-5%', color: '#86efac', textColor: '#16a34a', w: '35%' },
+                  { label: isEn ? 'Awareness' : 'Farkındalık', sublabel: isEn ? 'Informational queries' : 'Bilgilendirici sorgular', pct: '100%', color: '#fef3c7', textColor: '#78350f', w: '100%' },
+                  { label: isEn ? 'Consideration' : 'Değerlendirme', sublabel: isEn ? 'Commercial queries' : 'Ticari sorgular', pct: '45%', color: '#fed7aa', textColor: '#7c2d12', w: '80%' },
+                  { label: isEn ? 'Decision' : 'Karar', sublabel: isEn ? 'Transactional queries' : 'İşlemsel sorgular', pct: '15%', color: '#fca5a5', textColor: '#7f1d1d', w: '55%' },
+                  { label: isEn ? 'Conversion' : 'Dönüşüm', sublabel: isEn ? 'Purchase / Contact' : 'Satın alma / İletişim', pct: '3-5%', color: '#86efac', textColor: '#14532d', w: '35%' },
                 ].map((f, i) => (
                   <div className={__si.saRzEY7} key={i} style={{ width: f.w }}>
                     <div className={__si.sAyv99p} style={{ background: f.color }}>
@@ -473,7 +473,7 @@ export default function Page(props) {
                       <thead>
                         <tr className={__si.sdwxShD}>
                           {tabData.sutunlar.map((s, i) => (
-                            <th className={__si.sKnBOIb} key={i} style={{ color: i === 0 ? '#aaa' : 'var(--orange)' }}>{s}</th>
+                            <th className={__si.sKnBOIb} key={i} style={{ color: i === 0 ? '#aaa' : 'var(--orange-acik)' }}>{s}</th>
                           ))}
                         </tr>
                       </thead>

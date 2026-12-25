@@ -3,7 +3,7 @@
 .slfxj13.slfxj13.slfxj13.slfxj13{padding-top: var(--nav-h); min-height: 100vh}
 .s41ibU1.s41ibU1.s41ibU1.s41ibU1{background: #faf9f7; border-bottom: 1px solid #ede8e0; padding: 10px 16px}
 .sHkRd4e.sHkRd4e.sHkRd4e.sHkRd4e{max-width: var(--max-w); margin: 0 auto; display: flex; align-items: center; gap: 6px; flex-wrap: wrap}
-.srq4xF1.srq4xF1.srq4xF1.srq4xF1{color: #aaa; font-size: 13px}
+.srq4xF1.srq4xF1.srq4xF1.srq4xF1{color: #6f6f6f; font-size: 13px}
 .swK1RP6.swK1RP6.swK1RP6.swK1RP6{color: #ccc}
 .sFmQd1T.sFmQd1T.sFmQd1T.sFmQd1T{color: #555; font-size: 13px}
 .skctVs3.skctVs3.skctVs3.skctVs3{background: linear-gradient(160deg, #0a1628 0%, #0f1f3d 50%, #0a1628 100%); padding: 88px 16px 72px; overflow: hidden}
@@ -31,11 +31,11 @@
 .scxbcfq.scxbcfq.scxbcfq.scxbcfq{width: 4px; height: 17px; border-radius: 2px; display: inline-block; flex-shrink: 0}
 .sK8t04X.sK8t04X.sK8t04X.sK8t04X{font-size: 14px; color: #666; line-height: 1.75; margin: 0}
 .sSxhXey.sSxhXey.sSxhXey.sSxhXey{background: #faf9f7; border-radius: 20px; padding: 32px; border: 1px solid #ede8e0}
-.spkMdiv.spkMdiv.spkMdiv.spkMdiv{font-size: 12px; color: #aaa; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 20px}
+.spkMdiv.spkMdiv.spkMdiv.spkMdiv{font-size: 12px; color: #6f6f6f; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 20px}
 .saRzEY7.saRzEY7.saRzEY7.saRzEY7{margin-bottom: 10px; transition: width 0.3s}
 .sRrhRbn.sRrhRbn.sRrhRbn.sRrhRbn{padding: 12px 16px; display: flex; justify-content: space-between; align-items: center}
 .sPxCzi4.sPxCzi4.sPxCzi4.sPxCzi4{font-size: 13px; font-weight: 700; color: #111}
-.s1ORBhr.s1ORBhr.s1ORBhr.s1ORBhr{font-size: 11px; color: #888; margin-top: 2px}
+.s1ORBhr.s1ORBhr.s1ORBhr.s1ORBhr{font-size: 11px; color: #696969; margin-top: 2px}
 .sO5pzme.sO5pzme.sO5pzme.sO5pzme{font-size: 10px; font-weight: 700; padding: 2px 8px; border-radius: 4px; white-space: nowrap}
 .stfaFqA.stfaFqA.stfaFqA.stfaFqA{padding: 72px 16px; background: #faf9f7; border-top: 1px solid #ede8e0}
 .slIFV7V.slIFV7V.slIFV7V.slIFV7V{font-family: var(--font-display); font-size: clamp(22px, 3vw, 36px); font-weight: 800; color: #111; margin-bottom: 36px; text-align: center}
@@ -43,14 +43,14 @@
 .sPDZPBr.sPDZPBr.sPDZPBr.sPDZPBr{background: #fff; border-radius: 14px; padding: 26px; border: 1px solid #eee; transition: all 0.2s}
 .sEVrmHA.sEVrmHA.sEVrmHA.sEVrmHA{font-size: 30px; margin-bottom: 12px}
 .sAcLdKF.sAcLdKF.sAcLdKF.sAcLdKF{font-family: var(--font-display); font-size: 16px; font-weight: 800; color: #111; margin-bottom: 8px}
-.sjTKrKs.sjTKrKs.sjTKrKs.sjTKrKs{font-size: 13px; color: #777; line-height: 1.65}
+.sjTKrKs.sjTKrKs.sjTKrKs.sjTKrKs{font-size: 13px; color: #727272; line-height: 1.65}
 .sOlPVJM.sOlPVJM.sOlPVJM.sOlPVJM{padding: 72px 16px; background: #0a1628}
 .sC0QCAk.sC0QCAk.sC0QCAk.sC0QCAk{font-family: var(--font-display); font-size: clamp(22px, 3vw, 36px); font-weight: 800; color: #fff; margin-bottom: 40px; text-align: center}
 .sxzz4Rd.sxzz4Rd.sxzz4Rd.sxzz4Rd{gap: 16px}
 .saRwfTm.saRwfTm.saRwfTm.saRwfTm{background: rgba(255,255,255,0.04); border-radius: 14px; padding: 24px; border: 1px solid rgba(255,255,255,0.06); text-align: center}
 .svJ1NxW.svJ1NxW.svJ1NxW.svJ1NxW{width: 52px; height: 52px; border-radius: 50%; background: rgba(14,165,233,0.15); border: 2px solid rgba(14,165,233,0.3); display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; font-family: var(--font-body); font-size: 18px; font-weight: 900; color: #38bdf8}
 .sKopwb8.sKopwb8.sKopwb8.sKopwb8{font-family: var(--font-display); font-size: 15px; font-weight: 800; color: #e5e7eb; margin-bottom: 8px}
-.sTEpYnM.sTEpYnM.sTEpYnM.sTEpYnM{font-size: 13px; color: #4b5563; line-height: 1.65}
+.sTEpYnM.sTEpYnM.sTEpYnM.sTEpYnM{font-size: 13px; color: #7d8a9c; line-height: 1.65}
 .st1GXny.st1GXny.st1GXny.st1GXny{max-width: 740px; margin: 0 auto}
 .sI7x4dP.sI7x4dP.sI7x4dP.sI7x4dP{font-family: var(--font-display); font-size: clamp(22px, 3vw, 34px); font-weight: 800; color: #111; margin-bottom: 28px; text-align: center}
 .skFQ7HG.skFQ7HG.skFQ7HG.skFQ7HG{display: flex; flex-direction: column; gap: 10px}

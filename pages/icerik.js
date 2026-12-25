@@ -167,7 +167,7 @@ export default function Page(props) {
                 <h2 className={__si.sQV8xGt}>{t.what_h2}</h2>
                 <p className={__si.sfAimxH}>{t.what_p}</p>
                 {[
-                  { h3: t.pillar_h3, p: t.pillar_p, renk: '#0ea5e9' },
+                  { h3: t.pillar_h3, p: t.pillar_p, renk: '#075985' },
                   { h3: t.eeat_h3, p: t.eeat_p, renk: 'var(--orange)' },
                 ].map((item, i) => (
                   <div className={__si.stdx8TH} key={i}>
@@ -182,10 +182,10 @@ export default function Page(props) {
               <div className={__si.sSxhXey}>
                 <div className={__si.spkMdiv}>{isEn ? 'CONTENT FUNNEL' : 'İÇERİK HUNISI'}</div>
                 {[
-                  { label: isEn ? 'Awareness Content' : 'Farkındalık İçeriği', sub: isEn ? 'What is / How to / Why' : 'Nedir / Nasıl / Neden', w: '100%', renk: '#38bdf8', pct: isEn ? 'Top of Funnel' : 'Huni Üstü' },
-                  { label: isEn ? 'Consideration Content' : 'Değerlendirme İçeriği', sub: isEn ? 'Comparisons / Guides' : 'Karşılaştırma / Rehber', w: '75%', renk: '#f59e0b', pct: isEn ? 'Mid Funnel' : 'Huni Ortası' },
+                  { label: isEn ? 'Awareness Content' : 'Farkındalık İçeriği', sub: isEn ? 'What is / How to / Why' : 'Nedir / Nasıl / Neden', w: '100%', renk: '#075985', pct: isEn ? 'Top of Funnel' : 'Huni Üstü' },
+                  { label: isEn ? 'Consideration Content' : 'Değerlendirme İçeriği', sub: isEn ? 'Comparisons / Guides' : 'Karşılaştırma / Rehber', w: '75%', renk: '#92400e', pct: isEn ? 'Mid Funnel' : 'Huni Ortası' },
                   { label: isEn ? 'Decision Content' : 'Karar İçeriği', sub: isEn ? 'Case studies / Pricing' : 'Vakalar / Fiyatlandırma', w: '50%', renk: 'var(--orange)', pct: isEn ? 'Bottom Funnel' : 'Huni Altı' },
-                  { label: isEn ? 'Conversion' : 'Dönüşüm', sub: isEn ? 'Contact / Book a call' : 'İletişim / Randevu', w: '30%', renk: '#16a34a', pct: isEn ? 'Action' : 'Aksiyon' },
+                  { label: isEn ? 'Conversion' : 'Dönüşüm', sub: isEn ? 'Contact / Book a call' : 'İletişim / Randevu', w: '30%', renk: '#15803d', pct: isEn ? 'Action' : 'Aksiyon' },
                 ].map((f, i) => (
                   <div className={__si.saRzEY7} key={i} style={{ width: f.w }}>
                     <div className={__si.sRrhRbn} style={{ background: f.renk + '18', borderRadius: '8px', border: `1px solid ${f.renk}30` }}>

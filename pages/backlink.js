@@ -7,18 +7,18 @@ import { useState } from 'react';
 
 const LINK_TURLERI = {
   tr: [
-    { tur: 'Editoryal Link', aciklama: 'Gazeteciler ve blog yazarlarının içeriğinizi kaynak olarak gösterdiği doğal linkler', deger: 10, renk: '#16a34a' },
-    { tur: 'Misafir Yazarlık', aciklama: 'Sektör yayınlarında yazdığınız makalelerde yer alan linkler', deger: 7, renk: '#0ea5e9' },
-    { tur: 'Dizin Linkleri', aciklama: 'Nişe özel otoriter rehber ve dizinlerden gelen linkler', deger: 4, renk: '#f59e0b' },
-    { tur: 'Forum/Topluluk', aciklama: 'Reddit, Quora gibi platformlardaki bağlamsal linkler', deger: 2, renk: '#8b5cf6' },
-    { tur: 'PBN / Ücretli', aciklama: 'Satın alınan veya link çiftliği kaynaklı riskli linkler', deger: -3, renk: '#dc2626' },
+    { tur: 'Editoryal Link', aciklama: 'Gazeteciler ve blog yazarlarının içeriğinizi kaynak olarak gösterdiği doğal linkler', deger: 10, renk: '#15803d' },
+    { tur: 'Misafir Yazarlık', aciklama: 'Sektör yayınlarında yazdığınız makalelerde yer alan linkler', deger: 7, renk: '#0369a1' },
+    { tur: 'Dizin Linkleri', aciklama: 'Nişe özel otoriter rehber ve dizinlerden gelen linkler', deger: 4, renk: '#b45309' },
+    { tur: 'Forum/Topluluk', aciklama: 'Reddit, Quora gibi platformlardaki bağlamsal linkler', deger: 2, renk: '#7c3aed' },
+    { tur: 'PBN / Ücretli', aciklama: 'Satın alınan veya link çiftliği kaynaklı riskli linkler', deger: -3, renk: '#b91c1c' },
   ],
   en: [
-    { tur: 'Editorial Link', aciklama: 'Natural links where journalists and bloggers cite your content as a source', deger: 10, renk: '#16a34a' },
-    { tur: 'Guest Post', aciklama: 'Links in articles you write for industry publications', deger: 7, renk: '#0ea5e9' },
-    { tur: 'Directory Links', aciklama: 'Links from authoritative niche-specific guides and directories', deger: 4, renk: '#f59e0b' },
-    { tur: 'Forum/Community', aciklama: 'Contextual links on platforms like Reddit and Quora', deger: 2, renk: '#8b5cf6' },
-    { tur: 'PBN / Paid', aciklama: 'Risky links from purchased sources or link farms', deger: -3, renk: '#dc2626' },
+    { tur: 'Editorial Link', aciklama: 'Natural links where journalists and bloggers cite your content as a source', deger: 10, renk: '#15803d' },
+    { tur: 'Guest Post', aciklama: 'Links in articles you write for industry publications', deger: 7, renk: '#0369a1' },
+    { tur: 'Directory Links', aciklama: 'Links from authoritative niche-specific guides and directories', deger: 4, renk: '#b45309' },
+    { tur: 'Forum/Community', aciklama: 'Contextual links on platforms like Reddit and Quora', deger: 2, renk: '#7c3aed' },
+    { tur: 'PBN / Paid', aciklama: 'Risky links from purchased sources or link farms', deger: -3, renk: '#b91c1c' },
   ],
 }
 
@@ -397,7 +397,7 @@ export default function Page(props) {
             <h2 className={__si.sFrC3S5}>{t.surec_h2}</h2>
             <div className={__si.sCh6xWi}>
               {surec.map((s, i) => (
-                <button className={__si.sNAQIAB} key={i} onClick={() => setAktifSurec(i)} style={{ background: aktifSurec === i ? '#16a34a' : 'rgba(255,255,255,0.06)', color: aktifSurec === i ? '#fff' : '#6b7280' }}>
+                <button className={__si.sNAQIAB} key={i} onClick={() => setAktifSurec(i)} style={{ background: aktifSurec === i ? '#15803d' : 'rgba(255,255,255,0.06)', color: aktifSurec === i ? '#fff' : '#9ca3af' }}>
                   {s.no} {s.baslik}
                 </button>
               ))}

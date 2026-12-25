@@ -12,9 +12,9 @@ import IlgiliRehberler from '../components/IlgiliRehberler'
 const BASE = 'https://fatihemincakiroglu.com'
 
 const TURLER = {
-  core: { tr: 'Çekirdek', en: 'Core', renk: '#e8560a', bg: '#fff7ed' },
-  spam: { tr: 'Spam', en: 'Spam', renk: '#dc2626', bg: '#fef2f2' },
-  icerik: { tr: 'İçerik', en: 'Content', renk: '#0ea5e9', bg: '#f0f9ff' },
+  core: { tr: 'Çekirdek', en: 'Core', renk: '#b04003', bg: '#fff7ed' },
+  spam: { tr: 'Spam', en: 'Spam', renk: '#b91c1c', bg: '#fef2f2' },
+  icerik: { tr: 'İçerik', en: 'Content', renk: '#0369a1', bg: '#f0f9ff' },
   politika: { tr: 'Politika', en: 'Policy', renk: '#7c3aed', bg: '#f5f3ff' },
   'yapay-zeka': { tr: 'Yapay zekâ', en: 'AI search', renk: '#4f46e5', bg: '#eef2ff' },
   olcum: { tr: 'Ölçüm / araç', en: 'Metrics / tools', renk: '#15803d', bg: '#f0fdf4' },

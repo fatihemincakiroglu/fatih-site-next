@@ -1,7 +1,9 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --orange: #e8560a;
+  --orange: #c94805; /* Aralık 2026: #e8560a beyazla 3,6:1 kontrastta kalıyordu (WCAG AA 4,5:1) */
+  --orange-acik: #f0661a; /* koyu zeminde turuncu metin */
+  --orange-koyu: #b04003; /* açık turuncu zeminde turuncu metin */
   /* Yedek değerler. Gerçek değerler _app.js'te next/font tarafından
      :root üzerine yazılır (self-hosted Playfair Display / Inter). */
   --font-display: Georgia, serif;
@@ -14,7 +16,7 @@
   --border: #ede8e0;
   --text: #333;
   --text2: #555;
-  --text3: #aaa;
+  --text3: #6f6f6f;
   --card-bg: #fff;
   --card-border: #eee;
   --input-bg: #f8f7f5;
@@ -26,7 +28,7 @@
   --border: #2a2a2a;
   --text: #e5e5e5;
   --text2: #aaa;
-  --text3: #555;
+  --text3: #8a8a8a;
   --card-bg: #1a1a1a;
   --card-border: #2a2a2a;
   --input-bg: #111;

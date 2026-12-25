@@ -163,17 +163,17 @@ const terimId = (t) => 'terim-' + t.toLocaleLowerCase('en-US').replace(/ı/g, 'i
 const ALFABE = 'ABCDEFGHIJKLMNOPRSTUVWXYZ'.split('')
 
 const katRenk = {
-  'AI & LLM':    { bg: '#fff7ed', color: '#ea580c', border: '#fed7aa' },
+  'AI & LLM':    { bg: '#fff7ed', color: '#c2410c', border: '#fed7aa' },
   'GEO':         { bg: '#eff6ff', color: '#2563eb', border: '#bfdbfe' },
-  'SEO':         { bg: '#f0fdf4', color: '#16a34a', border: '#bbf7d0' },
+  'SEO':         { bg: '#f0fdf4', color: '#15803d', border: '#bbf7d0' },
   'Teknik SEO':  { bg: '#faf5ff', color: '#9333ea', border: '#e9d5ff' },
   'Technical SEO': { bg: '#faf5ff', color: '#9333ea', border: '#e9d5ff' },
-  'İçerik':      { bg: '#fff1f2', color: '#e11d48', border: '#fecdd3' },
-  'Content':     { bg: '#fff1f2', color: '#e11d48', border: '#fecdd3' },
-  'Otorite':     { bg: '#fffbeb', color: '#d97706', border: '#fde68a' },
-  'Authority':   { bg: '#fffbeb', color: '#d97706', border: '#fde68a' },
-  'Analitik':    { bg: '#f0fdfa', color: '#0d9488', border: '#99f6e4' },
-  'Analytics':   { bg: '#f0fdfa', color: '#0d9488', border: '#99f6e4' },
+  'İçerik':      { bg: '#fff1f2', color: '#be123c', border: '#fecdd3' },
+  'Content':     { bg: '#fff1f2', color: '#be123c', border: '#fecdd3' },
+  'Otorite':     { bg: '#fffbeb', color: '#b45309', border: '#fde68a' },
+  'Authority':   { bg: '#fffbeb', color: '#b45309', border: '#fde68a' },
+  'Analitik':    { bg: '#f0fdfa', color: '#0f766e', border: '#99f6e4' },
+  'Analytics':   { bg: '#f0fdfa', color: '#0f766e', border: '#99f6e4' },
 }
 
 export default function Page(props) {

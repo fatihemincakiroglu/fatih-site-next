@@ -232,8 +232,8 @@ export default function Navbar({ onSearchOpen }) {
             <button className={__si.sSoWt8D} onClick={onSearchOpen} title="⌘K">
               🔍 <span className={__si.sYxh5HB}>⌘K</span>
             </button>
-            <button className={__si.sS9Gl6r} onClick={() => { sessionStorage.setItem('scrollY', window.scrollY); router.push(trPath) }} style={{ borderRadius:'6px', background:!isEn?'var(--orange)':'transparent', color:!isEn?'#fff':'#aaa', border:!isEn?'none':'1px solid #eee' }}>TR</button>
-            <button className={__si.syojime} onClick={() => { sessionStorage.setItem('scrollY', window.scrollY); router.push(enPath) }} style={{ borderRadius:'6px', background:isEn?'var(--orange)':'transparent', color:isEn?'#fff':'#aaa', border:isEn?'none':'1px solid #eee' }}>EN</button>
+            <button className={__si.sS9Gl6r} onClick={() => { sessionStorage.setItem('scrollY', window.scrollY); router.push(trPath) }} style={{ borderRadius:'6px', background:!isEn?'var(--orange)':'transparent', color:!isEn?'#fff':'#6b6b6b', border:!isEn?'none':'1px solid #eee' }}>TR</button>
+            <button className={__si.syojime} onClick={() => { sessionStorage.setItem('scrollY', window.scrollY); router.push(enPath) }} style={{ borderRadius:'6px', background:isEn?'var(--orange)':'transparent', color:isEn?'#fff':'#6b6b6b', border:isEn?'none':'1px solid #eee' }}>EN</button>
             <Link className={__si.sXc1Jgz} href={u.iletisim} onClick={() => setAcik(null)}>
               {isEn ? 'Contact' : 'İletişim'}
             </Link>
@@ -242,9 +242,9 @@ export default function Navbar({ onSearchOpen }) {
           <div className={`mobile-nav ${__si.szD2DqY}`}>
             <button className={__si.szgWHSu} onClick={() => { sessionStorage.setItem('scrollY', window.scrollY); router.push(trPath); setMobil(false) }} style={{ background:!isEn?'var(--orange)':'#f0f0f0', color:!isEn?'#fff':'#555' }}>TR</button>
             <button className={__si.szgWHSu} onClick={() => { sessionStorage.setItem('scrollY', window.scrollY); router.push(enPath); setMobil(false) }} style={{ background:isEn?'var(--orange)':'#f0f0f0', color:isEn?'#fff':'#555' }}>EN</button>
-            <button className={__si.spWsO1O} onClick={onSearchOpen}>🔍</button>
+            <button className={__si.spWsO1O} onClick={onSearchOpen} aria-label={isEn ? 'Search' : 'Ara'}>🔍</button>
             <Link href={u.iletisim} className={`nav-cta ${__si.sblJydS}`} onClick={() => setMobil(false)}>{isEn?'Contact':'İletişim'}</Link>
-            <button className={__si.sjlzn5R} onClick={() => setMobil(!mobil)}>
+            <button className={__si.sjlzn5R} onClick={() => setMobil(!mobil)} aria-label={mobil ? (isEn ? 'Close menu' : 'Menüyü kapat') : (isEn ? 'Open menu' : 'Menüyü aç')} aria-expanded={mobil}>
               <span className={__si.s5nFIuH} style={{ transform:mobil?'rotate(45deg) translate(5px, 5px)':'none' }} />
               <span className={__si.s5nFIuH} style={{ opacity:mobil?0:1 }} />
               <span className={__si.s5nFIuH} style={{ transform:mobil?'rotate(-45deg) translate(5px, -5px)':'none' }} />

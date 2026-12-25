@@ -140,7 +140,7 @@ export default function SchemaOlusturucu(props) {
                     return (
                       <button className={__si.sGtnr7r} key={g.id} type="button" aria-pressed={secili}
                         onClick={() => saatGuncelle(i, 'gunler', secili ? s.gunler.filter(x => x !== g.id) : [...(s.gunler || []), g.id])}
-                        style={{ borderRadius: '6px', border: secili ? '1px solid var(--orange)' : '1px solid #ddd', background: secili ? '#fdf1ea' : '#fff', color: secili ? 'var(--orange)' : '#555' }}>
+                        style={{ borderRadius: '6px', border: secili ? '1px solid var(--orange)' : '1px solid #ddd', background: secili ? '#fdf1ea' : '#fff', color: secili ? 'var(--orange-koyu)' : '#555' }}>
                         {isEn ? g.en : g.tr}
                       </button>
                     )

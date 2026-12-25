@@ -3,7 +3,7 @@
 .sBFQdb7.sBFQdb7.sBFQdb7.sBFQdb7{padding-top: var(--nav-h); min-height: 100vh; background: #faf9f7}
 .swm5nIU.swm5nIU.swm5nIU.swm5nIU{background: #faf9f7; border-bottom: 1px solid #ede8e0; padding: 10px 32px}
 .sUa0Mdm.sUa0Mdm.sUa0Mdm.sUa0Mdm{max-width: 1100px; margin: 0 auto; display: flex; align-items: center; gap: 6px}
-.srq4xF1.srq4xF1.srq4xF1.srq4xF1{color: #aaa; font-size: 13px}
+.srq4xF1.srq4xF1.srq4xF1.srq4xF1{color: #6f6f6f; font-size: 13px}
 .swK1RP6.swK1RP6.swK1RP6.swK1RP6{color: #ccc}
 .sFmQd1T.sFmQd1T.sFmQd1T.sFmQd1T{color: #555; font-size: 13px}
 .sU1mshh.sU1mshh.sU1mshh.sU1mshh{background: linear-gradient(135deg, #0f0c29 0%, #1a1045 100%); border-bottom: 1px solid #1f2937; padding: 48px 32px}
@@ -27,12 +27,12 @@
 .snK9DL0.snK9DL0.snK9DL0.snK9DL0{font-size: 11px; font-weight: 700; flex-shrink: 0; min-width: 24px}
 .sIKbZcv.sIKbZcv.sIKbZcv.sIKbZcv{font-size: 13px; line-height: 1.3}
 .sgfXWLd.sgfXWLd.sgfXWLd.sgfXWLd{background: #0f0c29; border-radius: 16px; padding: 20px; text-align: center; border: 1px solid rgba(99,102,241,0.2)}
-.spSXtyR.spSXtyR.spSXtyR.spSXtyR{font-size: 10px; color: var(--orange); font-weight: 800; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 10px}
+.spSXtyR.spSXtyR.spSXtyR.spSXtyR{font-size: 10px; color: var(--orange-acik); font-weight: 800; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 10px}
 .sCJtjxV.sCJtjxV.sCJtjxV.sCJtjxV{font-family: var(--font-display); font-size: 14px; color: #e5e7eb; margin-bottom: 16px; line-height: 1.4}
 .sI20m5e.sI20m5e.sI20m5e.sI20m5e{display: block; padding: 11px; border-radius: 8px; background: var(--orange); color: #fff; font-weight: 700; font-size: 13px; font-family: var(--font-body)}
 .sEp9EJ0.sEp9EJ0.sEp9EJ0.sEp9EJ0{scroll-margin-top: 90px; margin-bottom: 64px}
 .sVHP4ha.sVHP4ha.sVHP4ha.sVHP4ha{display: flex; align-items: center; gap: 12px; margin-bottom: 32px; padding-bottom: 16px; border-bottom: 2px solid #6366f1}
-.s42WDNa.s42WDNa.s42WDNa.s42WDNa{font-family: var(--font-body); font-size: 36px; font-weight: 900; color: #ede8e0; line-height: 1}
+.s42WDNa.s42WDNa.s42WDNa.s42WDNa{font-family: var(--font-body); font-size: 36px; font-weight: 900; color: #a2885f; line-height: 1}
 .sGJoYx5.sGJoYx5.sGJoYx5.sGJoYx5{font-family: var(--font-display); font-size: clamp(20px, 2.5vw, 28px); font-weight: 800; color: #111; margin: 0}
 .skFQ7HG.skFQ7HG.skFQ7HG.skFQ7HG{display: flex; flex-direction: column; gap: 10px}
 .sxxjbIJ.sxxjbIJ.sxxjbIJ.sxxjbIJ{background: #fff; border-radius: 12px; border: 1px solid #eee; overflow: hidden}
@@ -48,5 +48,5 @@
 .ss6xtKM.ss6xtKM.ss6xtKM.ss6xtKM{background: linear-gradient(135deg, #0f0c29 0%, #1a1045 100%); border-radius: 20px; padding: 48px; text-align: center; border: 1px solid rgba(99,102,241,0.3)}
 .sKRaW9x.sKRaW9x.sKRaW9x.sKRaW9x{font-size: 40px; margin-bottom: 12px}
 .slPRB6r.slPRB6r.slPRB6r.slPRB6r{font-family: var(--font-display); font-size: 28px; color: #fff; margin-bottom: 12px}
-.sTLlx9f.sTLlx9f.sTLlx9f.sTLlx9f{color: #6b7280; margin-bottom: 24px; max-width: 480px; margin: 0 auto 24px}
+.sTLlx9f.sTLlx9f.sTLlx9f.sTLlx9f{color: #777f8d; margin-bottom: 24px; max-width: 480px; margin: 0 auto 24px}
 .sVMfjj7.sVMfjj7.sVMfjj7.sVMfjj7{display: inline-block; padding: 15px 36px; background: var(--orange); color: #fff; border-radius: 8px; font-weight: 700; font-size: 16px; font-family: var(--font-body); box-shadow: 0 4px 20px rgba(232,86,10,0.4)}

@@ -424,8 +424,8 @@ export default function Page(props) {
               </div>
               {BOLUMLER.map((b, i) => (
                 <a className={__si.sssPhs2} key={i} href={`#${b.id}`} style={{ background: aktifBolum === i ? 'rgba(99,102,241,0.08)' : 'transparent' }}>
-                  <span className={__si.snK9DL0} style={{ color: aktifBolum === i ? '#6366f1' : '#ccc' }}>{b.no}</span>
-                  <span className={__si.sIKbZcv} style={{ color: aktifBolum === i ? '#6366f1' : '#555', fontWeight: aktifBolum === i ? 600 : 400 }}>{b.baslik}</span>
+                  <span className={__si.snK9DL0} style={{ color: aktifBolum === i ? '#4f46e5' : '#767676' }}>{b.no}</span>
+                  <span className={__si.sIKbZcv} style={{ color: aktifBolum === i ? '#4f46e5' : '#555', fontWeight: aktifBolum === i ? 600 : 400 }}>{b.baslik}</span>
                 </a>
               ))}
             </div>

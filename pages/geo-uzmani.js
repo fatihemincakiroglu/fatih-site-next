@@ -629,7 +629,7 @@ export default function Page(props) {
                   </div>
                 ))}
               </div>
-              <p style={{ ...P_STIL, fontSize: '14px', color: '#777', textAlign: 'center', margin: '28px auto 0', maxWidth: '720px' }}>{ISLETMELER.not}</p>
+              <p style={{ ...P_STIL, fontSize: '14px', color: '#666', textAlign: 'center', margin: '28px auto 0', maxWidth: '720px' }}>{ISLETMELER.not}</p>
             </div>
           </section>
         )}
